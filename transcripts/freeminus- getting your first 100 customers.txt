@@ -1,0 +1,1566 @@
+
+ Hey, welcome everyone. Uh we're really 
+ excited to have you all here. Uh so we 
+ want to make this uh friendly as as 
+ helpful as possible. So don't be a 
+ stranger. Uh look at the chat, share 
+ where you're coming from, what are you 
+ working on. uh if you already launch 
+ your product, share a link uh and tell 
+ us whether it's your side gig or a 
+ full-time thing. So uh this is our uh 
+ second SAS webinar. Today we're going to 
+ cover tips and best practices on how to 
+ get from zero to your first 100 
+ customers, which is likely to be the 
+ hardest part of their of your SAS 
+ journey. Uh so whether you're still in 
+ the ideation or already launched, this 
+ webinar could really help you out. uh we 
+ want to make it as actionable as 
+ possible. So you can immediately take 
+ the ideas and the practices that we'll 
+ share today and implement them right 
+ after this session. Uh we received more 
+ than 30 questions. So thanks everyone 
+ for uh asking and sharing. We'll do our 
+ best to respond to as many of those. Um 
+ the agenda for today is pretty 
+ straightforward. Uh we're gonna have a 
+ panel for about 45 minutes. We have 
+ amazing guests today. Uh as you can see 
+ on the screen already which we'll 
+ introduce soon and then we'll end with a 
+ 15minute Q&A. Uh ask any questions you 
+ have in your mind about the topic. We're 
+ here to learn from each other. Um so my 
+ name is uh Fo Feldman. I'm the founder 
+ and CEO at Freemuse. Uh a quick note 
+ before we dive in. Last time some folks 
+ asked us like why we do it, what exactly 
+ are we doing this webinars and so forth. 
+ So I wanted to share a bit about us. So 
+ FMUIS is a merchant of record. That 
+ basically means that we take care of all 
+ the messy stuff around selling software, 
+ payments, taxes, subscriptions, 
+ licenses, etc. Uh our our real mission 
+ goes deeper. We are here to help indie 
+ makers and small software companies to 
+ focus on innovation and building amazing 
+ products without being drained with all 
+ the operational hassle hassle around 
+ that. So that's exactly why we exist and 
+ the way we support that mission is uh we 
+ have a purpose-built platform that is 
+ specifically for selling software. So 
+ the entire developer experience is 
+ focused on that the features everything. 
+ We really prioritize top-notch support, 
+ both uh technical support and strategic 
+ support because we know how important it 
+ is to help you in different stages of 
+ your journey. Uh beyond just the 
+ technical support, uh we're strong 
+ believers in network and community. We 
+ have uh Slack community of almost 2,000 
+ uh makers. We also do physical events. 
+ uh we have an affiliate platform where 
+ we can help you connect with affiliates 
+ and also we are well connected with 
+ business buyers in the software space so 
+ we can help you throughout the journey 
+ from launch growth and exit. We are 
+ really prioritizing transparent pricing 
+ uh and also to get started with us it's 
+ really easy and fast. You don't need to 
+ go through this like lengthy lower your 
+ customer processes and verification. You 
+ can literally start in 5 minutes. We've 
+ been in business for 10 years, working 
+ closely with thousands of makers. And 
+ this webinars are simply an extension of 
+ our mission of sharing knowledge and 
+ building community, helping you guys 
+ grow. Um, so of course, we're here to 
+ also spread the word about Fremus, uh, 
+ and get some of you on the platform. Uh, 
+ but that's kind of overall the bigger 
+ picture of why we're here. So, done with 
+ that part. I hope it wasn't too long. So 
+ today we have amazing panelists 
+ uh Omry and uh Colleen. So they're super 
+ relevant to this conversation because 
+ everyone have a big and wide perspective 
+ on the topic of customer acquisition. 
+ Omri is entrepreneur and a community 
+ expert. Uh and Kolina is coming from a 
+ developer background. She's a technical 
+ founder and marketing coach for other 
+ technical founders. So spot on, very 
+ relevant. So without further ado, let's 
+ get into the short round of intros. Uh 
+ please say who you are and what do you 
+ do? Uh Colleen, you want to start? 
+ >> Yeah, my name is Colleen Schnetler and I 
+ am a background as a software developer 
+ turned technical founder. I'm the 
+ founder of a product called Simple File 
+ Upload, which is a file uploading tool 
+ for developers. And you know, I learned 
+ so much while I was building and 
+ marketing my own product. Coming from a 
+ zero marketing background, I now also 
+ coach other founders in how to do 
+ marketing because I feel like a lot of 
+ people really struggle with that aspect. 
+ They have a great idea, they want to 
+ execute on it, and they build it, but 
+ how do they get customers? So I actually 
+ also run something now in conjunction 
+ with my startup called SAS marketing gym 
+ and there I coach technical founders on 
+ how to do marketing and get customers. 
+ >> Awesome. Awesome. 
+ >> Yes. So hi everyone. My name is Dan 
+ which is famili which is a familiar 
+ surname here in Israel. 
+ First I'm a father of three two boys and 
+ a girl. H it comes before every other 
+ title for me and 
+ I I'm one of the leader of a a solo 
+ entrepreneurs community here in Israel 
+ called Billchship Row which I might 
+ mention a little bit later. I'm a 
+ certified accountant and a lawyer. I 
+ come from the field of retail actually. 
+ I have no background in coding. I'm not 
+ uh an engineer. 
+ I I I I consider myself in the past year 
+ to be a vibe coder, but I I I I I don't 
+ actually know what going on behind the 
+ scenes in the lines in what the the the 
+ coders call the backand side. 
+ and I I've been doing some 
+ management position within the retail 
+ industry in the last 10 years I think uh 
+ both in uh operations sales business 
+ development etc 
+ and that's it I it's enough for this 
+ time 
+ >> cool thank you uh so yeah Omry is uh 
+ managing like operationally managing one 
+ of the biggest makers communities here 
+ in Israel uh thousand thousand of makers 
+ uh which is really cool. So before we 
+ dive into the questions uh Ombre and 
+ Colleen were so kind to agree to 
+ contribute 30 minutes uh consultation 
+ call about the topic. So uh we will in 
+ the end of the Q&A we'll basically 
+ announce uh the winners. I'm also going 
+ to do the same uh to match that. So uh 
+ lucky you. Uh so yeah we can get 
+ started. Uh so uh many of us have ideas, 
+ side projects, maybe free stuff that are 
+ already in use by the world. Uh Colleen, 
+ for someone sitting on an idea or a free 
+ product but not sure how to actually get 
+ started, what is the mental shift that 
+ they need to go before they can actually 
+ be serious getting to the customer 
+ stage? 
+ So I feel like it's almost a cliche to 
+ say that first time product first time 
+ uh developers builders think about 
+ product and second time builders think 
+ about distribution. But if you have an 
+ idea and you are ready and you are 
+ excited like I'm excited for you. But 
+ you have to think about distribution. 
+ You have to know who you're selling to 
+ and you have to know where to find them. 
+ And that is just like the tiniest little 
+ sliver to start. And you know there's a 
+ lot of opinions on validation. How much 
+ should you validate? But really know who 
+ you're selling to and know where they 
+ are and talk to them ideally before you 
+ spend six months building your your 
+ wonderful idea. Talk to these people to 
+ find out if if you're right, if your 
+ hunch is correct. That will make it so 
+ much easier down the line once you have 
+ built your amazing product to actually 
+ sell to these people. 
+ >> Got it. Uh that that was actually 
+ something that also came up in the first 
+ uh SAS uh webinar that we've done. It's 
+ definitely a repetitive and more mature 
+ kind of perspective. Uh so most people 
+ here in the crowd are technical 
+ developers, engineers. They're great at 
+ coding, not so much at marketing. So 
+ let's assume you still don't have an 
+ audience. Obviously, if you have that's 
+ a big advantage. Uh Colleen, this one is 
+ also for you as a technical founder. Uh 
+ you had to figure out kind of marketing 
+ yourself. 
+ What did those like earliest marketing 
+ attempts look like for you? Uh tell us 
+ especially about the failures. 
+ >> Okay, I have a lot to say on this. I 
+ think a lot of us a lot of us tend to 
+ think that like oh we can just post on X 
+ Twitter and that counts as marketing and 
+ that doesn't really count as marketing 
+ unless your audience happens to be those 
+ people. um you really there's a couple 
+ things like I think there's a big mind 
+ mindset shift when it comes to marketing 
+ and I think the mindset shift is 
+ especially if you're used to building 
+ things there's kind of a discreet 
+ beginning and a discreet end when you 
+ build something but marketing is like I 
+ don't want to say a treadmill because 
+ that's a negative connotation but 
+ marketing is just something you have to 
+ be doing all the time it's you know this 
+ transference of enthusiasm and you go 
+ out there and you have to tell you have 
+ to find your people. You have to know 
+ who you're selling to. For me, that was 
+ such a big thing because my first 
+ couple, I mean, I've had very many 
+ unsuccessful startups and a lot of them 
+ came from my great ideas where I didn't 
+ have, you know, a weight list of a 
+ hundred people. And I think that we all 
+ want to I want to encourage everyone to 
+ like go after their dreams and have 
+ great ideas and have energy behind their 
+ ideas and do something you enjoy. 
+ But you really need to think like how am 
+ I gonna get the word out there to these 
+ people. And you can't do that unless you 
+ know who the people are. And so like for 
+ me I think like the whole posting on 
+ Twitter X like that's not really 
+ marketing. You have to think about 
+ content. You have to think about doing 
+ things like this. Like we actually I 
+ actually always recommend webinars are 
+ doing really well right now. I think 
+ there's this this swing back to real 
+ life events. I think people have a 
+ little bit of AI fatigue. So go on 
+ podcasts. This is a great one too. If 
+ you want to sell to psychiatrists, go on 
+ podcasts that they listen to. Like find 
+ out where those people are and put 
+ yourself continuously. We do a lot of 
+ founder marketing continuously in that 
+ world so you can really bring people in. 
+ >> So how did you get your first customers? 
+ >> I got my first customers founderled 
+ marketing on LinkedIn. And then the 
+ thing about so I I'm a big believer in 
+ LinkedIn and B2B SAS right now even with 
+ all the AI. So founder led. So if we 
+ want to talk like really really specific 
+ because you said you want to walk away 
+ with something right now. Actionable. 
+ >> I love that. Okay. Here's a playbook for 
+ you. 
+ >> You have a product. Um I don't know what 
+ it is. Take your pretend product. You're 
+ selling widgets. LinkedIn. So what you 
+ want to do is for maybe two weeks you go 
+ on LinkedIn and you're making sure 
+ you're posting frequently, right? You're 
+ starting to teach the algorithm that 
+ you're active on LinkedIn and you're 
+ starting when people when you send a 
+ connection request on LinkedIn, first 
+ thing people most people do is they look 
+ at your profile, right? So, you need to 
+ actually take the time to do your banner 
+ image, do your about section, do your 
+ header. So, let's say you're selling I 
+ actually, you know, have someone who's 
+ doing this. You're selling to insurance 
+ advisors. So, you post ideally for a 
+ month, but if you're impatient like the 
+ rest of us, a couple weeks is fine. You 
+ post consistently, really good stuff. 
+ We're not talking about like AI 
+ generated slop like good stuff because 
+ presumably you're an expert in your 
+ field. Then you start doing the cold 
+ outreach and I think you have to highly 
+ target. You can use sales for this or if 
+ you can't afford sales nav. LinkedIn has 
+ a native search. So if I'm selling to 
+ insurance agents, I'm going to very 
+ specifically go into the LinkedIn 
+ search, find these people, 
+ and then I'm going to send them highly 
+ customized DMs. And this is so critical 
+ right now because everyone is getting 
+ cold DMs and they are so myself 
+ included, right? And they are so sick of 
+ it. So when I talk about highly 
+ customized, I talk about like people 
+ will respond to cold DMs if you give 
+ them a reason to. But so many of them 
+ are just so bad. So you're not asking 
+ them to do work. No. Do you want me to 
+ send you a deck? No, don't do that. You 
+ want to send them something that's 
+ tailored to them. So, let's say you're 
+ trying to sell them, I don't know, a 
+ marketing or like a marketing suite or 
+ you're trying to work on their website. 
+ Do the work. So, if you're like, I I can 
+ help you market your, you know, your 
+ website, do the work for them ahead of 
+ time and send them the work done. Right 
+ now, we're talking like first 10 
+ customers. Obviously, this isn't going 
+ to scale to thousands of people, but 
+ when you're early, like you need to 
+ highly target your ICP, your ideal 
+ customer, and you need to give them an 
+ offer that is so good, they can't 
+ refuse. Okay, one more example. So, 
+ there's this one company doing these 
+ video shorts, and their offer, I mean, 
+ it's like 600 bucks a month, so it's 
+ it's pricey, but their offer is so good. 
+ They're like, "For free, we will 
+ interview you for 30 minutes and cut you 
+ five shorts and if you like them, you 
+ know, sign up for our service." But I 
+ responded to that cold DM cuz that offer 
+ was so highly targeted to me doing this 
+ very specific thing like and they do all 
+ the work for me. And I just think that's 
+ the world we're in now. Like you 
+ >> so value first. It has to come 
+ >> first, right? And you can't just spray 
+ and pray anymore as they say. So 
+ >> I have a lot of opinions on this 
+ obviously, but that's what I think. 
+ >> Great. That's very useful. Uh, uh, 
+ you're exposed to thousands of, you 
+ know, software makers, indie builders in 
+ Build Chip Grow. Uh, by the way, how big 
+ is the community these days? 
+ >> It's now around, uh, it's it's it's 
+ mostly a WhatsApp community and it's, 
+ uh, around 2,500 people, but we've got 
+ more on LinkedIn. Uh, we've got like I 
+ think around 4,000 on LinkedIn. We're 
+ growing organically. I just uh even 
+ before the question, I just want to 
+ relate to what Colleen said. Um the word 
+ mark the the what we suggest inside this 
+ community and around this idea of of 
+ sharing and building in public in 
+ communities is the idea that um who are 
+ those first 100? Are they customers that 
+ we should we should use the more the 
+ word marketing and do a cold reach and 
+ give them value or shall we look at them 
+ as 
+ um partners, users, advocates? I mean 
+ what are they? Who are they? Um and the 
+ idea of the community uh is at least for 
+ the first 100 is to uh um to change the 
+ word marketing to sharing and sharing 
+ within the company and it's a little bit 
+ different uh than um than going on 
+ LinkedIn X Twitter uh uh Facebook or 
+ whatsoever. Um because our strategy and 
+ our agenda says if and and these days it 
+ uh it's it's really um 
+ you can really see the volume of of what 
+ I'm just saying at least inside our 
+ community uh is that when people are 
+ sharing their thoughts where people are 
+ uh sharing uh they're not they they even 
+ h they don't even have the product ready 
+ yet. I mean they just um think about how 
+ to build it, who to build it for and 
+ they share their thoughts. They start to 
+ gain users inside this uh loop of it's 
+ not a loop of validation, it's a loop of 
+ feedbacks. And this uh this loop of 
+ feedbacks turn them into the first 
+ users. And then I believe and it it 
+ doesn't even have to be the the number 
+ 100. You can you can decide it's going 
+ to be 50. You can decide it's going to 
+ be 70. But for me, the word marketing 
+ starts after this uh we've gained this 
+ user and after we've got this feedback 
+ and this is what happens in in in our 
+ community mostly. Um 
+ >> so maybe maybe you can share 
+ >> actually just one last. So actually I 
+ see I see that we complete each other. I 
+ mean for me working inside a community 
+ and g and gaining your uh getting your 
+ first uh uh few tens of users 
+ um is the first stage and then 
+ it's time to move on to marketing and to 
+ do and to give the value and LinkedIn 
+ and Twitter because people build to 
+ niche nowadays and they build small 
+ sasses. So in small sesses you don't 
+ need to think early about how do I take 
+ this 100 how do I get this 100 paying 
+ customers but how do I get users how 
+ where are these users 
+ >> so so what is working like based on your 
+ observations the people who are 
+ succeeding in the community what what 
+ are they doing differently 
+ >> yeah yeah so so and it's related to to 
+ what I've just said so because uh 
+ building and voding today is easier ier 
+ than before. So if I have an idea uh if 
+ I used to have an idea a year ago, I 
+ wanted to validate the idea and I needed 
+ to check how I needed to check and to 
+ validate because I wanted to know if to 
+ invest the money. Today people build 
+ it's like Lego. people built many many 
+ many products many many sesses and uh 
+ and what's working and and and 
+ a lot of them don't have users and they 
+ don't have customers and they drop it 
+ and they move to the next idea. So 
+ because 
+ building became uh the easiest part at 
+ least until a point of professionality 
+ level. I mean if you if you want to do 
+ it in production and scale you you'd 
+ have to do it the right way and you'd 
+ have to have a someone who understands 
+ uh technical issues but because people 
+ are just building and I can give you 
+ >> so basically those those uh boys and 
+ guys and girls they're like succeeding 
+ >> because they're like spraying a lot of 
+ apps. So in their eyes, they're 
+ succeeding to to put it out there and 
+ then they're starting to bring users and 
+ some of them get stuck in the point 
+ where they need to turn these users into 
+ paying customers and they drop it and 
+ some of them succeed because they can 
+ move to what Colleen just spoke about 
+ the the cold outreing the word in on 
+ LinkedIn and how do I make money out of 
+ So what's working inside our community 
+ is that in the point until they have the 
+ users where they think where now it's uh 
+ now it's my duty to see if people are 
+ willing to pay for it up until that 
+ point that they have 20 30 40 50 users. 
+ This is where the real value of the 
+ community comes from. Uh because people 
+ share their thoughts, people uh are are 
+ you you're able to pivot your idea a 
+ little bit. people are starting to use 
+ and you're just saying hey guys I think 
+ about building this and I I think about 
+ this I have this idea what do you think 
+ about it and actually the old validation 
+ the old ideation becomes something that 
+ it's it's within the community so it's a 
+ way of thinking about where are my 
+ potential users the it's like a tree if 
+ someone is using uh your uh uh your SAS 
+ right now he would spray uh the word 
+ afterwards. So it's kind of technique 
+ that uh that uh that that came nowadays 
+ because it's easy to build and people 
+ are just launching so many products so 
+ many sets. Yeah. 
+ >> Got it. Cool. Uh I want to move to the 
+ next question. Uh Colleen, can you wear 
+ your SUS marketing gym hat for a second? 
+ Uh what would you say when founders 
+ coming to you technical founders usually 
+ the number one marketing mistake 
+ uh the time that being wasted like what 
+ what are the wrong things that we should 
+ avoid? 
+ >> I think the wrong things are they're not 
+ using systems to make the marketing 
+ easier and and again like there's such a 
+ mindset shift. I've had so many 
+ technical founders hire marketers and 
+ then fire them because they think that 
+ marketers are like magical unicorns. And 
+ the the really the biggest problem 
+ technical founders have is they do not 
+ appreciate that you have to do the work. 
+ Like we're all good at ideas, especially 
+ if we ship a lot of product, but you 
+ have to do the work. So there's two 
+ things we focus on. We focus on systems. 
+ So do one YouTube video, cut that into 
+ 10 shorts, schedule that out once a 
+ week, right? It doesn't have to be every 
+ day. this uh because a lot of them hate 
+ doing content um because they're 
+ technical people. We just tend not to 
+ like to do content. So, the more systems 
+ you can put in place um use AI to help 
+ you, but don't use AI to to craft your 
+ content. That's going to kill you. And 
+ then a lot of them struggle with email, 
+ too. And email is such an easy lever to 
+ pull with your existing customers. And 
+ so, we put people on a lot of people 
+ don't have onboarding sequences. I mean, 
+ they'll be at, you know, 30, 40, 50k MR 
+ and they don't have onboarding 
+ sequences. They don't have like 
+ cancellations hours after 10 years. 
+ >> Did you see you're my perfect example? 
+ >> Only took 10 years. 
+ >> Only took 10 years. Um, so those are 
+ easy things, right? Because you spend a 
+ week, you put it in place, you check on 
+ it once a month, but those are systems 
+ you can put in place to make the 
+ marketing easier for you. And then like 
+ we put them on, we also like, you know, 
+ we use some software to line founders up 
+ with podcast so they don't have to do 
+ the cold outreach themselves. So just 
+ like things like that. There's a lot of 
+ lowcost systems out there you can put in 
+ place. And this is for people who 
+ already have a couple customers. Like we 
+ we um mostly work with people who 
+ already have customers um just to make 
+ the marketing easier on you and your 
+ team because usually it's just you or 
+ you have a very small team. 
+ >> Cool. Thank you. I I would just want to 
+ mention something from our community 
+ because we have also a wide perspective 
+ on that. Uh so we have a a slack 
+ community with around 2,000 makers 
+ actually you know uh sadas if you can 
+ share a link that would be cool. So if 
+ anyone want to join you're welcome. Uh 
+ basically a common mistake that I'm 
+ saying in makers communities is that you 
+ share your early uh beta or alpha and 
+ you kind of saying hey guys like try out 
+ my product here and give me feedback. 
+ And then as other product makers, you 
+ know, they're happy to share a lot of 
+ feature ideas and suggestions and 
+ improvements and this and that, but 
+ there's no money behind that. And also, 
+ it's not necessarily your target 
+ audience. And I'm seeing a lot of makers 
+ because we like to develop features 
+ getting kind of, oh, those are really 
+ smart ideas and they're moving back into 
+ coding mode and keep like making their 
+ value even more complex with more 
+ features and more capabilities and 
+ instead of doing you know the things 
+ that you guys mentioned systems and 
+ emails and trying to get those early 
+ customers. So this feic is invaluable. I 
+ just want to say that it's good to put 
+ it in your backlog and you know only 
+ apply those like initial feedback when 
+ it's actually coming from people who are 
+ actively going to use your product and 
+ become customers. So I'm jumping to the 
+ next uh topic. Um so we got our first 
+ customer and now we want to you know 
+ grow to 10 or 100. There are many ways 
+ to start. Some of them were mentioned, 
+ right? They're like cold emails, uh, 
+ friends and family, YouTubers, 
+ integrations with other tools, 
+ partnerships of all kinds, writing 
+ content. Uh, what do you think is the 
+ most effective channel to look for SAS 
+ customers in 25? 
+ >> So, so I do agree. So, so again for me 
+ the for me the thing that works is is 
+ that um 
+ you should find a community you should 
+ find a community where you can share 
+ your SAS and share what you're doing and 
+ then it and then it goes outside of the 
+ community because in our community some 
+ ideas that people talk about on a daily 
+ basis became a became a topic in my h 
+ Friday meal. So, so it it's a the the 
+ channel that works for us, especially 
+ for the first 100 and for the first 
+ customers are the ones that people have 
+ heard the story, connected to the story, 
+ >> thought about it, implemented it, 
+ and talked it outside to other people. 
+ So this works for us 
+ as something that takes everything and 
+ in into one basket. It it puts the 
+ validation loop inside. It put the 
+ ideation loop inside and it also put the 
+ marketing inside this basket. I do 
+ believe I do believe that 
+ >> so just to just to like you're talking 
+ about specifically a good strategy is 
+ starting from within communities 
+ spreading the word from within 
+ communities. 
+ >> Yeah. My my topic would be find a 
+ community. Find a community that you can 
+ share. It can be a specific community. 
+ It can be a general community of mega 
+ even inside our community. We've got a 
+ it's it's a general it's there are 
+ general groups and inside the community 
+ it's splitted into uh specific groups 
+ like marketing group product market fit 
+ groups um uh uh learning groups and in 
+ find some community it doesn't have to 
+ be on WhatsApp it can be on telegram it 
+ can be a discord community it can be a 
+ Facebook community find a community and 
+ start talking about your idea in order 
+ to make The loop goes back and forth 
+ with what people think about your idea 
+ and would they pay 
+ about the product that you're willing to 
+ to to build. So this is the 
+ >> I'm going to pause you. Sorry, because 
+ we're you know we have a timing here. Uh 
+ Colleen, I want to hear your perspective 
+ on that. What do you think is the most 
+ effective channel on 25? 
+ >> Yeah, I agree. Small communities. I 
+ think you need to know who you're 
+ selling to and you need to I'm working 
+ on a new idea right now because I love 
+ new ideas and I joined all these 
+ Facebook groups for chiropractors, 
+ right? Like because I'm gonna sell to 
+ chiropractors. So that's the way to do 
+ it. If you can find the I think I think 
+ people are sick a little tired of cold 
+ at like cold outreach like even a year 
+ ago I still believe in LinkedIn cold 
+ outreach but a year ago it worked way 
+ better than it's working now. So 
+ ingratiating yourself into where people 
+ are actually active, that can be Slack, 
+ that can be Facebook, but like the 
+ smaller groups with your target 
+ customer, that's where you want to be. 
+ >> Yeah. 
+ >> Okay, cool. Uh, jumping back to you, 
+ Marie. Uh, how do you join that 
+ community, 
+ try to, you know, be part of the 
+ community while you have that interest 
+ to eventually sell something without 
+ feeling salesy. 
+ >> Yes. So this is the whole idea in the 
+ word community. Community feels like a 
+ family. I mean if you're authentic, if 
+ you uh if you um 
+ >> Well, Colleen is not a chiropractor, you 
+ know. 
+ >> Don't tell them. 
+ >> No, I understand. But you don't have But 
+ this is the idea. You don't have to be. 
+ that you have to understand uh at least 
+ the the the at least where you where are 
+ you going into you have to understand so 
+ obviously if you're obviously if you if 
+ you got inside chiropra chiropractor's 
+ group you won't want to talk about uh I 
+ don't know um helping animals which is 
+ uh which is maybe it's it's a it's an 
+ important topic but you need to speak 
+ the language I mean you need to to to to 
+ to adapt and to amend yourself and to 
+ speak the language. So, this is the 
+ first thing you want to do. And if 
+ you're not speaking the language, I 
+ guess you're in the wrong community and 
+ you're in the wrong group. So, find the 
+ the group and speak the language 
+ and and once you speak the language, 
+ the the paying customers would come. 
+ >> But how do you turn that into, oh, this 
+ is what I do, right? I mean it's nice to 
+ be part of that group and like sharing 
+ and talking but how do you actually make 
+ that transition? So, so it really I I 
+ believe it really depend on what group 
+ are we talking about but in our group 
+ the the the entire principle of the 
+ group is sharing is sharing your 
+ thoughts sharing your uh your uh what 
+ you're building and and you know people 
+ want to uh to to give value to each 
+ other so it really depend on the group. 
+ I believe in our group it's very easy. 
+ One can join the group and say hi I'm 
+ thinking about this. Hi I'm building 
+ this. So so we're very open with it. I 
+ mean this is what happens in our group. 
+ We're very open and uh I invite everyone 
+ just to to join it to feel how widely 
+ open it is. Uh we're not speaking about 
+ off-topic languages or off-topic 
+ subjects because there is a subgroup for 
+ these things. But when it's uh practic 
+ when it's technical uh building when 
+ it's technical issues then you can speak 
+ about everything 
+ and and it turns to be after people 
+ after you you should see this loop after 
+ after people speaks a little bit about 
+ the idea you feel free to to to 
+ maneuver. I think you know the the 
+ buildchship group uh build ship grow uh 
+ community is uh a little unique because 
+ everyone there are making apps and s so 
+ it's like obvious that you want to share 
+ there but in your case right how would 
+ you transition to the sales moment in 
+ your career practice yeah 
+ >> we didn't talk about all of my startups 
+ but one of the things I'm a big believer 
+ in now is people have to want the thing 
+ you're selling so I grew a company my 
+ last company to 300k ARR. So, not bad, 
+ but every single sale I had to force it 
+ down someone's throat. It was like four 
+ sales calls and convince the people to 
+ sign. And so, that's tough. And, you 
+ know, maybe that business could have 
+ gone differently, but um what I do now 
+ is like if the people don't want the 
+ thing, then it's not the right thing. 
+ So, for example, in my chiropractor 
+ example, um it's actually a group on 
+ chiropractors who are trying to learn 
+ how to do marketing, right? So, they're 
+ chiropractors who are trying to market 
+ their practice and sell more. So, I came 
+ into these Facebook groups. I offer 
+ marketing advice because no offense to 
+ these people, but like their websites, 
+ we would all be like, "Oh my gosh, like 
+ their websites are so bad." Um, so it's 
+ really easy for me to offer advice. And 
+ as I build out a tool for them, I'm 
+ DMing these people one-on-one. They 
+ already know who I am. I've already 
+ established myself as useful and 
+ authentic. And um if they don't say that 
+ they want the thing, like I'm not 
+ pushing them on the thing. I assume I 
+ have 
+ >> you give them the thing through a DM. 
+ It's not coming in the community 
+ >> or or the like in a comment. So I did 
+ one like I'll do a post like like for 
+ example, I did post in the group like, 
+ hey, I built this Instagram aduler. Do 
+ you want to check it out? And so I'm I'm 
+ I want people to come to me. And so if 
+ everyone in that group of 6,000 people 
+ ignores it, like doesn't mean I'm going 
+ to stop pushing on it, but it means it's 
+ not resonating in the way I want it to 
+ resonate. So I am comfortable. I guess 
+ what I'm saying, you have to be 
+ comfortable as a founder to make that 
+ transition to you have to sell your 
+ thing, right? The world is not just 
+ going to like rain, you know, sunshine 
+ and unicorns on you. And I think you 
+ have I mean, wouldn't it be nice? I 
+ think you have to ask for the sale, but 
+ the level of pushiness I think depends 
+ on the product, the market, like but 
+ there has to be a point where you're 
+ like, I've been working with you guys 
+ for a couple weeks. I see you have this 
+ problem. Here's what I built to solve 
+ it. Is anyone interested? Um, and that 
+ so that's kind of I just do it like I 
+ mean I just do it. Yeah. 
+ >> Okay. 
+ >> I I totally agree. Actually, I have a 
+ good example for this from the 
+ community. I totally agree. And and 
+ people uh 
+ you don't you don't always know what 
+ people want, but if you're solving some 
+ pain that you have, if you look around 
+ you, a lot of people have the same pain 
+ and they want it if it's if if the if 
+ the if it's accessible to them. So, one 
+ guy uh from the community uh built a a 
+ flight refund form uh just a a flight 
+ refund uh process where you where you 
+ can apply to to the to to the air 
+ companies, airflight companies, and just 
+ uh it applies the the refund for you. 
+ And it was uh it's very bureaucratic and 
+ it has a lot of forms that you need to 
+ fulfill and everything. And he he 
+ simplified it. uh he did some magic and 
+ he simplified it. It was very very easy 
+ and all of a sudden you can um with the 
+ the capabilities of the AI you can uh 
+ apply for a flight refund that easily 
+ without a thing and it was a self pain 
+ and when you look around it everyone has 
+ the same pain and they won't 
+ >> this is a mass market kind of solution 
+ that everyone can relate to. So 
+ >> yes. So so ju so if you if you're 
+ solving a pain and this is what people 
+ do they they build to niches and they 
+ solving their own pains. If you're 
+ solving it just look around you people 
+ might have the same pain. 
+ >> Yeah for sure. Uh speaking of AI, uh 
+ Colleen, you've experimented with AI in 
+ your marketing and you did what are the 
+ realistic ways founders can use AI uh 
+ where they can save time and still, you 
+ know, be authentic. 
+ >> Yeah, this is such a hot button topic 
+ for us because people come into SAS 
+ marketing gym and they say, I want AI to 
+ write and schedule all of my LinkedIn 
+ posts and we say no because that just 
+ isn't working. like we're just I 
+ appreciate that you want to do that. 
+ Like I understand 
+ um but it's a lot of tension because 
+ people I get it. Uh we use AI for idea 
+ ideiation, right? So, if you don't know 
+ what to write about, um, if you need 
+ help outlining, if you need help with 
+ like a first draft, but we really 
+ believe that you have to go over it, um, 
+ with the human touch, like you have to 
+ review it. You have to D AI, you know, 
+ get rid of those M dashes. Like, you 
+ have to do that. Um, so we think AI is 
+ an amazing tool. I mean, I had an AI 
+ company. Like I love AI, but I think 
+ where it is not great is it can't 
+ produce and do all of your content for 
+ you. You have to have human in the loop 
+ there to make the com uh to make the 
+ content human. Also, we use it for 
+ cutting shorts. I use a lot of AI for 
+ cutting shorts. So, one long YouTube 
+ video. Um there's a million different 
+ tools out there to cut shorts and then 
+ schedule those out. And those are really 
+ effective. We're seeing YouTube as Oh, I 
+ forgot to mention YouTube. I don't know 
+ what you guys are seeing. We're seeing 
+ YouTube as a new good discoverability 
+ platform right now. So that's the only 
+ thing that's been working in terms of 
+ discoverability and big numbers for our 
+ founders and so shorts on YouTube just 
+ get way more views. So I think that's a 
+ great use case for AI. Descript does it 
+ really well. Um but yeah. Yeah, that's 
+ kind of how we use it. 
+ >> Okay, cool. Uh I did a lot of re 
+ research before uh our uh uh webinar 
+ about uh like actionable ways how you 
+ can also get those customers and 
+ channels and I get a few ideas from some 
+ other uh leaders. So uh a leader from 
+ ClickUp mentioned that an early tactic 
+ that they used is looking on one star 
+ reviews of competitors and basically 
+ monitoring those. They actually built an 
+ AI tool that was like scraping those and 
+ getting the information, then finding 
+ the person on LinkedIn and literally 
+ DMing them with like the pain point in 
+ your face, right? Like, hey, we 
+ understand why you hate them, right? 
+ This is why we built this and they they 
+ apparently say it worked really well for 
+ for them. Uh, another channel that I 
+ heard or tactic is looking on feature 
+ request points. So if you see uh you 
+ know top missing features that are a lot 
+ of people complaining and you can 
+ associate a person next to the feature 
+ or the up voters and the same way try to 
+ find them like build that missing 
+ feature try to find them uh on social 
+ networks and DM them uh directly and the 
+ third one that I wanted to uh mention is 
+ coming from Alex Boyd who was supposed 
+ to be here but couldn't make 
+ will he'll join in a different webinar. 
+ We talked about partnering with uh 
+ people who already have an audience 
+ whether it's on LinkedIn or you know 
+ other social networks but basically 
+ finding those personas that are actively 
+ creating content actively marketing but 
+ good percentage of their target audience 
+ is correlated with your target audience. 
+ So it would actually make sense for 
+ them. Try to reach out to them. Give 
+ them a taste of like use your product 
+ for free. Uh give them some uh 
+ compensation for talking about the 
+ product, finding some collaboration, 
+ preferably long-term collaboration that 
+ would work. And he uh kind of attested 
+ that that made a big difference for 
+ aware. Uh so just wanted to mention uh 
+ that tactic as well. So again, we talked 
+ about one-star reviews of competitors, 
+ missing features that you potentially 
+ can build and trying to build 
+ partnerships with people who already 
+ have an audience very that it's like 
+ highly intersected with your audience. 
+ Um, is there anything else that you guys 
+ know? Some tricks behind your sleeve? Um 
+ I don't know about tricks but I I see uh 
+ a growing percentage of people who's 
+ using uh what they call GEO or AEO uh 
+ and trying to leverage it and to turn 
+ >> that 
+ it's it's a it's like the SEO uh SEO the 
+ search engine optimization uh like on 
+ Google where you do organic uh where you 
+ implement and you you're going on um uh 
+ just an organic uh an organic marketing. 
+ So uh now there is a big hype around how 
+ do I do it with the LLMs. So when I ask 
+ uh chat GPT when I ask uh question about 
+ purchasing what will he answer and where 
+ would he look like where would he look 
+ for? So there is a I thought table 
+ yesterday at 2.1% 
+ uh of the searches are uh purchasing uh 
+ discussions with uh with the chipity and 
+ I think atropic uh dropped also a table 
+ of their own. Uh so so it's another 
+ angle you can look for because it 
+ because it might be very expensive to 
+ find the customers on uh on Google or on 
+ other platforms on and Instagram or 
+ Facebook campaigns but it might be 
+ easier to do it because because just 
+ because it's new so we might you might 
+ be able to educate uh JPT to to to to 
+ give your brand or your SAS as an 
+ answer. So I see a lot of hype and I and 
+ I really recommend to see some videos 
+ about it. There are a lot there are many 
+ of them about GEO and AO. Um so it's 
+ another angle just another angle to to 
+ if you're looking for the one other 
+ first customers. So it's another angle. 
+ Imagine 
+ >> another channel basically to try to 
+ tackle. Yep. Got it. Uh so naturally you 
+ will have closer relationship with your 
+ kind of early adopters. uh very likely 
+ you will have a chat personally with 
+ them, maybe have go on a call, support 
+ them, uh maybe even build some features 
+ for them. Uh Colleen, once you get those 
+ first paying customers, how do you 
+ nurture them so they actually stick 
+ around and hopefully you know help you 
+ spread the word? 
+ >> Yeah. So we do something where we do 
+ founding customer groups and it makes 
+ people feel very special and we have 
+ found that works really well. So the 
+ first, let's say you came in to us and 
+ you have your first 10 customers. Okay, 
+ so we're going to get the first 30 
+ people in the founding customer group 
+ and you tell people this. You talk to 
+ them one-on-one. You tell them they're 
+ so their input is like highly valued. 
+ Um, so that's one way we do it is like 
+ just to make those people feel like 
+ they're special and especially early, 
+ right? If all those people are churning 
+ early, like you have a problem. You've 
+ got a super leaky sit situation you need 
+ to fix. 
+ >> That's a great way to brand the beta 
+ testers group. 
+ Yeah. 
+ >> Okay. 
+ >> So, um yeah. So, that's that's what we 
+ do. What else do we do? Just like you 
+ just got to be like lots of touch 
+ points. We talked about email earlier. 
+ Um lots of touch points with those early 
+ customers. 
+ >> Great. Uh so, one last question before 
+ we get to the Q&A and other stuff uh to 
+ both of you. If someone in the audience 
+ you know wants to hit their first 100 
+ customer this year, what's the single 
+ most practical step you can take 
+ tomorrow to move forward? 
+ So for me again it would be just a small 
+ focus group just just just find one just 
+ find one and share and uh and go on from 
+ there and uh and look around you and by 
+ the way one point that I haven't haven't 
+ mentioned is use what you already have. 
+ People have distribution channel they 
+ just don't know it. Uh think about what 
+ I've just said. You have a distribution 
+ channel. Sometimes you just uh you just 
+ don't see it. I might be able to to say 
+ a little bit more about it later, but 
+ but think about what I've just said. 
+ This is what works for me. 
+ >> Colleen, 
+ >> I think it's Yeah, I think it's really 
+ important to know who you're selling to. 
+ If I could give you one I feel like we 
+ threw out like 15 different ways people 
+ could market their SAS and their heads 
+ are probably spinning. We see this all 
+ the time. Pick one thing, know who 
+ you're selling to. I would second get in 
+ a community with that person and don't 
+ be scared to actually go for the sale. 
+ >> Excellent. So, uh that was the questions 
+ that we prepare prepared in advance. Uh 
+ we're going to have a Q&A in a second. 
+ But before we get into the Q&A, uh we 
+ want to announce our next webinar. So, 
+ save the dates uh exactly in three weeks 
+ from now with our amazing VP of 
+ engineering. So it's going to be a live 
+ coding session on how uh to build and 
+ monetize your microsass. So uh be ready. 
+ It's going to be awesome. Uh 
+ moving to the uh Q&A. So we picked some 
+ of the questions that were submitted 
+ ahead of time. Um if we'll have time, 
+ we'll also get to questions that were, 
+ you know, shared in the chat. Um so 
+ let's start with the first one. Uh, does 
+ Reddit still work for marketing and how 
+ do you avoid looking spammy? 
+ >> So, what we found with Reddit is it's 
+ tricky, right? Because Reddit is so 
+ we've like so we've done the whole 
+ there's some like gray hatch stuff you 
+ can do with Reddit, right? Where you can 
+ spin up a bunch of Reddit accounts um 
+ and post helpful information. we found 
+ it doesn't work. That's and again, you 
+ know, that that's just what we're seeing 
+ is it's not as effective as it used to 
+ be. Um, we do still use like people love 
+ tools. We do still use and recommend 
+ gummy search, no affiliation, to scrape 
+ Reddit to get ideas of what people are 
+ talking about, but I think Reddit is a 
+ slow play right now. Although, you know, 
+ you are hearing a lot about the LLMs um 
+ using Reddit for their data. So, if you 
+ have budget, I don't assume like if you 
+ have a lot of budget, if you're VC 
+ backed, I would absolutely do Reddit. If 
+ you're a solo founder, I just don't 
+ think that's the best use of your time. 
+ >> Yeah. So, so I I'll I'll add on that and 
+ I'll say if you're a solo founders, a 
+ founder, it can work if you have a 
+ community behind you. So, so people are 
+ launching and speaking about their 
+ products uh within our community. uh 
+ then they go on Reddit, then they go on 
+ product hunt and you should see what's 
+ happening once people are asking for the 
+ community uh uh support uh immediately 
+ it it it it just burns. So So if you're 
+ a solo founder, maybe in your mindset 
+ you're a solo founder, but it's it it 
+ doesn't matter if it's Reddit or not if 
+ you have a community behind you. So 
+ you're not alone. Uh so for me it works 
+ if you have a community behind 
+ >> if you have like a community to amplify 
+ whatever you want to amplify. 
+ >> Exactly. 
+ >> Yeah. Yeah. So I I can share from my 
+ experience. I'm part of several 
+ masterminds but one of them like a 
+ practice that Sam is using. They monitor 
+ a specific subreddits that are relevant 
+ looking for based on keywords just some 
+ questions that are you know relevant. 
+ sometimes adding the pro like plug in 
+ their product when it makes sense. Uh 
+ and exactly what you said, Colleen, LLMs 
+ are and also Google because with 
+ automated results like many times you 
+ see that it come it brings like quotes 
+ from Reddit. Uh so I'm going to move to 
+ the next one. Uh well, it's not directly 
+ related to the webinar. We do have about 
+ 30% of our uh listeners are coming from 
+ the WordPress ecosystem. 
+ And uh one question that maybe I'll I'll 
+ answer was uh should I build my SAS uh 
+ MVP on WordPress and treat it as 
+ technical path later or start with a 
+ custom framework like Laravel or Symfony 
+ right away? Uh so my perspective is I 
+ know people who've been uh a lot in the 
+ WordPress ecosystem they're like very 
+ focused on what WordPress uh offers but 
+ the world is much bigger obviously and I 
+ would not start with WordPress. There is 
+ a lot of like starter kits and ways to 
+ get going that are relatively easy and I 
+ think taking WordPress and abusing it 
+ for turning it into a SAS would actually 
+ be much more complex. Obviously not 
+ sustainable for the long run from a 
+ technical perspective on anything like 
+ that. Uh there are many ways again how 
+ you can build a SAS and we'll talk about 
+ it in the next uh webinar as well. So I 
+ would suggest like if you want to stick 
+ with PHP back end, yes, Laravel, 
+ Symfony, but look for things like 
+ boilerplate, start kit specifically for 
+ SAS. I'm sure you'll find a bunch. 
+ Um, 
+ next question from Ivan. Uh, I already 
+ have five paying customers. My target uh 
+ audience is influencer agencies and 
+ mobile app founders. Should I spend more 
+ time creating content to attract users 
+ or focus on cold outreach? 
+ >> So I I believe we spoke about it. Yeah. 
+ Right. We we said a lot of things about 
+ it and it also uh depend on budget you 
+ know. Uh so it depends on how much you 
+ want to invest and and and what is and 
+ we didn't get inside this issue at all 
+ but what is the price of getting the 
+ first customer? I mean uh it's it's a 
+ topic that we we didn't spoke about but 
+ for me um just keep on going organic as 
+ you can as much as you can and if you 
+ already have five paying customers so so 
+ look how did they get there and try to 
+ to to to turn them into 10 customers 
+ and and 
+ >> but the question there is specifically 
+ like should I do the cold outreach like 
+ pinpointing specific people. Should I 
+ try to capture them with like 
+ educational content or some sort of like 
+ value that I'm throwing to the world and 
+ hoping with the gods of whatever 
+ YouTube, the search engines, the 
+ marketplaces, Google, LLMs that will 
+ somehow get to the right audience. 
+ >> What is the downside of uh of 
+ >> well time, you know, you're limited. You 
+ need to take some time. 
+ >> So So if Yeah. So, so 
+ I I believe uh I believe if it's it's 
+ time you know price al time also has a 
+ price. Yeah. So everyone 
+ everyone consider it different for me. 
+ Yes. If it's if it's short amount of 
+ time I would do that. So if it can if it 
+ can bring customers right. 
+ >> What do you think Colleen? 
+ >> Well I think influencer agencies and 
+ mobile app developers are not the same 
+ market. So, that's the first my first 
+ question to that person would be, are 
+ you targeting influencer agencies or are 
+ you targeting mobile app developers? And 
+ I would think you'd have higher lifetime 
+ sales volume going after influencer 
+ agencies because I think they'd have 
+ more money. This is I have no idea what 
+ the product is, right? So, this is just 
+ like the 
+ >> I guess they're trying to connect app 
+ developers with influencers, right? So, 
+ they could this is my guess, but this is 
+ what I can think of. 
+ >> So, I think that's important. Who are 
+ you targeting? Um, 
+ >> and I know we have a time constraint, 
+ but I think you can do both. Like I I 
+ think as we just talked about earlier, 
+ creating high quality content, you can 
+ systemize that. You can do it every 
+ single Monday. All you do is create high 
+ quality content. You can turn that into 
+ social. You can turn that into tweets 
+ and cold outreach. I mean, again, that's 
+ a system. You build it up. You do highly 
+ targeted cold outreach. I have one 
+ founder who does an hour of cold 
+ outreach a day, right? So that's not too 
+ hard. Very highly targeted customized 
+ cold outreach. So, um, without knowing 
+ too much about the product, I feel like 
+ you can do both. Unless you also have a 
+ full-time job, then I'm not sure. Good 
+ luck. No, I'm just kidding. You're going 
+ to make it. 
+ >> I mean, I think we're also in the era of 
+ AI, so creating content became way 
+ easier, right? So, yes, you can fine 
+ tune it and make it like authentic and 
+ all of that, but 
+ >> it's not as hard as it was before to 
+ actually create content. 
+ >> Yes, that was my point. But it's flooded 
+ with content, so you have to be special. 
+ So it's tricky. 
+ >> That's true. That's true. Right. That's 
+ a that's a huge problem we see too, 
+ right? I mean, it's a it's tough, right? 
+ Starting a business is hard. 
+ >> I think you know, 
+ >> I'm going to jump to the next question. 
+ Uh I I decided to share that, but let's 
+ see if you guys have anything specific. 
+ So uh Ydan asked, "Any tips for running 
+ ads specifically in the US market?" 
+ So, Colleen, you you know your people, I 
+ guess. 
+ >> Yeah, we ads are tough, right? Because 
+ ads you have I've seen it work both 
+ ways. Okay. So, there's this school of 
+ thought that you have to have be 
+ completely dialed in to run ads. And I 
+ think that's true because you're going 
+ to sink so much money into ads. I assume 
+ we're talking about Google ads. Um, so I 
+ don't have any specific tips other than 
+ you need to know exactly who you're 
+ targeting. You need to have all of your 
+ text set up so your conversion tracking 
+ is correct. Um, I would recommend if 
+ you've never run ads before, Google ads 
+ can get really complicated. So, I would 
+ recommend hiring an expert even if they 
+ only give you an hour or two of their 
+ time just so you understand the nuances 
+ of running ads. 
+ >> Okay. 
+ Um 
+ so Yonathan asked uh how do you uh get 
+ your first customers for MS market sus 
+ something like a notion alternative? 
+ Basically you know we've been talking a 
+ lot about like niche and communities and 
+ all of that. What if I have this like 
+ product that potentially is relevant to 
+ everyone, right? Like the uh fly ticket 
+ refunds. So, I mean the fly ticket 
+ refunds, I think it's like an obvious 
+ value proposition. Everyone gets that, 
+ but usually it's like more tricky than 
+ that. So, how do you start? Do you try 
+ to like all over the place? Do you niche 
+ it down? Like how would you start? 
+ >> I I my belief is that in order in this 
+ kind of situation, in order to scale 
+ real real scale, you have to have uh 
+ money behind you. I I'm for marketing 
+ for a cold out treats for for a for a 
+ strong distribution if it's if it's that 
+ kind of product. 
+ >> We're not in the scale. We're in the 
+ first customers. 
+ Still a mass market, right? 
+ >> I wonder if it's uh if it's relevant 
+ what market it is. Just Yeah. Need to 
+ think about it. 
+ >> Okay. 
+ I think joining like the build grow ship 
+ community would be the perfect place 
+ right because those mass market apps I I 
+ don't know you tell me but I feel like 
+ that's the kind of thing your people get 
+ excited about right because you're all 
+ building and growing together and trying 
+ to find products that are interesting to 
+ each other. 
+ >> Yeah. But but there but yet but they 
+ treat it as if I cannot see any 
+ different if it's a niche market or if 
+ it's a mass market. I I I really can 
+ feel it inside the community and inside 
+ the talk talks. I mean I cannot see how 
+ people uh treat it different when they 
+ hear about it and I cannot see how 
+ people 
+ >> because they can relate to the problem 
+ right because whether I'm a builder or 
+ chiropractic doesn't matter 
+ >> in the community of makers like people 
+ >> my answer it's only if you're asking 
+ about the first 100 so if you're asking 
+ about the first 100 I I really don't see 
+ any big of a difference between both 
+ issues I mean and we had one we had 
+ marshal which is a very known 
+ entrepreneur who he built base 44. He 
+ sold it to Wix. It's a a very known 
+ story which is a big app for a mass 
+ market app. It's not a niche app and it 
+ was a big uh a big issue and he started 
+ to speak about it in the community and 
+ outside of our community got the birds 
+ of other communities that speaks about 
+ the his idea and we've helped we've 
+ helped him a lot. I believe he would 
+ confirm it as well. So, so it doesn't 
+ really matter for the first 100. 
+ >> Yeah. 
+ >> Okay. I I think uh it's a good point uh 
+ Colleen because when it's like me market 
+ and you join a community when there are 
+ other makers and not only they get 
+ excited by your journey of building with 
+ them, they can also relate to the 
+ problem potentially become customers 
+ talk about it with their families 
+ because it should relate to their 
+ families as a mass market solution. 
+ Anyway, jumping to the next one. Uh 
+ coming from Marvio, our less product 
+ fail due to poor code. How do we 
+ successfully launch a new one even if 
+ our brand is still strong? 
+ I will start with my observation that 
+ products usually don't fail because of 
+ >> poor code 
+ >> unless the it was some sort of like an 
+ SDK or something specifically focused on 
+ engineers that would evaluate the 
+ quality of the code. 
+ But uh again I'm lacking context of 
+ course. Um, so yeah, what do you have to 
+ say? 
+ >> I think um, yeah, I I agree with you. 
+ That seems like an kind of odd 
+ statement. So I would look more closely 
+ into why the product failed. And if you 
+ have a strong brand, I mean, if the 
+ product failed because of bad code, you 
+ can just rebuild the product if you have 
+ a strong brand. If you're doing a 
+ complete pivot, then you're you're in 
+ the same situation everyone else is 
+ where you're starting over. So you have 
+ a strong brand, that's a great place to 
+ start. And then it goes back to talking 
+ to the people that used your product. Is 
+ that really why they churned or why it 
+ failed? And if it is, you know, I mean, 
+ I don't want to say it's easy, but like 
+ rebuilding a product, you should be able 
+ to get a solid engineering team or 
+ engineer Singular and rebuild the 
+ product with the new tools out there, it 
+ will make it much faster. 
+ >> Exactly. So, if the problem was only the 
+ if people were interested and your brand 
+ is strong and and it was the idea of the 
+ product was good and it only failed 
+ because of uh uh uh because 
+ >> hire better engineers. Oh yeah. Yeah. 
+ Exactly. 
+ This is exactly the answer. 
+ >> All right. Moving to the next one. So as 
+ a solo founder, when should I bring 
+ partners and how do I decide whether I 
+ compensate them with money equity? Uh do 
+ I need to set the legal stuff, NDAs, 
+ uh so forth? 
+ >> So there's no uh what 
+ >> speaking? There isn't there isn't uh one 
+ correct answer really guys. Uh I mean 
+ you should know yourself, you should 
+ know your strengths and you should know 
+ what you need uh next to you. Uh there 
+ is no uh there is no magic. I mean uh I 
+ I see a lot of solo founders. Some of 
+ them don't have technical background and 
+ and they need someone next to them with 
+ a technical background and some of them 
+ comes from the sphere of marketing and 
+ some some of them are strong in product. 
+ you need up until a a level a a point of 
+ level that you feel that in order to to 
+ do the next step, you need someone next 
+ to you and then you just have to to find 
+ the the the person that uh that fits you 
+ and fulfill you. 
+ That's that that's what I see every day. 
+ I mean every day. 
+ >> Okay. 
+ >> Question about this this question every 
+ day. 
+ >> Colleen, 
+ >> yeah, I I think that's really good 
+ advice. I also um remember that a 
+ business partnership can be like a 
+ marriage if you've been married and so 
+ it you do need to in my opinion you need 
+ to when everything is good in the 
+ beginning and everyone is excited and 
+ the idea is so great and you have some 
+ customers everything is good right um 
+ but things will go bad so you need not 
+ that they're going to go terrible but 
+ like you are going to have conflict so I 
+ think having those hard conversations 
+ and you could DM me on LinkedIn if 
+ you're if you have questions because I 
+ have a whole there's this 50point 
+ checklist that um some VC prefer firm 
+ put out about questions to ask your 
+ co-founder before bringing on a 
+ co-founder. And Tropical MBA also has an 
+ excellent episode on what it's like to 
+ have a partner in a in a bootstrap. So 
+ you're not raising money, a bootstrap 
+ SAS. What's that what that is like? But 
+ I agree like you have to think about the 
+ you want it to be 1 plus 1 equals 2.5. 
+ That's my like barometer now for adding 
+ a partner. So if it's 1 plus 1 equals 
+ two, I can probably do it myself. If 
+ it's you and I are so well matched 
+ because you do this and I do that and 
+ these are my skill sets and these are 
+ your skill sets and one plus one is 2.5 
+ then I think it's there's a good reason 
+ to bring on a partner. 
+ >> I will share a bit can I share my 
+ perspective for a second? uh so so I 
+ think that there has to be if you are 
+ bringing a partner there has to be some 
+ level of equity baked in because you 
+ have to align the success of whatever 
+ you're working on uh with the success of 
+ the person otherwise they won't get 
+ excited right they can get a salary from 
+ another place 
+ of course you have to set up the legal 
+ stuff it doesn't have to you know go 
+ crazy with lawyers and spend too much 
+ money but you can draft something you 
+ know with the use of AI this is not a 
+ legal advice I'm not a lawyer you know 
+ just saying but so there will be 
+ something on paper and there are also 
+ mechanisms how to protect yourself 
+ against potential divorce in that 
+ partnership you can ensure that there is 
+ a vesting perry uh period so you don't 
+ win whatever that equity right away and 
+ you know it is vested for four years you 
+ can add a cliff mechanism so if the 
+ person if you decide to you know depart 
+ within a year then uh they don't get 
+ anything. It also depends on what 
+ everyone brings into the game and who 
+ has the leverage. Uh so it really 
+ depends but definitely some equity and 
+ their mechanisms to put in place and I 
+ think overall if you have the ability to 
+ bring a complimentary partner that is a 
+ really really good thing and will likely 
+ increase your success significantly. Uh 
+ so let's wrap here actually because 
+ we're out of time. Um so there are more 
+ questions uh submitted. We didn't have a 
+ chance to go over them. Uh we'll try to 
+ follow up uh with you guys via email. Uh 
+ let's uh announce the winners. 
+ So uh s where is our uh drums? 
+ Awesome. So the winner with uh who is 
+ going to get 30 minutes with is 
+ amazing. 
+ Yani uh the next one with Kim who is the 
+ lucky winner. 
+ Zack. Awesome. Uh I think I actually met 
+ Zach in Microconf. Uh and uh the winner 
+ who gonna get 30 minutes with me is 
+ Yay. Awesome. 
+ >> Ah, it's from the community. I know 
+ >> from the community. Very cool. Very 
+ cool. Uh, so uh thanks guys for joining. 
+ Thanks everyone for participating, you 
+ know, sharing questions. U Colleen were 
+ uh really helpful. Uh and I hope you 
+ guys you know learned a lot of practical 
+ things that you can you know finish this 
+ webinar. hopefully maybe go grab some 
+ slip. Uh depends where you are uh in 
+ your geol location, right? If you're in 
+ California, you can just go straight to 
+ work, right? Uh but we really hope that 
+ this was helpful and something you can 
+ apply immediately in your business. 
+ We're going to share a slide with the 
+ contacts of everyone on social media. So 
+ if you want to, you know, say hello, ask 
+ some questions, uh feel free to do that. 
+ And that's a wrap for today. wanted to 
+ thank you also guys and solarreneurship 
+ it can be a dream don't let it turn to 
+ an illusion it's something to think 
+ about 
