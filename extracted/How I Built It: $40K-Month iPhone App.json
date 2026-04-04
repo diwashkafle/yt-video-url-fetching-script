@@ -1,0 +1,131 @@
+{
+  "founder_name": "Steven Creada",
+  "product_name": "Puff Count",
+  "product_category": "Health & Wellness App (Quit Vaping/Smoking)",
+  "revenue_stage": "$40,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "TikTok Organic",
+      "what_they_did": "Conducted market research by typing 'vaping' on TikTok, saved all most viral videos into a spreadsheet to understand hooks, value, and content shooting style. Replicated successful formats by creating videos showing what's inside a vape, then added a call-to-action at the end. Focused on entertainment-first content rather than product features.",
+      "actual_message_or_post": "took apart a vape to show people exactly what are in a vape and then at the end conveniently call to action",
+      "result": "One viral video got 8.3 million views and drove tens of thousands of downloads for Puff Count. Organic TikTok became the bread and butter of marketing.",
+      "timeline": null
+    },
+    {
+      "channel": "TikTok Paid Ads",
+      "what_they_did": "Used high-performing organic TikTok videos as paid creative. Uploaded successful organic content to TikTok ads platform and scaled ad spend.",
+      "actual_message_or_post": null,
+      "result": "The algorithm optimized around good creative to find customers efficiently",
+      "timeline": null
+    },
+    {
+      "channel": "Facebook Ads",
+      "what_they_did": "Took high-performing TikTok creative and ran it on Facebook ads platform to scale paid advertising.",
+      "actual_message_or_post": null,
+      "result": "Scaling worked as long as creative was strong",
+      "timeline": null
+    },
+    {
+      "channel": "Influencer Partnerships",
+      "what_they_did": "Found creators on TikTok platforms and paid them to make content for the app. Focused on finding 'diamond in the rough creators' rather than established influencers.",
+      "actual_message_or_post": null,
+      "result": "Got cheaper content compared to working with established influencers, then scaled that content via paid ads",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "No revenue for first 4-6 months after launch",
+      "how_long_wasted": "4 to 6 months",
+      "why_it_failed": "Marketing strategy was not locked in yet",
+      "the_moment_they_knew": "When they finally locked in the marketing strategy, revenue started flowing"
+    },
+    {
+      "what_failed": "Monetizing through ads for tool-focused apps",
+      "how_long_wasted": null,
+      "why_it_failed": "Ads don't work well for tool-focused apps because users aren't expected to spend long periods on the app",
+      "the_moment_they_knew": null
+    },
+    {
+      "what_failed": "Soft paywall strategy (optional payment)",
+      "how_long_wasted": null,
+      "why_it_failed": "Users could skip payment and access features",
+      "the_moment_they_knew": "When changed to hard paywall, conversion rates shot through the roof to 20-25%"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "20-25% conversion rate after implementing hard paywall",
+    "reply_rates": null,
+    "other_metrics": [
+      "12 million total downloads across all apps",
+      "$43,000 in sales in last 30 days",
+      "$112,000 in sales in last 90 days",
+      "8.3 million views on one viral TikTok video",
+      "One viral video drove tens of thousands of downloads",
+      "4 years since Puff Count launch, but only last 6-7 months made decent revenue"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Marketing really is 95% of the success of a mobile app",
+      "context": "When discussing what drives app success",
+      "useful_for": "Marketing strategy section"
+    },
+    {
+      "quote": "You become the ideal user and that makes you so much better at creating the product",
+      "context": "When explaining the benefit of solving your own problems",
+      "useful_for": "Idea validation and product development"
+    },
+    {
+      "quote": "TikTok is the best way to market any app",
+      "context": "When discussing distribution channels",
+      "useful_for": "Marketing channels and tactics"
+    },
+    {
+      "quote": "I don't pay anyone per hour I pay them when the app is complete",
+      "context": "When explaining developer hiring strategy",
+      "useful_for": "Building section and cost management"
+    },
+    {
+      "quote": "Your ideas are worth absolutely nothing",
+      "context": "When discussing fear of developer stealing ideas",
+      "useful_for": "Mindset and execution priority"
+    },
+    {
+      "quote": "It's not as hard as you think like you just have to be driven",
+      "context": "Final advice to aspiring app builders",
+      "useful_for": "Mindset and getting started"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "People looking to quit vaping (identified through TikTok viral video demand)",
+    "exact_pain_being_solved": "Help people quit or reduce vaping by tracking their progress and showing them what's in a vape",
+    "trigger_event": "Saw that vaping was rising on Google Trends and vape videos were going super viral on TikTok",
+    "what_they_were_using_before": "Other quit smoking/quit drinking apps that were already crushing it"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "A/B tested from $4 to $12 with final pricing optimized for highest LTV (lifetime value not specified)",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started at $4, tested up to $12 to find optimal price point based on LTV data",
+    "free_tier_decision": "Free app with hard paywall - users go through onboarding then hit unskippable paywall requiring payment or free trial commitment before accessing features"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "First 4-6 months with zero revenue on Puff Count",
+    "what_almost_made_them_quit": "No monetization for 4-6 months despite having the app live",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Belief that it was a good idea and could make money - that's all he needed for validation",
+    "counterintuitive_insight": "You don't need any experience to build mobile apps - no coding, design, or development experience needed, just the idea and ability to build a team"
+  },
+  "_meta": {
+    "source_file": "How I Built It: $40K-Month iPhone App.txt",
+    "extracted_at": "2026-04-04 22:24:52",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5195,
+    "output_tokens": 1789,
+    "estimated_cost_usd": 0.011312
+  }
+}

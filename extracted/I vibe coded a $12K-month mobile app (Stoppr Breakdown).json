@@ -1,0 +1,97 @@
+{
+  "founder_name": "David Adius",
+  "product_name": "Stoppr",
+  "product_category": "Mobile app for women to stop sugar cravings",
+  "revenue_stage": "$12,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "French influencers on TikTok",
+      "what_they_did": "Worked with French influencers because David noticed there was no one in France doing something like this to help women stop sugar cravings. Used Topsy Yappers to find influencer profiles that had worked with other apps before, collected their emails, and fed them into Lindy.ai",
+      "actual_message_or_post": null,
+      "result": "60,000 downloads and around 900 paying customers in 5 months",
+      "timeline": "5 months"
+    },
+    {
+      "channel": "TikTok Spark Ads",
+      "what_they_did": "Launched ads on TikTok using Spark Ads to increase the number of views on current viral videos",
+      "actual_message_or_post": null,
+      "result": "Increased views on viral videos",
+      "timeline": "Started using last week before interview"
+    },
+    {
+      "channel": "Content on TikTok and Instagram",
+      "what_they_did": "Researched and validated the niche by finding content from women influencers talking about quitting sugar and stopping sugar on TikTok and Instagram",
+      "actual_message_or_post": null,
+      "result": "Confirmed demand and validated the niche was worth building",
+      "timeline": null
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "60,000 downloads in 5 months",
+      "900 paying customers in 5 months",
+      "$5,000 revenue in first month from cloned app",
+      "$12,000 MRR at interview",
+      "35% profit margin after 5 months",
+      "Two weeks and a half to build full clone of Twitter app",
+      "One week to get approval from Apple",
+      "Would take two weeks with Figma MCP and Cursor instead of one month for MVP"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The fastest way to make some money right now is to do one-to-one copy of a very successful app.",
+      "context": "Advice for someone starting out in app development",
+      "useful_for": "Validation and idea selection playbook section"
+    },
+    {
+      "quote": "I clone a very successful app, and first month of revenue I made $5,000.",
+      "context": "How he funded and validated his main app idea",
+      "useful_for": "Rapid validation and cloning strategy playbook"
+    },
+    {
+      "quote": "I was very amazed by the fact they were making $200,000 per month after 3 months.",
+      "context": "What inspired him to start building apps",
+      "useful_for": "Motivation and idea discovery section"
+    },
+    {
+      "quote": "I change black by pink. I replace add content by sugar and then done.",
+      "context": "Explaining how he modified the cloned app to his niche",
+      "useful_for": "Customization and differentiation playbook"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Gen Z women aged 13 to 25 interested in stopping sugar cravings",
+    "exact_pain_being_solved": "Women wanting to stop their sugar cravings",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Monthly subscription, weekly subscription, and trial available",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Offers a trial version"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Inspiration from indie hackers like Peter Levels, Tibo from Rank, and Jack who made PB bridge, seeing them generate a lot of cash quickly",
+    "counterintuitive_insight": "Cloning a proven app in a different niche is a valid and effective strategy for rapid monetization, especially when starting out. Don't copy the niche but change it to serve a different audience."
+  },
+  "_meta": {
+    "source_file": "I vibe coded a $12K-month mobile app (Stoppr Breakdown).txt",
+    "extracted_at": "2026-04-04 22:51:09",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3794,
+    "output_tokens": 1211,
+    "estimated_cost_usd": 0.007879
+  }
+}

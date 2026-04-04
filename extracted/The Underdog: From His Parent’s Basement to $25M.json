@@ -1,0 +1,169 @@
+{
+  "founder_name": "David Park",
+  "product_name": "Jenny",
+  "product_category": "AI-powered content writing tool for agencies",
+  "revenue_stage": "$3 million ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Cold calling",
+      "what_they_did": "Called every single agency for 8 hours a day for weeks and weeks. Called from parents' basement bedroom. Made cold calls to try to get first customers for Jenny.",
+      "actual_message_or_post": null,
+      "result": "99% rejection rate. Eventually got some traction but plateau'd at $2,000/month revenue.",
+      "timeline": "Weeks and weeks of daily 8-hour calling sessions"
+    },
+    {
+      "channel": "Podcast appearance",
+      "what_they_did": "Agreed to go on a random podcast to talk about startup journey. Podcast did not have many listeners.",
+      "actual_message_or_post": null,
+      "result": "A scout for Jason Calcanis heard the podcast and sent David a $100,000 check.",
+      "timeline": null
+    },
+    {
+      "channel": "Twitter viral thread",
+      "what_they_did": "A guy named Zay Khan posted a Twitter thread that became one of the most viral Twitter threads in history. Jenny was included in that thread.",
+      "actual_message_or_post": null,
+      "result": "Went from 2,000 to 10,000 MRR in one month. First major wave of viral growth.",
+      "timeline": "One month"
+    },
+    {
+      "channel": "TikTok and Instagram Reels",
+      "what_they_did": "Brought on college buddy to help with TikTok and Instagram Reels. Started TikTok account, tried bunch of different creative formats, found one format that works, turned it into a series, multiplied accounts. Paid creators baseline monthly salary plus incentives based on views and conversions.",
+      "actual_message_or_post": null,
+      "result": "Experienced second wave of virality. Grew from 2,000 MRR to 50,000-80,000+ MRR. Eventually reached $1 million ARR and beyond.",
+      "timeline": "Multiple months of testing and scaling"
+    },
+    {
+      "channel": "Customer interviews and feedback",
+      "what_they_did": "Talked to users asking difficult questions about what they disliked, what they loved about competitors' products. Asked users about current workflow, how Jenny fit in, what they do with Jenny, asked to share screens and write articles together.",
+      "actual_message_or_post": null,
+      "result": "Discovered people wanted friendly AI assisted writing journey. When they pulled out everything based on these insights, they really started to grow. Got unstuck from $2,000/month plateau.",
+      "timeline": "Months of talking to customers before breakthrough"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First company - clothing brand",
+      "how_long_wasted": null,
+      "why_it_failed": "David describes it as failing spectacularly",
+      "the_moment_they_knew": null
+    },
+    {
+      "what_failed": "Multiple early startups with co-founder Henry",
+      "how_long_wasted": "9 or 10 failed startups total",
+      "why_it_failed": "Just early iterations before finding the right idea",
+      "the_moment_they_knew": null
+    },
+    {
+      "what_failed": "Cold calling strategy to get first customers",
+      "how_long_wasted": "Weeks and weeks of 8 hours per day",
+      "why_it_failed": "Nobody wants to talk with you, they hang up and reject you 99% of the time",
+      "the_moment_they_knew": "Consistent rejection and hangups across all 8 hours daily"
+    },
+    {
+      "what_failed": "Revenue growth plateau at $2,000/month",
+      "how_long_wasted": "Extended period after initial traction",
+      "why_it_failed": "Not talking to users properly. Founders were making it about themselves and their product instead of about users. Were asking why users liked product instead of why they disliked it.",
+      "the_moment_they_knew": "Hit a wall and couldn't grow past $2,000 MRR until they changed approach"
+    },
+    {
+      "what_failed": "Business stability dependent on David's presence",
+      "how_long_wasted": null,
+      "why_it_failed": "Jenny did not have true product-market fit. Business was unstable when David was out with cancer diagnosis.",
+      "the_moment_they_knew": "When David had cancer surgery and saw no growth while away, realized the business couldn't run without him leading"
+    },
+    {
+      "what_failed": "Relying on virality as sole growth driver",
+      "how_long_wasted": null,
+      "why_it_failed": "Virality comes and goes and is not something you can rely on to build a great business",
+      "the_moment_they_knew": "After viral Twitter thread brought users, David realized this wasn't sustainable"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": "99% rejection rate on cold calls",
+    "other_metrics": [
+      "Started at $2,000 MRR when plateau'd",
+      "Went from 2,000 to 10,000 MRR in one month after viral Twitter thread",
+      "Grew to 50,000-80,000+ MRR at peak growth",
+      "Reached $1 million ARR",
+      "Current valuation: $25 million",
+      "Current ARR: $3 million+",
+      "Received $100,000 funding check from Jason Calcanis",
+      "True worth now probably $10-30 million",
+      "Got tens of new users per minute during viral spike"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "You shouldn't be asking why do you like my product. You should be asking why do you dislike my product.",
+      "context": "Explaining the shift in customer interview strategy that unblocked growth from $2K MRR plateau",
+      "useful_for": "Customer research and discovery playbook section"
+    },
+    {
+      "quote": "The focal point of how many founders talk to users is they make it about themselves and their product when it should really be about the users.",
+      "context": "Critical realization about why their customer conversations were ineffective",
+      "useful_for": "Customer research mistakes and PMF discovery"
+    },
+    {
+      "quote": "I had to ask my mom for her card if I wanted to get Chipotle cause I just had like no money.",
+      "context": "Describing the depths of financial struggle while building from parents' basement",
+      "useful_for": "Founder mindset and perseverance section"
+    },
+    {
+      "quote": "When everything was at its worst, suddenly we get a huge wave of users every minute.",
+      "context": "Describing the moment after Zay Khan's viral Twitter thread inclusion",
+      "useful_for": "Growth tactics and virality section"
+    },
+    {
+      "quote": "It wasn't like a triumphant I will not sell this. It's sort of like I don't know if this is the right decision but it just feels right in my gut.",
+      "context": "Decision to not sell Jenny after cancer diagnosis, despite acquisition interest",
+      "useful_for": "Founder decision-making and long-term vision"
+    },
+    {
+      "quote": "You need that discipline. If you really care about your dream you can't give it a one week shot, you can't even give it a year shot.",
+      "context": "Reflecting on taking 9 years before achieving real success with Jenny",
+      "useful_for": "Founder mindset and long-term commitment"
+    },
+    {
+      "quote": "There's something I'll tell you before your surgery and don't worry it's going to give you all the strength you need.",
+      "context": "His mother's encouragement before cancer surgery",
+      "useful_for": "Support systems and emotional resilience"
+    },
+    {
+      "quote": "You should basically just think about how can you scale the content. I think that's like the big question you should ask.",
+      "context": "Explaining TikTok and Instagram Reels scaling strategy",
+      "useful_for": "Social media growth and content scaling playbook"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Agencies - David was cold calling every single agency trying to get them to buy Jenny",
+    "exact_pain_being_solved": "Agencies needed help writing better content with AI assistance. Users wanted a friendly AI assisted writing journey that fit into their current workflow.",
+    "trigger_event": "GPT-2 and then GPT-3 release created opportunity and demand for AI writing tools",
+    "what_they_were_using_before": "Manual content writing processes. David discovered what people loved about competitor products through customer interviews."
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When David got a cancer diagnosis while business was growing. Also when seeing no growth during recovery from cancer surgery.",
+    "what_almost_made_them_quit": "Cancer diagnosis and thyroid surgery. The business being completely dependent on David's presence. Shops Jenny to see if people would acquire it.",
+    "what_the_silence_felt_like": "Cold calling 8 hours a day where 99% hang up on you and reject you. David describes this as terrible and painful. His mom would hear him raving to poor souls about needing to invest or buy from them all day and night.",
+    "what_kept_them_going": "Parents' support and belief in him even when he had no money. Co-founder Henry believing in him. Friends believing in him. On days David didn't believe in himself, his parents, co-founder, and friends did. Also the gut feeling that not selling was the right decision.",
+    "counterintuitive_insight": "Instead of talking to users about what they like about your product, ask what they dislike about it and what they love about competitors' products. This shift from founder-centric to user-centric questioning unblocked growth from $2K MRR."
+  },
+  "_meta": {
+    "source_file": "The Underdog: From His Parent’s Basement to $25M.txt",
+    "extracted_at": "2026-04-04 22:59:50",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4333,
+    "output_tokens": 2643,
+    "estimated_cost_usd": 0.014038
+  }
+}

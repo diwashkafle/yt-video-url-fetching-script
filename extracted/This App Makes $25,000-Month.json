@@ -1,0 +1,129 @@
+{
+  "founder_name": "Lucas Herman",
+  "product_name": "Stage Timer",
+  "product_category": "SaaS Timer App",
+  "revenue_stage": "$25,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Found niche subreddit for video production industry. Posted link to free app asking for feedback. Posted one link per subreddit without spam.",
+      "actual_message_or_post": "Hey, try it out. Give me some feedback. What do you think? Is this useful to you?",
+      "result": "Got feedback from users saying they had been waiting for such an app. One Reddit post with 58 upvotes changed everything and brought first paying customers.",
+      "timeline": "Posted November 2020"
+    },
+    {
+      "channel": "Google Search / SEO",
+      "what_they_did": "Created documentation pages and articles targeting niche keywords like 'countdown timer stream deck companions.' Created videos on YouTube targeting specific problem searches. Doubled down on keywords people clicked on.",
+      "actual_message_or_post": null,
+      "result": "50% of traffic comes from Google. Super niche keywords attract highly intent buyers ready to purchase.",
+      "timeline": null
+    },
+    {
+      "channel": "Word of Mouth / Product-Led Growth",
+      "what_they_did": "Implemented referral mechanism similar to Dropbox. Every shared link included logo with 'stage timer.io' written on it to be memorable and branded. Made premium model to capture freelancers who bring app to events.",
+      "actual_message_or_post": null,
+      "result": "One third of traffic comes from referrals and word of mouth. Freelancers pull up app at events, others get excited, eventually purchase.",
+      "timeline": null
+    },
+    {
+      "channel": "Free Tier",
+      "what_they_did": "Offered free version of app with limitations. Freelancers used free version at events. When they hit limits, they purchased.",
+      "actual_message_or_post": null,
+      "result": "Free tier works incredibly well for capturing users and converting them to paying customers.",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube",
+      "what_they_did": "Created video showing how to use Stage Timer with Stream Deck integration. Targeted YouTube searches for specific problems.",
+      "actual_message_or_post": null,
+      "result": "Video doesn't have many views but attracts highly qualified users with concrete problems looking for solutions.",
+      "timeline": null
+    },
+    {
+      "channel": "Google Ads",
+      "what_they_did": "Ran paid ads campaign managed by his wife.",
+      "actual_message_or_post": null,
+      "result": "Spending $1,400 per month on ads",
+      "timeline": null
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": "224 days",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "20,000 total users",
+      "4,400 paying or have paid customers",
+      "86,000 unique visitors per month",
+      "50% traffic from Google",
+      "33% traffic from word of mouth and referrals",
+      "MVP built in 3 days",
+      "224 days to first dollar",
+      "Reached $3,000 monthly revenue before quitting job",
+      "Reached $10,000 monthly revenue by September 2023",
+      "Current MRR: $25,000",
+      "Server and infrastructure cost: $280 per month",
+      "Tools and services cost: $250 per month",
+      "Paid ads spend: $1,400 per month",
+      "Profit margin: 80-90%"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I'm building it for people that I don't know. Where do they hang out? I'm looking for a subreddit.",
+      "context": "Explaining how he found his target audience for validation",
+      "useful_for": "Distribution and audience discovery strategy"
+    },
+    {
+      "quote": "I could ship my MVP in 3 days and then build upon it slowly and comfortably.",
+      "context": "Talking about using familiar technologies instead of learning new ones",
+      "useful_for": "MVP building and speed to market"
+    },
+    {
+      "quote": "There's so many solutions that still have interfaces from 1999. Ugly as heck to use.",
+      "context": "Discussing where simple app ideas come from",
+      "useful_for": "Idea validation and market opportunities"
+    },
+    {
+      "quote": "The people that do search for this, they want to have their question answered. They have a concrete problem.",
+      "context": "Explaining why niche YouTube keywords convert so well",
+      "useful_for": "Content strategy and customer acquisition"
+    },
+    {
+      "quote": "Just get started. There's a way even in this country to build a simple business to scale it up.",
+      "context": "Addressing fears about regulation and starting a business",
+      "useful_for": "Founder mindset and overcoming barriers"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "People in video production industry who needed a visible timer for presentations and events",
+    "exact_pain_being_solved": "Speakers and event organizers needed a way to see remaining time during presentations without constantly checking their phone or having someone hold up a paper sign",
+    "trigger_event": "Observing friend in studio having to walk away from control table to manually start an old Flash timer app",
+    "what_they_were_using_before": "Old Flash apps on laptops, iPhone timers that were too small to see, paper signs held up by people"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Offered free version with limitations. Freelancers used free tier at events, then purchased when they hit limits. Very effective for conversion."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Took 224 days to earn first dollar while working as full-time developer",
+    "what_almost_made_them_quit": "Working on side project for nearly 7.5 months with no revenue while maintaining full-time job",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Wife's encouragement to quit job when business reached $3,000 monthly revenue. Without her support, would have stayed in job much longer.",
+    "counterintuitive_insight": "There are more business opportunities out there than people think. Simple niches with poor solutions exist everywhere outside developer bubble. Timer app turned into $25,000/month business because almost everybody needs a timer."
+  },
+  "_meta": {
+    "source_file": "This App Makes $25,000-Month.txt",
+    "extracted_at": "2026-04-04 23:02:01",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4756,
+    "output_tokens": 1749,
+    "estimated_cost_usd": 0.010801
+  }
+}

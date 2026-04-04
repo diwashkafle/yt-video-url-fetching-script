@@ -1,0 +1,134 @@
+{
+  "founder_name": "Lane Wagner",
+  "product_name": "boot.dev",
+  "product_category": "Online learning platform for software engineers",
+  "revenue_stage": "$1M per month (currently around $30k per day); 25,332 active paying members",
+  "distribution_tactics": [
+    {
+      "channel": "Personal blog",
+      "what_they_did": "Lane wrote blog content to drive initial traffic and attract interested users to the platform",
+      "actual_message_or_post": null,
+      "result": "Grew from $0 to $2K per month",
+      "timeline": "First 12 months"
+    },
+    {
+      "channel": "Influencer collaborations with Free Code Camp",
+      "what_they_did": "Lane recorded an 8-hour course for Free Code Camp and gave it to them for free to publish on their YouTube channel",
+      "actual_message_or_post": null,
+      "result": "Grew from $10K to $30K per month",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube influencer marketing with gaming audiences",
+      "what_they_did": "Lane scaled YouTube marketing by partnering with other creators and targeting gaming audiences rather than coding audiences, leveraging boot.dev's strong affinity with gaming audience",
+      "actual_message_or_post": null,
+      "result": "Grew from $30K to nearly $1M per month",
+      "timeline": null
+    },
+    {
+      "channel": "Direct outreach to existing customers for influencer recommendations",
+      "what_they_did": "Lane asked existing customers who they watched and listened to, using this as the best way to source new influencers to work with",
+      "actual_message_or_post": null,
+      "result": "Better targeting and identification of relevant influencers",
+      "timeline": null
+    },
+    {
+      "channel": "Influencer collaboration deals with value-add approach",
+      "what_they_did": "Lane made himself incredibly easy to work with by shooting B-roll for influencers and doing most of the work, creating arbitrage in one-off deals",
+      "actual_message_or_post": null,
+      "result": "Better deals and more willing influencer partners",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Blogging as sole growth strategy",
+      "how_long_wasted": "12 months",
+      "why_it_failed": "Although blog was great for finding interested people and driving product development, it wasn't generating enough traffic to sustain business growth",
+      "the_moment_they_knew": "They felt confident in what they were building but weren't getting enough people in the door for it to make sense as a business"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Started at $2,000 per month",
+      "Currently at 25,332 active paying members",
+      "2024 total revenue: $5.7 million",
+      "Cost of goods sold 2024: $300k",
+      "Salaries and contractors 2024: $600-700k",
+      "Marketing expenses 2024: $2 million",
+      "Profit 2024: $2.5 million",
+      "Current burn rate: approximately $30k per day",
+      "Angel funding received: $330k"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "MVP doesn't mean shitty product. You should shoot for minimum quantity not minimum quality.",
+      "context": "Discussion about what MVP means and how to build it correctly",
+      "useful_for": "Product development and MVP strategy section"
+    },
+    {
+      "quote": "The most dangerous thing you can do is try to serve multiple customer personas.",
+      "context": "Advice on who to build for and what problems to solve",
+      "useful_for": "Customer targeting and focus strategy"
+    },
+    {
+      "quote": "You should not do that. Let's go back. You should not copy competitor websites and design.",
+      "context": "Discussing Seth Godin's Purple Cow concept and differentiation",
+      "useful_for": "Differentiation and branding strategy"
+    },
+    {
+      "quote": "Trust building, especially in the education space, is extremely important. Working with influencers was like a cheat code.",
+      "context": "Explaining why influencer marketing became critical growth lever",
+      "useful_for": "Distribution and growth strategy"
+    },
+    {
+      "quote": "The product is the thing that really is non-negotiable. You need the product to be good.",
+      "context": "Prioritizing product over marketing in early stage",
+      "useful_for": "Product vs marketing strategy section"
+    },
+    {
+      "quote": "Let people really understand the product before we ask them to pay for it.",
+      "context": "Explaining free content strategy with paid interactive features",
+      "useful_for": "Monetization and pricing strategy"
+    },
+    {
+      "quote": "The biggest mistake is not taking action early, not starting a side project.",
+      "context": "Final advice to developers wanting to start a business",
+      "useful_for": "Mindset and getting started section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Software engineers wanting to learn back-end technologies and databases rather than front-end",
+    "exact_pain_being_solved": "Difficulty finding resources and interactive courses online to learn back-end technologies, databases, and infrastructure when front-end dominates online learning platforms",
+    "trigger_event": "Lane's own experience as a back-end engineering manager trying to hire Go developers and finding very few applicants with back-end skills",
+    "what_they_were_using_before": "Predominantly front-end focused online learning platforms and courses"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "All content is free, but users lose interactivity after a certain point if they're not paying members",
+    "free_tier_decision": "Experimented with making all content free and charging for interactivity. It worked because it let people understand the product before making a purchasing decision, allowing them to be convinced the product solves their problem first."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When deciding whether to leave a $200k salary job with a second child on the way, with boot.dev only making $2k per month",
+    "what_almost_made_them_quit": "Wife was incredibly nervous about the risk of leaving a $200k job when boot.dev was barely making money",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Angel investment of $330k from a mutual friend (CFO and ex CEO) gave him enough assurance and runway to try the business for a couple years",
+    "counterintuitive_insight": "The key to growth wasn't just having a great product, but finding influencers who could build trust with audiences. Gaming audiences had stronger affinity with boot.dev than coding audiences specifically, so targeting gaming creators became more effective than coding creators."
+  },
+  "_meta": {
+    "source_file": "My Coding Game Makes $1M Per Month.txt",
+    "extracted_at": "2026-04-04 22:53:09",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5477,
+    "output_tokens": 1824,
+    "estimated_cost_usd": 0.011678
+  }
+}

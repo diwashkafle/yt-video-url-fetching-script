@@ -1,0 +1,108 @@
+{
+  "founder_name": "Tim Stoddard",
+  "product_name": "Stazzy Internet Marketing",
+  "product_category": "SEO Lead Generation Agency",
+  "revenue_stage": "$2.5 million ARR for Stazzy; $5.2-5.5 million total across portfolio",
+  "distribution_tactics": [
+    {
+      "channel": "SEO / Organic Search",
+      "what_they_did": "Ranked for specific keywords related to their service offering. Started with one keyword 'drug rehab marketing' and expanded to related keywords like 'drug rehab SEO' and 'drug rehab lead generation'. Used Google Trends to identify available keywords, then wrote articles solving the specific problems people searched for.",
+      "actual_message_or_post": null,
+      "result": "Generated leads that turned into clients. First client paid $2,000/month and business scaled from there. Still generating leads through SEO as primary distribution method.",
+      "timeline": "Ongoing since discovery of SEO during initial blog phase"
+    },
+    {
+      "channel": "Content/Blog",
+      "what_they_did": "Started a Blogspot blog writing random articles about personal experiences and the journey of getting sober. Discovered people were finding it through search and decided to focus on SEO to drive traffic. Later turned Sober Nation blog traffic into lead generation by having treatment centers and behavioral healthcare centers contact them about building audience and community.",
+      "actual_message_or_post": null,
+      "result": "Blog traffic converted into inbound inquiries from treatment centers wanting to understand how to build similar communities. These became the first paying clients.",
+      "timeline": "Started during recovery journey; monetized approximately 2,000+ month after first client contact"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Solo agency model scalability",
+      "how_long_wasted": null,
+      "why_it_failed": "The more the business grew, the more hours Tim had to work. Every new client required more work, onboarding, and hiring additional employees. The model created a ceiling on personal income tied to personal hours worked.",
+      "the_moment_they_knew": "Described as realizing the problem existed but led to pivoting to multi-company portfolio approach rather than fixing the agency model"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "First client: $2,000/month",
+      "Stazzy 2024 projected: $2.5 million",
+      "Total portfolio 2024 projected: $5.2-5.5 million",
+      "Manages 5-6 equity positions across multiple companies"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "You don't have to build this giant media entity like you can tackle it one keyword one article at a time.",
+      "context": "Explaining his SEO strategy for growing the business",
+      "useful_for": "Distribution strategy and SEO approach section"
+    },
+    {
+      "quote": "Google is a problem solving machine you never go to Google for anything else other than to solve a problem.",
+      "context": "Explaining why SEO works as a lead generation tactic",
+      "useful_for": "Customer acquisition and problem-solving approach"
+    },
+    {
+      "quote": "Learn how to ask questions so that the person tells you their pain points.",
+      "context": "Sales advice on closing deals",
+      "useful_for": "Sales and closing tactics"
+    },
+    {
+      "quote": "Are you ready to get started and then I mute my phone and I put it in front of me and I just sit there.",
+      "context": "His specific closing line and technique for sales",
+      "useful_for": "Sales closing techniques"
+    },
+    {
+      "quote": "I am literally the biggest problem in the company and the best thing I can do is document processes and get the hell out of the way.",
+      "context": "Leadership and delegation philosophy",
+      "useful_for": "Team building and scaling section"
+    },
+    {
+      "quote": "I just make it till midnight one day at a time I don't think too far into the future.",
+      "context": "His daily mindset and life philosophy",
+      "useful_for": "Mindset and resilience section"
+    },
+    {
+      "quote": "I still think it's the best business for somebody to start because you just need a client once you get your first client all of a sudden you have a profitable business.",
+      "context": "Describing why agencies are ideal for beginners despite scalability challenges",
+      "useful_for": "Business model selection for founders"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Treatment centers and behavioral healthcare centers that were reading his Sober Nation blog and reaching out to ask how he built that community and audience.",
+    "exact_pain_being_solved": "How to build a community and audience for treatment centers and behavioral healthcare facilities to generate patient leads.",
+    "trigger_event": "Treatment centers and behavioral healthcare centers discovered his blog and saw the engaged audience he had built, then contacted him directly to understand his methods.",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "$2,000 per month for first client",
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "A friend/mentor bought him a Success magazine subscription with a Seth Godin interview saying 'start a blog don't tell anybody about it and write in it every day' - he felt this was something he could do and it gave him direction when he needed it most after getting sober.",
+    "counterintuitive_insight": "The fear of never having fun again in recovery was solved by philosophy of 'just make it till midnight' - breaking problems into single-day units rather than worrying about the entire future. This same mindset applied to business: tackle one keyword, one article at a time rather than trying to build everything at once."
+  },
+  "_meta": {
+    "source_file": "I Make $5M-Year With 3 Businesses.txt",
+    "extracted_at": "2026-04-04 22:45:05",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4805,
+    "output_tokens": 1597,
+    "estimated_cost_usd": 0.010232
+  }
+}

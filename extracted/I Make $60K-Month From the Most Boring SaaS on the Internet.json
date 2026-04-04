@@ -1,0 +1,130 @@
+{
+  "founder_name": "Thomas",
+  "product_name": "Packager",
+  "product_category": "IT Administration / Microsoft Intune Application Deployment Tool",
+  "revenue_stage": "$60,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Launched the product completely free on Reddit to validate product-market fit and gather early feedback from the target audience",
+      "actual_message_or_post": null,
+      "result": "Gained a lot of traction quickly, received valuable feedback from some users, and some negative comments which provided learning opportunities",
+      "timeline": null
+    },
+    {
+      "channel": "Microsoft MVPs (partnerships)",
+      "what_they_did": "Partnered with Microsoft MVPs who specialize in the product category to create demos of the product targeting highly qualified audiences",
+      "actual_message_or_post": null,
+      "result": "This was described as 'the most effective strategy' after the initial beta phase, generating long-term customer acquisition through content that people could discover months or years later",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube (partner-created content)",
+      "what_they_did": "Enabled Microsoft MVPs to create YouTube video demos of the product, positioning these as long-term seed-planting marketing assets",
+      "actual_message_or_post": null,
+      "result": "Videos generated customer acquisition 2+ years after publication, with high ROI due to long customer lifetime value",
+      "timeline": "2+ years"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Early solution attempts by competitors that focused on the enterprise market with millions of devices",
+      "how_long_wasted": null,
+      "why_it_failed": "They were too technical, too expensive, and did not fit the needs of smaller businesses with smaller device deployments",
+      "the_moment_they_knew": "When Thomas realized while looking at existing solutions that they 'didn't really fit what I wanted'"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Monthly recurring revenue: $60,000",
+      "Annual revenue comparison: 447K vs 910K (prior period comparison mentioned as good growth)",
+      "Initial launch price: $25/month subscription fee",
+      "Thousands of paying customers"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I realized it can sometimes take an hour to successfully package an application and verify it's going to install.",
+      "context": "Explaining how he discovered the pain point that became Packager",
+      "useful_for": "Problem Discovery section - identifying real user pain points from personal experience"
+    },
+    {
+      "quote": "They were either too technical, too expensive. So I thought there's room to build a cost affordable browser-based modern tool.",
+      "context": "Validating market opportunity by examining existing solutions",
+      "useful_for": "Competitive Analysis and Market Validation section"
+    },
+    {
+      "quote": "Some people are just going to like what you built. That's something I've had to really learn.",
+      "context": "Responding to negative feedback on Reddit launch",
+      "useful_for": "Resilience and Handling Rejection section"
+    },
+    {
+      "quote": "I'm really into like planting seeds for marketing. Someone could stumble across it 2 years later and become a customer.",
+      "context": "Explaining why partnering with Microsoft MVPs for YouTube demos was most effective",
+      "useful_for": "Long-term Content Marketing Strategy section"
+    },
+    {
+      "quote": "Step one is to build in an area where you already have credibility. I was living and breathing Microsoft Intune.",
+      "context": "Advising on how to find profitable niche SaaS ideas",
+      "useful_for": "Founder Positioning and Expertise Leverage section"
+    },
+    {
+      "quote": "Step two is to look for pain points instead of ideas. If people are complaining, look to build a solution.",
+      "context": "His second recommendation for finding SaaS ideas",
+      "useful_for": "Problem Discovery and Validation section"
+    },
+    {
+      "quote": "Step three is avoid competing with the masses. Target smaller audiences that want something different.",
+      "context": "His strategy of targeting small businesses rather than enterprises",
+      "useful_for": "Niche Selection and Competitive Positioning section"
+    },
+    {
+      "quote": "Step four is to charge early even if the price is low. That really validated customers were willing to pay.",
+      "context": "Emphasis on charging during beta phase",
+      "useful_for": "Pricing and Revenue Validation section"
+    },
+    {
+      "quote": "Step five is optimize for freedom instead of scale at all costs. Small team, small costs, income is ours.",
+      "context": "His philosophy on sustainable business building",
+      "useful_for": "Sustainability and Life Balance section"
+    },
+    {
+      "quote": "Building software has never been more accessible. But someone else could build your idea while planning. Speed is key.",
+      "context": "His final advice to aspiring founders",
+      "useful_for": "Execution and Speed to Market section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "IT administrators managing Microsoft Intune deployments, particularly those at small to medium-sized businesses",
+    "exact_pain_being_solved": "Application packaging and deployment to Microsoft Intune is taking an hour per application, which is slow and error-prone",
+    "trigger_event": "IT admins encountering repeated frustration with manual packaging processes and seeing no efficient solutions available",
+    "what_they_were_using_before": "Manual application packaging and deployment processes, possibly with expensive or overly technical third-party solutions"
+  },
+  "pricing": {
+    "launch_price": "$25 per month subscription fee",
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with free beta, then introduced $25/month subscription after fixing early bugs and stabilizing platform",
+    "free_tier_decision": "Launched completely free on Reddit to validate product-market fit. Customers 'gave us really good feedback' on the free version before paying version was introduced."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The moment he received the first customer notification and saw someone willing to pay for something he built: 'It was very exciting.'",
+    "counterintuitive_insight": "Building in a boring, overlooked niche targeting smaller businesses generates far more sustainable revenue than competing in crowded markets like AI apps. 'While they fight over the huge markets, there's always an opportunity to target the smaller audiences that want something different.'"
+  },
+  "_meta": {
+    "source_file": "I Make $60K-Month From the Most Boring SaaS on the Internet.txt",
+    "extracted_at": "2026-04-04 22:45:23",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4192,
+    "output_tokens": 1761,
+    "estimated_cost_usd": 0.010398
+  }
+}

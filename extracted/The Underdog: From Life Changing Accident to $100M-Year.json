@@ -1,0 +1,136 @@
+{
+  "founder_name": "Ryan Chen",
+  "product_name": "Neuro",
+  "product_category": "Nootropic supplements (gum and mints)",
+  "revenue_stage": "$10 million per month (MRR ~$833k) at time of interview",
+  "distribution_tactics": [
+    {
+      "channel": "Indiegogo crowdfunding",
+      "what_they_did": "Launched official campaign on Indiegogo. Kent leveraged his Reddit presence by getting the Reddit nootropics community to support the campaign. Product formulas were sampled to Hulu coworkers who provided feedback.",
+      "actual_message_or_post": null,
+      "result": "Hit $30k goal in 3-4 days. Time Magazine wrote an article about the product. Got invited to Dr Oz.",
+      "timeline": "3-4 days to hit initial goal"
+    },
+    {
+      "channel": "Dr Oz appearance",
+      "what_they_did": "Appeared on Dr Oz show after Time Magazine coverage drew attention from the show.",
+      "actual_message_or_post": null,
+      "result": "Attracted many moms who watch Dr Oz to buy the gum. Generated significant sales volume.",
+      "timeline": null
+    },
+    {
+      "channel": "Shark Tank",
+      "what_they_did": "Pitched business to investors on Shark Tank. Declined offers below their floor price. No deal was made but gained exposure and made connection with Daniel Lubetzky.",
+      "actual_message_or_post": null,
+      "result": "Major step change in business growth. Became huge marketing moment. Generated organic earned media.",
+      "timeline": "Year 4 of business (2019)"
+    },
+    {
+      "channel": "Organic celebrity endorsements",
+      "what_they_did": "Did not pay for endorsements. Product was organically mentioned by celebrities and influencers including Ashley Graham, professional baseball players, Steve Aoki, Joe Rogan, Andrew Schultz.",
+      "actual_message_or_post": null,
+      "result": "Top 10 TikTok shop brand. Videos went viral with Joe Rogan mentions and Shark Tank clips being reposted.",
+      "timeline": null
+    },
+    {
+      "channel": "TikTok viral videos",
+      "what_they_did": "Team and users created videos that were reposted and repurposed. Joe Rogan mentions and Shark Tank clips drove viral spread.",
+      "actual_message_or_post": null,
+      "result": "Top 10 TikTok shop brand. Continuous viral growth compounding over time.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Finding a manufacturer willing to work with them during R&D phase",
+      "how_long_wasted": "1 year of R&D",
+      "why_it_failed": "Manufacturers didn't take them seriously as unknown startup founders",
+      "the_moment_they_knew": "When they were trying to get manufacturers to pick up their calls and take them seriously"
+    },
+    {
+      "what_failed": "Inventory and supply chain management",
+      "how_long_wasted": null,
+      "why_it_failed": "Couldn't get products in time, products sold out, uncertainty on freight costs, raw ingredients delays, products stuck at border for 3-6 weeks losing money",
+      "the_moment_they_knew": "Ongoing issues during scaling years where they experienced multiple supply chain disruptions"
+    },
+    {
+      "what_failed": "Trademark lawsuit from competitor",
+      "how_long_wasted": "18 months of legal battle",
+      "why_it_failed": "Unknown lady sued them over trademark. Would have won in court but court costs would have bankrupted them.",
+      "the_moment_they_knew": "When they realized getting to court would cost more than the business was worth and investors/friends weren't helping"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Year 1 revenue: $100k+",
+      "Year 2 revenue: $750k",
+      "Year 3-4: No salary taken by founders",
+      "First 4,000 lbs of gum shipped from Kent's apartment daily",
+      "Indiegogo goal: $30k hit in 3-4 days",
+      "Current revenue: $10 million per month",
+      "Employee satisfaction rate: 96%",
+      "Years 1-5 described as hardest part to reach inflection point",
+      "Year 7 was when they started taking good salary"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "What if we can make supplementation more accessible by putting these great ingredients into gum and mints.",
+      "context": "The aha moment that sparked the business idea after meeting people on a scuba diving trip",
+      "useful_for": "Product idea validation and the moment they identified the problem to solve"
+    },
+    {
+      "quote": "I cashed out my 401k which I highly don't recommend but that was the risk we were willing to take.",
+      "context": "Explaining how they funded initial R&D without external investment",
+      "useful_for": "Founder mindset and resource bootstrap tactics"
+    },
+    {
+      "quote": "We're basically just living off credit card points and then using company funds for meals.",
+      "context": "Years 3-4 when the business wasn't yet profitable",
+      "useful_for": "Extreme bootstrap and frugality tactics during pre-profitability phase"
+    },
+    {
+      "quote": "Who do you want to go into battle with? I want to go into battle with my best friend because I trust him.",
+      "context": "Explaining why staying in business with Kent despite struggles was the right choice",
+      "useful_for": "Co-founder selection and partnership resilience"
+    },
+    {
+      "quote": "It's like years 1 through 5 is like the hardest part to get to that kind of inflection point.",
+      "context": "Reflecting on timeline to success",
+      "useful_for": "Founder expectations and long-term thinking"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Hulu coworkers and finance team members who Ryan sampled the product to, including his manager",
+    "exact_pain_being_solved": "Need for supplements that provide sustained energy and focus during training without the side effects of pills",
+    "trigger_event": "Ryan and Kent both training intensively (Ryan for Paralympic team, Kent for Olympic judo team) and taking pills for energy and focus",
+    "what_they_were_using_before": "Pills mixed in Kent's dorm room with various powders (racetam, piracetam, creatine) that they kept reformulating"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Trademark lawsuit that threatened bankruptcy when they had already poured 4 years and thousands of hours into the business",
+    "what_almost_made_them_quit": "Trademark lawsuit that would have cost more to defend in court than the company was worth. Investors and friends weren't helpful when they reached out.",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Daniel Lubetzky from Shark Tank responded to Ryan's Instagram DM and helped defend the lawsuit pro-bono for 18 months, ultimately saving the business",
+    "counterintuitive_insight": "Success is not linear or a hockey stick curve but rather a series of step changes and milestones. Years 1-5 are the hardest to reach the inflection point, and it wasn't until year 7 that they could take good salaries."
+  },
+  "_meta": {
+    "source_file": "The Underdog: From Life Changing Accident to $100M-Year.txt",
+    "extracted_at": "2026-04-04 23:00:10",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4697,
+    "output_tokens": 2015,
+    "estimated_cost_usd": 0.011818
+  }
+}

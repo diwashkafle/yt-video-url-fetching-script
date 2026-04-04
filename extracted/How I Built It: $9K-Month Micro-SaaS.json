@@ -1,0 +1,149 @@
+{
+  "founder_name": "Leandro",
+  "product_name": "Synto Sheets",
+  "product_category": "Google Sheets Add-on / Integration Plugin",
+  "revenue_stage": "$9,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Notion Subreddit",
+      "what_they_did": "Searched subreddit for keywords like 'sheets', 'Google sheets', 'excel', 'CSV' to validate demand before building. Later used F5 bot service to track keywords on Reddit and set up notifications. When new posts appeared with tracked keywords, personally went to threads and replied with valuable solutions, mentioning product only when relevant.",
+      "actual_message_or_post": null,
+      "result": "Gained initial validation and early users. Created consistent traffic source over time.",
+      "timeline": "Validation phase: before MVP build. Ongoing: throughout product lifecycle"
+    },
+    {
+      "channel": "Google Workspace Marketplace",
+      "what_they_did": "Published the add-on to the official Google Workspace Marketplace where users looking for Notion integrations could discover it organically.",
+      "actual_message_or_post": null,
+      "result": "70K+ users in application, 450+ paying customers. Described as 'super important' traffic source.",
+      "timeline": "Launched after 2-week MVP build"
+    },
+    {
+      "channel": "Facebook Groups and LinkedIn Groups",
+      "what_they_did": "Spammed famous groups related to Notion. Had conversations with users both in groups and in personal DMs.",
+      "actual_message_or_post": null,
+      "result": "Got some first users to try the application",
+      "timeline": "Post-launch phase"
+    },
+    {
+      "channel": "Blog / SEO",
+      "what_they_did": "Wrote blog posts on topics that users searching for Notion and Google Sheets integrations would find. Focused on keyword-relevant content that users would find interesting.",
+      "actual_message_or_post": null,
+      "result": "Became one of main traffic channels",
+      "timeline": "Later in product lifecycle"
+    },
+    {
+      "channel": "Product Hunt",
+      "what_they_did": "Launched on Product Hunt approximately 1.5 years after the initial product launch.",
+      "actual_message_or_post": null,
+      "result": "Good source of traffic and visibility, but not paying customers. Provided backlinks that improved domain rating.",
+      "timeline": "1.5 years after initial launch"
+    },
+    {
+      "channel": "Hacker News",
+      "what_they_did": "Posted the product on Hacker News and reached the front page.",
+      "actual_message_or_post": null,
+      "result": "Crazy spike in traffic. Improved visibility and backlinks for domain rating, but did not translate into paying customers.",
+      "timeline": "Unspecified"
+    },
+    {
+      "channel": "Landing Page Chat Interface",
+      "what_they_did": "Had a chat interface built into the landing page at the beginning to have real conversations with customers and users to understand what they need.",
+      "actual_message_or_post": null,
+      "result": "Real conversations with customers and deep insights into customer needs",
+      "timeline": "Early stage, later removed"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Free tier model",
+      "how_long_wasted": null,
+      "why_it_failed": "A lot of users were using the free plan and that was enough for them. They did not need to pay.",
+      "the_moment_they_knew": "When analyzing user behavior and realized free users were not converting to paid"
+    },
+    {
+      "what_failed": "Other product ideas built for free first",
+      "how_long_wasted": null,
+      "why_it_failed": "When they started charging, users who had used the free version stopped using the application. This revealed there was not enough value for them.",
+      "the_moment_they_knew": "As soon as they started charging and users left"
+    },
+    {
+      "what_failed": "Traffic from Product Hunt and Hacker News converting to customers",
+      "how_long_wasted": null,
+      "why_it_failed": "While traffic was massive, it did not translate into paying customers despite visibility gains.",
+      "the_moment_they_knew": "After analyzing conversion from these channels"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "70,000+ users in application",
+      "450+ paying customers",
+      "5,000 visitors per month",
+      "$120,000 lifetime revenue over 4 years",
+      "90% profit margin",
+      "Went from $5,000 MRR to $8,000 MRR within a few months after removing free plan",
+      "Built MVP in 2 weeks",
+      "Product has been running for 4 years"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If you're able to build that in just one piece of software that does everything, you're solving a huge pain point.",
+      "context": "Discussing how to find opportunities by looking at Zapier's most common app pairs",
+      "useful_for": "Idea validation and market opportunity discovery"
+    },
+    {
+      "quote": "Small changes affect the business. Moving a button, changing text or moving things around can have profound impact.",
+      "context": "Reflecting on learnings from running the business",
+      "useful_for": "Product optimization and growth insights"
+    },
+    {
+      "quote": "Charging from the beginning is super important. Do not waste time building something no one will pay for.",
+      "context": "Final advice to his younger self as a freelancer",
+      "useful_for": "Pricing strategy and validation"
+    },
+    {
+      "quote": "The insights and validation you get that you're building exactly what they need is super important.",
+      "context": "On having real users testing the app while building",
+      "useful_for": "MVP development and customer feedback loops"
+    },
+    {
+      "quote": "I focus on things that are going to move the needle. If something isn't going to move the needle, I just don't do it.",
+      "context": "Describing his work approach and daily priorities",
+      "useful_for": "Product prioritization and focus strategy"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Users on Notion subreddit and Reddit communities who were actively searching for ways to sync or export data between Notion and Google Sheets",
+    "exact_pain_being_solved": "Users wanted to export information from Notion into Google Sheets to work with the data, as there was a gap between what users needed in Notion and what was officially available",
+    "trigger_event": "Notion released their official API, which exposed a gap in what users could do with their Notion data compared to existing alternatives",
+    "what_they_were_using_before": "Manual exports, workarounds with Google Sheets API, or incomplete solutions"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": "Initially had a free plan that was sufficient for many users and prevented them from converting to paid",
+    "pricing_evolution": "Removed free plan, which was a risky decision that initially made people angry but resulted in MRR increase from $5,000 to $8,000 within a few months",
+    "free_tier_decision": "Had a free plan initially. Realized many users were staying on free plan because it met their needs. Decided to remove free plan entirely. Some users were angry but revenue increased significantly."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When he removed the free plan and there was initial backlash from users",
+    "what_almost_made_them_quit": "Having a free tier that was sufficient for users and prevented monetization",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Already had savings, passion for solving problems, desire to create own schedule and be in control of decisions rather than freelancing",
+    "counterintuitive_insight": "Small UI changes like moving a button or changing text can have profound business impact. Also, that freemium model was limiting revenue and removing free tier was necessary despite initial user backlash."
+  },
+  "_meta": {
+    "source_file": "How I Built It: $9K-Month Micro-SaaS.txt",
+    "extracted_at": "2026-04-04 22:25:13",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4950,
+    "output_tokens": 2140,
+    "estimated_cost_usd": 0.01252
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "founder_name": "Matt",
+  "product_name": "Swim University",
+  "product_category": "Online education media company focused on pool and hot tub care",
+  "revenue_stage": "$1M ARR at time of interview",
+  "distribution_tactics": [
+    {
+      "channel": "SEO/Blog",
+      "what_they_did": "Created blog posts optimized for search to teach homeowners how to take care of their pools. Used Semrush for SEO research and Rank Math as a plugin to optimize content for search rankings.",
+      "actual_message_or_post": null,
+      "result": "Blog became a primary traffic driver that funneled people to email list and courses",
+      "timeline": "Started in early years, ongoing strategy"
+    },
+    {
+      "channel": "YouTube - Long Form",
+      "what_they_did": "Created one long-form video per week. Initially without scripts, just developing a PowerPoint on 'how I think about pool care from start to finish.' Focused on keeping content short, punchy, and entertaining to maintain viewer attention.",
+      "actual_message_or_post": null,
+      "result": "Videos became dominant revenue driver. One specific video 'it's a PowerPoint there was no script' outperformed all others and 'we can't beat it'",
+      "timeline": "One long-form video per week ongoing"
+    },
+    {
+      "channel": "YouTube - Short Form",
+      "what_they_did": "Created three short-form videos per week extracted from long-form video content. Took scripts from long-form videos and re-recorded small bits for short-form distribution.",
+      "actual_message_or_post": null,
+      "result": "Distributed across YouTube, Instagram, TikTok, Pinterest, Twitter, LinkedIn",
+      "timeline": "Three videos per week ongoing"
+    },
+    {
+      "channel": "Email Newsletter",
+      "what_they_did": "Built email list from blog and video traffic. Sent two to three emails per week to 100,000 pool owners. Reformatted video scripts into email content.",
+      "actual_message_or_post": null,
+      "result": "Email list grew to 100,000 subscribers. Emails sent two to three times per week depending on season",
+      "timeline": "Built over multiple years"
+    },
+    {
+      "channel": "Affiliate Marketing",
+      "what_they_did": "Recommended products (mostly Amazon) within content with affiliate links. Used Lasso tool for affiliate link management. Pivoted away from AdSense to focus 100% on affiliate marketing for many years.",
+      "actual_message_or_post": null,
+      "result": "Primary monetization method for many years before courses became dominant",
+      "timeline": "Many years as primary revenue source"
+    },
+    {
+      "channel": "YouTube AdSense",
+      "what_they_did": "Initial monetization approach. Focused on getting traffic and eyeballs to make money from AdSense ads.",
+      "actual_message_or_post": null,
+      "result": "Made first dollar with AdSense but moved away due to poor ad relevance and appearance",
+      "timeline": "Early years before pivoting to affiliate marketing"
+    },
+    {
+      "channel": "Paid Advertising",
+      "what_they_did": "Ran ads to supplement organic content distribution and email efforts. Details of ad platforms and spend not specified.",
+      "actual_message_or_post": null,
+      "result": "Helped supplement organic traffic and email efforts",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First PDF product sold at $50",
+      "how_long_wasted": "Took years of pricing experimentation",
+      "why_it_failed": "Price point was too high for market",
+      "the_moment_they_knew": "No one bought it at $50"
+    },
+    {
+      "what_failed": "First PDF product at $40",
+      "how_long_wasted": null,
+      "why_it_failed": "Price still too high",
+      "the_moment_they_knew": "No one bought it at $40"
+    },
+    {
+      "what_failed": "Social network for dogs",
+      "how_long_wasted": "Started in 2008, time investment unclear",
+      "why_it_failed": "No clear reason stated",
+      "the_moment_they_knew": "Described as 'that was bad'"
+    },
+    {
+      "what_failed": "Aggressive growth and expansion attempts",
+      "how_long_wasted": "Multiple instances over 20 years",
+      "why_it_failed": "Led to burnout every time he tried to push hard on the business",
+      "the_moment_they_knew": "Would burn himself out and have to pull back, realizing 'this business just needs what it needs and it does what it does'"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "YouTube subscribers: 225,000",
+      "Email list: 100,000 pool owners",
+      "Year 1 revenue: $20,000 (while still working at pool company)",
+      "Year 2 revenue: $40,000",
+      "ARR at interview: $1,000,000",
+      "Roasty Coffee side business: reached 100,000 unique visits per month in 2 years before being sold",
+      "Business age: almost 20 years at time of interview"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "it's the same exact thing I've been doing since day one it's just content put out as much content as I possibly can create",
+      "context": "Explaining how he grew the business to $1M",
+      "useful_for": "Content distribution strategy and growth fundamentals"
+    },
+    {
+      "quote": "I don't think about money as the outcome cuz it's like there's a million things I could have done to make way more money",
+      "context": "Discussing lifestyle business philosophy",
+      "useful_for": "Founder mindset and business philosophy"
+    },
+    {
+      "quote": "pick something that you know and that you least interested in because when the going gets tough when it's hard to like create content at least you like the topic a little bit",
+      "context": "Advice on choosing a niche",
+      "useful_for": "Niche selection guidance"
+    },
+    {
+      "quote": "business is good when I don't that's when it suffers because that is the entire business model it is a Content business",
+      "context": "Reflecting on importance of consistent content creation",
+      "useful_for": "Core business model insights"
+    },
+    {
+      "quote": "I constantly think about whether or not the decision I'm about to make will have a negative effect on just my the life that I want",
+      "context": "Decision-making philosophy for business growth",
+      "useful_for": "Founder mindset and priorities"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Homeowners with pools who came to him at his pool company job asking for advice on water testing and chemical treatment",
+    "exact_pain_being_solved": "How to take care of their pool - getting from 'your pool's disgusting' to 'your pool's clear and safe in no time'",
+    "trigger_event": "Having a dirty or algae-filled pool that needed clearing up",
+    "what_they_were_using_before": "Hiring pool service companies or receiving in-person guidance at pool chemical retailers"
+  },
+  "pricing": {
+    "launch_price": "First PDF product: $50",
+    "current_price": "Courses for pools ($29 price point found successful), one course for hot tub, physical book (price not specified)",
+    "pricing_mistakes": "Launched first PDF at $50 with zero sales, $40 with zero sales, $30 had some sales, $29 had many more sales",
+    "pricing_evolution": "Started at $50, dropped to $40 (no sales), $30 (some sales), $29 (many sales). Found $29 price point after years of testing",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Got fired from his job at the pool company for working on the side business",
+    "what_almost_made_them_quit": "Making only $20,000 in first year while trying to build the business and supplement income with website design",
+    "what_the_silence_felt_like": "Struggled with slowness - 'huge Boulder that I've been slowly pushing up a mountain for 20 years'",
+    "what_kept_them_going": "Interest in the topic and belief in the business model. After getting fired, he committed fully: 'I'm going to put everything I have into making this work'",
+    "counterintuitive_insight": "The best performing video was a simple PowerPoint with no script, proving 'doesn't matter how good your video is it just matters if the content is good'"
+  },
+  "_meta": {
+    "source_file": "I Turned One Website Into $1M-Year.txt",
+    "extracted_at": "2026-04-04 22:47:59",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4752,
+    "output_tokens": 2284,
+    "estimated_cost_usd": 0.012938
+  }
+}

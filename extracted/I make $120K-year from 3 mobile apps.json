@@ -1,0 +1,96 @@
+{
+  "founder_name": "Pre",
+  "product_name": "The Wellness Company (portfolio of apps: Go Polar, SunSeek, Posture AI, Tempo)",
+  "product_category": "Health and Wellness Apps",
+  "revenue_stage": "$120K ARR / $10.4K MRR",
+  "distribution_tactics": [
+    {
+      "channel": "App Store Organic Search",
+      "what_they_did": "Built niche apps targeting specific health and wellness problems. Optimized for app store discovery through relevant keywords and app store optimization.",
+      "actual_message_or_post": null,
+      "result": "Over 20,000 total downloads, mostly organic from app store and organic search",
+      "timeline": "10 months to launch first three apps"
+    },
+    {
+      "channel": "Creator Content",
+      "what_they_did": "As the founder who experiences the problems, create content in the niche discussing the solutions being built. Talk about the product on social platforms and build an audience organically.",
+      "actual_message_or_post": null,
+      "result": "Built audience in health and wellness space to promote apps",
+      "timeline": null
+    },
+    {
+      "channel": "Cross-selling to Existing Users",
+      "what_they_did": "Market new apps to existing users of other apps in the portfolio. Leverage the audience overlap between Go Polar, SunSeek, and Posture AI users to promote new products.",
+      "actual_message_or_post": null,
+      "result": "Users of one product also become users of other products. SunSeek and Posture AI users overlap with Go Polar users",
+      "timeline": null
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "8% free-to-paid conversion rate (higher than average for niche apps)",
+    "reply_rates": null,
+    "other_metrics": [
+      "Over 20,000 total downloads",
+      "1,500+ paying subscribers",
+      "Day 30 free-to-paid retention: 61%",
+      "Monthly recurring revenue: $10.4K",
+      "Total tool costs: $300/month",
+      "Margins: 80-85% range",
+      "Apple takes 15% cut"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If I experienced this pain, I could build a better product than my competitors.",
+      "context": "Explaining why he built Go Polar to track cold plunges and saunas",
+      "useful_for": "Idea validation and finding startup ideas section"
+    },
+    {
+      "quote": "Building apps is hard. If you love what you're building, you'll put in the effort.",
+      "context": "Discussing why personal passion matters for product development",
+      "useful_for": "Founder motivation and persistence section"
+    },
+    {
+      "quote": "There aren't any shortcuts around this. You have to put in the reps.",
+      "context": "Explaining why his second and third apps were better than the first",
+      "useful_for": "Product iteration and improvement playbook"
+    },
+    {
+      "quote": "If you care about it, ship it. Ideas were meant to be shared.",
+      "context": "Final advice to anyone wanting to build multiple apps",
+      "useful_for": "Taking action and overcoming perfectionism section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Health and wellness enthusiasts who track activities through wearables and Apple Watch",
+    "exact_pain_being_solved": "For Go Polar: lack of a great app to track specific niche activities like cold plunges, saunas, and cold showers. For SunSeek: difficulty tracking morning light exposure and vitamin D levels for sleep and circadian rhythm optimization. For Posture AI: poor posture from sitting at desk without easy way to track and correct it.",
+    "trigger_event": null,
+    "what_they_were_using_before": "No great app existed for tracking these specific activities; users had to track manually or use generic fitness apps"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "All apps are subscription-based revenue model",
+    "free_tier_decision": "Uses free tier with 8% free-to-paid conversion and 61% day 30 retention"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Growing up with mom teaching about meditation and wellness tools created deep passion for health and wellness space",
+    "counterintuitive_insight": "Building multiple niche apps for the same audience is better than building one app for many audiences. Each app iteration makes you better at building the next one."
+  },
+  "_meta": {
+    "source_file": "I make $120K-year from 3 mobile apps.txt",
+    "extracted_at": "2026-04-04 22:49:57",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5055,
+    "output_tokens": 1271,
+    "estimated_cost_usd": 0.009128
+  }
+}

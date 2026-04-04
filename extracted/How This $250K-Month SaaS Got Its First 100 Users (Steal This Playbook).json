@@ -1,0 +1,152 @@
+{
+  "founder_name": "Joseph",
+  "product_name": "Super Demo",
+  "product_category": "AI-powered product demo automation tool for B2B SaaS",
+  "revenue_stage": "$250,000 MRR / $3,000,000+ ARR",
+  "distribution_tactics": [
+    {
+      "channel": "SEO - Bottom of Funnel",
+      "what_they_did": "Created detailed comparison pages pitting Super Demo against every competitor in the space to piggyback off competitor traffic. Optimized pages that were being cited by LLMs and getting traction.",
+      "actual_message_or_post": null,
+      "result": "Established rankings and mentions in LLM early in market",
+      "timeline": null
+    },
+    {
+      "channel": "Free Tools - Mid Funnel",
+      "what_they_did": "Created dozens of free tools in adjacent spaces like screenshots and SOPs. Made entire product experience ungated so users could access certain product sections without signup or trial setup. People could create screenshots or tutorials directly.",
+      "actual_message_or_post": null,
+      "result": "Free tools bring in roughly 20% of all traffic and convert 15-20% of visitors into signups",
+      "timeline": null
+    },
+    {
+      "channel": "SEO - Top of Funnel",
+      "what_they_did": "Created step-by-step interactive demos using Super Demo of thousands of different workflows and keywords. Built programmatic pages with Super Demo embedded, solving specific search queries like 'how to export Figma to PDF' or 'how to merge cells on Excel' with their product front and center.",
+      "actual_message_or_post": null,
+      "result": "Positioned Super Demo as solution to user questions while capturing relevant traffic",
+      "timeline": null
+    },
+    {
+      "channel": "Reddit",
+      "what_they_did": "Joseph personally offered to create free Super Demos for founders on Reddit. Asked them to post their product URL, created a Super Demo of their product for free, then commented inline with the interactive demo so they could sign up, duplicate and start using immediately. Posted publicly so other users could see demos and products.",
+      "actual_message_or_post": null,
+      "result": "Other people who hadn't commented would see products and links, click, interact, and either ask for a demo or sign up themselves",
+      "timeline": null
+    },
+    {
+      "channel": "Indie Hackers",
+      "what_they_did": "Same approach as Reddit - personally created free Super Demos for founders posting their products on Indie Hackers community",
+      "actual_message_or_post": null,
+      "result": "Drove signups and created awareness of product capability",
+      "timeline": null
+    },
+    {
+      "channel": "SEO and LLM",
+      "what_they_did": "Focused on content distribution across search engines and AI models through their comparison pages and tool pages, optimizing for discovery by large language models",
+      "actual_message_or_post": null,
+      "result": "Roughly 30-40% of visitors come from SEO and LLM",
+      "timeline": null
+    },
+    {
+      "channel": "Word of Mouth / Referrals",
+      "what_they_did": "Customers using Super Demo shared it with others, creating a viral loop through natural sharing",
+      "actual_message_or_post": null,
+      "result": "30% of traffic comes from word of mouth, watermarks, and referrals",
+      "timeline": null
+    },
+    {
+      "channel": "Building in Public - LinkedIn",
+      "what_they_did": "Shared company story and building updates on LinkedIn, positioned as a megaphone for founders to see their journey",
+      "actual_message_or_post": null,
+      "result": "20% of traffic comes from building in public on LinkedIn",
+      "timeline": null
+    },
+    {
+      "channel": "Direct Outreach",
+      "what_they_did": "Did direct outreach to potential customers alongside other channels",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Product Updates",
+      "what_they_did": "Shared product updates in communities where founders pay attention",
+      "actual_message_or_post": null,
+      "result": "Contributed to overall distribution density",
+      "timeline": null
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "Free tools convert 15-20% of visitors into signups",
+    "reply_rates": null,
+    "other_metrics": [
+      "150,000+ total users",
+      "$3,000,000+ annual recurring revenue",
+      "$250,000 monthly recurring revenue",
+      "G2's number five fastest growing product in 2025",
+      "30-40% of visitors from SEO and LLM",
+      "30% from word of mouth and referrals",
+      "20% from building in public on LinkedIn",
+      "20% of traffic from free tools",
+      "Discussed 100+ founders during validation phase"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "When it comes to the first 100 customers, capture the lowhanging fruits.",
+      "context": "Describing his strategy for acquiring initial customers",
+      "useful_for": "Customer acquisition strategy section"
+    },
+    {
+      "quote": "The only advantage you have over an incumbent is urgency and speed.",
+      "context": "Discussing the biggest mistake early SaaS founders make - chasing perfection",
+      "useful_for": "Launch and execution mindset"
+    },
+    {
+      "quote": "Most companies die by internal combustion than by competition.",
+      "context": "Advice for founders worried about competitors",
+      "useful_for": "Mindset and competition section"
+    },
+    {
+      "quote": "Stop obsessing over the competition and the idea and just start building.",
+      "context": "His final advice to SaaS founders",
+      "useful_for": "Founder mindset and action"
+    },
+    {
+      "quote": "If you're not embarrassed by the first version, you've launched too late.",
+      "context": "Discussing launch timing and perfection",
+      "useful_for": "MVP and launch strategy"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "B2B SaaS founders and business builders who needed to demonstrate product value",
+    "exact_pain_being_solved": "It's really difficult to demonstrate the value of your product, the benefits. People were creating video recordings and Looms that constantly went out of date and weren't watched by buyers themselves.",
+    "trigger_event": "Joseph's own experience across multiple businesses where he repeatedly encountered the difficulty of demonstrating product value",
+    "what_they_were_using_before": "Loom recordings, manual video recordings, outdated demos"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Made entire product experience ungated for certain features - users could access sections of the product to create screenshots or tutorials without signup or trial setup, which resulted in 15-20% conversion from free tool visitors to signups"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "There is no magic channel anymore in 2026 for distribution - success comes from distribution density across multiple channels rather than relying on one viral or gotcha tactic"
+  },
+  "_meta": {
+    "source_file": "How This $250K-Month SaaS Got Its First 100 Users (Steal This Playbook).txt",
+    "extracted_at": "2026-04-04 22:30:47",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4959,
+    "output_tokens": 1961,
+    "estimated_cost_usd": 0.011811
+  }
+}

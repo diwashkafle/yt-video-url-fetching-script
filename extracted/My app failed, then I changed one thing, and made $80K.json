@@ -1,0 +1,98 @@
+{
+  "founder_name": "Prrenit",
+  "product_name": "Canvas Mode (formerly Rabbit Holes AI)",
+  "product_category": "AI productivity tool / canvas-first AI interaction app",
+  "revenue_stage": "$80,000 gross revenue in 6 months, $75,000 profit",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Replied to conversations related to AI interactions and the new age of AI. Hinted towards the product without directly selling it.",
+      "actual_message_or_post": null,
+      "result": "Drove interest but exact numbers not provided",
+      "timeline": null
+    },
+    {
+      "channel": "Landing page optimization",
+      "what_they_did": "Identified ideal customer profile (Power AI users), tailored landing page copy completely to Power AI users, called them out in H1 and multiple places on website",
+      "actual_message_or_post": null,
+      "result": "38,000 unique visitors to site",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial web app with subscription model and free trial",
+      "how_long_wasted": null,
+      "why_it_failed": "Did not have huge personal brand, no build public presence on Twitter or other platforms. Ideal customer profile (Power AI users) already saturated with multiple AI subscriptions.",
+      "the_moment_they_knew": "Did not get much traction, never turned into real dollars"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "$80,000 gross revenue in 6 months",
+      "$75,000 profit",
+      "200 underpaying users total",
+      "60% of users are lifetime deal buyers",
+      "40% are one-time purchase users who renew yearly",
+      "38,000 unique visitors to site",
+      "1,200 users at time of interview",
+      "$50/month landing page hosting cost",
+      "$200/month cursor subscription cost"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I would not recommend starting with a subscription model if you're bootstrapping.",
+      "context": "Discussing pricing strategy for bootstrapped SaaS businesses",
+      "useful_for": "Pricing strategy section for bootstrapped founders"
+    },
+    {
+      "quote": "I think every bootstrap business should do an LTD model.",
+      "context": "Explaining when lifetime deals make sense",
+      "useful_for": "Pricing strategy and business model selection"
+    },
+    {
+      "quote": "Your goal is to find product market fit as soon as possible.",
+      "context": "Final advice to new founders",
+      "useful_for": "Mindset and strategy section"
+    },
+    {
+      "quote": "I used AI as my co-founder in a sense and I used cursor for coding.",
+      "context": "Discussing tech stack and building methodology",
+      "useful_for": "Building and execution section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Power AI users - specifically people heavily using multiple AI models like ChatGPT, Perplexity, and Claude",
+    "exact_pain_being_solved": "ChatGPT and linear conversation apps lose context and forget their place in long conversations, making meaningful conversation difficult. Users are distributed across multiple tabs with different AI tools for different expertise needs.",
+    "trigger_event": "Founder's own personal friction using multiple AI tools and tabs while working on his own projects",
+    "what_they_were_using_before": "Multiple separate AI tools - ChatGPT for architecture, Claude for coding, Perplexity for real-time information"
+  },
+  "pricing": {
+    "launch_price": "$29 for early adopters under 100 users",
+    "current_price": "$49 (bumped from $29 at 100 users), planning to move much higher and shift to recurring model at 1,200 users",
+    "pricing_mistakes": "Initial subscription model with free trial did not work because ideal customers were already saturated with multiple subscriptions",
+    "pricing_evolution": "Started at $29, bumped to $49 at 100 users, planning higher pricing and eventual shift to recurring subscription model as they grow past 1,200 users",
+    "free_tier_decision": "Used free trial with initial subscription model (few free questions then paywall). This did not drive conversion. Switched to one-time purchase model which immediately increased willingness to pay."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Initial web app version with subscription model failed to gain traction",
+    "what_almost_made_them_quit": "No significant traction from free trial subscription model despite effort on Twitter and building in public",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Realized the pricing model and business model was fundamentally wrong for his situation, pivoted to one-time purchase with bring-your-own-keys model",
+    "counterintuitive_insight": "As soon as pricing changed to one-time purchase, people became more serious about paying, gave better feedback, and were more helpful in believing in the early stage product"
+  },
+  "_meta": {
+    "source_file": "My app failed, then I changed one thing, and made $80K.txt",
+    "extracted_at": "2026-04-04 22:53:47",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4353,
+    "output_tokens": 1352,
+    "estimated_cost_usd": 0.00889
+  }
+}

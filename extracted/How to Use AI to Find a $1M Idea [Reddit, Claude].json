@@ -1,0 +1,93 @@
+{
+  "founder_name": "Steph France",
+  "product_name": "Transition Garden",
+  "product_category": "Co-parenting / Family Relationship SaaS",
+  "revenue_stage": null,
+  "distribution_tactics": [
+    {
+      "channel": "Landing page with waiting list",
+      "what_they_did": "Created a landing page using the gold mining framework. Added a popup asking users to answer a quiz about their current problems and opt into a waiting list for when the app launches. The popup message thanks visitors and explains the app is in development.",
+      "actual_message_or_post": "Thank you for being here. The app is in development right now. We are a small team and we would love to have your take on your current problem. Would you mind answering a few questions? Do you want us to let you know when the app is out there?",
+      "result": "Builds a waiting list of interested customers before building the full product",
+      "timeline": null
+    },
+    {
+      "channel": "Social media posting",
+      "what_they_did": "Post the landing page everywhere to grow the waiting list. Once a target of 100 people is reached on the waiting list, build the app and launch it to those subscribers via email.",
+      "actual_message_or_post": null,
+      "result": "Validated demand before committing to full product build. When 100 people on waiting list, proceed with app development and email launch.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "Used as a milestone threshold for when to start building",
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Landing page created in 1 hour using the gold mining framework",
+      "45 minutes total from zero idea to complete landing page",
+      "Reddit thread example: 60 comments on co-parenting topic",
+      "Reddit thread example: 40,000 search volume for 'co-parenting'",
+      "Reddit thread example: 20,000 search volume for 'Swedish massage near me'",
+      "Google Trends showed co-parenting as a growing, stable trend topic"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The human brain is not wired to come up with a good business idea. Ego, bias, and overthinking often gets in the way.",
+      "context": "Opening statement about why AI-assisted idea generation is needed",
+      "useful_for": "Mindset section on why frameworks matter for ideation"
+    },
+    {
+      "quote": "Reddit is literally the place on the internet where the world is talking and sharing their problems because of this anonymous mindset.",
+      "context": "Explaining why Reddit is the best source for customer pain points",
+      "useful_for": "Customer research and discovery tactics"
+    },
+    {
+      "quote": "When I have 100 people on my waiting list, I'm building the app as fast as I can.",
+      "context": "Describing the validation milestone before committing to full product development",
+      "useful_for": "Pre-launch validation and customer validation tactics"
+    },
+    {
+      "quote": "Before you go into building, I would always go by validating again. For that I love to use quizzes.",
+      "context": "Recommending validation steps before full product build if time is limited",
+      "useful_for": "Validation playbook and risk mitigation strategy"
+    },
+    {
+      "quote": "You have the perfect landing page with perfect copy for a very specific problem in a trendy market, but going from there to having a business running is still a lot of work.",
+      "context": "Acknowledging that landing pages are just the beginning of the journey",
+      "useful_for": "Expectations setting and realistic timeline planning"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Parents feel pressure to maintain unrealistic friendly relationships with ex-partners for the sake of their children, often at the expense of their own boundaries or current relationship. Also navigating new relationships while co-parenting, dealing with high conflict and neglectful ex-partners, and unequal emotional labor burden in blended families.",
+    "trigger_event": "Children struggling with household transitions between separated parents causing tearful breakdowns",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "The gold mining framework demonstrates that you can go from zero knowledge of a market to a complete, high-quality landing page with authentic customer language and pain points in just 45 minutes using AI, without requiring personal expertise in the space."
+  },
+  "_meta": {
+    "source_file": "How to Use AI to Find a $1M Idea [Reddit, Claude].txt",
+    "extracted_at": "2026-04-04 22:32:41",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5860,
+    "output_tokens": 1287,
+    "estimated_cost_usd": 0.009836
+  }
+}

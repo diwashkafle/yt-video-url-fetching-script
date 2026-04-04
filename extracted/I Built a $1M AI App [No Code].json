@@ -1,0 +1,143 @@
+{
+  "founder_name": "David",
+  "product_name": "For Real Bot (formerly XL Formula Bot)",
+  "product_category": "AI-powered data analysis and spreadsheet automation SaaS",
+  "revenue_stage": "$226,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit - Excel subreddit",
+      "what_they_did": "Posted about the AI Excel formula generator in the Excel subreddit with a simple title and link in the description",
+      "actual_message_or_post": "AI XL formula generator",
+      "result": "Became the top post of the day, then top post of the week, blew up within the Excel community",
+      "timeline": "Posted and saw results within minutes to days"
+    },
+    {
+      "channel": "Reddit - Internet is Beautiful subreddit",
+      "what_they_did": "Someone from the Excel subreddit suggested posting in the Internet is Beautiful subreddit, so David reposted there",
+      "actual_message_or_post": null,
+      "result": "This post got 10,000 upvotes, thousands of comments, thousands of people visiting and using the app. This was the turning point that made it go viral",
+      "timeline": "Posted a couple days after the Excel subreddit post"
+    },
+    {
+      "channel": "Word of mouth - full-time job colleagues",
+      "what_they_did": "Told coworkers at his full-time job about the tool",
+      "actual_message_or_post": null,
+      "result": "Colleagues thought it was amazing and that it took months to build when it really took just a couple weeks",
+      "timeline": "During initial building phase"
+    },
+    {
+      "channel": "ESPN Excel competition sponsorship ad",
+      "what_they_did": "The host from an Excel competition (extreme sports style competition for Excel) reached out asking to run a beta ad during their ESPN competition. David agreed and designed the creative for the ad",
+      "actual_message_or_post": null,
+      "result": "Ran an ad for about a week that drove a ton of clicks",
+      "timeline": "A couple days after viral Reddit post, competition was in a couple weeks"
+    },
+    {
+      "channel": "Google Ads",
+      "what_they_did": "Ran Google Ads as an interim monetization strategy",
+      "actual_message_or_post": null,
+      "result": "Made a few bucks here and there, but David said it definitely wasn't worth the hassle",
+      "timeline": "During early viral period"
+    },
+    {
+      "channel": "Email donations - Stripe link",
+      "what_they_did": "Put up a Stripe donation link on the site with message saying his name is David, he built this app, it went viral, and people could feel free to donate",
+      "actual_message_or_post": "my name's David I built this app it went viral give me Z feel free to donate",
+      "result": "Made a few thousand dollars back from donations",
+      "timeline": "After viral explosion when he needed to cover API costs"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Google Ads as a monetization strategy",
+      "how_long_wasted": null,
+      "why_it_failed": "It wasn't worth the hassle relative to the revenue generated",
+      "the_moment_they_knew": "When he realized he was making a few bucks here and there compared to the effort"
+    },
+    {
+      "what_failed": "Competing on price with copycat competitors",
+      "how_long_wasted": null,
+      "why_it_failed": "All competitors sounded the same, charged the same low price ($3), and were a race to the bottom in search results",
+      "the_moment_they_knew": "When he saw 10 other Excel formula generator sites pop up with identical names, features, and front-ends"
+    },
+    {
+      "what_failed": "Staying as just an Excel formula generator with Microsoft competition",
+      "how_long_wasted": null,
+      "why_it_failed": "Microsoft reached out to build his product into their add-on store for free, then announced a partnership with OpenAI. David realized they would hijack the idea and he'd lose his competitive advantage",
+      "the_moment_they_knew": "When Microsoft announced their OpenAI partnership and he realized they could embed AI in Office suite"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "A couple of weeks to build MVP, then immediately after telling full-time job colleagues",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "5-10% of users choose the product over ChatGPT",
+    "reply_rates": null,
+    "other_metrics": [
+      "750,000 total users",
+      "5,000 paying customers for unlimited access",
+      "$226,000 monthly recurring revenue",
+      "MVP built in a couple weeks",
+      "Took just a couple of weeks to learn no-code through YouTube",
+      "First viral post got 10,000 upvotes and thousands of comments",
+      "$5,000 in OpenAI API costs blown through in days at peak virality",
+      "Recouped a few thousand dollars back through donations",
+      "Now about 5-10% of the app is coded, 90-95% is no-code"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I blew through like $5,000 in days, I had a decision to make right, it's either shut it down or keep going",
+      "context": "When he discovered the OpenAI API costs after going viral",
+      "useful_for": "Dealing with unexpected costs and critical decision moments"
+    },
+    {
+      "quote": "scratch your own itch right solve your own problem and my problem was I was getting so bogged down",
+      "context": "Explaining how he came up with the original idea",
+      "useful_for": "Finding initial product ideas"
+    },
+    {
+      "quote": "the whole app was in bubble it was 100% no code probably up until maybe four or 5 months ago",
+      "context": "Explaining his no-code journey and eventual transition",
+      "useful_for": "No-code product building strategy"
+    },
+    {
+      "quote": "my vision moving forward is to build something that cannot be replicated both in chat gpt as well as Microsoft",
+      "context": "Discussing long-term product strategy to avoid commoditization",
+      "useful_for": "Competitive positioning and moat building"
+    },
+    {
+      "quote": "it really was convenience and customization but that can only take you so far",
+      "context": "Explaining initial competitive advantages and their limitations",
+      "useful_for": "Understanding competitive advantages that don't last"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Colleagues at his full-time job who worked with Excel and had junior staff asking them for help with formulas",
+    "exact_pain_being_solved": "Getting bogged down with junior staff knocking on office door asking for help with Excel formulas and spreadsheet work",
+    "trigger_event": "Recurring interruptions from junior staff asking for help with Excel tasks while managing a senior position",
+    "what_they_were_using_before": "Manual Excel work and asking senior colleagues for help one-on-one"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": "Early pricing was $3, which led to a race to the bottom with competitors all charging the same low price",
+    "pricing_evolution": "Started with free product, then moved to donations via Stripe link ($0 initial monetization), then later launched paywall with subscriptions and logins for unlimited access",
+    "free_tier_decision": "Launched as completely free with 750,000 free users. Later added a paid tier for unlimited access with 5,000 paying customers out of 750k users"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When he discovered $5,000 in OpenAI API costs after going viral and realized the app was costing him money to run",
+    "what_almost_made_them_quit": "The massive unexpected API bill ($5,000 in days) that made him question whether to shut it down or keep going",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "A few donations and sponsorships gave him the motivation to not completely shut it down and keep going. Also the encouragement from a host of an ESPN Excel competition who wanted to run an ad",
+    "counterintuitive_insight": "Building with no-code instead of coding saved him weeks of development time and allowed him to launch quickly while working only a couple hours a day with a full-time job and new baby"
+  },
+  "_meta": {
+    "source_file": "I Built a $1M AI App [No Code].txt",
+    "extracted_at": "2026-04-04 22:35:51",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4533,
+    "output_tokens": 2197,
+    "estimated_cost_usd": 0.012414
+  }
+}

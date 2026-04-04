@@ -1,0 +1,129 @@
+{
+  "founder_name": "Romsri (Rams)",
+  "product_name": "Question.ai and SuperMeme.ai",
+  "product_category": "AI-powered SaaS applications (quiz generation and meme generation)",
+  "revenue_stage": "$8,500 per month ($102,000 ARR combined)",
+  "distribution_tactics": [
+    {
+      "channel": "LinkedIn content sharing",
+      "what_they_did": "Posted daily about projects, experiments, and learnings on LinkedIn. Showed up consistently sharing what he was working on. Before even building the product, he would write content about the problem space.",
+      "actual_message_or_post": null,
+      "result": "Built initial user base through champions who saw posts and became advocates. Found co-founders through LinkedIn posts. Algorithm kept changing but consistency mattered most.",
+      "timeline": "Started in 2018-2020 during experimentation phase, continued through product launches"
+    },
+    {
+      "channel": "Twitter content sharing",
+      "what_they_did": "Wrote about experiments and learnings on Twitter alongside LinkedIn. Maintained consistent presence sharing work progress.",
+      "actual_message_or_post": null,
+      "result": "People started following and asking questions. Eventually led to audience building before product launch.",
+      "timeline": "2018-2020 during experimentation phase"
+    },
+    {
+      "channel": "YouTube",
+      "what_they_did": "Created videos about quiz generation and topics related to the product space before even building Question.ai.",
+      "actual_message_or_post": null,
+      "result": "Content helped establish authority in the space before product existed",
+      "timeline": "Before Question.ai launch"
+    },
+    {
+      "channel": "Blog writing",
+      "what_they_did": "Wrote blogs about quiz generation to build distribution before building the product.",
+      "actual_message_or_post": null,
+      "result": "Established thought leadership and SEO presence in the niche",
+      "timeline": "Before Question.ai launch"
+    },
+    {
+      "channel": "Product Hunt",
+      "what_they_did": "Launched SuperMeme.ai on Product Hunt with initial users from social media acting as champions to support the launch.",
+      "actual_message_or_post": null,
+      "result": "SuperMeme.ai reached number one on Product Hunt on launch day due to virality factor and initial champion user support",
+      "timeline": "Product Hunt launch date not specified"
+    },
+    {
+      "channel": "Building in public",
+      "what_they_did": "Built both Question.ai and SuperMeme.ai completely in public, sharing development progress and iterations. Sometimes got 10 likes, sometimes 100 or 400 likes on posts.",
+      "actual_message_or_post": null,
+      "result": "Initial users became champions, found co-founders, built community before product was polished",
+      "timeline": "Throughout product development"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Question.ai: 150,000+ users, 18-200 paying customers",
+      "SuperMeme.ai: 1.5 million+ users, 400 paying customers",
+      "Question.ai lifetime revenue: $100,000 USD",
+      "SuperMeme.ai lifetime revenue: $130,000 USD",
+      "Combined monthly revenue: $8,500",
+      "Combined ARR: ~$102,000",
+      "Profit margin: 70-75%",
+      "Time spent on apps: 1-2 hours per week",
+      "Weekly allocation: Saturday afternoon, 2-4 hours"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Build distribution before building a product. Write about stuff that interests you or what you're working on.",
+      "context": "Explaining his growth strategy for getting millions of users with zero marketing spend",
+      "useful_for": "Distribution and content marketing strategy section"
+    },
+    {
+      "quote": "Consistency is the only thing that helped. Nowadays with tools like cursor and wind surf, it's become a lot more easier.",
+      "context": "Discussing how to maintain side projects alongside a full-time job",
+      "useful_for": "Time management and leverage with AI tools section"
+    },
+    {
+      "quote": "Get manual tasks that people currently pay for, which could be significantly enhanced or substituted by existing or imminent generative AI.",
+      "context": "Explaining his framework for finding profitable side project ideas",
+      "useful_for": "Idea validation and market analysis section"
+    },
+    {
+      "quote": "I don't want people around me to go through the same roller coaster ride of emotions and being always busy and unavailable.",
+      "context": "Explaining why he hasn't quit his full-time job despite making $100k per year",
+      "useful_for": "Founder lifestyle and sustainability section"
+    },
+    {
+      "quote": "Think like a builder from day one. Build a minimum viable prototype using these tools than spending months in R&D.",
+      "context": "Final advice for founders starting out with side projects",
+      "useful_for": "MVP and rapid prototyping section"
+    },
+    {
+      "quote": "You should always keep a tab on where generative AI is headed so you can identify new business use cases.",
+      "context": "Explaining how to find timing for AI-powered products",
+      "useful_for": "Market timing and technology trend forecasting section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Large tech companies and publishing companies identified as initial target for Question.ai",
+    "exact_pain_being_solved": "Manual quiz creation is time-consuming and expensive for large tech and publishing companies",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Consistency in showing up and sharing content online became his point of comfort and kept him engaged",
+    "counterintuitive_insight": "You don't need to quit your full-time job to build $100k/year revenue businesses. You can maintain a stable lifestyle while building profitable side projects that run on autopilot with just 1-2 hours per week."
+  },
+  "_meta": {
+    "source_file": "I Make $100K-Year From 2 AI Side Projects.txt",
+    "extracted_at": "2026-04-04 22:41:09",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4044,
+    "output_tokens": 1696,
+    "estimated_cost_usd": 0.010019
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "founder_name": "Julian",
+  "product_name": "Gravel",
+  "product_category": "AI Fitness App",
+  "revenue_stage": "$440K MRR (over $400K per month, $4M+ ARR)",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Posted a thread on Reddit explaining how he built Gravel, sharing technical specs about the app's architecture and development process",
+      "actual_message_or_post": null,
+      "result": "Over 300,000 impressions, couple hundred likes within first couple hours, got first couple thousand users",
+      "timeline": null
+    },
+    {
+      "channel": "Paid Meta/TikTok Ads",
+      "what_they_did": "Started running paid ads on Meta and TikTok after adding subscription model. Spent less than $50 per day initially. Later translated app to Spanish and ran ads in South America.",
+      "actual_message_or_post": null,
+      "result": "Got first subscription within 10 minutes of activating ads. Continued to be main distribution channel. Now spends approximately 1/3 of revenue on Meta and TikTok ads.",
+      "timeline": "Started after MVP launched and subscription model was added"
+    },
+    {
+      "channel": "Localization and Geographic Arbitrage",
+      "what_they_did": "Translated app to Spanish and started running ads targeting South America, where ad costs were significantly cheaper than US market",
+      "actual_message_or_post": null,
+      "result": "Spending less than $50 a day on ads which worked from start until interview date",
+      "timeline": null
+    },
+    {
+      "channel": "UGC Content and AI Videos",
+      "what_they_did": "Created User Generated Content and AI videos for ads. Used tools like Capkart to edit videos. Started with budget as low as $50 for content creators.",
+      "actual_message_or_post": null,
+      "result": "UGC became king of their advertising. AI videos cost cheap to produce and easy to test.",
+      "timeline": null
+    },
+    {
+      "channel": "Competitor Ad Library Analysis",
+      "what_they_did": "Used Meta Ads Library to view competitor dashboards and see which ads were working, where they were spending money, and copied successful ad strategies",
+      "actual_message_or_post": null,
+      "result": "Identified winning ad copy and formats to test and replicate",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Previous startup - influencer marketing platform for mobile games that transitioned into marketing agency",
+      "how_long_wasted": "Dragged on for an extra year longer than it should have",
+      "why_it_failed": "Not what he signed up for, not scalable, business wasn't doing great",
+      "the_moment_they_knew": "Realized the business wasn't what they wanted to build and should have called it days earlier"
+    },
+    {
+      "what_failed": "Initial workout tracker app concept (similar to Heavy, Strong)",
+      "how_long_wasted": null,
+      "why_it_failed": "Wasn't adding any value, just felt like a copy of what other apps were already doing",
+      "the_moment_they_knew": "While building it, realized he was not adding any value and it was just a copy"
+    },
+    {
+      "what_failed": "Building a fitness app without a specific differentiation angle",
+      "how_long_wasted": null,
+      "why_it_failed": "Lacked a compelling unique value proposition that would set it apart from existing solutions",
+      "the_moment_they_knew": "When a friend showed him FitBot, he realized FitBot's workouts were weird and dangerous, which gave him the trigger to build something better"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "10 minutes after activating first paid ads",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "70,000+ subscribers at time of interview",
+      "Over 300,000 impressions from Reddit post",
+      "Couple hundred likes on Reddit post within first couple hours",
+      "First couple thousand users from Reddit post",
+      "$440K revenue last month",
+      "Over $400K monthly recurring revenue",
+      "1/3 of revenue spent on Meta and TikTok ads",
+      "15% Apple tax on revenue",
+      "1% payment processor fee",
+      "Team size: 13-14 people (some part-time, some contractors)",
+      "Salaries expense: $50-80K monthly",
+      "MMPS (likely infrastructure): ~$1K monthly",
+      "Infrastructure/servers/AI bills/tools: ~$1K monthly",
+      "Average daily ad spend when starting: under $50"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "That was the biggest high probably I've ever had.",
+      "context": "After getting first couple thousand users from Reddit post",
+      "useful_for": "Emotional motivation section - validation moment"
+    },
+    {
+      "quote": "I'm a massive supporter of Reddit as a distribution channel.",
+      "context": "Explaining how he launched and got first customers",
+      "useful_for": "Distribution tactics - early user acquisition"
+    },
+    {
+      "quote": "We need to build FitBot UI UX with an actual proper workout engine.",
+      "context": "What triggered him to build Gravel - realizing FitBot had bad workouts",
+      "useful_for": "Product differentiation and problem identification"
+    },
+    {
+      "quote": "Validate before spending money on ads. And when I say validate, it's not just that the product work, but also that people are willing to pay for it.",
+      "context": "Top tip for builders in 2025",
+      "useful_for": "Pre-launch validation and pricing strategy"
+    },
+    {
+      "quote": "UGC is king. You'll see that most of the ads that work out there are UGC content.",
+      "context": "Marketing strategy and advertising tactics",
+      "useful_for": "Ad creation and scaling playbook"
+    },
+    {
+      "quote": "The hard thing is is creating the volume.",
+      "context": "On creating ads and content for paid acquisition",
+      "useful_for": "Scaling challenges and production challenges"
+    },
+    {
+      "quote": "Be proud of what you build. The motivation that comes from building something that I'm excited about can't be matched by anything else.",
+      "context": "Final advice to builders",
+      "useful_for": "Founder mindset and long-term motivation"
+    },
+    {
+      "quote": "It's always easier to grind and work for zero dollars when you love what you're doing.",
+      "context": "Advice on staying motivated during startup phase",
+      "useful_for": "Persistence and founder motivation"
+    },
+    {
+      "quote": "We probably dragged that for an extra year. We should have probably called it days like way earlier.",
+      "context": "Reflection on previous failed startup",
+      "useful_for": "Knowing when to quit and cut losses"
+    },
+    {
+      "quote": "The workouts were weird and even a bit dangerous sometimes.",
+      "context": "What he noticed about FitBot's AI workout engine",
+      "useful_for": "Problem discovery and competitive analysis"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Developers on Reddit who were into tech, some also interested in fitness but found gym intimidating",
+    "exact_pain_being_solved": "Workouts generated by AI that are actually safe, proper, and personalized - instead of weird and dangerous workouts from existing apps",
+    "trigger_event": "Friend showed Julian FitBot and he noticed the workouts were problematic, but also developers were finding existing fitness apps either intimidating or poorly designed",
+    "what_they_were_using_before": "Fitbot and other workout tracker apps like Heavy and Strong"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "Initially app was free to build user base and gather feedback. Subscription model was added later, which became core revenue model.",
+    "free_tier_decision": "Started with free app to get couple thousand users and validate product-market fit. App was free when posted on Reddit. Added paywall after finding product worked and people provided feedback about bugs and features. Hard paywall implemented before users could see their custom workout plan."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Previous startup dragging on for an extra year longer than needed",
+    "what_almost_made_them_quit": "Business wasn't doing great, felt like they had transitioned into unwanted agency format instead of building scalable product",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Building something he was excited about - being passionate about fitness and software engineering. The energy from seeing first users and feedback on Reddit. Getting first subscription within 10 minutes of ads proved concept worked.",
+    "counterintuitive_insight": "People will pay for product even before they fully see it - had hard paywall before signup which converted well. Developers and non-gym-experienced people became their first customers despite being a fitness app."
+  },
+  "_meta": {
+    "source_file": "How I Built It: $400K-Month Mobile App (Gravl).txt",
+    "extracted_at": "2026-04-04 22:24:32",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4727,
+    "output_tokens": 2351,
+    "estimated_cost_usd": 0.013186
+  }
+}

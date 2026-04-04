@@ -1,0 +1,163 @@
+{
+  "founder_name": "Blake Anderson",
+  "product_name": "Riz GPT, Umax, CI, Apex",
+  "product_category": "AI mobile apps",
+  "revenue_stage": "Riz GPT: $2-2.5M ARR; Umax: ~$5M ARR; CI: $1M+ MRR (~$12M+ ARR); Total: ~$20M ARR across three apps",
+  "distribution_tactics": [
+    {
+      "channel": "Influencer marketing (underground creators)",
+      "what_they_did": "Identified two underground, undiscovered creators with engaged audiences. Paid each creator $50 for a promo (total $100). These creators made content promoting Riz GPT to their followers.",
+      "actual_message_or_post": null,
+      "result": "Overnight generated 5-10 million total views. 45,000 downloads on first big day. 200,000 downloads in the first week. 500,000 downloads in the first month. Generated $80k MRR from the jump.",
+      "timeline": "July 2023 launch; reached scale within first month"
+    },
+    {
+      "channel": "Direct outreach to creators via Discord",
+      "what_they_did": "When influencers were difficult to contact, found their Discord links hidden in Instagram bios, joined their Discord servers, and sent messages every 10 minutes until they responded.",
+      "actual_message_or_post": null,
+      "result": "Successfully made contact with creators who would promote the app",
+      "timeline": null
+    },
+    {
+      "channel": "Unconventional creator outreach (family contact)",
+      "what_they_did": "DMed the mothers of young creators saying 'get me a contact with your son I want to pay him money' to establish contact and offer payment for promotions.",
+      "actual_message_or_post": "get me a contact with your son I want to pay him money",
+      "result": "Established contact with creators for paid promotions",
+      "timeline": null
+    },
+    {
+      "channel": "Internal UGC (user-generated content)",
+      "what_they_did": "Created content using CapCut combining slideshows, faceless video content, and direct-to-camera content. Posted this content to accounts branded around the application.",
+      "actual_message_or_post": null,
+      "result": "Usually see 50-80% profit margins with internal UGC",
+      "timeline": null
+    },
+    {
+      "channel": "TikTok and Instagram organic growth",
+      "what_they_did": "Leveraged novel distribution techniques on TikTok and Instagram using influencer strategies, user-generated content strategies, and organic account growth strategies. Took advantage of platform algorithm changes that incentivize new creators with more views.",
+      "actual_message_or_post": null,
+      "result": "Able to funnel millions of people to products through algorithmic boost to new accounts",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First version of Riz GPT app quality and initial marketing attempts",
+      "how_long_wasted": null,
+      "why_it_failed": "The app was poorly built with no notifications, no reviews, bad design, and terrible paywall. Initial promos generated minimal response.",
+      "the_moment_they_knew": "First few promos went out and didn't do anything, generating only a few downloads and a few dollars"
+    },
+    {
+      "what_failed": "Expecting quick responses from influencer DMs",
+      "how_long_wasted": null,
+      "why_it_failed": "People expected to DM 10 influencers and get responses within 24 hours. This approach was too passive and didn't account for difficulty reaching busy creators.",
+      "the_moment_they_knew": "After DMing 10 influencers with no response, founders gave up, not realizing they needed to be more creative with outreach"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Riz GPT first day: 45,000 downloads",
+      "Riz GPT first week: 200,000 downloads",
+      "Riz GPT first month: 500,000 downloads",
+      "Riz GPT first day MRR: $80,000",
+      "Riz GPT scaled to 250k MRR, then plateaued at 150-200k MRR",
+      "Umax annual revenue: almost $5M",
+      "CI monthly revenue: over $1M",
+      "Influencer promo cost: $100 total ($50 per creator)",
+      "Total views from initial promo: 5-10 million",
+      "Apple takes 15-20% of revenue up to first $1M, then 30-33%",
+      "AI backend costs: sub 3% of revenue",
+      "Influencer marketing profit margins: 25-70%",
+      "Internal UGC profit margins: 50-80%",
+      "Paid ads profit margins: 0-30%",
+      "Umax monthly profit: little bit over $100,000 consistently",
+      "CI monthly profit: few hundred thousand",
+      "Duolingo market size: $33M per month or $400M per year; 1% market capture = $4M annual"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I taught myself to code with chat GPT in the month of May June 2023",
+      "context": "Describing how he learned to code before building Riz GPT",
+      "useful_for": "Learning speed and getting started section"
+    },
+    {
+      "quote": "There's so many different problems that you can solve either in different ways or at a decreased cost",
+      "context": "Explaining why now is a good time to build AI apps",
+      "useful_for": "Market opportunity validation"
+    },
+    {
+      "quote": "TikTok and Instagram are very solvable right now you can figure out the various influencer strategies to funnel millions of people to your product",
+      "context": "Explaining distribution opportunity for apps",
+      "useful_for": "Distribution channel selection"
+    },
+    {
+      "quote": "You're just not getting creative with it I would find that one of them had a Discord link hidden in their Instagram bio",
+      "context": "Explaining how to actually get in contact with creators",
+      "useful_for": "Creative outreach tactics"
+    },
+    {
+      "quote": "I would send a message every 10 minutes until the person responded",
+      "context": "Describing persistence in creator outreach",
+      "useful_for": "Overcoming objection and persistence"
+    },
+    {
+      "quote": "The primary monetization model for most apps is subscription",
+      "context": "Explaining how to make money from apps",
+      "useful_for": "Monetization strategy"
+    },
+    {
+      "quote": "You should use super wall to split test different offerings so different price points",
+      "context": "Explaining how to optimize pricing",
+      "useful_for": "Pricing optimization"
+    },
+    {
+      "quote": "Creating a sense of urgency I found that my most productive and successful periods have come when there's a lot of risk",
+      "context": "Sharing biggest lesson learned in his journey",
+      "useful_for": "Mindset and motivation"
+    },
+    {
+      "quote": "You have to be able to think on your own and think from first principles",
+      "context": "Advice to entrepreneurs getting started",
+      "useful_for": "Mindset and independent thinking"
+    },
+    {
+      "quote": "Distribution and attention wins the game if you want to win in B2C",
+      "context": "The interviewer's takeaway about what made Blake successful",
+      "useful_for": "Distribution prioritization"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Friends in fraternity group chats asking what to say to girls when messaging them on dating apps",
+    "exact_pain_being_solved": "People don't know what to say on dating apps; they need help composing messages to respond to girls",
+    "trigger_event": "Friends repeatedly asking in group chats 'what should I say to this girl'",
+    "what_they_were_using_before": "Manual asking friends for advice in group chats"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": "People charging significantly higher price points, which leads to higher churn and lower user sentiment",
+    "pricing_evolution": "Went with lower price points to maximize adoption and word-of-mouth; used Superwall to test different price points, weekly/yearly/monthly options at different points in the app",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Initial launch of Riz GPT - first few promos went out and generated minimal results with only a few downloads",
+    "what_almost_made_them_quit": "After graduating college with nothing while friends had six-figure jobs in NYC, family house going on the market, borrowing money from brother for groceries",
+    "what_the_silence_felt_like": "First few promos generated 'a few downloads' and 'a few bucks' with no meaningful traction",
+    "what_kept_them_going": "Set a clear goal to make $50,000 in 12 months; the urgency of being broke and needing to succeed; pressure and risk fired him up",
+    "counterintuitive_insight": "Creating a sense of urgency and risk leads to the most productive and successful periods. The biggest wins came during times of financial pressure and when he had something to prove to others."
+  },
+  "_meta": {
+    "source_file": "He Made $10M with 3 iPhone Apps.txt",
+    "extracted_at": "2026-04-04 22:19:17",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5270,
+    "output_tokens": 2468,
+    "estimated_cost_usd": 0.014088
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "founder_name": "Sajila Mazafir (CJZ)",
+  "product_name": "Code Guide",
+  "product_category": "AI developer tools / Documentation generation",
+  "revenue_stage": "$42,000 MRR at time of interview, projecting $90,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter/X",
+      "what_they_did": "Posted screen recording demos and tweets about AI coding workflow problems. Shared tweet about ideal cursor workflow and AI hallucination issues. Built landing page in 20-30 minutes using Bolt and pushed traffic from Twitter to the landing page.",
+      "actual_message_or_post": "Tweeted about ideal cursor workflow and documented the AI hallucination problem that people were struggling with",
+      "result": "Tweet received 400 retweets and 300 signups. Within 2 weeks got 1,800 waitlist signups. 100 users on first day of launch (December 24).",
+      "timeline": "2 weeks to 1,800 waitlist signups"
+    },
+    {
+      "channel": "Tutorial Marketing via Twitter threads",
+      "what_they_did": "Wrote 4 threads per week and 3 long-form posts. Each tutorial followed a specific structure: hook talking about the problem, show exact blueprint/ideal solution, then position product as part of the solution. Designed assets using Canva and Figma. Wrote draft one day, edited with clear mind the next day.",
+      "actual_message_or_post": null,
+      "result": "Low churn rate and massive growth. Content became bookmarkable and shareable, which improved algorithm visibility.",
+      "timeline": "Ongoing daily content strategy"
+    },
+    {
+      "channel": "Direct messaging to beta users",
+      "what_they_did": "DMed every single person commenting on posts asking if they were using other flows to fix AI hallucinations and validating that no one was tackling the problem better than Code Guide's approach.",
+      "actual_message_or_post": null,
+      "result": "Second stage of validation confirming market need",
+      "timeline": null
+    },
+    {
+      "channel": "Landing page email capture",
+      "what_they_did": "Created simple landing page to collect emails from Twitter traffic. Used these emails to build waitlist and initial customer base.",
+      "actual_message_or_post": null,
+      "result": "First 100 customers came from these collected emails because they already trusted the founder and knew the problem they wanted solved",
+      "timeline": null
+    },
+    {
+      "channel": "Partnerships with AI coding tools",
+      "what_they_did": "Established official partnerships with Cursor AI, Windsurf, Bolt, and other top AI coding tools. Offered partnership perks with yearly membership.",
+      "actual_message_or_post": null,
+      "result": "Different perks included with yearly membership",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "11 out of 12 products built during the 12 startups in 12 months challenge",
+      "how_long_wasted": "Several months across the challenge",
+      "why_it_failed": "Not specified in transcript",
+      "the_moment_they_knew": "Founders states 'Unfortunately, 10 collapsed. They didn't perform well'"
+    },
+    {
+      "what_failed": "MVP agency work",
+      "how_long_wasted": null,
+      "why_it_failed": "Time-consuming problem: had to chat with ChatGPT for 9-10 hours per project to create technical documentation and knowledge base",
+      "the_moment_they_knew": "When founder realized he was spending 9-10 hours manually on a process that could be automated"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "1 day (first day of launch on December 24)",
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "1,800 waitlist signups within 2 weeks of landing page",
+      "400 retweets and 300 signups from single tweet",
+      "42,000 MRR after 3 months",
+      "4,800 AI developers in community",
+      "Projecting 90,000 MRR",
+      "100 users first day of launch",
+      "14 days to build initial product",
+      "49 days to $17,000 MRR (mentioned in intro)",
+      "500,000 ARR mentioned",
+      "3,500 per month in operating costs",
+      "2,800 per month in OpenAI API costs"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I didn't build any product. I just had a landing page and people were signing up from left and right.",
+      "context": "Explaining how validation happened before building the actual product",
+      "useful_for": "Validation playbook section on testing demand before development"
+    },
+    {
+      "quote": "Code guide is just a bridge between two parties and that's why it is growing really fast because I'm not reinventing my own audience.",
+      "context": "Explaining why the product growth was rapid",
+      "useful_for": "Market positioning and audience leverage strategy"
+    },
+    {
+      "quote": "If you know English, you can literally code with AI. AI is writing 25% of Google's code.",
+      "context": "Explaining the market opportunity in AI coding",
+      "useful_for": "Market opportunity identification section"
+    },
+    {
+      "quote": "I would literally go push content for next 14 days, warm up my audience, then pick what are their main core pain points.",
+      "context": "Describing the content audience fit approach to marketing",
+      "useful_for": "Content marketing and customer research playbook"
+    },
+    {
+      "quote": "English is the hottest programming language right now. So all you need to do is use AI for research, write code, write content, and distribute.",
+      "context": "Final advice to aspiring builders",
+      "useful_for": "AI-native building strategy section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Beginner to semi-advanced AI developers using AI coding tools like Cursor",
+    "exact_pain_being_solved": "AI hallucinations in AI coding models - models that assume things incorrectly and generate bad code without proper context",
+    "trigger_event": "Using AI coding tools (Cursor) and experiencing problems with hallucinations and incorrect code generation",
+    "what_they_were_using_before": "Some were using alternative flows to try to fix hallucinations, but nobody had a better solution than Code Guide's approach"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "$29 per month for monthly membership; yearly membership offered at 40% discount",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Monthly membership planned to increase from $29 to $39-$49 in next 6 months",
+    "free_tier_decision": "No free trial offered because 'we're using top-of-the-line AI models and AI models right now are not cheap'"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": "7 years of building and failing before Code Guide success - 'all these seven years' with most products collapsing",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Publicly announcing the 12 startups challenge kept accountability. Passionate about learning AI coding tools for 10-12 hours per day.",
+    "counterintuitive_insight": "That validation could happen with just a landing page and no actual product built - people signed up immediately based on problem identification alone"
+  },
+  "_meta": {
+    "source_file": "From Zero to $42K-Month in 90 Days with AI.txt",
+    "extracted_at": "2026-04-04 22:18:02",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5448,
+    "output_tokens": 1989,
+    "estimated_cost_usd": 0.012314
+  }
+}

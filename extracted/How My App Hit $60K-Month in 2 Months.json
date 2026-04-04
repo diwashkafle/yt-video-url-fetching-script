@@ -1,0 +1,151 @@
+{
+  "founder_name": "Lara Costa",
+  "product_name": "Cleo",
+  "product_category": "B2B SaaS — AI-powered LinkedIn content creation tool",
+  "revenue_stage": "$60,000 MRR in less than 2 months; $62,000 MRR at time of interview with 932 active subscriptions",
+  "distribution_tactics": [
+    {
+      "channel": "LinkedIn organic posts",
+      "what_they_did": "Created multiple educational posts from co-founders' accounts and a separate 'LinkedIn Creator' account that identified customer pain points without direct product mentions. Posts used 'edu selling' approach — answering biggest problems first, then mentioning the tool could help at the end.",
+      "actual_message_or_post": "Example post: 'Here is how to write the best LinkedIn tips I found' — educating on problem, then showing where to get results using their tool. Another post by Jake: stating a problem and discussing typical problems founders and entrepreneurs have when creating content on the platform.",
+      "result": "Drove thousands of people to sign up for waitlist; created awareness and mind share of Cleo",
+      "timeline": "Posts created over 6 months to a year before launch; no specific engagement metrics provided"
+    },
+    {
+      "channel": "Waitlist building",
+      "what_they_did": "Created a landing page that required joining waitlist to access product — users could not physically buy without joining first. This built scarcity and FOMO since the product felt like a secret that only insiders knew about.",
+      "actual_message_or_post": null,
+      "result": "Thousands of people on waitlist; soft-sell approach meant audience didn't feel pushed; enabled two distinct launch spikes — one to original waitlist, one to relaunched waitlist",
+      "timeline": "Waitlist built over months before launch in October 2025"
+    },
+    {
+      "channel": "Email nurture sequences pre-launch",
+      "what_they_did": "Sent 10+ emails over 4 weeks before product launch to warm up the list. First email addressed the problem with AI content — specifically that everyone can write with AI, and the real problem is differentiation, not AI itself. Emails emphasized problems customers had without CTAs or 'coming soon' language. Goal was building trust rather than selling.",
+      "actual_message_or_post": "First email subject/content: 'The problem with AI content and why we're different' and 'Why most AI content fails before it even starts' — laying out that the differentiation problem makes people agree with them.",
+      "result": "Built urgency, scarcity, and desire for product that solved every problem they mentioned (writing, building personal brand, LinkedIn algorithms, using AI). When launch email went out saying 'Cleo 2.0 is live. Try it now.' it converted at scale due to pre-built trust.",
+      "timeline": "4 weeks of daily/regular emails before launch; 10+ emails sent"
+    },
+    {
+      "channel": "LinkedIn Live webinar",
+      "what_they_did": "Conducted one LinkedIn Live broadcast during first launch. Created simple post highlighting the topic. Notified people via direct LinkedIn notification that live was happening. Structure: first 20 minutes educating on one topic, next 20 minutes walkthrough/demo of product, final section pitching product and sending purchase link.",
+      "actual_message_or_post": null,
+      "result": "Hit $30,000 MRR in 4 days. Being human on camera with mannerisms, appearance, voice, and location allowed people to connect and convert.",
+      "timeline": "One LinkedIn Live during launch week; contributed to $30K in 4 days"
+    },
+    {
+      "channel": "VIP white glove onboarding calls",
+      "what_they_did": "Co-founders went on calls with customers to walk them through the product so they could use it correctly. Also recorded calls to spot patterns in customer thinking, problems, bugs, and issues for rapid product iteration.",
+      "actual_message_or_post": null,
+      "result": "Ensured customers understood product (reason most people stop using software is lack of understanding, not product failure). Customers stayed longer, gave amazing testimonials, became Cleo evangelists. Also enabled rapid product fixes based on customer feedback patterns.",
+      "timeline": "Conducted during early launch phase; ongoing VIP support approach"
+    },
+    {
+      "channel": "Scarcity and exclusive pricing offers",
+      "what_they_did": "Incentivized purchases using psychological triggers. Tested curiosity, scarcity, and FOMO. Scarcity worked best: told people only 500 spots available. Also offered lifetime discount — 50% off for life if purchased during launch window.",
+      "actual_message_or_post": "'We only have 500 spots available' and 'This is 50% off for a lifetime. If you buy now, you will never have to pay the newer price ever again.'",
+      "result": "Drove immediate action and purchase. Something easily available doesn't create urgency; scarcity and exclusivity drove conversions.",
+      "timeline": "Implemented at launch; contributed to $30K in 4 days conversion"
+    },
+    {
+      "channel": "Personal customer support via co-founder direct contact",
+      "what_they_did": "Co-founder Rob gave his personal phone number to every single user so they could ensure they were using tool correctly and felt supported. This was a 'things that don't scale' approach to achieve faster scaling.",
+      "actual_message_or_post": null,
+      "result": "High customer satisfaction, retention, and advocacy. Most people don't provide this level of support.",
+      "timeline": "Provided from launch onwards"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Not mentioned in transcript — no specific failures or failed tactics discussed",
+      "how_long_wasted": null,
+      "why_it_failed": null,
+      "the_moment_they_knew": null
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "$30,000 MRR in 4 days from launch",
+    "time_to_10_customers": null,
+    "time_to_100_customers": "932 active subscriptions within 2 months of October 2025 launch; over 1,000 total subscriptions",
+    "conversion_rates": "Estimated 1% conversion rate mentioned in producer commentary on waitlist to customer conversion",
+    "reply_rates": null,
+    "other_metrics": [
+      "$30,000 MRR in 4 days",
+      "$60,000 MRR in less than 2 months",
+      "$62,000 MRR at interview time",
+      "932 active subscriptions",
+      "Over 1,000 total subscriptions",
+      "Clear spike in active users from October 1st launch",
+      "Two distinct revenue spikes from two launches to waitlist"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "For every founder trying to grow on LinkedIn, we solve that very specific problem. It's powered by AI. It thinks like you, it writes like you.",
+      "context": "Describing what Cleo does and the problem it solves",
+      "useful_for": "Product positioning and customer pain point identification"
+    },
+    {
+      "quote": "Everybody's doing it the opposite way where they launch something and they promote it. We did it the opposite way.",
+      "context": "Explaining the unconventional launch strategy that created scarcity before public launch",
+      "useful_for": "Unconventional launch tactics section"
+    },
+    {
+      "quote": "Nurturing your list is one of the main things that you need to do as a founder or someone that wants to build a product and ship it to the public.",
+      "context": "Discussing why email nurture sequences matter more than most founders realize",
+      "useful_for": "Email marketing strategy section"
+    },
+    {
+      "quote": "The reason why most people stop using software is because they don't understand it. It's not because it doesn't work.",
+      "context": "Explaining why they did VIP white glove onboarding calls",
+      "useful_for": "Customer success and retention section"
+    },
+    {
+      "quote": "You need to be doing the things that don't scale if you want to scale faster.",
+      "context": "Explaining why co-founder Rob gave personal phone number to every customer",
+      "useful_for": "Early stage customer support strategy"
+    },
+    {
+      "quote": "Build your personal brand. Educate on an important topic that you already know.",
+      "context": "Advice for anyone starting a SaaS from scratch in 2026",
+      "useful_for": "Personal branding and content creation section"
+    },
+    {
+      "quote": "LinkedIn is so much better. There's just not no competition at all.",
+      "context": "Comparing LinkedIn to Twitter and Instagram for SaaS founders",
+      "useful_for": "Platform selection and distribution strategy"
+    },
+    {
+      "quote": "It wasn't just viral content. It was emails. And this is something most people are sleeping on.",
+      "context": "Crediting email sequences as the real driver of $30K and $60K MRR, not social virality",
+      "useful_for": "Email marketing effectiveness and conversion section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Founders and entrepreneurs who want to grow on LinkedIn and build personal brands through content",
+    "exact_pain_being_solved": "Difficulty writing content consistently on LinkedIn that builds personal brand and grows audience; challenges differentiating AI-generated content from generic outputs",
+    "trigger_event": "Frustration with either manually writing content or using free AI tools like ChatGPT and Claude that don't personalize to individual voice and style",
+    "what_they_were_using_before": "Free AI tools (ChatGPT, Claude), manual content writing, or no content strategy at all"
+  },
+  "pricing": {
+    "launch_price": "50% lifetime discount offered at launch",
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with 50% lifetime discount for early adopters; implies standard price is double the launch price",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "Email nurture sequences are more important for conversion than viral social content; most people focus on viral content but the actual conversions come from email relationships built beforehand."
+  },
+  "_meta": {
+    "source_file": "How My App Hit $60K-Month in 2 Months.txt",
+    "extracted_at": "2026-04-04 22:30:29",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 6363,
+    "output_tokens": 2636,
+    "estimated_cost_usd": 0.015634
+  }
+}

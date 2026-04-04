@@ -1,0 +1,118 @@
+{
+  "founder_name": "Colin Macintosh",
+  "product_name": "Sheets Resume",
+  "product_category": "AI Resume Builder",
+  "revenue_stage": "$20,000 MRR in second month of business",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit - Existing Post",
+      "what_they_did": "Edited an existing Reddit post from 2018 about resume advice that was already the top result for resume advice on Google and the top post on the job subreddit. Added a note about the new AI Resume Builder they built.",
+      "actual_message_or_post": "Edited into post: 'hey there's this new Builder we built and and I'm really proud of it'",
+      "result": "Built thousands of resumes in the first week for free, huge boost of word of mouth, immediate paid conversions after pricing was turned on",
+      "timeline": "Week 1 of launch"
+    },
+    {
+      "channel": "Reddit - New Content Posts",
+      "what_they_did": "Created multiple new Reddit posts with valuable content: 'how to build a resume', 'the top 10 questions I get during a job hunt', 'how to interview', 'how to negotiate salary'. Linked to their product in a subtle way rather than as the primary call to action.",
+      "actual_message_or_post": "Posts were not quoted directly but described as piggybacking off Reddit's SEO and linking to products 'somewhere in there' without making it 'front and center'",
+      "result": "Organic traffic generation through SEO",
+      "timeline": null
+    },
+    {
+      "channel": "Affiliate Marketing Agency",
+      "what_they_did": "Hired an affiliate marketing agency to scale word of mouth and user acquisition without their personal time.",
+      "actual_message_or_post": null,
+      "result": "Contributed to $20,000 MRR in second month",
+      "timeline": null
+    },
+    {
+      "channel": "Google Ads",
+      "what_they_did": "Set up rudimentary Google Ads described as 'a training mechanism for Google's algorithm'",
+      "actual_message_or_post": null,
+      "result": "Contributed to acquisition metrics",
+      "timeline": null
+    },
+    {
+      "channel": "Word of Mouth / Organic",
+      "what_they_did": "Focused on helping people authentically first, then leveraging that to create organic word of mouth. People who got help, got refunds, or purchased the product naturally told others.",
+      "actual_message_or_post": null,
+      "result": "Described as 'huge' and 'so invaluable'",
+      "timeline": "Ongoing from launch"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": "Week 1 after launch (August 26th launch)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "$1,000 first day - achieved within one week of launch",
+      "$220,000 in second month of business",
+      "$20,000 monthly revenue run rate in second month",
+      "Nearly 100% margin",
+      "90% net margins after operating costs",
+      "Thousands of resumes built in first week (free)",
+      "500 upvotes on original 2018 Reddit post",
+      "20,000 questions answered on Reddit post over 6 years",
+      "Multiple thousands of resumes built for free in first week",
+      "5-10 hours per week spent by founder on project"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "What do I do better than anyone else in the world and then just help people",
+      "context": "Answering how anyone can get started with an AI business idea",
+      "useful_for": "Idea validation and positioning strategy"
+    },
+    {
+      "quote": "Prove out that you're solving a person's problem and especially if you can prove out you're solving a lot of people's problems then eventually you can monetize",
+      "context": "Explaining how to move from free to paid",
+      "useful_for": "Monetization and pricing strategy"
+    },
+    {
+      "quote": "Work your ass off be kind to people be the business partner that you would want to work with",
+      "context": "Advice for non-technical founders attracting technical co-founders",
+      "useful_for": "Co-founder recruitment and partnership strategy"
+    },
+    {
+      "quote": "It's not about the money it's about like helping people on this journey",
+      "context": "Explaining focus on word of mouth over paid channels",
+      "useful_for": "Growth mindset and customer-centric approach"
+    },
+    {
+      "quote": "Get started do it it's not as scary as you think and your worst case scenario is the one that you're already living in",
+      "context": "Final advice to entrepreneurs starting out",
+      "useful_for": "Motivation and overcoming founder fear"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Job seekers searching for resume help on Reddit who had asked Colin for feedback on their resumes",
+    "exact_pain_being_solved": "People don't know how to make a good resume and can't afford expensive resume review services ($300-400 at the time)",
+    "trigger_event": "Job search process - when people are actively looking for employment",
+    "what_they_were_using_before": "Manual resume review services from Colin and Nate at $300-400 per review, or generic resume advice from non-experts"
+  },
+  "pricing": {
+    "launch_price": "Free (launched with free access to validate demand)",
+    "current_price": "$99 for lifetime access, $29 for one week access",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started free to validate product-market fit. Then introduced $99 lifetime and $29 weekly options. Previously offered manual resume reviews at $200, then raised to $300, then $400 before deciding not to raise further due to customer financial hardship during job search.",
+    "free_tier_decision": "Launched completely free to test if people would use it. This generated 'thousands of resumes built for free in first week' and massive word of mouth. Then turned on pricing after proving demand."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Mission to help people and give back. Colin stated 'this is like my mission to give back and help people it is so damn fulfilling dude gets me out of bed in the morning'",
+    "counterintuitive_insight": "The beautiful thing is it's not about the money - focusing on authentic help and word of mouth is what drove $20K MRR, not aggressive marketing. Also, building a brand identity map and business plan on paper before building is critical."
+  },
+  "_meta": {
+    "source_file": "How I Built It: $20K-Month AI App as a Non-Technical Founder.txt",
+    "extracted_at": "2026-04-04 22:22:57",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4384,
+    "output_tokens": 1762,
+    "estimated_cost_usd": 0.010555
+  }
+}

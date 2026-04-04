@@ -1,0 +1,172 @@
+{
+  "founder_name": "Demitro",
+  "product_name": "Screenshot One",
+  "product_category": "API automation software for screenshot generation",
+  "revenue_stage": "$12,000 MRR with 280 customers",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Promoted product on Twitter after building a minimal version with one feature, shared with close friends first for testing, then launched publicly on Twitter",
+      "actual_message_or_post": null,
+      "result": "Twitter was identified as one of the major channels currently driving customers",
+      "timeline": "Launched after 1 month of minimal building"
+    },
+    {
+      "channel": "Google Search",
+      "what_they_did": "Built SEO-optimized content and product pages to rank in Google for relevant keywords, analyzed keywords using Google Search Console and Google Keyword Planner",
+      "actual_message_or_post": null,
+      "result": "Google is identified as one of the major channels currently driving customers. Getting to first position is hard but videos also rank high for some keywords",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube",
+      "what_they_did": "Did not initially publish tutorials themselves but observed someone else posted a tutorial on how to send cold emails with their product and got paying customers from it. Plans to invest more in YouTube tutorials for technical products",
+      "actual_message_or_post": null,
+      "result": "Observed paying customers coming from YouTube videos. Recognized potential for YouTube video SEO",
+      "timeline": null
+    },
+    {
+      "channel": "Zapier and Make integrations",
+      "what_they_did": "Put product onto Zapier and Make automation platforms where businesses are already automating workflows",
+      "actual_message_or_post": null,
+      "result": "Identified as an unconventional channel where people find the product",
+      "timeline": null
+    },
+    {
+      "channel": "Product Hunt",
+      "what_they_did": "Launched product on Product Hunt",
+      "actual_message_or_post": null,
+      "result": "Helped with awareness and boosted SEO rankings",
+      "timeline": null
+    },
+    {
+      "channel": "Reddit",
+      "what_they_did": "Promoted product on Reddit during the first month of promotion",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": "One month of promotion across all channels"
+    },
+    {
+      "channel": "Hacker News",
+      "what_they_did": "Promoted product on Hacker News during initial promotion phase",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": "One month of promotion"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Email validation API idea",
+      "how_long_wasted": null,
+      "why_it_failed": "It looked super boring to the founder",
+      "the_moment_they_knew": "When evaluating ideas, realized it was not interesting enough to commit to"
+    },
+    {
+      "what_failed": "Taking 5 months to build perfect first version",
+      "how_long_wasted": "5 months",
+      "why_it_failed": "First version was not good anyway because the founder wanted everything perfect. Approach was a mistake",
+      "the_moment_they_knew": "After launching, realized the approach wasted time"
+    },
+    {
+      "what_failed": "Expecting unification and payments to be built before launch",
+      "how_long_wasted": null,
+      "why_it_failed": "Not necessary for initial validation with first customers",
+      "the_moment_they_knew": "Through experience, realized should launch with just one feature"
+    },
+    {
+      "what_failed": "Marketing copy attracting wrong customers",
+      "how_long_wasted": null,
+      "why_it_failed": "Copy did not emphasize that product was for developers and required code integration. Was getting non-developer customers expecting no-code solution",
+      "the_moment_they_knew": "Tracked churn reasons and noticed pattern of people expecting no-code product"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "1 month after launch (spent 1 month promoting everywhere)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": "Almost 100% success rate getting answers from churned customers asking yes/no questions about churn reasons",
+    "other_metrics": [
+      "280 total customers",
+      "$12,000 monthly recurring revenue",
+      "First customer paid $7 per month",
+      "Currently renders around 2 million screenshots per month",
+      "Server costs: $3,000-4,000 per month",
+      "Total monthly expenses: around $4,500",
+      "Profit margins: 40-60%",
+      "Monthly churn rate reduced from 11% to close to 7%, targeting less than 5%",
+      "Initial pricing: $5 per month (margins were almost zero)",
+      "Current pricing: $17 per month base plan with additional tiers for extra features"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "You need to be persistent enough to try anything to just get to this first dollar",
+      "context": "Discussing what it takes to get first customer",
+      "useful_for": "Persistence and hustle section"
+    },
+    {
+      "quote": "Having some niche with competitors is good because you can probably find some numbers and see how many customers they have",
+      "context": "Explaining why competitors are actually a validation signal",
+      "useful_for": "Market validation and niche selection"
+    },
+    {
+      "quote": "People are really nice, some can just pay you even for non-existing product but you still don't know will they use it or not till you build it",
+      "context": "Why asking for opinions before building is not validation",
+      "useful_for": "Product validation methodology"
+    },
+    {
+      "quote": "Once you have at least 10 paying customers from outside your network who just came and bought your product and use it, that's for me like an ultimate validation",
+      "context": "Defining what real validation looks like",
+      "useful_for": "Product validation framework"
+    },
+    {
+      "quote": "I quickly build something really small with one feature, then I launch it on Twitter, and if I can get access to potential paying customers direct I would just reach out",
+      "context": "Describing lean launch process",
+      "useful_for": "Rapid launch methodology"
+    },
+    {
+      "quote": "I reduced my list of ideas only to API products because I was a backend developer and knew how to build APIs",
+      "context": "How to choose which ideas to pursue",
+      "useful_for": "Idea selection based on founder skills"
+    },
+    {
+      "quote": "If you're a solopreneur especially you need to take care of your mental health because it's your only tool",
+      "context": "Discussing work-life balance and mental health",
+      "useful_for": "Founder mindset and sustainability"
+    },
+    {
+      "quote": "Don't listen to anybody including me. At the end of the day don't outsource your decision to anybody",
+      "context": "Final advice to new entrepreneurs",
+      "useful_for": "Founder mindset and decision-making"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Unknown individual who found the product through one month of promotion across Twitter, Reddit, Hacker News and other platforms",
+    "exact_pain_being_solved": "Companies need to automate screenshots for their business processes",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "$5 per month",
+    "current_price": "$17 per month for base plan with additional tiers for extra screenshots and features",
+    "pricing_mistakes": "Initial pricing of $5 per month resulted in almost zero profit margins",
+    "pricing_evolution": "Reduced free plan and raised prices for next tier after realizing $5 was too low. Current pricing is based on intuition about how much customers can pay while maintaining good profit margins",
+    "free_tier_decision": "Had a free plan initially which was reduced as pricing evolved"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Childhood dream of building products pushed him forward. Getting first paying customer felt like huge validation despite being just $7/month",
+    "counterintuitive_insight": "Having competitors in a niche is actually a good sign that there are paying customers, rather than a sign that the market is saturated. People being nice and willing to use non-existing products is not actual validation."
+  },
+  "_meta": {
+    "source_file": "How I Built It: $12K-Month Micro SaaS.txt",
+    "extracted_at": "2026-04-04 22:21:57",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4242,
+    "output_tokens": 2247,
+    "estimated_cost_usd": 0.012382
+  }
+}

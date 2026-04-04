@@ -1,0 +1,129 @@
+{
+  "founder_name": "John Makavoy",
+  "product_name": "Mumigo",
+  "product_category": "Mobile app - Public transportation tracking",
+  "revenue_stage": "$30,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "App Store Optimization (ASO)",
+      "what_they_did": "Step 1: Found location-specific keywords like 'New York subway', 'Chicago train', 'MTA subway', 'CTA L train' and added them to app title, subtitle, and keyword metadata. Updated screenshots to be location-specific with each localization having its own set of screenshots. Step 2: Used multiple localizations - added keywords to Mexican Spanish which would be indexed in the US app store with the same weight as native English. Step 3: Asked for ratings at golden moments in the app - specifically when users tap on a stop and see live bus/train tracking moving on the map.",
+      "actual_message_or_post": null,
+      "result": "Downloads increased substantially. Reached 5.2 million total downloads, 400,000 monthly active users with 75,000 ratings. App reached top 10 and then top 5 for targeted keywords organically.",
+      "timeline": "Adoption happened after research phase, with ongoing optimization over multiple years since 2017 launch"
+    },
+    {
+      "channel": "Keyword research via Apple Search Ads and App Store search",
+      "what_they_did": "Tested keywords using Apple Search Ads, testing a few keywords at a time to see which ones convert. Also used the App Store search function directly - typed in the first few characters of search terms and observed what autocomplete suggestions appeared, as most users tap on the first or second entry in the list.",
+      "actual_message_or_post": null,
+      "result": "Identified high-impact, specific keywords that had lower popularity but high intent, making it easier to rank in top 5 for those keywords",
+      "timeline": null
+    },
+    {
+      "channel": "In-app rating requests at optimal moments",
+      "what_they_did": "Strategically asked users for ratings at 'golden moments' - specifically when they tapped on a stop and saw live tracking of a bus or train moving on the map in real-time, when users were most satisfied.",
+      "actual_message_or_post": null,
+      "result": "Continuous flow of ratings pushed the app organically to number one for targeted keywords",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Banner ad monetization model",
+      "how_long_wasted": "First couple of years after launch in 2017",
+      "why_it_failed": "The pandemic hit and ad revenue disappeared suddenly",
+      "the_moment_they_knew": "When pandemic caused ad revenue to drop to near zero, forcing a pivot"
+    },
+    {
+      "what_failed": "Building app in Xamarin using C#.NET without smartphone-specific experience",
+      "how_long_wasted": "Months of building, failing, and tweaking",
+      "why_it_failed": "The paradigm of creating iOS and Android apps is fundamentally different from creating websites",
+      "the_moment_they_knew": "After launch when they realized the code was a mess and the approach was limiting"
+    },
+    {
+      "what_failed": "Relying on vanity metrics to measure success",
+      "how_long_wasted": "First couple of years",
+      "why_it_failed": "Monthly active users and similar metrics were not moving the needle on actual business growth",
+      "the_moment_they_knew": "When switching to event-based analytics revealed that growth wasn't actually happening despite good vanity metrics"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "Increased from 0.5% to 8% through A/B testing paywall optimization over 2-3 months with 10 experiments",
+    "reply_rates": null,
+    "other_metrics": [
+      "5.2 million total downloads since 2017",
+      "400,000 monthly active users",
+      "75,000 ratings",
+      "$30,000 monthly recurring revenue",
+      "$8,000 per month from banner ads before pivot",
+      "Grew from $8,000/month to $30,000/month after subscription paywall optimization",
+      "160+ cities covered",
+      "20 dedicated servers running ($2,500/month)",
+      "Mapping API costs $1,000/month",
+      "Cloudflare costs $90/month",
+      "ChatGPT subscription $20/month"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I had a problem I needed to solve, so I built it.",
+      "context": "Explaining how he came up with the Mumigo app idea",
+      "useful_for": "Product-market fit and founder motivation section"
+    },
+    {
+      "quote": "For any developer, any idea you have has to be something that you a problem that you yourself have.",
+      "context": "Advice on finding good app ideas",
+      "useful_for": "Idea validation and customer empathy section"
+    },
+    {
+      "quote": "App store optimization is really just about research and patience.",
+      "context": "Explaining the core distribution strategy",
+      "useful_for": "Distribution tactics section"
+    },
+    {
+      "quote": "By targeting those keywords specifically in the right place at the right time, you can quite easily get into the top five.",
+      "context": "How specific keyword targeting works in ASO",
+      "useful_for": "App store optimization playbook"
+    },
+    {
+      "quote": "It was only when I moved to event-based analytics that growth really happened.",
+      "context": "Explaining the turning point in understanding business metrics",
+      "useful_for": "Metrics and analytics section"
+    },
+    {
+      "quote": "You need something to keep you going. Solving your own problem is probably the best way to get past that block.",
+      "context": "Advice for founders working nights and weekends",
+      "useful_for": "Mindset and motivation section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "People waiting at bus stops and train stations who wanted to track their bus or train in real-time instead of standing in the rain",
+    "exact_pain_being_solved": "No way to see where a bus or train was on a map while waiting - customers had to stand at bus stops for 10-20 minutes in the rain without knowing if their transport was coming",
+    "trigger_event": "Uber's launch showing real-time taxi tracking on a map inspired the realization that buses could be tracked the same way",
+    "what_they_were_using_before": "Standing at physical bus stops checking timetables or waiting without visibility into whether buses were actually coming"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "7-day free trial for yearly plan, weekly plan with low commitment, lifetime plan option",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with banner ad monetization ($8,000/month), pivoted to subscription model in August 2020 with premium features, then optimized paywall through A/B testing (converting 0.5% to 8%) to reach $30,000/month",
+    "free_tier_decision": "Offers 7-day free trial; also has a reverse trial where users who close the paywall automatically get 7 days of pro features free as an opt-in conversion mechanism"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When the pandemic hit and ad revenue disappeared",
+    "what_almost_made_them_quit": "Sudden loss of ad revenue during the pandemic, forcing an immediate business model pivot",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Having solved a personal problem meant the product had genuine value; the motivation to build something used by millions of people",
+    "counterintuitive_insight": "The biggest growth unlock wasn't more users or better features - it was switching from vanity metrics to event-based analytics and using A/B testing on paywall design, which revealed that conversion rate optimization was worth 16x revenue multiplier (0.5% to 8%)"
+  },
+  "_meta": {
+    "source_file": "How I built a $30K-month mobile app.txt",
+    "extracted_at": "2026-04-04 22:29:18",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4753,
+    "output_tokens": 2069,
+    "estimated_cost_usd": 0.012078
+  }
+}

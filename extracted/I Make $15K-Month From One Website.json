@@ -1,0 +1,141 @@
+{
+  "founder_name": "Maddox Schmidtoffer",
+  "product_name": "Duckmath.org",
+  "product_category": "Unblocked Games Website",
+  "revenue_stage": "$15,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "TikTok",
+      "what_they_did": "Created 3 TikTok accounts posting 3 videos per day, 5 days a week. Researched and copied competitor's best-performing videos, then worked twice as hard with more volume. Posted daily, iterated based on engagement rates, and tested different hooks and formats.",
+      "actual_message_or_post": "After the hook, show them 'hey, go to this exact link'",
+      "result": "5 million total views across platforms (2.1 million on TikTok main account, 3.2 million on Instagram from same video). Single video estimated to generate ~$1,000 in ad revenue.",
+      "timeline": "4 months from when they went all-in on marketing to 150,000 daily active users"
+    },
+    {
+      "channel": "Instagram Reels",
+      "what_they_did": "Cross-posted TikTok videos to Instagram Reels using Repurpose.io automation platform. Used same content without additional work.",
+      "actual_message_or_post": null,
+      "result": "3.2 million views on one video, higher than TikTok performance (2.1 million)",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube Shorts",
+      "what_they_did": "Cross-posted TikTok videos to YouTube Shorts using Repurpose.io automation platform.",
+      "actual_message_or_post": null,
+      "result": "Contributed to 5 million total views across all platforms",
+      "timeline": null
+    },
+    {
+      "channel": "Snapchat",
+      "what_they_did": "Cross-posted TikTok videos to Snapchat using Repurpose.io automation platform.",
+      "actual_message_or_post": null,
+      "result": "Consistently hit 20,000+ views from Snapchat",
+      "timeline": null
+    },
+    {
+      "channel": "Discord Community",
+      "what_they_did": "Built Discord community to 7,000 members. Used it to hype up new features and engage community.",
+      "actual_message_or_post": null,
+      "result": "7,000 members at peak",
+      "timeline": null
+    },
+    {
+      "channel": "Paid content creation",
+      "what_they_did": "Hired girlfriend to create videos at $200 per week (or $200 per video). Founder mentored another person to produce videos following a specific format to save time on content creation.",
+      "actual_message_or_post": null,
+      "result": "Enabled consistent daily posting at scale (3 videos per day across 3 accounts)",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial TikTok marketing strategy with lower posting frequency",
+      "how_long_wasted": "2 years",
+      "why_it_failed": "Posted inconsistently - some days only once, never achieved volume. Competitors were only posting once a day or once a week.",
+      "the_moment_they_knew": "Made $240 in one day passively from an old project, which sparked realization that duckmath had been making money while they did nothing on it"
+    },
+    {
+      "what_failed": "B2B business ideas",
+      "how_long_wasted": null,
+      "why_it_failed": "Founder initially wanted to build 'more serious' B2B businesses because they felt the gaming site wasn't a 'real business,' but the gaming site was the actual business that worked",
+      "the_moment_they_knew": "When reflecting on what actually generated revenue and traction vs. what was an 'ego business'"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Took 1-2 weeks to build initial website",
+      "4.6 million all-time AdSense views on main account",
+      "1.5 million users per month",
+      "$0.01 per user average revenue",
+      "2.1 million views on highest-performing TikTok video",
+      "3.2 million views on same video on Instagram Reels",
+      "5 million total views across all platforms for one video",
+      "~$1,000 revenue estimated from single viral video",
+      "Grew from ~5,000 daily active users to 150,000 daily active users in 4 months",
+      "Grew from ~$1,000/month to $15,000/month in 4 months",
+      "Normal day revenue before viral growth: $600-700",
+      "7,000 Discord community members",
+      "Posted 3 times daily, 5 days a week = 15 videos per week minimum"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I'd iterate every single video. The day before I would post, I would check how it did and always try to change something.",
+      "context": "Describing their TikTok content strategy and continuous improvement process",
+      "useful_for": "Content iteration and data-driven optimization playbook"
+    },
+    {
+      "quote": "The main thing was just volume for me. I made three TikTok accounts, posting three times a day, 5 days a week.",
+      "context": "Explaining the core growth tactic that led to viral success",
+      "useful_for": "Growth through consistency and volume strategy"
+    },
+    {
+      "quote": "I researched and initially copied the best of my competitor's videos and just worked two times harder than they did.",
+      "context": "Describing competitive research and outworking competitors",
+      "useful_for": "Competitor analysis and market positioning"
+    },
+    {
+      "quote": "Pick a niche that you know how to market in. Build a super quick MVP in like 2 to 3 days with AI.",
+      "context": "Advice for someone starting in 2026",
+      "useful_for": "MVP development and niche selection playbook"
+    },
+    {
+      "quote": "The biggest thing was staying consistent. I never forgot about it and I kept incrementally working on it.",
+      "context": "Final advice about consistency over 4 years of building",
+      "useful_for": "Founder mindset and long-term persistence"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "College students and school-age users wanting to access games during school hours on blocked networks",
+    "exact_pain_being_solved": "Unable to play games at school/work because game sites are blocked on the network",
+    "trigger_event": "Boredom at school or work when they want to play games but normal sites are inaccessible",
+    "what_they_were_using_before": "Direct game websites that were blocked, or no access to games during school"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Free website with ad-supported model (Google AdSense). Users never pay; monetization comes from advertisers viewing ads through user engagement."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Years 1-2 when the site made nothing meaningful while sitting idle, despite building it",
+    "what_almost_made_them_quit": "Lack of progress and relevance for 2 years while the site generated minimal revenue passively",
+    "what_the_silence_felt_like": "The site 'just sat there and really did nothing while it just made me money' - passive, unmonitored, no validation",
+    "what_kept_them_going": "Seeing another kid younger than them make an unblocked games site and thinking 'I can do that.' Then the random $240 day validated that the site had potential.",
+    "counterintuitive_insight": "A 'silly' non-serious business in gaming can be more profitable and sellable than 'serious' B2B businesses. Focus on where customers actually are and what makes money, not what sounds impressive."
+  },
+  "_meta": {
+    "source_file": "I Make $15K-Month From One Website.txt",
+    "extracted_at": "2026-04-04 22:42:06",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5968,
+    "output_tokens": 2135,
+    "estimated_cost_usd": 0.013314
+  }
+}

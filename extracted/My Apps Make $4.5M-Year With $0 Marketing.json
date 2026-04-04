@@ -1,0 +1,135 @@
+{
+  "founder_name": "Ericos",
+  "product_name": "Kaching Bundles (and Kaching suite: post purchase upsell, pop-up upsell, card drawer upsell)",
+  "product_category": "Shopify apps in discount/upsell category",
+  "revenue_stage": "$4.5M ARR at time of interview",
+  "distribution_tactics": [
+    {
+      "channel": "Discord communities",
+      "what_they_did": "Joined various Discord communities of dropshippers and posted about the app",
+      "actual_message_or_post": null,
+      "result": "Generated interest and validation",
+      "timeline": null
+    },
+    {
+      "channel": "Facebook groups",
+      "what_they_did": "Joined e-commerce Facebook groups and posted about the app, including a screenshot of the design before it was published",
+      "actual_message_or_post": null,
+      "result": "More than 100 likes and multiple comments from users asking where to download the app",
+      "timeline": null
+    },
+    {
+      "channel": "Direct outreach to existing clients",
+      "what_they_did": "Asked all existing Shopify clients and friends to install the app and try it for themselves",
+      "actual_message_or_post": null,
+      "result": "Generated initial user base and installs",
+      "timeline": null
+    },
+    {
+      "channel": "Local developer Facebook groups",
+      "what_they_did": "Made a post about finding a co-founder, highlighting Shopify experience, design expertise, and existing Shopify client base",
+      "actual_message_or_post": "First of all, I have Shopify experience. Second, I'm a great designer with years of experience. So I can provide a great user experience which will increase our chance for success. Third, I have all of those clients already using Shopify which we can sell our Shopify app to.",
+      "result": "Found co-founder",
+      "timeline": null
+    },
+    {
+      "channel": "Shopify app store organic search",
+      "what_they_did": "Optimized app to rank for specific keywords in Shopify app store, then launched as free app to get installs and reviews",
+      "actual_message_or_post": null,
+      "result": "Initial organic installs converted to reviews which improved ranking",
+      "timeline": null
+    },
+    {
+      "channel": "In-product review requests",
+      "what_they_did": "Added review requests directly within the product interface asking users to leave reviews",
+      "actual_message_or_post": null,
+      "result": "95% of app reviews came from customer support and in-product requests",
+      "timeline": null
+    },
+    {
+      "channel": "Monthly email campaigns",
+      "what_they_did": "Sent monthly emails to users showing how much revenue the app brought them, with review requests included in each email",
+      "actual_message_or_post": null,
+      "result": "Generated reviews and revenue visibility to users",
+      "timeline": null
+    },
+    {
+      "channel": "24/7 customer support",
+      "what_they_did": "Provided technical customer support available 24/7 with agents who could dig into code and fix issues, trained to ask for reviews during support interactions",
+      "actual_message_or_post": null,
+      "result": "95% of reviews came from customer support interactions",
+      "timeline": null
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "95% of reviews come from customer support",
+    "reply_rates": null,
+    "other_metrics": [
+      "Kaching Bundles: $400k monthly recurring revenue",
+      "$4.5M annual recurring revenue across all 5 apps",
+      "90% profit margin",
+      "5 apps total in product suite",
+      "Generated $400M in additional revenue for all merchants using the apps since launch in August 2022",
+      "100+ likes and multiple comments on Facebook post with app design before launch"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "There's a lot of opportunity building in platforms because you don't need a big audience.",
+      "context": "Discussing why building on Shopify app store is advantageous",
+      "useful_for": "Platform selection and opportunity identification"
+    },
+    {
+      "quote": "The thing I noticed about app developers is they lack great user experience or move pretty slow.",
+      "context": "Explaining the market opportunity he identified",
+      "useful_for": "Competitive differentiation and market gaps"
+    },
+    {
+      "quote": "I always launch it for free because it reduces friction of installs and grandfather all existing users.",
+      "context": "Discussing monetization strategy for new apps",
+      "useful_for": "Pricing and launch strategy"
+    },
+    {
+      "quote": "The risk of getting one-star review is just too big, so we offer full refunds no question asked.",
+      "context": "Explaining approach to customer satisfaction and reviews",
+      "useful_for": "Customer retention and review generation"
+    },
+    {
+      "quote": "At start two people are enough: a designer and a tech guy, doing customer support yourselves.",
+      "context": "Giving advice on how to start building",
+      "useful_for": "Team structure and early stage operations"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Existing Shopify clients from his freelance design work, plus friends using Shopify",
+    "exact_pain_being_solved": "Merchants wanting to increase their average order value within their Shopify stores",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "Free",
+    "current_price": "Subscription model with multiple tiers based on usage volume",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Launched free to reduce friction and gain installs, then introduced subscription tiers where price increases with product usage",
+    "free_tier_decision": "Launched each new app as free to reduce friction of installs and get more users; grandfathered existing users at the free price, monetizing only new users"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Passion for what he was building and designing; didn't feel like working but rather doing something he was passionate about",
+    "counterintuitive_insight": "That it's possible to compete with large VC-backed companies despite being a small indie team with great design focus and customer support"
+  },
+  "_meta": {
+    "source_file": "My Apps Make $4.5M-Year With $0 Marketing.txt",
+    "extracted_at": "2026-04-04 22:52:51",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4985,
+    "output_tokens": 1714,
+    "estimated_cost_usd": 0.010844
+  }
+}

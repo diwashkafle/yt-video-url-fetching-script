@@ -1,0 +1,144 @@
+{
+  "founder_name": "Nico",
+  "product_name": "Make Logo AI and Tor Notes",
+  "product_category": "SaaS - AI Logo Generation and Voice Note Transcription",
+  "revenue_stage": "Make Logo: $26,000 in sales + $65,000 from sale = $91,000 total. Tor Notes: $77,000 in sales + $200,000 from sale = $277,000 total",
+  "distribution_tactics": [
+    {
+      "channel": "Facebook Ads",
+      "what_they_did": "Started with organic validation to prove product-market fit, then ran static image ads with headlines. Created multiple landing pages for specific audiences with corresponding ad variations. For Tor Notes, spent between $20 to $100 per day on ads.",
+      "actual_message_or_post": null,
+      "result": "Grew from 0 to 7,000 monthly recurring revenue. Make Logo ads blew up after creating audience-specific landing pages and ads.",
+      "timeline": "Started ads after reaching 1,500 MRR organically for Make Logo"
+    },
+    {
+      "channel": "Organic growth (pre-ads)",
+      "what_they_did": "For Make Logo, relied on organic growth initially without paid ads. People were naturally curious about AI-generated logos at that time.",
+      "actual_message_or_post": null,
+      "result": "Generated 1,500 MRR organically before starting paid ads",
+      "timeline": "Initial phase before scaling with ads"
+    },
+    {
+      "channel": "Video ads with native aesthetic",
+      "what_they_did": "Created non-professional looking video ads that appeared organic. Hired someone to record themselves reading scripts in their office rather than using professional studio production. Focused the ad on the problem being solved, not mentioning the app name until the end.",
+      "actual_message_or_post": null,
+      "result": "This ad worked really well for Tor Notes",
+      "timeline": null
+    },
+    {
+      "channel": "Typeform for early validation",
+      "what_they_did": "Used Typeform to collect basic information about user needs and collect payments before building a proper backend for Make Logo.",
+      "actual_message_or_post": null,
+      "result": "Got first sales, proved people were interested in the product",
+      "timeline": null
+    },
+    {
+      "channel": "Acquire.com marketplace listing",
+      "what_they_did": "Listed both apps for sale on Acquire.com. Created the listing as a landing page to showcase the startup as a product. Used ego/competition dynamics by letting multiple buyers bid against each other.",
+      "actual_message_or_post": null,
+      "result": "Make Logo sold for $65,000 (negotiated up from $50,000-$55,000). Tor Notes sold for $200,000.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Tie brand e-commerce business",
+      "how_long_wasted": "Around one year of effort",
+      "why_it_failed": "No one was wearing ties anymore and he had no experience in the space",
+      "the_moment_they_knew": "The business didn't work out and generated no meaningful results"
+    },
+    {
+      "what_failed": "Dropshipping business",
+      "how_long_wasted": null,
+      "why_it_failed": "Didn't get much success from it at first",
+      "the_moment_they_knew": null
+    },
+    {
+      "what_failed": "E-commerce clothing brand (freelance dropshipping work)",
+      "how_long_wasted": null,
+      "why_it_failed": "The brand owner decided to work with someone cheaper. Additionally, his own e-commerce brand generated sales but very little profit.",
+      "the_moment_they_knew": "When the owner told him they would have to stop working together"
+    },
+    {
+      "what_failed": "17 app projects total",
+      "how_long_wasted": "One year",
+      "why_it_failed": "Most of them failed - only 2 out of 17 succeeded",
+      "the_moment_they_knew": "Built 17 apps but only 2 were successful enough to sell"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Got first sales from Typeform validation before building proper backend for Make Logo",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Make Logo: $26,000 in sales before sale",
+      "Make Logo: Sold for $65,000",
+      "Make Logo: 6 months from start (November) to sale closure (March)",
+      "Tor Notes: $77,000 in sales before sale",
+      "Tor Notes: Sold for $200,000",
+      "Tor Notes: 10,000 users for the app",
+      "Tor Notes: Ad spend between $20-$100 per day",
+      "Make Logo: Reached 1,500 MRR organically before paid ads",
+      "Grew apps from 0 to 7,000 monthly recurring revenue with Facebook ads",
+      "Built 17 apps in one year",
+      "Locked himself in hotel room for 2 months to learn to code"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I grew my apps from 0 to 7,000 of monthly recurring revenue with Facebook ads when everyone said it wouldn't work",
+      "context": "Discussing his marketing success despite skepticism from others",
+      "useful_for": "Paid advertising strategy and overcoming objections"
+    },
+    {
+      "quote": "Don't get emotionally attached to the products. Make technical prototypes quickly to solve the problem then go talk to users.",
+      "context": "Advice he would give to his younger self when learning to code",
+      "useful_for": "Product development and validation methodology"
+    },
+    {
+      "quote": "Don't try to make $100,000 or even $10,000 for your first project. Just try to make your first dollar online first.",
+      "context": "Advice about starting lean and focusing on early wins",
+      "useful_for": "Mindset and realistic goal-setting for founders"
+    },
+    {
+      "quote": "People will naturally be more inclined to watch the ad if it doesn't look like an ad",
+      "context": "Explaining why his organic-looking video ads performed well",
+      "useful_for": "Ad creative strategy and native advertising approach"
+    },
+    {
+      "quote": "I use Next as my main JavaScript framework. Next UI allows me to code like three times faster.",
+      "context": "Discussing his technology stack and tools",
+      "useful_for": "Technical tooling and development speed"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "For Make Logo: people who were curious about AI in general, plus small entrepreneurs who didn't want to pay for a full designer but didn't want generic logos. For Tor Notes: people who often needed to brainstorm ideas and write them down to remember later.",
+    "exact_pain_being_solved": "Make Logo: need for affordable, customizable logo generation without hiring expensive designers. Tor Notes: converting voice notes into properly formatted text for brainstorming and idea capture.",
+    "trigger_event": "For Make Logo: curiosity about AI technology was driving interest. For Tor Notes: need to capture and organize thoughts quickly without manual transcription.",
+    "what_they_were_using_before": "Make Logo: hiring designers or using generic logo templates. Tor Notes: manual transcription or leaving voice notes unorganized"
+  },
+  "pricing": {
+    "launch_price": "Make Logo: one-time payment with pack options (5, 10, or 15 logos) plus customization options. Tor Notes: started with one-year pass at one-time payment.",
+    "current_price": "Tor Notes: $60/year or $12/month (subscription pricing at time of sale)",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Tor Notes evolved from one-time payment (annual pass) to subscription model ($60/year or $12/month)",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Quit his bank job after 3 days at age 19 with no business experience. Spent a year on failing projects (tie brand, dropshipping, e-commerce) with minimal results before deciding to lock himself in a hotel room.",
+    "what_almost_made_them_quit": "The repeated failures of the tie brand, dropshipping, and e-commerce ventures. The e-commerce brand generated sales but very little profit. The freelance opportunity ended when the brand owner found someone cheaper.",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The willingness to try things and learn from failure. After each failure, he pivoted and learned new skills (Facebook ads, e-commerce). Eventually committed fully by locking himself in a hotel room to learn to code.",
+    "counterintuitive_insight": "That Facebook ads could work for app monetization when everyone said it wouldn't. That non-professional, organic-looking video ads significantly outperform polished, studio-produced ads. That early focus should be on making first dollar online, not chasing large revenue targets."
+  },
+  "_meta": {
+    "source_file": "I Locked Myself In A Room, Made 17 Apps, & Sold 2 for $265,000.txt",
+    "extracted_at": "2026-04-04 22:39:10",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4901,
+    "output_tokens": 2341,
+    "estimated_cost_usd": 0.013285
+  }
+}

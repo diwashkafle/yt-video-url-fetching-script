@@ -1,0 +1,111 @@
+{
+  "founder_name": "Connor",
+  "product_name": "Payout",
+  "product_category": "Class action lawsuit discovery app",
+  "revenue_stage": "$20,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Influencer campaigns / UGC (User Generated Content)",
+      "what_they_did": "Partnered with content creators already in the niche to promote the app. Created relatable, viral content that came off as natural and unprocessed. Once videos performed well organically, replicated the format with other creators to build a library of ads for future paid campaigns.",
+      "actual_message_or_post": null,
+      "result": "Drove thousands of downloads. Built library of proven ad content that performed well when run as paid ads based on organic performance metrics.",
+      "timeline": "50 days to reach $20,000 MRR"
+    },
+    {
+      "channel": "Paid ads (Facebook/Meta)",
+      "what_they_did": "Ran paid advertising campaigns using video content created from UGC campaigns. Balanced entertaining content with conversion-focused messaging to align with Facebook's algorithm that favors entertaining videos while rewarding conversions.",
+      "actual_message_or_post": null,
+      "result": "Described as 'the most consistent way to drive revenue growth to your app'",
+      "timeline": null
+    },
+    {
+      "channel": "App Store / RevenueCat Hackathon",
+      "what_they_did": "Participated in Revenue Cat Chipoton competition hackathon with 55,000+ entrants. Built and launched app from scratch during competition period.",
+      "actual_message_or_post": null,
+      "result": "Won first place for 'build and grow award' with $65,000 grand prize. App reached 12,000+ downloads and 300+ new subscriptions.",
+      "timeline": "2 months for hackathon competition"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First app - Hotspot Events (social app)",
+      "how_long_wasted": "6 to 8 months",
+      "why_it_failed": "Apps that are social are super hard to scale. Had no idea what he was doing at the time.",
+      "the_moment_they_knew": "After 6-8 months of building, realized the product couldn't scale as a solo founder"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "12,000+ downloads in 50 days",
+      "300+ new subscriptions",
+      "Over $1 million in total revenue across all apps built",
+      "6 apps built to date",
+      "55,000 hackathon entrants"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I really only got into entrepreneurship roughly 3 years ago just by watching YouTube videos and staying optimistic",
+      "context": "Describing how he got started with no background or resources",
+      "useful_for": "Overcoming initial barriers to entry and starting with limited resources"
+    },
+    {
+      "quote": "Apps that are social are super hard to scale. So I eventually moved on to utilities and tools",
+      "context": "Explaining why he pivoted from his first app to a different category",
+      "useful_for": "Product category selection and scalability decisions"
+    },
+    {
+      "quote": "90% of users will probably only ever see your onboarding if you have a paywalled section",
+      "context": "Explaining why onboarding design is critical for conversion",
+      "useful_for": "Onboarding and conversion optimization"
+    },
+    {
+      "quote": "Most purchases are made emotionally and are not logical when it comes to consumers",
+      "context": "Discussing onboarding design principles that work",
+      "useful_for": "Conversion copywriting and emotional messaging"
+    },
+    {
+      "quote": "I really believe that any app can make thousands of dollars these days. Your idea doesn't have to be some crazy app",
+      "context": "Validating app ideas and setting realistic expectations",
+      "useful_for": "Idea validation and expectation setting"
+    },
+    {
+      "quote": "Build something simple with a great onboarding. A simple app can make lots of money",
+      "context": "Final advice on what matters most for app success",
+      "useful_for": "Core principle for app product strategy"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "People eligible for class action lawsuit settlements",
+    "exact_pain_being_solved": "Finding out if they are applicable for class action lawsuits they didn't know about to get money owed to them",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Weekly subscription and yearly subscription options offered. Yearly prioritized as it has highest lifetime value per customer.",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Staying optimistic on what he was building despite initial failures and lack of resources",
+    "counterintuitive_insight": "Any app can make thousands of dollars - you don't need a world-changing idea, just need to capture a tiny portion of hundreds of millions of potential users"
+  },
+  "_meta": {
+    "source_file": "I vibe coded a $20K-month mobile app in 14 days.txt",
+    "extracted_at": "2026-04-04 22:51:24",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5098,
+    "output_tokens": 1448,
+    "estimated_cost_usd": 0.00987
+  }
+}

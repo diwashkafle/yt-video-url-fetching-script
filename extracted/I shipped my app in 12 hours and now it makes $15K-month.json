@@ -1,0 +1,133 @@
+{
+  "founder_name": "Lewis",
+  "product_name": "Audio Pen",
+  "product_category": "B2C SaaS - Voice-to-text AI tool",
+  "revenue_stage": "$15,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Built multiple small tools and shared them on Twitter while building in public. Posted about Audio Pen's MVP as one of five tools built that week. Engaged with people who showed interest by DMing them to understand their use cases.",
+      "actual_message_or_post": null,
+      "result": "Audio Pen got significantly more love and engagement than expected on Twitter compared to other tools built that week",
+      "timeline": "Ongoing throughout the week of building"
+    },
+    {
+      "channel": "Halfday Build community on Twitter/Discord",
+      "what_they_did": "Started an online hackathon called Halfday Build in the build-in-public space where builders from around the world would join a Slack channel or Discord, decide to build products independently with the goal of going from idea to MVP to revenue within 12 hours. Started at noon, tried to get to at least a dollar by midnight.",
+      "actual_message_or_post": null,
+      "result": "Created a community where other people cheered on Audio Pen and helped generate hype and social proof before purchase",
+      "timeline": "Started in 2022, ongoing"
+    },
+    {
+      "channel": "Personal website homepage",
+      "what_they_did": "Built a bunch of tiny tools on personal website and hosted them on the homepage. Built four or five tools in one week and displayed them all together.",
+      "actual_message_or_post": null,
+      "result": "Audio Pen was discovered as one option among multiple tools, gaining visibility",
+      "timeline": "One week of building"
+    },
+    {
+      "channel": "Waitlist (Google Form)",
+      "what_they_did": "About 10 hours into the 12-hour hackathon, launched a waitlist where people could sign up in advance before the tool was ready. Did not ask them to pay, just to test the product.",
+      "actual_message_or_post": null,
+      "result": "Got a bunch of people to sign up for the waitlist. Some beta testers who had access to everything started sending Stripe notifications indicating they were paying without being asked to",
+      "timeline": "Last 2 hours of the 12-hour launch window"
+    },
+    {
+      "channel": "Direct messaging on Twitter",
+      "what_they_did": "DMed people who showed interest in the initial tool to ask why they liked it and what their use cases were",
+      "actual_message_or_post": "Okay, why do you like this thing?",
+      "result": "Understood customer use cases which informed product design decisions",
+      "timeline": "Immediately after initial tool posting"
+    },
+    {
+      "channel": "Build in public on Twitter",
+      "what_they_did": "Shared designs on Twitter and engaged with audience about what they were building, what it would look like, and got feedback on what people liked and didn't like",
+      "actual_message_or_post": null,
+      "result": "Built credibility as a builder over a few years, which became a factor in customer trust and willingness to pay",
+      "timeline": "Months to years of consistent sharing"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "15-20 previous products built before Audio Pen",
+      "how_long_wasted": null,
+      "why_it_failed": "Low success rate with previous products",
+      "the_moment_they_knew": "Getting frustrated with the number of products built and the low success rate, which prompted the decision to build multiple tiny tools instead"
+    },
+    {
+      "what_failed": "Temptation to expand Audio Pen into adjacent markets",
+      "how_long_wasted": null,
+      "why_it_failed": "Other apps were doing well in adjacent markets but this would have distracted from doing one thing well",
+      "the_moment_they_knew": "Consciously resisted the temptation and stuck to the simple stuff"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Within 12 hours of launch (by midnight on launch day)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "200,000 total users",
+      "5,000+ paying customers",
+      "20th paying customer was the inflection point when he knew it was working",
+      "$99/year or $159 for 2 years pricing",
+      "$15,000 MRR at time of interview"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "You will not know what will work. Cost of experimentation is so low you might as well build a bunch of things and see what sticks.",
+      "context": "Explaining why he built 15-20 products before Audio Pen succeeded",
+      "useful_for": "Mindset - permitting failure and rapid experimentation"
+    },
+    {
+      "quote": "Just build many things for fun because you will learn a lot. Eventually, something will click.",
+      "context": "Final advice to young founders on what to do",
+      "useful_for": "Core philosophy for indie hacker success"
+    },
+    {
+      "quote": "Design today differentiates a product and takes way longer than you expect.",
+      "context": "Advising that design should be done before building, not after",
+      "useful_for": "Product development process - importance of design"
+    },
+    {
+      "quote": "Don't try to sound like a big company. People really appreciate seeing another human building something useful.",
+      "context": "Explaining why the indie builder approach worked for Audio Pen",
+      "useful_for": "Marketing and positioning for indie hackers"
+    },
+    {
+      "quote": "Slow consistency is what has worked for me. Focus on one thing and do it really really well.",
+      "context": "Explaining why Audio Pen succeeded when other similar products didn't",
+      "useful_for": "Product strategy - focus and consistency"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "People who signed up for the waitlist during the 12-hour launch, specifically early beta testers from the Halfday Build community",
+    "exact_pain_being_solved": "Going from fuzzy thought to clear text very fast. Capturing ideas on the go, capturing meeting notes, combating writer's block",
+    "trigger_event": "Saw the product posted on Twitter by Lewis as one of five tools. Showed interest and signed up for waitlist",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "$99/year or $159 for 2 years (non-recurring subscriptions that users can renew)",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started by offering free beta access. Beta testers paid for the product without being asked to. Then formalized pricing at $99/year or $159 for 2 years",
+    "free_tier_decision": "Yes - free version gives users a taste of the product with shorter recording times. Premium users get longer recordings, writing styles, integrations with other apps and more features"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Got frustrated with the number of products built and the low success rate of 15-20 previous products",
+    "what_almost_made_them_quit": "Low success rate with previous indie projects, which prompted a strategic shift to building many small things instead of betting on single products",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "When he got his 20th paying customer, he knew he was on to something. The community cheering him on in Halfday Build also helped. Users appreciating his story as a builder",
+    "counterintuitive_insight": "Beta testers paid for the product without being asked to pay - he only asked them to test it. This was totally unexpected and showed there was real demand"
+  },
+  "_meta": {
+    "source_file": "I shipped my app in 12 hours and now it makes $15K-month.txt",
+    "extracted_at": "2026-04-04 22:50:58",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4763,
+    "output_tokens": 2042,
+    "estimated_cost_usd": 0.011978
+  }
+}

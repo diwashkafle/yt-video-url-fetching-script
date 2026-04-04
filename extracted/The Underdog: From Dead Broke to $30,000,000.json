@@ -1,0 +1,123 @@
+{
+  "founder_name": "Casey Holiday",
+  "product_name": "Kalo",
+  "product_category": "Silicone wedding rings",
+  "revenue_stage": "$30 million ARR at time of interview",
+  "distribution_tactics": [
+    {
+      "channel": "Direct outreach to influencers via Facebook",
+      "what_they_did": "Identified people of influence who would resonate with the product. Sent a Facebook message to Jordan Dalton (wife of NFL quarterback Andy Dalton) saying they had just started a company and asking if Andy would be interested in receiving a silicone ring as a wedding gift. Jordan responded positively a couple months later.",
+      "actual_message_or_post": "Hey congratulations on getting married we just started this company I thought Andy might like one would he be interesting could I send it to you as a wedding gift",
+      "result": "Andy Dalton wore the ring and it was featured for 10 minutes in the first episode of HBO's Hard Knocks where he explained why he wore it. The next day they did 3-4x sales.",
+      "timeline": "A couple months from initial message to Hard Knocks episode airing"
+    },
+    {
+      "channel": "Email marketing",
+      "what_they_did": "With no money for paid advertising, they used free email as their primary marketing tool. Built a website and started emailing people about the product.",
+      "actual_message_or_post": null,
+      "result": "Everything changed from this point forward according to Casey",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial product quality",
+      "how_long_wasted": "Months of work and entire savings accounts emptied",
+      "why_it_failed": "The manufacturer produced rings with uneven edges and poor quality that were unsellable",
+      "the_moment_they_knew": "When Casey opened the first boxes of rings stacked to the ceiling in Ted's garage and realized the product quality was awful and each ring was unsellable"
+    },
+    {
+      "what_failed": "Website launch without traffic generation strategy",
+      "how_long_wasted": "Months spent building the website",
+      "why_it_failed": "They assumed building a website would be enough to drive sales, but people won't magically find a site you've built",
+      "the_moment_they_knew": "About noon the next day after hitting publish, when they started texting each other asking 'is anybody coming to this thing' and 'have you told anyone'"
+    },
+    {
+      "what_failed": "One-time viral moment as a sustainable growth strategy",
+      "how_long_wasted": null,
+      "why_it_failed": "The Andy Dalton Hard Knocks moment created a spike in sales, but 2 days later everybody went back to living their lives",
+      "the_moment_they_knew": "When they realized the spike died down and had to figure out what to do with the attention in between viral moments"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "50,000 rings needed to be hand-trimmed with eyebrow scissors",
+      "3-4x sales increase the day after Andy Dalton Hard Knocks episode",
+      "13 people in a 200 sq ft office during early scaling",
+      "Hiring 2-3 people per month during rapid growth phase",
+      "Close to 100 employees at $30 million revenue stage",
+      "20% profit margin at $30 million revenue",
+      "Over $100 million in total silicone rings sold"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I used to not look at my bank account because I didn't want to know how much was in there",
+      "context": "Describing his financial situation when starting the business",
+      "useful_for": "Mindset section - showing the psychological state of broke founders"
+    },
+    {
+      "quote": "Emailing people's free and from that moment everything changed",
+      "context": "Explaining their marketing breakthrough when they couldn't afford paid advertising",
+      "useful_for": "Distribution tactics - low-cost marketing methods"
+    },
+    {
+      "quote": "The only thing that's stopping us from selling a ton of these Rings is a website",
+      "context": "Their assumption before launch about what would drive sales",
+      "useful_for": "Failures section - common founder misconceptions"
+    },
+    {
+      "quote": "This is it this is the moment",
+      "context": "Dancing in his living room after Andy Dalton agreed to try the ring",
+      "useful_for": "Emotional journey - moment of validation"
+    },
+    {
+      "quote": "We didn't call it finding product market fit we called it a couple broke dudes trying to figure things out",
+      "context": "Describing their early approach without business jargon",
+      "useful_for": "Mindset - practical bootstrapper mentality"
+    },
+    {
+      "quote": "If we didn't go fast somebody else with more money better brand recognition were going to crush us",
+      "context": "Explaining their urgency and first-mover advantage strategy",
+      "useful_for": "Strategy section - competitive urgency"
+    },
+    {
+      "quote": "People actually aren't thinking about you at all all you need to do is go find people out there that have problems",
+      "context": "Advice to overcome fear of judgment when starting",
+      "useful_for": "Mindset - overcoming perfectionism and self-doubt"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Andy Dalton, quarterback for the Cincinnati Bengals who was married and looking for a wedding ring he could wear during his athletic activities",
+    "exact_pain_being_solved": "Married men who wanted to wear a wedding ring but couldn't do so during workouts, sports, or other specific activities because they didn't want to risk losing or damaging an expensive metal ring",
+    "trigger_event": "Casey and Ted both got married on the same day and realized they were both experiencing the same problem of having to remove their wedding rings during physical activities",
+    "what_they_were_using_before": "Metal wedding rings that they would have to remove and risk losing, or simply not wear during physical activities"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When the first batch of 50,000 rings arrived and were completely unsellable due to poor quality, having just emptied their entire savings",
+    "what_almost_made_them_quit": "Discovering they had lost tens of thousands of dollars on inventory that couldn't be sold, with no money left to buy more",
+    "what_the_silence_felt_like": "After launching the website, hitting publish and being fired up, but by noon the next day asking each other 'is anybody coming to this thing' - realizing nobody was magically finding their site",
+    "what_kept_them_going": "The belief that there was a real problem to solve and the need to replace his $2,000 monthly restaurant income; the validation from Andy Dalton and the subsequent spike in sales",
+    "counterintuitive_insight": "People actually aren't thinking about you at all - the fear of judgment is mostly self-imposed, and the real work is finding people with problems and solving them rather than perfecting your product first"
+  },
+  "_meta": {
+    "source_file": "The Underdog: From Dead Broke to $30,000,000.txt",
+    "extracted_at": "2026-04-04 22:59:23",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4582,
+    "output_tokens": 1903,
+    "estimated_cost_usd": 0.011278
+  }
+}

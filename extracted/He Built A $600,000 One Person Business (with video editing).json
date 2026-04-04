@@ -1,0 +1,160 @@
+{
+  "founder_name": "Scott",
+  "product_name": null,
+  "product_category": "Productized Service - B2B SaaS Video Production",
+  "revenue_stage": "$50,000 MRR / $600,000 ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Posted educational content every day for one hour, scheduled in advance, consistently sharing content about how brands can get more customers with video",
+      "actual_message_or_post": null,
+      "result": "Built audience and attracted clients organically; became primary lead source",
+      "timeline": null
+    },
+    {
+      "channel": "Cold Email",
+      "what_they_did": "Sent short, two-sentence cold emails to software companies identifying specific gaps on their landing pages. Message format: 'Hey, we noticed on your site that you don't have a video like above the fold on your landing page, that's something we do. Have you ever looked into that?'",
+      "actual_message_or_post": "Hey, we noticed on your site that you don't have a video like above the fold on your landing page, that's something we do. Have you ever looked into that?",
+      "result": "Reply rate of approximately 4% on average. Required reaching out to thousands of people to generate leads.",
+      "timeline": null
+    },
+    {
+      "channel": "LinkedIn Sales Navigator Direct Messages",
+      "what_they_did": "Directly messaged prospects using LinkedIn Sales Navigator to reach decision-makers at software companies",
+      "actual_message_or_post": null,
+      "result": "Effective channel alongside cold email and organic content",
+      "timeline": null
+    },
+    {
+      "channel": "Twitter Direct Messages",
+      "what_they_did": "Reached out to prospects directly via Twitter DMs",
+      "actual_message_or_post": null,
+      "result": "Generated leads from engaged audience members",
+      "timeline": null
+    },
+    {
+      "channel": "Organic Social Content (Twitter)",
+      "what_they_did": "Posted consistently about video marketing for B2B SaaS companies, building personal brand and audience. People followed and eventually reached out to hire",
+      "actual_message_or_post": null,
+      "result": "Team members and contractors organically reached out wanting to work with him because they believed in what he was doing",
+      "timeline": null
+    },
+    {
+      "channel": "Paid Ads",
+      "what_they_did": "Ran paid advertising campaigns",
+      "actual_message_or_post": null,
+      "result": "Mentioned as part of top-of-funnel strategy but no specific metrics provided",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Hourly/time-based video agency model without productization",
+      "how_long_wasted": "Multiple years before finding productized service model",
+      "why_it_failed": "Hard to scale, difficult to get consistent work, limited ability to raise prices beyond hourly rates",
+      "the_moment_they_knew": "When discovering Money Twitter community and learning about productized services business model"
+    },
+    {
+      "what_failed": "Broad positioning as 'video company' instead of niche",
+      "how_long_wasted": null,
+      "why_it_failed": "Made it unclear who the product was for, slowed down customer acquisition",
+      "the_moment_they_knew": "When they progressively niched down (videos → short videos → short videos for online brands → short videos for B2B SaaS), sales immediately accelerated"
+    },
+    {
+      "what_failed": "Pricing model of individual video sales at flat fee without packaging",
+      "how_long_wasted": "Struggled to get above $12K MRR with this model",
+      "why_it_failed": "Videos alone were not sophisticated enough, ticket price was too low to move revenue forward",
+      "the_moment_they_knew": "When revenue was stuck at $12K and only increased after introducing the package model"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "4% reply rate on cold emails; not all replies convert to demos; unknown final close rate",
+    "reply_rates": "4% average reply rate for software company cold emails",
+    "other_metrics": [
+      "First video sold for $500",
+      "Average order value grew to $3,000",
+      "New packages selling for $6,000-$12,000",
+      "Monthly revenue progression: $7K → $5K → $9K → $12K → $23K → $33K",
+      "Current monthly revenue: $50,000 (bounces between $35K-$55K)",
+      "Gross profit margins: 65%",
+      "Net profit margins: 40-50%",
+      "Tech stack costs: $1,200/month",
+      "Team size: 4 people (2 full-time contractors, some fractional roles)",
+      "Pre-college earnings: $40,000-$50,000 per year (pre-tax)",
+      "Time from college dropout to first business: 3.5 years of learning with minimal earnings"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The main goal with the videos is not necessarily to directly get our clients more customers, it's more so to get the potential customers to like stop scrolling.",
+      "context": "Explaining what their video product actually does for B2B SaaS clients",
+      "useful_for": "Product positioning and messaging strategy"
+    },
+    {
+      "quote": "If I was going to choose one thing it would be switching from a scarcity mindset to an abundance mindset.",
+      "context": "Explaining the biggest factor in 10x growth from $50K/year to $50K/month",
+      "useful_for": "Founder mindset and psychological barriers section"
+    },
+    {
+      "quote": "You're being paid for your expertise not your actual time so you can sell what person A is doing for 500 an hour for five thousand dollars.",
+      "context": "Comparing productized services to hourly billing",
+      "useful_for": "Pricing strategy and business model section"
+    },
+    {
+      "quote": "The more people you say no you're not a fit then the faster you'll find people that will actually buy from you.",
+      "context": "Explaining the counterintuitive benefit of niching down",
+      "useful_for": "Customer targeting and positioning strategy"
+    },
+    {
+      "quote": "Follow what you're good at and you like doing because if you find something you're good at and you enjoy doing you're ahead of 99 of people already.",
+      "context": "Final advice on choosing a business direction",
+      "useful_for": "Founder mindset and business selection strategy"
+    },
+    {
+      "quote": "I don't have like PTO necessarily you can kind of do it when you want as long as you have some sort of system in place.",
+      "context": "Discussing flexibility of owning a business",
+      "useful_for": "Operations and systems section"
+    },
+    {
+      "quote": "If you're good at something it's a lot easier to just kind of do it every day even when you're not making any money.",
+      "context": "Explaining why he persisted during early low-income years",
+      "useful_for": "Motivation and persistence section"
+    },
+    {
+      "quote": "Be consistent and write things or make reels about things specific to what you're doing, so if it's video make educational content for Brands.",
+      "context": "Advice for creative professionals wanting to build online businesses",
+      "useful_for": "Content marketing and audience building strategy"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "VC-backed or seed/series A funded B2B SaaS software companies (similar to Stripe, payment processors, platforms)",
+    "exact_pain_being_solved": "Unable to produce engaging video content for paid ads that stops scrolling and drives demo bookings; lacking scroll-stopping video assets for customer acquisition",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "$500 per video (individual video sales)",
+    "current_price": "$3,000 average order value for packages; $6,000-$12,000 for new premium packages",
+    "pricing_mistakes": "Initial flat-fee per-video model kept revenue capped at ~$12K MRR because ticket price was too low and videos alone weren't sophisticated enough solution",
+    "pricing_evolution": "Started at $500/video → packaged multiple videos together → added retargeting ad setup and platform reformatting to packages → introduced tiered packages with upsells/downsells at $3K, $6K-$12K",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Revenue stagnation at $12K/month with individual video pricing model",
+    "what_almost_made_them_quit": "Making only $40,000-$50,000 per year pre-tax for 3.5 years after leaving college, remaining broke for extended period",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Enjoyed doing video work and was good at it; moved through learning phase by shipping work (NASCAR pit shoots, cool projects) to build resume even without high pay",
+    "counterintuitive_insight": "The more specific you get with niching down (saying no to people who aren't a fit), the faster you find paying customers. More restrictive positioning = faster growth."
+  },
+  "_meta": {
+    "source_file": "He Built A $600,000 One Person Business (with video editing).txt",
+    "extracted_at": "2026-04-04 22:18:52",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5421,
+    "output_tokens": 2420,
+    "estimated_cost_usd": 0.014017
+  }
+}

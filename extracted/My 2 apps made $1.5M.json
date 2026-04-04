@@ -1,0 +1,149 @@
+{
+  "founder_name": "Kletchi",
+  "product_name": "Social Wizard",
+  "product_category": "AI-powered social skills application",
+  "revenue_stage": "$60,000 MRR at peak for Social Wizard; $10K revenue within 2 weeks for second app (Clin/Clean Eats)",
+  "distribution_tactics": [
+    {
+      "channel": "Micro-streamer collaborations on TikTok/social platforms",
+      "what_they_did": "Identified very small streamers (100K-200K view videos) in adjacent niches (Fortnite, reaction videos, etc.). Reached out with the viral format that was working. Paid them around $120 per video to recreate the format. The format showed a pretty girl's story screenshot, then asked viewers what to say, creating pause/intrigue before demonstrating the app solving the problem.",
+      "actual_message_or_post": "Hey, this is the format that is working. A lot of people like to see videos like this. Just recreate this.",
+      "result": "One $120 video with a micro-streamer hit 2 million views and brought in tens of thousands of dollars. Scaled this across multiple creators and videos repeatedly.",
+      "timeline": "Started with one successful creator, then scaled to multiple creators over time"
+    },
+    {
+      "channel": "TikTok organic content creation",
+      "what_they_did": "Created their own content on TikTok to test viral formats before paying creators. Made videos showing the app in action with the demo format (girl's story + what to say + app generating response).",
+      "actual_message_or_post": null,
+      "result": "Found the viral format through testing multiple approaches",
+      "timeline": "Spent four weeks after first sale trying to crack distribution before finding what worked"
+    },
+    {
+      "channel": "Demo-focused content strategy",
+      "what_they_did": "Instead of selling the app directly, showed how it worked in videos. Started with a pretty girl's picture, showed viewers thinking 'what do I say?', then demonstrated the app solving that exact problem in real-time.",
+      "actual_message_or_post": "I don't know what to do. You know what? We're about to use the wizard app. Wizard app always do the trick. [Then shows generated pickup line: 'That pink dress looks like it was made just for you. Planning on stealing any hearts tonight?']",
+      "result": "Viewers didn't need to finish the video to understand the product. The demo sold itself.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First app called Casp - a social photo-sharing application in groups",
+      "how_long_wasted": null,
+      "why_it_failed": "He did not provide explicit reasons, but the app grew to a few thousand users and 20K+ pictures then failed",
+      "the_moment_they_knew": "When it eventually failed and he went to the App Store searching for something to solve his personal problem (getting dating advice)"
+    },
+    {
+      "what_failed": "Initial attempts at distribution for Social Wizard",
+      "how_long_wasted": "Four weeks",
+      "why_it_failed": "He was trying wrong formats and approaches before discovering the viral demo format",
+      "the_moment_they_knew": "When something finally stuck after four weeks of testing different approaches"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Very late January (after app store launch in early 2024, made $10 on first sale)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "600,000+ total downloads for Social Wizard",
+      "700,000+ total downloads across both apps",
+      "$10 first sale (late January)",
+      "$3,500 MRR within 2 weeks of cracking distribution",
+      "$25,000 MRR after 1 month",
+      "$250,000 cash collected by month 6",
+      "~$500,000 cash collected by end of year one",
+      "$1.5 million total revenue from both apps within 12 months",
+      "$120 paid per creator video",
+      "One $120 video reached 2 million views and generated tens of thousands in revenue",
+      "Infrastructure costs: $1-2K per month",
+      "Profit margins: over 90% after Apple's 30% cut",
+      "$10/week subscription (weekly tier)",
+      "$20/month subscription (monthly tier)",
+      "$80/year subscription (yearly tier)",
+      "Second app (Clin/Clean Eats) hit $10K revenue within 2 weeks",
+      "Second app exited to UK-based company after 4 months"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Distribution is always a show don't tell game. Demo what it does.",
+      "context": "Explaining why the streamer video worked - viewers saw the problem and solution organically",
+      "useful_for": "Distribution and marketing playbook section"
+    },
+    {
+      "quote": "I think distribution is really a show don't tell kind of game.",
+      "context": "Contrasting his approach to selling the app versus showing it working",
+      "useful_for": "Core distribution philosophy and sales messaging"
+    },
+    {
+      "quote": "You can't get this on paid ad. You can't get this on UGC.",
+      "context": "Explaining the ROI advantage of micro-creator collaborations versus traditional paid advertising",
+      "useful_for": "Channel selection and ROI analysis"
+    },
+    {
+      "quote": "Distribution is never luck. It's deterministic.",
+      "context": "Arguing that virality comes from volume and effort, not chance",
+      "useful_for": "Mindset and distribution strategy playbook"
+    },
+    {
+      "quote": "To be exceptional, by definition, you have to be the exception.",
+      "context": "Final advice about obsession and commitment needed to build successful products",
+      "useful_for": "Founder mindset and motivation section"
+    },
+    {
+      "quote": "Product development is not enough anymore. If you don't find a way to tell people about your product, you might as well not build it.",
+      "context": "Opening statement about his playbook if starting over in 2025",
+      "useful_for": "Distribution importance and product-market fit validation"
+    },
+    {
+      "quote": "You want to learn as much as possible. A lot of people outsource and burn so much money.",
+      "context": "Advice on handling creator outreach and content creation in-house first",
+      "useful_for": "Content creation and outsourcing strategy"
+    },
+    {
+      "quote": "You might have to reach out to 100 creators to get one that will work for you.",
+      "context": "Managing expectations about creator collaboration success rates",
+      "useful_for": "Scaling creator partnerships and persistence"
+    },
+    {
+      "quote": "If you're putting out 100 videos per day, that's 700 videos in a week. If one went viral, that's earned, not luck.",
+      "context": "Explaining how volume beats luck in viral content strategy",
+      "useful_for": "Content production playbook and distribution determinism"
+    },
+    {
+      "quote": "I haven't spent a dollar on marketing within the last year and we're literally still printing.",
+      "context": "Describing the profitability and sustainability of organic distribution",
+      "useful_for": "ROI and cost-efficient growth playbook"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "A girl from his high school that he became interested in through his first app (Casp), who posted personal content regularly",
+    "exact_pain_being_solved": "Guys not knowing what to say when texting girls or replying to their stories; lacking confidence in social interactions",
+    "trigger_event": "He created a backend script using LLM to generate pickup lines to text a girl after his attempted relationship didn't work out. When he showed friends at homecoming, they expressed genuine interest for the first time.",
+    "what_they_were_using_before": "Manual thinking or not responding at all; possibly asking friends for advice in conversations"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "$10/week, $20/month, $80/year for Social Wizard subscriptions",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When his first app (Casp) failed and he wasn't finding solutions in the app store for his personal problem",
+    "what_almost_made_them_quit": "When trying to crack distribution for Social Wizard - spent four weeks struggling before finding what worked",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Friends finally caring about his work at homecoming was the turning point that made him realize there might actually be something there",
+    "counterintuitive_insight": "Micro-streamers with 100K-200K view videos in adjacent niches (not his direct niche) were the right distribution channel, not large creators or traditional marketing"
+  },
+  "_meta": {
+    "source_file": "My 2 apps made $1.5M.txt",
+    "extracted_at": "2026-04-04 22:52:02",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5541,
+    "output_tokens": 2309,
+    "estimated_cost_usd": 0.013669
+  }
+}

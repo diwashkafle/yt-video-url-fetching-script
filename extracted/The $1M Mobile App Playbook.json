@@ -1,0 +1,164 @@
+{
+  "founder_name": "Steven",
+  "product_name": "Puff Count",
+  "product_category": "Mobile App - Health/Quit Vaping",
+  "revenue_stage": "$44,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "TikTok Organic",
+      "what_they_did": "Conducted 7 days of market research by scrolling TikTok, filtering by most liked videos of all time in the quit vaping niche. Documented viral videos in a spreadsheet noting the hook, storyline, and call to action. Created original videos inspired by the viral formats found. Posted one video per day consistently, focusing on volume over perfectionism. Posted videos following the proven framework of hook, problem/storyline, solution/call to action.",
+      "actual_message_or_post": null,
+      "result": "Grew PuffCount account to 120,000 followers, over 50 million views, and hundreds of thousands of app store installs, all for $0. One video got 5 million views. Another got 33,000 views showing vape being dunked in water.",
+      "timeline": "7 days of research before posting first video"
+    },
+    {
+      "channel": "Instagram Reels",
+      "what_they_did": "Downloaded TikTok videos and reposted them on Instagram Reels as part of multi-platform distribution strategy.",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "YouTube Shorts",
+      "what_they_did": "Downloaded TikTok videos and reposted them on YouTube Shorts as part of multi-platform distribution strategy.",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Twitter",
+      "what_they_did": "Downloaded TikTok videos and reposted them on Twitter as part of multi-platform distribution strategy, noting Twitter is underutilized.",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Creator Partnerships (Posted Platform)",
+      "what_they_did": "Built Posted platform to connect with creators efficiently. Created project briefs explaining the product and rules for content. Provided inspiration content from market research showing creators what was viral in the niche. Creators submitted videos for free, then Steven approved or rejected at proposed price. Only paid for videos he loved. Owned the videos and ad codes for scaling on paid ads.",
+      "actual_message_or_post": null,
+      "result": "Worked with creators ranging from 768 followers to 2.7 million followers. Paid $40-$110 per video. One creator with 552K followers made a video for $110 that got 30K views. Creator with 2.7M followers charged $110. Creator with 768 followers made content that got 53K views.",
+      "timeline": null
+    },
+    {
+      "channel": "TikTok Paid Ads",
+      "what_they_did": "Uploaded best performing organic videos to TikTok ads. Set up MMP (mobile measurement partner) like Adjust or Appsfire to send event data into the ad platform. Started by optimizing for top of funnel metrics (views) then progressively moved to clicks, installs, trials, and subscriptions. Tracked cost per click, cost per install, trial conversion rate, subscription rate, retention rate, and lifetime value.",
+      "actual_message_or_post": null,
+      "result": "Spent $82,000 total on paid ads. Scaled from $3K to $44,000 MRR. Cost per click ranged from 3 cents to 35 cents. Customer acquisition cost was $20-$24. Lifetime value was $55-$70 per customer. Achieved 1:2 CAC to LTV ratio (spent $1, got $2 back).",
+      "timeline": null
+    },
+    {
+      "channel": "Meta (Facebook) Paid Ads",
+      "what_they_did": "Ran paid ads on Facebook/Meta platform alongside TikTok ads. Noted traffic quality differences between platforms.",
+      "actual_message_or_post": null,
+      "result": "Traffic was more expensive on Meta but higher quality compared to TikTok's cheaper but lower quality traffic.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "A video with 11.6 million views and close to 1 million likes that drove almost no installs",
+      "how_long_wasted": null,
+      "why_it_failed": "No clear call to action and didn't talk about pain points. While it was great for views, followers, shares, and engagement, it didn't drive conversions.",
+      "the_moment_they_knew": "By tracking which videos drove installs versus just vanity metrics like views and likes"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "View to install rate increased when running paid ads with call to action buttons",
+    "reply_rates": null,
+    "other_metrics": [
+      "120,000 followers on TikTok",
+      "50 million+ views on TikTok",
+      "Hundreds of thousands of app store installs",
+      "$44,000 MRR at exit",
+      "$82,000 total paid ad spend",
+      "Cost per click: 3 cents to 35 cents",
+      "Customer acquisition cost: $20-$24",
+      "Lifetime value: $55-$70",
+      "CAC to LTV ratio: 1:2 (profitable)",
+      "5 million views on single viral video",
+      "33,000 views on vape-in-water video",
+      "30,000 views from creator with 552K followers",
+      "53,000 views from creator with 768 followers",
+      "11.6 million views on lowest converting video",
+      "Close to 1 million likes on lowest converting video"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Success has nothing to do with coding. Marketing should always come first.",
+      "context": "Opening statement about mobile app success and the importance of marketing",
+      "useful_for": "Core principle for SaaS playbook on priorities"
+    },
+    {
+      "quote": "If your product is not marketable, you could have the best product in the world, but if no one knows about it, you're never going to make any money.",
+      "context": "Explaining why marketing comes before product perfection",
+      "useful_for": "Go-to-market strategy section"
+    },
+    {
+      "quote": "Volume negates luck. You need to be posting as much as possible.",
+      "context": "Discussing posting strategy for organic growth",
+      "useful_for": "Content distribution and consistency tactics"
+    },
+    {
+      "quote": "The most important thing is staying consistent. Post every single day.",
+      "context": "Advising on posting frequency and consistency",
+      "useful_for": "Content strategy and scaling"
+    },
+    {
+      "quote": "All it takes is that first viral video to get you out of that 200 view jail.",
+      "context": "Explaining why reaching critical mass with one viral video matters",
+      "useful_for": "Growth milestones and momentum building"
+    },
+    {
+      "quote": "Everything is a funnel. You don't have to go straight from a view to a sale.",
+      "context": "Explaining the importance of funnel thinking in ads and content",
+      "useful_for": "Conversion optimization and paid advertising"
+    },
+    {
+      "quote": "If you can get to a 3:1 CAC to LTV ratio, congratulations. You've built a money printing machine.",
+      "context": "Describing the ideal economics of a scalable app business",
+      "useful_for": "Unit economics and profitability targets"
+    },
+    {
+      "quote": "People on TikTok do not want to be watching ads. They want to be entertained, educated, informed.",
+      "context": "Explaining how to make effective organic content on social media",
+      "useful_for": "Content strategy and audience psychology"
+    },
+    {
+      "quote": "You don't have to explain every part of your funnel for your video to be effective. All you have to do is take the person from your TikTok video to the app store.",
+      "context": "Simplifying content approach and removing explanation bloat",
+      "useful_for": "Content conciseness and direct response"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Quitting vaping. The pain points included irritability, feeling unmotivated, laying in bed crying, and coughing.",
+    "trigger_event": "Users had been wanting to quit vaping for years but had not taken action",
+    "what_they_were_using_before": "Audiobooks (like 'The Easy Way to Quit Vaping' by Allen Carr), chewing gum, mints"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "A video with massive vanity metrics (11.6 million views, close to 1 million likes) drove almost no actual installs, revealing that engagement metrics are not the same as conversion metrics and matter far less for business success than previously assumed."
+  },
+  "_meta": {
+    "source_file": "The $1M Mobile App Playbook.txt",
+    "extracted_at": "2026-04-04 22:57:15",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 7943,
+    "output_tokens": 2471,
+    "estimated_cost_usd": 0.016238
+  }
+}

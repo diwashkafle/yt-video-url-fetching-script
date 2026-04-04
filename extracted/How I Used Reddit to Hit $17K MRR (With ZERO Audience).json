@@ -1,0 +1,100 @@
+{
+  "founder_name": "Diego",
+  "product_name": "App Alchemi",
+  "product_category": "AI-powered mobile app design tool",
+  "revenue_stage": "$17K MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Step 1: Became an active Reddit user daily to understand the platform and warm up account. Step 2: Created a list of subreddits using Reddit ads tool (without paying for ads) by going to targeting section and searching for communities related to product (e.g., 'no code'). Step 3: Created organic posts with catchy headlines that provide value first (case studies, summaries) before mentioning the product. Step 4: Posted the same posts across multiple subreddits to increase volume and chances of reaching Reddit front page. Step 5: Repeated process 2-3 times per week, testing different post types (videos, case studies, etc.).",
+      "actual_message_or_post": "Posted a case study on a successful mobile app found on Twitter, summarized it, then plugged App Alchemi at the end. For stricter subreddits, linked a complementary product (like Cursor for development) alongside the product to reduce self-promotion flags.",
+      "result": "Over 1 million eyes on product with $0 marketing spend. More than 1K paying customers. 20K+ signups. 20K traffic per month.",
+      "timeline": "4 months to $17K MRR"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Reddit posts with product announcement in headline and immediate product mention",
+      "how_long_wasted": null,
+      "why_it_failed": "Posts felt pushy and unnatural. 'People don't care. They want to get some value first. They want to read something interesting and then if your product is related to that, yeah, you can plug it and then they might be interested in it.'",
+      "the_moment_they_knew": "Low engagement on example post that mentioned product right away in headline, talked about features immediately, and linked Discord without providing value first"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "1 million eyes on product from Reddit",
+      "$0 in marketing spend",
+      "1K+ paying customers",
+      "20K+ signups",
+      "20K traffic per month",
+      "$17K MRR",
+      "70% profit margins",
+      "$20/month Cursor cost",
+      "$40/month Vercel hosting cost",
+      "$2.5K/month AI API backend costs",
+      "2 weeks to build MVP",
+      "Less than 100 followers on X at time of interview",
+      "70 followers mentioned for Diego's early account state"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I don't waste time overthinking. I just go for it.",
+      "context": "About building quickly with AI tools and frameworks",
+      "useful_for": "Speed and execution section of playbook"
+    },
+    {
+      "quote": "Reddit is probably the most underrated marketing channels for two different reasons. One, you can get a lot of reach for no cost. The other reason is precise targeting.",
+      "context": "Explaining why Reddit was key to his growth",
+      "useful_for": "Channel selection and Reddit strategy foundation"
+    },
+    {
+      "quote": "The reason that most people fail on Reddit is that their posts don't feel natural.",
+      "context": "Explaining common Reddit marketing mistakes",
+      "useful_for": "What not to do on Reddit section"
+    },
+    {
+      "quote": "Speed is one of your major advantages. So take advantage of that whenever possible.",
+      "context": "Advice for solo founders and small companies",
+      "useful_for": "Founder mindset and competitive advantage section"
+    },
+    {
+      "quote": "Get a simple MVP out there and start marketing it as soon as possible.",
+      "context": "Final advice about timing and validation",
+      "useful_for": "Build and launch quickly section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "People wanting to build mobile apps pay hundreds of dollars to designers on Upwork, and each small change costs extra money",
+    "trigger_event": "Founder wanted to build his own mobile app and experienced the cost and friction firsthand",
+    "what_they_were_using_before": "Hiring designers on Upwork for mobile app design work"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "You do not need a big audience to grow a SaaS. You can build a successful business with zero followers on social media by focusing on precise niche targeting through Reddit communities."
+  },
+  "_meta": {
+    "source_file": "How I Used Reddit to Hit $17K MRR (With ZERO Audience).txt",
+    "extracted_at": "2026-04-04 22:28:20",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4089,
+    "output_tokens": 1366,
+    "estimated_cost_usd": 0.008735
+  }
+}

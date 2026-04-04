@@ -1,0 +1,188 @@
+{
+  "founder_name": "Tibo",
+  "product_name": "Revit.ai, Outrank, Super X, Postyncer, Feather",
+  "product_category": "SaaS - Video creation software, SEO software, Social media tools, Blogging tool",
+  "revenue_stage": "$700,000 MRR across five products (Revit.ai $400K MRR, Outrank $200K MRR, Super X $13K MRR, Postyncer $1.5K MRR, Feather $10K MRR)",
+  "distribution_tactics": [
+    {
+      "channel": "Product Hunt",
+      "what_they_did": "Launch products on Product Hunt as part of initial go-to-market strategy until reaching 10K revenue",
+      "actual_message_or_post": null,
+      "result": "Used to generate initial traction and awareness",
+      "timeline": "Used until 10K revenue milestone"
+    },
+    {
+      "channel": "Social media / Twitter / X",
+      "what_they_did": "Maintain active presence on socials, talk about software, build in public, direct support link to Twitter DMs until each product makes 10K per month",
+      "actual_message_or_post": null,
+      "result": "Created daily flow of people reaching out, customers felt closer to founder, enables 5-10 minute response time for fixes",
+      "timeline": "Ongoing throughout all products"
+    },
+    {
+      "channel": "Building in public",
+      "what_they_did": "Talk about software openly on social media, share updates and progress publicly",
+      "actual_message_or_post": null,
+      "result": "Grows software organically and is free; sufficient to reach 1-3K per month revenue",
+      "timeline": "Ongoing strategy"
+    },
+    {
+      "channel": "SEO",
+      "what_they_did": "Create content around industry questions, optimize for keywords people are searching for, eventually hire dedicated SEO person to scale further",
+      "actual_message_or_post": null,
+      "result": "Outrank grew from 0 to 20K per month through reading in public/content, then continued growth past 20K by doubling down on SEO with dedicated hire",
+      "timeline": "Long-term, scalable once working"
+    },
+    {
+      "channel": "Paid Ads",
+      "what_they_did": "Once organic channels are working, test paid ads. If ads work with 1K per month budget, scale incrementally to 10K or 100K with ongoing optimization",
+      "actual_message_or_post": null,
+      "result": "Outrank grew from 20K to 200K per month using ads in combination with SEO and affiliate program",
+      "timeline": "Implemented after reaching initial revenue milestones"
+    },
+    {
+      "channel": "Affiliate program",
+      "what_they_did": "Set up affiliate program and make it easy for affiliates to recommend the product",
+      "actual_message_or_post": null,
+      "result": "Contributed to Outrank growth from 20K to 200K per month alongside ads and SEO",
+      "timeline": "Scaled after reaching 20K per month"
+    },
+    {
+      "channel": "Content - Case studies and testimonials",
+      "what_they_did": "Build workflow to ship content consistently including case studies of people incredibly successful with the software, testimonials, and industry insights",
+      "actual_message_or_post": null,
+      "result": "Fuels overall growth engine and scaling",
+      "timeline": "Step 10 of playbook - once retention is strong"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Going broad too early with acquisition before achieving stickiness",
+      "how_long_wasted": null,
+      "why_it_failed": "Low retention + acquisition means 99% of new users flow away immediately after trying software; energy wasted pushing people to software they don't stick with",
+      "the_moment_they_knew": "Not explicitly stated but inferred from playbook emphasis on retention first (step 8) before going broad (step 9)"
+    },
+    {
+      "what_failed": "External shock to product viability - when Elon Musk took over X",
+      "how_long_wasted": null,
+      "why_it_failed": "Platform change killed product relevance; Tweet Hunter was making 200K per month and became obsolete",
+      "the_moment_they_knew": "When Elon Musk took over X and almost killed Tweet Hunter"
+    },
+    {
+      "what_failed": "Building features based on builder's problems rather than user problems",
+      "how_long_wasted": null,
+      "why_it_failed": "Solving wrong problems; features built for builder not for actual user needs",
+      "the_moment_they_knew": "Realized through daily user conversations that his own problems were not user problems"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "50,000 paying customers across all products",
+      "700K total monthly revenue across 5 products",
+      "20% month-over-month growth consistently for over 6 months",
+      "Revit.ai: 400K MRR with 10% MoM growth",
+      "Outrank: 200K MRR and fastest growing product, grew from 0 to 20K through content, then 20K to 200K with ads/SEO/affiliate",
+      "Super X: 13K MRR",
+      "Postyncer: 1.5K MRR",
+      "Feather: 10K MRR",
+      "90% failure rate for new products",
+      "5-10 minute response time for user-requested fixes creates immediate advocacy",
+      "Can build MVP in days or weeks using no-code tools like bubble.io or boilerplates",
+      "Can ship new product every week with compressed timeline"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "You will have a 90% failure rate. It's very hard to know for sure that you have something that people want.",
+      "context": "Explaining why building MVP quickly in days/weeks is critical step one",
+      "useful_for": "MVP and validation section - reality of failure rate in SaaS"
+    },
+    {
+      "quote": "If your mom is testing your idea, if she finds it relevant or not, there is absolutely no real knowledge that you can gain.",
+      "context": "Explaining importance of finding 5-10 relevant core target audience members for feedback",
+      "useful_for": "Customer validation - importance of relevant feedback sources"
+    },
+    {
+      "quote": "Talk to them every single day. You are looking for recurring usage and how to make people come back every day.",
+      "context": "Step four - maintaining daily communication with early users",
+      "useful_for": "Customer communication and product-market fit discovery"
+    },
+    {
+      "quote": "If someone tells you about something and you fix it in 5 to 10 minutes, they might be customers for life.",
+      "context": "Impact of fast response time on customer loyalty",
+      "useful_for": "Customer support and retention strategy"
+    },
+    {
+      "quote": "Being the user of my own product helped me become 10 times more relevant with understanding the core problem.",
+      "context": "Explaining step six - being dogfooding and eating own dog food",
+      "useful_for": "Product development and understanding customer needs"
+    },
+    {
+      "quote": "If you go broad and have low retention, you will spend a lot of energy pushing people to your software and 99% will flow away.",
+      "context": "Explaining why step eight (stickiness) must come before step nine (going broad)",
+      "useful_for": "Growth strategy - retention before acquisition"
+    },
+    {
+      "quote": "If a user takes time to complain about something on your software, it means he's committed to using it and wants you to fix it.",
+      "context": "How to interpret user complaints as signal of engagement",
+      "useful_for": "Customer feedback interpretation and retention signals"
+    },
+    {
+      "quote": "You need to have something to say about your industry, testimonials, case studies. You need this engine of creating content.",
+      "context": "Step 10 - becoming a media company",
+      "useful_for": "Content marketing and scaling strategy"
+    },
+    {
+      "quote": "If you have working ads with 1K per month budget, it's likely you can go to 10K or even 100K by keeping optimization running.",
+      "context": "Step 11 - sustainable things that scale; ads as scalable channel",
+      "useful_for": "Paid acquisition and scaling section"
+    },
+    {
+      "quote": "For each software growth is about one or two acquisition channels. Once they work, go all in on them.",
+      "context": "Step 12 - scaling what works and killing what doesn't",
+      "useful_for": "Growth focus and channel specialization"
+    },
+    {
+      "quote": "The world is moving too fast. Every day you see some new AI killing startups. This move is really about being more resilient.",
+      "context": "Explaining why he builds multiple products instead of one",
+      "useful_for": "Product portfolio strategy and risk mitigation"
+    },
+    {
+      "quote": "Your job is to deeply understand the core need of your user. Talk to your user every day.",
+      "context": "Final advice to builders",
+      "useful_for": "Core philosophy and customer understanding"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "For Revit.ai: Creating engaging videos from input text and video. For Outrank: Growing organic traffic and answering SEO questions. For Super X: Growing audience on X. For Postyncer: Posting on multiple platforms simultaneously. For Feather: Converting notion pages into a web blog.",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Scared about world moving too fast, AI news every day, products becoming obsolete",
+    "what_almost_made_them_quit": "Fear of rapid technological change. When Elon Musk took over X and killed Tweet Hunter which was making 200K per month",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Having a family with two kids and wife to support; building multiple products for resilience and sustainability",
+    "counterintuitive_insight": "User complaints are actually a positive signal of commitment and engagement, not failure. If someone complains, they care about the product and want you to fix it."
+  },
+  "_meta": {
+    "source_file": "I Built 4 SaaS Apps to $100K MRR: Here's My Exact Playbook.txt",
+    "extracted_at": "2026-04-04 22:33:45",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5348,
+    "output_tokens": 2772,
+    "estimated_cost_usd": 0.015366
+  }
+}

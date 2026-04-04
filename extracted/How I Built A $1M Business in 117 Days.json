@@ -1,0 +1,132 @@
+{
+  "founder_name": "Yaser",
+  "product_name": "Chatbase",
+  "product_category": "AI Chat Interface / Product-Led Growth SaaS",
+  "revenue_stage": "6.8 million ARR at time of interview",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter/X viral tweet with product demo",
+      "what_they_did": "Created a third tweet ever showing a streaming chat interface demo of the core product. Made the demo familiar by mimicking ChatGPT's interface with streaming text in a chat format. Minimized time to aha moment by showing exactly what the product could do in the first 20 seconds. Mentioned tools being used (Langchain, Pinecone) which were new AI companies with no customers yet, creating mutual benefit for virality.",
+      "actual_message_or_post": null,
+      "result": "Went viral, created initial traction and viral loop. The post was picked up by Langchain and Pinecone who also promoted it because they wanted to showcase their AI features being used by real people building real products.",
+      "timeline": "This was one of the earliest tweets, happened very early in the product launch"
+    },
+    {
+      "channel": "Subreddit communities (books-focused)",
+      "what_they_did": "Created free ChatGPT versions for popular books in book subreddits. Posted these free versions to gain domain authority and drive traffic to landing page where users could see the paid product offering. Did this for multiple books despite losing money on the free instances.",
+      "actual_message_or_post": null,
+      "result": "Increased domain authority, drove new users to landing page who then saw the paid offering",
+      "timeline": null
+    },
+    {
+      "channel": "Influencer outreach (free product builds)",
+      "what_they_did": "Built free ChatGPT versions for popular influencers (Paul Graham, Naval Ravikant) to drive traffic and domain authority. Similar strategy to the subreddit approach but targeting influential figures.",
+      "actual_message_or_post": null,
+      "result": "More domain authority and visibility among influential audiences",
+      "timeline": null
+    },
+    {
+      "channel": "Sponsored posts on LinkedIn",
+      "what_they_did": "When not launching a new feature, purchased sponsored posts from large LinkedIn pages to promote the product. Structured the sponsored posts well with messaging about the product.",
+      "actual_message_or_post": null,
+      "result": "$4,000 in revenue from a single sponsored post mentioned",
+      "timeline": "Done on days when no new product launch was happening"
+    },
+    {
+      "channel": "Product launches framed as new launches",
+      "what_they_did": "With every new feature release, framed it as a complete new launch rather than just a feature update. This ensured new people discovering the tweets would understand the context and not skip past it.",
+      "actual_message_or_post": null,
+      "result": "Continuous viral moments and growth from each launch announcement",
+      "timeline": "Done repeatedly over the growth period"
+    },
+    {
+      "channel": "Build in public on Twitter/X",
+      "what_they_did": "Shared daily progress on what was being built and learned. Posted consistently to build a brand and story. Included personal elements, personality, and controversial takes when genuinely believed. Created videos and posted them on X, which stood out because few were doing this.",
+      "actual_message_or_post": null,
+      "result": "Built audience from 16 followers and established personal brand",
+      "timeline": "First 2-3 months with limited views while building brand recognition"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": "Not specified, but mentioned 'two or three sales every day' early on",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Zero to 1 million ARR in 117 days",
+      "6.8 million ARR at time of interview",
+      "10,000 paying customers at $40-500/month range",
+      "600,000 registered users",
+      "Started with 16 followers on Twitter",
+      "Built to 7 million ARR in 2.5 years",
+      "$4,000 revenue from single sponsored LinkedIn post"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If I don't do this someone else will.",
+      "context": "Explaining why he decided to build Chatbase without doing validation",
+      "useful_for": "Founder mindset and decision-making section"
+    },
+    {
+      "quote": "Minimizing the seconds to like the aha moment. I think I did that well here.",
+      "context": "Explaining what made the viral tweet successful",
+      "useful_for": "Product demo and marketing messaging section"
+    },
+    {
+      "quote": "People need to see your face a lot. Preferably, if you can do videos too, post them on X.",
+      "context": "Explaining the build in public playbook",
+      "useful_for": "Content distribution and brand building section"
+    },
+    {
+      "quote": "It's better to be more personal. Share like your personal story. Have a personality.",
+      "context": "Discussing what makes content stand out on Twitter",
+      "useful_for": "Content strategy and audience building"
+    },
+    {
+      "quote": "You don't need a lot of experience to start a company. You know your situation more than me.",
+      "context": "Reflecting on what he learned building the business",
+      "useful_for": "Founder mindset and decision-making section"
+    },
+    {
+      "quote": "I wasn't thinking big enough in the beginning. Why not build the first 100 million ARR bootstrap company.",
+      "context": "Advice to his younger self about ambition",
+      "useful_for": "Founder mindset and ambition section"
+    },
+    {
+      "quote": "I would have moved a lot faster. I would have put more on the line.",
+      "context": "Reflecting on what he'd do differently",
+      "useful_for": "Execution speed and risk-taking section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Not specifically identified",
+    "exact_pain_being_solved": "Users wanted to create a ChatGPT-like interface for their own data and documents (like PDFs and books) without technical expertise",
+    "trigger_event": "The viral success of ChatGPT and the demand for similar interfaces for custom data",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Tiered pricing between $40-500 per month based on usage",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "No free tier mentioned. Stripe button on website for direct purchases. However, gave away free instances for books and influencers as a growth tactic, not as part of freemium model."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Mentions people saying 'It's just a ChatGPT wrapper, it's not going to work'",
+    "what_almost_made_them_quit": "Skepticism from others about the idea being just a ChatGPT wrapper",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "First sale and seeing 2-3 sales every day convinced him to drop out of university and commit fully",
+    "counterintuitive_insight": "There is no single blueprint for building a good business. Best practices change situation to situation. You should mostly trust your gut over generic advice because you know your situation better than anyone else giving you advice."
+  },
+  "_meta": {
+    "source_file": "How I Built A $1M Business in 117 Days.txt",
+    "extracted_at": "2026-04-04 22:21:18",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4444,
+    "output_tokens": 1953,
+    "estimated_cost_usd": 0.011367
+  }
+}

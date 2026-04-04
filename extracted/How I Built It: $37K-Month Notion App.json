@@ -1,0 +1,130 @@
+{
+  "founder_name": "Julian Nom",
+  "product_name": "Notion Forms",
+  "product_category": "Form builder for Notion users",
+  "revenue_stage": "$37,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Posted the project to Notion-related subreddits. Found subreddits dedicated to Notion where people were curious about discovering new things around the product.",
+      "actual_message_or_post": null,
+      "result": "Got quite a lot of users pretty fast",
+      "timeline": null
+    },
+    {
+      "channel": "Facebook Groups",
+      "what_they_did": "Published the project and shared it in Facebook groups related to Notion and productivity. Found many active Facebook groups for various topics including apps.",
+      "actual_message_or_post": null,
+      "result": "Found to be super useful for gaining users",
+      "timeline": null
+    },
+    {
+      "channel": "Twitter",
+      "what_they_did": "Started tweeting about the product. Found people that inspired him and interacted with them genuinely. Built relationships by engaging with others over time.",
+      "actual_message_or_post": null,
+      "result": "Followers started recognizing him and interacting back, though had a cold start issue initially",
+      "timeline": "Took time to build initial audience"
+    },
+    {
+      "channel": "Product Hunt",
+      "what_they_did": "Did a product launch on Product Hunt to get eyes on the product and backlinks.",
+      "actual_message_or_post": null,
+      "result": "Got more eyes on the product and a nice backlink, but did not get a single sale from the launch",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Product Hunt launch did not convert to sales",
+      "how_long_wasted": null,
+      "why_it_failed": "While it brought traffic and backlinks, it did not result in actual customers",
+      "the_moment_they_knew": "When reviewing results from the launch and realizing no sales came from it"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "Reached close to 100K registered users before monetizing",
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Close to 100K registered users at time of interview",
+      "$37,000 monthly recurring revenue",
+      "$400,000+ annual revenue",
+      "6 days to build initial MVP",
+      "Team of 3 fulltime and 1 parttime employee",
+      "$90 first sale from yearly subscription",
+      "4% lifetime discount offered to early users"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I just spent 6 days working on it creating like a small MVP and timing was important",
+      "context": "Describing how he built the initial Notion Forms product very quickly",
+      "useful_for": "MVP development speed and importance of timing"
+    },
+    {
+      "quote": "If you're your own user then it's definitely easier to build a great product",
+      "context": "Explaining his approach to finding and validating ideas",
+      "useful_for": "Idea validation and product-market fit"
+    },
+    {
+      "quote": "Building one platform is easier you don't have to build the community around it you can kind of cannibalize part of it",
+      "context": "Explaining why building on top of existing platforms like Notion is advantageous",
+      "useful_for": "Platform selection and business model strategy"
+    },
+    {
+      "quote": "Ship fast and try and put it in front of other people to get some feedback early",
+      "context": "His advice on validating ideas quickly",
+      "useful_for": "Rapid validation and feedback loops"
+    },
+    {
+      "quote": "The most important thing you can do is start. If you spend too much time thinking about it you'll just get demotivated",
+      "context": "His final advice to younger entrepreneurs",
+      "useful_for": "Overcoming analysis paralysis and founder mindset"
+    },
+    {
+      "quote": "As soon as you start working on it and get the first results you get the first users it really fuels your motivation",
+      "context": "Explaining the importance of taking action and getting early wins",
+      "useful_for": "Founder motivation and momentum"
+    },
+    {
+      "quote": "If you can find a smart way of doing this or make it valuable for your users to share what they did then you can create a viral loop",
+      "context": "Explaining the growth strategy that made Notion Forms viral",
+      "useful_for": "Viral growth and user-generated distribution"
+    },
+    {
+      "quote": "I really don't regret doing this that way it really helped me build a better product understand the user needs",
+      "context": "Reflecting on handling all customer support himself in the first year",
+      "useful_for": "Customer development and understanding user problems"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "The first customer to take a yearly subscription happened at night after the monetization switch was flipped. Specific identity not provided beyond 'one guy'.",
+    "exact_pain_being_solved": "Notion users needed a way to build and share forms within Notion to collect information from others",
+    "trigger_event": "Notion released their API which enabled third-party integrations. Julian saw that another database product (Airtable) had forms, so he decided to copy this feature for Notion.",
+    "what_they_were_using_before": "Notion users were likely using Airtable forms or other standalone form builders like Typeform instead of having forms integrated directly into their Notion workspace"
+  },
+  "pricing": {
+    "launch_price": "Free (no monetization at launch)",
+    "current_price": null,
+    "pricing_mistakes": "Initially priced too cheap compared to competitors like Airtable form builders. Started by matching competitor pricing and underpricing, then experimented upward.",
+    "pricing_evolution": "Started free with beta tag on premium features. Added 'Pro' tag to certain features with message 'this is free for now because it's the beta but whenever it will launch it will become a paid feature.' Eventually flipped to paid subscription model. Offered 4% lifetime discount to early users. Experimented with price increases and found minimal impact on conversion. Added more expensive plans later which helped increase revenue.",
+    "free_tier_decision": "Launched entirely free because 'it was so new and because the product was entirely free there's not even monetization in it' - people in Notion communities were okay with this approach and he was able to get quite a lot of users fast thanks to this"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When he launched monetization and flipped the switch to make features paid. Spent the day refreshing the Stripe page waiting for subscriptions but got nothing. 'I was so happy like I made $90' when the first yearly subscription came through after a long wait.",
+    "what_almost_made_them_quit": "The silence after monetization launch. No subscriptions came that first day, then nothing for 3 days after the first sale. 'I started to panic' before getting another subscription.",
+    "what_the_silence_felt_like": "The period of no subscriptions after launch was anxiety-inducing enough that he explicitly remembers 'starting to panic' - this suggests the emotional weight of the silence hit him hard.",
+    "what_kept_them_going": "Getting the first customer ($90 yearly subscription) and seeing the momentum pick up afterwards. The early user feedback and seeing the product work kept motivation high throughout development.",
+    "counterintuitive_insight": "Handling all customer support himself in the first year was initially draining (waking him up with notifications at night) but 'I really don't regret doing this that way it really helped me build a better product understand the user needs.' The downside became a major advantage."
+  },
+  "_meta": {
+    "source_file": "How I Built It: $37K-Month Notion App.txt",
+    "extracted_at": "2026-04-04 22:24:09",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5087,
+    "output_tokens": 2018,
+    "estimated_cost_usd": 0.012142
+  }
+}

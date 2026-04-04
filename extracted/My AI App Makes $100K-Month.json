@@ -1,0 +1,126 @@
+{
+  "founder_name": "Nico",
+  "product_name": "Neuroframes",
+  "product_category": "AI Music Video Generator",
+  "revenue_stage": "$100,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Hacker News",
+      "what_they_did": "Posted about the product on Hacker News approximately one week after launching it live. The product had a rough, unpolished appearance which resonated with the technical audience.",
+      "actual_message_or_post": null,
+      "result": "Reached top 6 on Hacker News on a Sunday, got 350 people visiting in the last 30 minutes, received many interesting comments, gained backlinks, and generated first internet money",
+      "timeline": "One week after launch"
+    },
+    {
+      "channel": "SEO with dedicated landing pages",
+      "what_they_did": "Created dedicated landing pages for different keywords. Used SEO tools like Ahrefs to find keywords with search volume. Created free tools that rank well on Google.",
+      "actual_message_or_post": null,
+      "result": "Free tools continue to work really well for driving traffic from Google searches",
+      "timeline": "Early on in the business"
+    },
+    {
+      "channel": "Personal branding and founder narrative",
+      "what_they_did": "Played the indie hacker solopreneur card aggressively by adding footer text stating 'no VC money just a tiny company in love with text to videos'. Put personal photo everywhere on the site. Recorded YouTube tutorials personally.",
+      "actual_message_or_post": "no VC money just a tiny company in love with text to videos",
+      "result": "People felt connected and bought from the person rather than the company, creating a flywheel effect of growing product awareness",
+      "timeline": "Throughout the journey"
+    },
+    {
+      "channel": "Reaching out to AI people",
+      "what_they_did": "Kept reaching out to people in the AI space to build connections and awareness",
+      "actual_message_or_post": null,
+      "result": "Helped spread awareness and build credibility in the AI community",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial product positioning with 'text to video for everyone' tagline",
+      "how_long_wasted": null,
+      "why_it_failed": "Too broad and required potential customers to make a mental leap to see how it applied to them. Musicians would see it and not immediately understand it was for them.",
+      "the_moment_they_knew": "When a smart friend told him that niching down to musicians specifically would make selling much easier"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "1,500 customers",
+      "100,000 monthly active users/visitors",
+      "1.5 million videos finished on the platform",
+      "$100,000 monthly revenue",
+      "$45,000 monthly GPU and text-to-video API costs",
+      "$5,000 monthly servers, storage, hosting",
+      "$1,000 monthly for Cursor",
+      "$300 monthly for Email Octopus",
+      "$200 monthly for Slack",
+      "$120 monthly for PostTalk",
+      "$110 monthly for Ahrefs",
+      "$100 monthly for Intercom",
+      "350 visitors in 30 minutes from Hacker News post"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Niching down was a huge unlock for us actually.",
+      "context": "Explaining how focusing specifically on musicians instead of positioning as a general text-to-video tool dramatically improved their business",
+      "useful_for": "Product positioning and market fit section"
+    },
+    {
+      "quote": "People buy from people and not from companies and so they felt connected to me.",
+      "context": "Explaining why putting his photo everywhere and playing the indie hacker card aggressively worked so well",
+      "useful_for": "Personal branding and founder narrative distribution section"
+    },
+    {
+      "quote": "It's incredible. With these AI tools, you feel like a superhuman. You can just build anything you want.",
+      "context": "Advising people not to be scared of technical challenges when building AI products",
+      "useful_for": "Overcoming founder fears section"
+    },
+    {
+      "quote": "There's nothing to lose. You will learn so much by switching careers that you will easily make up for it.",
+      "context": "Addressing the fear that things won't work out when making a career change",
+      "useful_for": "Founder mindset and dealing with fear section"
+    },
+    {
+      "quote": "Somebody pays for a problem solved. They don't pay for the tech around it.",
+      "context": "Final advice about what matters most when building a business",
+      "useful_for": "Customer problem identification and value proposition section"
+    },
+    {
+      "quote": "Once you have some traction as a bootstrap business you're actually much more free to make moves.",
+      "context": "Explaining advantages of being bootstrapped versus VC-funded",
+      "useful_for": "Bootstrap business strategy section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Musicians need lots of visual content for every song they release but creating visual content is hard and time-consuming",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Ran home during dinner with friends when seeing 350 people visiting in 30 minutes to keep the GPUs alive, showing his commitment and excitement",
+    "counterintuitive_insight": "Being a bootstrap company is not actually a disadvantage to VC-backed companies once you have traction, because you have more freedom to target smaller markets and make decisions without needing billion-dollar outcomes"
+  },
+  "_meta": {
+    "source_file": "My AI App Makes $100K-Month.txt",
+    "extracted_at": "2026-04-04 22:52:18",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4380,
+    "output_tokens": 1633,
+    "estimated_cost_usd": 0.010036
+  }
+}

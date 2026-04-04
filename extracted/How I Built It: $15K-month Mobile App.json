@@ -1,0 +1,117 @@
+{
+  "founder_name": "Sebastian Ro",
+  "product_name": "Habit Kit",
+  "product_category": "Mobile app - habit tracking",
+  "revenue_stage": "$15,000 MRR at time of interview",
+  "distribution_tactics": [
+    {
+      "channel": "Building in public on social media",
+      "what_they_did": "Shared journey and development process across multiple platforms including X, LinkedIn, Blue Sky, and Threads. Posted screenshots of the app in development and shared wins, failures, and successes.",
+      "actual_message_or_post": null,
+      "result": "Led to unexpected opportunities including podcast guest appearances, being featured on videos, and building good connections with other app developers",
+      "timeline": "Started during summer 2022 development, before and after launch"
+    },
+    {
+      "channel": "Apple Search Ads",
+      "what_they_did": "Ran a simple, low-budget Apple search ads campaign at $100 per month as a potential ranking boost strategy, hoping Apple favors developers who also run ads on their platform",
+      "actual_message_or_post": null,
+      "result": "Used as a ranking boost strategy",
+      "timeline": null
+    },
+    {
+      "channel": "App Store Optimization (ASO)",
+      "what_they_did": "Edited app store metadata including keywords, app name, subtitle, and screenshots to rank higher when people search for specific keywords. Put 'habit tracker' at the start of the app name. Instantly showed native review dialogue right after the first habit was checked off by a user.",
+      "actual_message_or_post": "Do you like habit kits? Please review it on the app store or something like that",
+      "result": "Achieved ranking in top five for 'habit tracker' keyword in multiple countries. Most users gave five stars when asked at first success moment. Reached 300,000 combined downloads on App Store and Google Play with over 2,000 reviews and ratings",
+      "timeline": "From launch in 2022 to interview time"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First attempt at indie app development after quitting corporate job",
+      "how_long_wasted": "6 months into 12-month runway",
+      "why_it_failed": "Had less than a dozen downloads and no clear direction or strategy",
+      "the_moment_they_knew": "After 6 months with minimal downloads, he was faced with a decision to change strategy"
+    },
+    {
+      "what_failed": "Multiple app ideas prior to Habit Kit success",
+      "how_long_wasted": null,
+      "why_it_failed": null,
+      "the_moment_they_knew": null
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "300,000 combined downloads on App Store and Google Play",
+      "Over 2,000 reviews and ratings",
+      "Ranking in top five for 'habit tracker' keyword in multiple countries",
+      "$15,000 MRR at interview time",
+      "$3,000 MRR at end of 2023",
+      "$1,000 revenue threshold mentioned as huge success",
+      "$100 per month Apple Search Ads budget",
+      "2 months to build MVP and launch",
+      "Built app in 2 months from start to launch",
+      "Less than a dozen downloads after first 6 months of indie work"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I couldn't find motivation to code on my own apps after I programmed for 8 hours on my regular job.",
+      "context": "Explaining why he quit his job to focus on indie app development",
+      "useful_for": "Mindset section - understanding the importance of full-time focus"
+    },
+    {
+      "quote": "I felt like a failure and like a success because I had at least some revenue.",
+      "context": "Reflecting on going back to his corporate job after 12 months of struggling",
+      "useful_for": "Mindset section - reframing perceived failure as learning"
+    },
+    {
+      "quote": "If you manage to secure a good ranking on the app store, you don't need a big marketing budget.",
+      "context": "Key insight about competing against larger companies",
+      "useful_for": "Distribution tactics - ASO effectiveness"
+    },
+    {
+      "quote": "I will always be my first customer and so I always know exactly what's needed.",
+      "context": "On validation approach and building products that solve own problems",
+      "useful_for": "Product validation section"
+    },
+    {
+      "quote": "Save money for sabbatical to focus on development of your app business.",
+      "context": "Advice to past self about quitting corporate job",
+      "useful_for": "Mindset and preparation section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Sebastian himself - he built the app to solve his own problem and was his first user",
+    "exact_pain_being_solved": "Users need to build and maintain daily habits with a visually appealing and simple interface",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "The app uses subscriptions handled through Revenue Cat, but specific free tier structure not detailed in transcript"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After 6 months of indie development with less than a dozen downloads, faced with a critical decision about whether to continue",
+    "what_almost_made_them_quit": "Minimal traction and revenue after 6 months of full-time effort with 12-month runway",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Changed strategy and discovered the idea that changed everything (Habit Kit). Eventually went back to corporate job but continued app business on the side, which allowed him to build foundation for success",
+    "counterintuitive_insight": "I was super surprised that I was able to compete in the App Store and Google Play with bigger companies or people that are super long on the app store by securing good rankings through ASO"
+  },
+  "_meta": {
+    "source_file": "How I Built It: $15K-month Mobile App.txt",
+    "extracted_at": "2026-04-04 22:22:13",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3854,
+    "output_tokens": 1614,
+    "estimated_cost_usd": 0.009539
+  }
+}

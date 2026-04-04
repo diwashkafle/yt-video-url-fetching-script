@@ -1,0 +1,146 @@
+{
+  "founder_name": "Jacob",
+  "product_name": "Faceless Video",
+  "product_category": "SaaS - Video Automation Platform for Social Media",
+  "revenue_stage": "$1M+ ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Created a Twitter thread advertisement about Faceless Video and spent approximately $200 to promote it",
+      "actual_message_or_post": null,
+      "result": "Hundreds of thousands of views and the thread went viral, providing significant initial traction",
+      "timeline": "Early in the business"
+    },
+    {
+      "channel": "Influencer partnerships",
+      "what_they_did": "Did not directly reach out to influencers initially, but influencers who saw their ads organically began promoting Faceless Video to their audiences because they genuinely believed their audiences would like the product",
+      "actual_message_or_post": null,
+      "result": "Major growth source with influencers promoting the product unprompted",
+      "timeline": null
+    },
+    {
+      "channel": "Word of mouth",
+      "what_they_did": "Built a product that customers enjoyed so much they recommended it to friends naturally",
+      "actual_message_or_post": null,
+      "result": "Word of mouth became one of the top five attribution sources, with customers typing 'friend' as their referral source",
+      "timeline": "Ongoing"
+    },
+    {
+      "channel": "SEO",
+      "what_they_did": "Implemented SEO strategy as part of their marketing mix",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Paid ads",
+      "what_they_did": "Ran various paid advertisement campaigns",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Organic content",
+      "what_they_did": "Created organic content to promote the product",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First music marketing agency business (Domino)",
+      "how_long_wasted": null,
+      "why_it_failed": "Income was directly correlated with time spent, making it impossible to scale beyond the founder's personal time constraints",
+      "the_moment_they_knew": "Realized that service-based businesses cannot scale without sacrificing more personal time"
+    },
+    {
+      "what_failed": "Six different SaaS ideas before Faceless Video",
+      "how_long_wasted": null,
+      "why_it_failed": "Jacob did not specify the reasons for each failure",
+      "the_moment_they_knew": "Going through six failed ideas before success with the seventh idea"
+    },
+    {
+      "what_failed": "Initial attempt to manually create faceless videos",
+      "how_long_wasted": null,
+      "why_it_failed": "Consistency was a huge problem and coming up with new ideas and editing every day became difficult to stick to",
+      "the_moment_they_knew": "Realized that manual video creation was not sustainable for daily content production"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Total number of users signed up: over 1.1 million",
+      "Time to $1M ARR: 10 months",
+      "Thousands of videos generated every single day",
+      "Some videos had well over a million views",
+      "Plenty of videos had hundreds of thousands of views",
+      "Twitter ad spend: $200 for hundreds of thousands of views",
+      "Current ARR: over $1 million"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If it ain't broke, don't fix it.",
+      "context": "Why they stayed on Bubble instead of migrating to custom code despite scaling to $1M ARR",
+      "useful_for": "Tech stack decisions and when to migrate platforms"
+    },
+    {
+      "quote": "All you need is a great idea, a functioning product, and a great go to market strategy.",
+      "context": "Explaining why Bubble was sufficient for their million-dollar business",
+      "useful_for": "MVP development and launch strategy"
+    },
+    {
+      "quote": "Failing fast is a win-win. There's no lose scenario with that.",
+      "context": "Advice about not getting too attached to ideas and testing multiple concepts",
+      "useful_for": "Founder mindset and experimentation strategy"
+    },
+    {
+      "quote": "Build from day zero optimizing for the best case scenario.",
+      "context": "Architecture and scaling advice for new founders",
+      "useful_for": "Technical architecture and scalability planning"
+    },
+    {
+      "quote": "Virality happens when the product speaks for itself and you have the proper messaging.",
+      "context": "Explaining their marketing success",
+      "useful_for": "Product-market fit and viral growth strategy"
+    },
+    {
+      "quote": "It's important to make sure that what you're pursuing is for the love of doing it.",
+      "context": "Personal advice about passion and competitive advantage",
+      "useful_for": "Founder motivation and long-term sustainability"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Users wanted to create faceless videos for social media channels on a consistent daily basis but found it difficult to come up with new ideas and edit videos manually every day",
+    "trigger_event": "Alex noticed faceless videos going extremely viral on TikTok algorithm and realized consistency and daily content creation were the main problems",
+    "what_they_were_using_before": "Manual video editing and creation, or attempting to post faceless videos inconsistently without automation"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Passion and genuine love for the business. Jacob stated that when times get hard it's easy to quit, but loving what you're doing and being obsessed with it keeps you going.",
+    "counterintuitive_insight": "Not knowing how to code might actually be a huge advantage. Also, leveraging existing skills from unrelated backgrounds (storytelling, music industry experience, advertising) was critical to their success."
+  },
+  "_meta": {
+    "source_file": "I Built a $1M SaaS 100% with No Code (Bubble).txt",
+    "extracted_at": "2026-04-04 22:36:06",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4698,
+    "output_tokens": 1747,
+    "estimated_cost_usd": 0.010746
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "founder_name": "Lots",
+  "product_name": "Multiple apps (Bible Buddy, Magic Music, Toxic Traits, Pray Screen)",
+  "product_category": "Mobile apps across AI, music, personality analysis, and productivity",
+  "revenue_stage": "10K-20K MRR per app at time of sale; 500K+ total revenue across four flips since 2022",
+  "distribution_tactics": [
+    {
+      "channel": "UGC (User-Generated Content) accounts",
+      "what_they_did": "Created multiple UGC accounts producing rage-baiting content designed to encourage scroll-backs and comments. Content was inflammatory enough to trigger engagement signals on TikTok.",
+      "actual_message_or_post": null,
+      "result": "Low cost per install (CPI) of 30-50 cents in US market for Pray Screen, described as 'unheard of'",
+      "timeline": null
+    },
+    {
+      "channel": "Meta Ads (Facebook/Instagram)",
+      "what_they_did": "Launched paid ads on Meta using hooks validated from UGC content. Used lookalike audiences based on existing email list of 1.2 million Christians.",
+      "actual_message_or_post": null,
+      "result": "30-50 cents CPI in US market; described as very low",
+      "timeline": null
+    },
+    {
+      "channel": "In-app virality (share within app, not share app)",
+      "what_they_did": "Designed shareable assets within the app that users would share to social media. Magic Music example: users created songs about friends, shared the song link (not app download link) which opened in web view with green 'Create Your Own Song' button.",
+      "actual_message_or_post": null,
+      "result": "Friend listens to song, sees button, downloads app themselves. High sharability without requiring app shares.",
+      "timeline": null
+    },
+    {
+      "channel": "Micro Acquire marketplace",
+      "what_they_did": "Listed app for sale on Micro Acquire platform when looking for buyers. Included monthly revenue figures and user metrics.",
+      "actual_message_or_post": null,
+      "result": "Bible Buddy was initially listed here; also attracted an acquirer from My First Million podcast community",
+      "timeline": null
+    },
+    {
+      "channel": "Twitter",
+      "what_they_did": "Posted about apps being for sale on Twitter directly.",
+      "actual_message_or_post": null,
+      "result": "Described as doing 'really well' for finding buyers",
+      "timeline": null
+    },
+    {
+      "channel": "My First Million podcast community (Facebook)",
+      "what_they_did": "Active in the My First Million podcast Facebook community where he shared about Bible Buddy app.",
+      "actual_message_or_post": null,
+      "result": "An acquirer found him in this community, contacted him, and eventually purchased Bible Buddy. Acquirer happened to be in London same time as Lots.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "WhatsApp infrastructure for Bible Buddy",
+      "how_long_wasted": null,
+      "why_it_failed": "WhatsApp charges 'an arm and a leg per conversation window' - costs ballooned to 15K per month",
+      "the_moment_they_knew": "When monthly bills reached 15K and became unsustainable"
+    },
+    {
+      "what_failed": "Original VC startup (prior to app flipping)",
+      "how_long_wasted": "3.5 years",
+      "why_it_failed": "Not specified in detail, but referred to as 'failing'",
+      "the_moment_they_knew": "After 3.5 years of running it, decided to shut down and pivot to building apps"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Bible Buddy, Magic Music, Toxic Traits, Pray Screen: over 1 million users total across all apps",
+      "Bible Buddy: scaled to unknown user count before sale",
+      "Magic Music: scaled to unknown user count before sale",
+      "Toxic Traits: scaled to unknown user count before sale",
+      "Pray Screen: 60% day 30 retention rate",
+      "Pray Screen: 30-50 cents CPI in US market",
+      "Total revenue from 4 app flips: over 500,000 dollars since 2022",
+      "Valuations: 2-4x EBITDA for ARR",
+      "Target MRR at sale: 10K-20K per app",
+      "Email list from Christian apps: 1.2 million",
+      "App operating costs for 10K MRR target: max 1,000 per month",
+      "Expected profit margin: 70%"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I'd rather take two to three years of profit up front than grind for a decade.",
+      "context": "Explaining his philosophy on building to sell vs building to scale",
+      "useful_for": "Mindset section on prioritizing cash exits over long-term scaling"
+    },
+    {
+      "quote": "Make the app a single player. Someone could do on their own without inviting anyone else.",
+      "context": "Explaining key principle for app design to attract buyers",
+      "useful_for": "Product design playbook"
+    },
+    {
+      "quote": "People don't share apps, they share assets within the app.",
+      "context": "Explaining viral mechanics of Magic Music and why users share songs not the app",
+      "useful_for": "Growth and distribution tactics"
+    },
+    {
+      "quote": "Only play games you can win. When you lose, know it's your fault.",
+      "context": "Final advice for building apps to sell",
+      "useful_for": "Strategic positioning and idea selection"
+    },
+    {
+      "quote": "The highest price takes the longest and falls through the most.",
+      "context": "Explaining why he sells to third-highest bidder with fast close timeline",
+      "useful_for": "Negotiation and sales strategy"
+    },
+    {
+      "quote": "Tech isn't the hard thing to build at all. There's lots more buyers who think they can market it better.",
+      "context": "Explaining why apps are highly liquid assets for flipping",
+      "useful_for": "Market positioning and why apps are sellable"
+    },
+    {
+      "quote": "Make your apps clean enough operationally when someone asks questions, you have simple answers.",
+      "context": "Common mistake founders make that kills acquisition deals",
+      "useful_for": "Operations and due diligence preparation"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "For Bible Buddy: someone in My First Million podcast community who happened to be in London at same time as Lots, reached out and acquired the app",
+    "exact_pain_being_solved": "Bible Buddy: Christians seeking emotional support and therapy through AI; Magic Music: users wanting to create AI-generated rap music about their friends; Toxic Traits: users wanting to analyze personality traits from chat screenshots; Pray Screen: users wanting to reduce phone addiction by blocking apps unless they pray first",
+    "trigger_event": "For Bible Buddy acquirer: discovered app through My First Million podcast community and found value in it for their business",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Mentioned that apps had subscription models and in-app monetization, but specific pricing structure not detailed"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When WhatsApp costs ballooned to 15K per month on Bible Buddy, realized the infrastructure approach wouldn't work",
+    "what_almost_made_them_quit": "Failed VC startup lasting 3.5 years without success; high infrastructure costs on first app",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "2022 timing when GPT was commercialized allowed him to 'ride loads of waves and learn super quickly'. Personal motivation to achieve financial freedom through cash payouts rather than waiting for VC billionaire dreams.",
+    "counterintuitive_insight": "People don't share apps themselves—they share content/assets created within apps. By designing for asset sharing instead of app sharing, virality happens naturally without requiring users to evangelize the app."
+  },
+  "_meta": {
+    "source_file": "I flipped 4 apps and made $500,000.txt",
+    "extracted_at": "2026-04-04 22:49:12",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5922,
+    "output_tokens": 2200,
+    "estimated_cost_usd": 0.013538
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "founder_name": "Dominica (Dom)",
+  "product_name": "Subgen (SubgenAI)",
+  "product_category": "AI-powered coding applications",
+  "revenue_stage": "Half million ARR at time of sale (grew from 20K MRR to 500K ARR in 3 months)",
+  "distribution_tactics": [
+    {
+      "channel": "X (Twitter)",
+      "what_they_did": "Built in public strategy - shared progress and updates on X channel to distribute landing pages and collect emails from interested people",
+      "actual_message_or_post": null,
+      "result": "All projects were based on X trends and sentiment analysis; timing and trend were key difference makers",
+      "timeline": null
+    },
+    {
+      "channel": "Landing page (yep.so)",
+      "what_they_did": "Created single landing page using yep.so, distributed on X channel, collected emails from interested people using building public strategy",
+      "actual_message_or_post": null,
+      "result": "Achieved 15% conversion rate on landing page which they considered a good benchmark",
+      "timeline": null
+    },
+    {
+      "channel": "Email outreach (hunter.io)",
+      "what_they_did": "Used hunter.io for outreach strategy to contact potential customers",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Influencer marketing (creator.io)",
+      "what_they_did": "Used creator.io to start marketing campaigns with influencers",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Reddit marketing (Leit.co)",
+      "what_they_did": "Ran Reddit marketing campaigns using Leit.co",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Paid advertising (Tiny Adz)",
+      "what_they_did": "Ran smart advertising campaigns using tiny adz.com",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "UGC creators (make ugc.ai)",
+      "what_they_did": "Worked with UGC creators using make ugc.ai for user-generated content marketing",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Quitsbot.io - document/website-based quit-related tool",
+      "how_long_wasted": "3 months",
+      "why_it_failed": "Not explicitly stated in transcript",
+      "the_moment_they_knew": "Sold for only 5K after making 1K in revenue, lowest performing product in portfolio"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "15% conversion rate on landing page considered good benchmark",
+    "reply_rates": null,
+    "other_metrics": [
+      "Pitch 2.0: 45 days to build, $300 revenue, $2,500 sale price",
+      "Oneup.ai: $7,000 revenue, $25,000 sale price after 3 months",
+      "Your cover letter.com: $7,000 sale price after 40 days",
+      "Recapg.com: $34,000 sale price after 6 months",
+      "Quitsbot.io: $1,000 revenue, $5,000 sale price after 3 months",
+      "Webdesigner.io: $1,200 revenue, $12,000 sale price after 3 months",
+      "Subgen.ai: Grew from 20K MRR to 500K ARR in 3 months, sold for nearly 3x multiple of ARR",
+      "Total: Built and sold 6-7 different apps, earned over $1 million combined"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The secret to building a successful app is timing and trend on X.",
+      "context": "Discussing what made valuable products versus ones that didn't pan out",
+      "useful_for": "Distribution strategy and market timing section"
+    },
+    {
+      "quote": "Build, scale, and sell projects - that was the challenge.",
+      "context": "Describing the core framework he followed for 3 years",
+      "useful_for": "Overall framework and methodology"
+    },
+    {
+      "quote": "You need to launch, validate and sell a micro business in 30 days.",
+      "context": "Explaining the build and sell challenge rules",
+      "useful_for": "Product launch velocity and timeline expectations"
+    },
+    {
+      "quote": "Build one key feature, send to users, ask feedback, improve, relaunch.",
+      "context": "Describing the feedback loop approach for product development",
+      "useful_for": "Product development and iteration strategy"
+    },
+    {
+      "quote": "15% conversion rate on landing page as a good benchmark.",
+      "context": "Validation stage metrics for determining product-market fit",
+      "useful_for": "Validation metrics and success indicators"
+    },
+    {
+      "quote": "Adapt yourself to different situations and change perspective if necessary.",
+      "context": "Final advice to young founders, citing example of job rejection becoming Subgen opportunity",
+      "useful_for": "Mindset and resilience section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Generate Excel formulas from plain English descriptions (Oneup.ai); Generate cover letters based on job applications (Your cover letter); Summarize videos, presentations, and docs (Recapg); Generate landing pages from prompts (Webdesigner)",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "Structured pricing strategy around sale multiples: products sold for multiples of revenue generated (e.g., Oneup.ai made $7K, sold for $25K = 3.5x multiple; Subgen sold for nearly 3x multiple of ARR)",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "2024 - was ready to leave current job and join another company, had signed contract and left house, then got call that company couldn't hire due to financial problems",
+    "what_almost_made_them_quit": "Job rejection from new company at moment he had committed to leaving",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Main goal has always been to start something from scratch and work on something bigger than traditional 9-5 job; used side projects to escape 9-5",
+    "counterintuitive_insight": "Converted a negative event (job rejection) into positive opportunity by changing perspective, which led directly to founding Subgen"
+  },
+  "_meta": {
+    "source_file": "I made $1M flipping apps.txt",
+    "extracted_at": "2026-04-04 22:49:30",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3639,
+    "output_tokens": 1851,
+    "estimated_cost_usd": 0.010315
+  }
+}

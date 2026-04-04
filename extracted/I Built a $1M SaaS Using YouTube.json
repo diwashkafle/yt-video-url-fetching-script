@@ -1,0 +1,227 @@
+{
+  "founder_name": "Vasco",
+  "product_name": "Arvo",
+  "product_category": "AI-powered SEO software",
+  "revenue_stage": "$70,000 MRR / ~$1,000,000 ARR",
+  "distribution_tactics": [
+    {
+      "channel": "YouTube - Evergreen Content",
+      "what_they_did": "Created long-form videos on evergreen topics that would continue getting views months and years after posting. Example: produced a video on 'best AI SEO writer' that ranks in YouTube search and continues generating views indefinitely.",
+      "actual_message_or_post": null,
+      "result": "One video on how to make a Wikipedia page posted 2 years ago still gets 300 views every single day and 1.2 million impressions total. 65% of traffic comes from YouTube search.",
+      "timeline": "2 years and ongoing"
+    },
+    {
+      "channel": "YouTube - News/Update Videos",
+      "what_they_did": "Created videos responding to recent news, like new Google algorithm updates, that get heavy traffic in the first 2-3 days then decline. These were used to gain subscribers and new eyeballs to funnel into products.",
+      "actual_message_or_post": null,
+      "result": "Large initial view spikes that bring new subscribers and channel attention, though views decline after 2-3 days",
+      "timeline": "Ongoing, posted whenever relevant news occurs"
+    },
+    {
+      "channel": "YouTube - Viral-Style Videos",
+      "what_they_did": "Attempted to create MrBeast-style viral videos adapted for software products, though acknowledged this was difficult to execute.",
+      "actual_message_or_post": null,
+      "result": "Difficult to execute consistently, less emphasized in final strategy",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube - Multiple Creator Channels",
+      "what_they_did": "Created multiple owned YouTube channels (Vasco SEO tips, Tim SEO guru, SEO news, etc.). Found creators on Upwork by looking for profiles with video demonstrations showing comfort on camera. Paid creators per video produced. Expanded to Portuguese and Spanish language channels with native speakers.",
+      "actual_message_or_post": null,
+      "result": "Scaled content production beyond solo capacity. Multiplied reach across languages and channel varieties.",
+      "timeline": "Implemented after initial solo success, timeline not specified"
+    },
+    {
+      "channel": "YouTube - In-Feed Ads (Paid)",
+      "what_they_did": "Took videos that performed well organically, generated views and sales, then stagnated. Ran YouTube in-feed ads (appear on YouTube homepage and right sidebar of video pages) on those videos to extend their revenue-generating lifespan.",
+      "actual_message_or_post": null,
+      "result": "Extended profitable videos' earning potential beyond their organic lifespan plateau",
+      "timeline": "Applied after organic performance stagnation"
+    },
+    {
+      "channel": "YouTube - CTAs and Tracking (UTM Parameters)",
+      "what_they_did": "Placed dedicated UTM parameters in each video link. Approximately 1% of viewers click links in descriptions. Used unique UTM to track which video drove traffic.",
+      "actual_message_or_post": null,
+      "result": "Accurate tracking of which videos converted to sales. Enabled scaling decisions on which videos to promote with paid ads.",
+      "timeline": "Implemented throughout YouTube strategy"
+    },
+    {
+      "channel": "YouTube - Coupon Code Tracking",
+      "what_they_did": "Offered a unique coupon code in each video. Viewers could click support chat and say 'Vasco told me I can get a coupon code, I came from this video, give me a coupon code' to receive tracking.",
+      "actual_message_or_post": "Hey guys, if you want to check out arvogar.com and by the way, if you want a coupon code, just click the little chat bubble at the bottom and ask the guys from support saying, 'Hey, Vasco told me I can get a coupon code. I came from this video. Give me a coupon code.'",
+      "result": "Increased tracking accuracy on conversions from specific videos",
+      "timeline": "Implemented throughout strategy"
+    },
+    {
+      "channel": "YouTube - Welcome Questionnaire Tracking",
+      "what_they_did": "Added a welcome question on signup asking 'where did you come from?' with YouTube as an option. If selected, faces of all creator channels pop up allowing users to specify which creator channel they came from.",
+      "actual_message_or_post": null,
+      "result": "Direct attribution of signups to specific YouTube creators and content",
+      "timeline": "Implemented at signup process"
+    },
+    {
+      "channel": "YouTube - CTA Placement Optimization",
+      "what_they_did": "Moved call-to-action from end of video (where few viewers watch) to beginning and middle of video. Created specific, interactive CTAs instead of generic 'check out the website' messages.",
+      "actual_message_or_post": null,
+      "result": "Significantly increased number of signups from videos",
+      "timeline": null
+    },
+    {
+      "channel": "Fiverr",
+      "what_they_did": "Sold SEO services on Fiverr marketplace after getting tired of rank-and-rent client management",
+      "actual_message_or_post": null,
+      "result": "Generated revenue from services but led to identifying marketplace gaps",
+      "timeline": "Post rank-and-rent phase"
+    },
+    {
+      "channel": "Upwork",
+      "what_they_did": "Sold SEO services on Upwork marketplace alongside Fiverr",
+      "actual_message_or_post": null,
+      "result": "Generated revenue but marketplace limitations became apparent",
+      "timeline": "Post rank-and-rent phase"
+    },
+    {
+      "channel": "YouTube Search/Google Search",
+      "what_they_did": "Created well-optimized videos. Videos ranked not just on YouTube but also in Google Search results. Wikipedia page video example gets 20% of traffic from Google search despite being a YouTube video.",
+      "actual_message_or_post": null,
+      "result": "Double traffic source - video ranks on both YouTube search and Google search. Wikipedia video gets 300 views daily, 65% from YouTube search, 20% from Google search.",
+      "timeline": "Ongoing, discovered as strategy developed"
+    },
+    {
+      "channel": "LLM Recommendations",
+      "what_they_did": "Created valuable content optimized for modern AI/LLM tools. Videos now appear in recommendations within large language models.",
+      "actual_message_or_post": null,
+      "result": "Additional discovery channel as LLMs become mainstream. Videos recommended within AI tools to users.",
+      "timeline": "Recent discovery, ongoing"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Rank and Rent SEO client management",
+      "how_long_wasted": null,
+      "why_it_failed": "Got tired of dealing with clients directly",
+      "the_moment_they_knew": "Decided to shift to marketplaces instead of direct client relationships"
+    },
+    {
+      "what_failed": "Generic marketplace strategy on Fiverr and Upwork",
+      "how_long_wasted": null,
+      "why_it_failed": "Marketplaces were missing features and functionality that would have made the business more scalable",
+      "the_moment_they_knew": "Noticed the gaps and decided to build their own marketplace (Vetted) instead"
+    },
+    {
+      "what_failed": "Relying on end-of-video CTAs",
+      "how_long_wasted": null,
+      "why_it_failed": "Most viewers don't watch videos all the way to the end, so CTAs at the end don't reach the audience",
+      "the_moment_they_knew": "A/B testing revealed that moving CTAs to beginning and middle significantly increased signups"
+    },
+    {
+      "what_failed": "Generic call-to-action messaging",
+      "how_long_wasted": null,
+      "why_it_failed": "Generic CTAs like 'go check out the website' don't drive action as effectively",
+      "the_moment_they_knew": "Testing showed that specific, interactive CTAs prompting action inside the site converted much better"
+    },
+    {
+      "what_failed": "Promoting videos with poor conversion performance using paid ads",
+      "how_long_wasted": null,
+      "why_it_failed": "Hard to track which videos actually convert on YouTube, leading to wasted ad spend on non-converting content",
+      "the_moment_they_knew": "Implemented tracking (UTM, coupons, questionnaire) to identify which videos actually drove sales before scaling ads"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_100_customers": null,
+    "time_to_10_customers": null,
+    "conversion_rates": "1% of video viewers click links in descriptions",
+    "reply_rates": null,
+    "other_metrics": [
+      "600 paying customers at time of interview",
+      "$70,000 monthly recurring revenue",
+      "~$1,000,000 annual recurring revenue",
+      "Product pricing ranges from $99 to $700 per month",
+      "Wikipedia video: 1.2 million impressions total, 300 views per day, 65% from YouTube search, 20% from Google search",
+      "2 years from launch to $70,000 MRR",
+      "Created 20-30 minute videos every single day for almost a year"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The way in which you get people to buy from you is if they know, like, and trust you.",
+      "context": "Explaining why YouTube is the best platform for building a SaaS business",
+      "useful_for": "Messaging and positioning - trust-building value of long-form video"
+    },
+    {
+      "quote": "I think as in terms of a ratio to effort to results, I think YouTube is the best one.",
+      "context": "Comparing YouTube to TikTok, blogging, Twitter, and LinkedIn for business growth",
+      "useful_for": "Channel selection - ROI comparison of platforms"
+    },
+    {
+      "quote": "You have to focus on producing money making assets.",
+      "context": "Describing the first core step of the YouTube playbook",
+      "useful_for": "Content strategy - asset-based content philosophy"
+    },
+    {
+      "quote": "Most people will watch this and won't do it. The rest will try and stop after a week.",
+      "context": "On the difficulty of posting a video every day for 45 days",
+      "useful_for": "Mindset and consistency - barrier to success is effort, not knowledge"
+    },
+    {
+      "quote": "If any viewers watching this and does a video on YouTube for 45 days, if they don't make at least $5,000, I'll just PayPal you $500.",
+      "context": "Confidence in the 45-day YouTube strategy effectiveness",
+      "useful_for": "Credibility and confidence in the system"
+    },
+    {
+      "quote": "You don't need much. You need Loom. Get the premium version so you can record in HD.",
+      "context": "On tools needed to start making YouTube content",
+      "useful_for": "Getting started - minimal tools required"
+    },
+    {
+      "quote": "I think you should put more work and more effort into the hardware than the software.",
+      "context": "Tools and equipment recommendations for content creation",
+      "useful_for": "Production setup - prioritization of resources"
+    },
+    {
+      "quote": "To be in the 1%, you have to be willing to do what the other 99% of people aren't willing to do.",
+      "context": "Final advice on building a million-dollar SaaS",
+      "useful_for": "Mindset and differentiation - commitment required"
+    },
+    {
+      "quote": "It's very difficult that you do something a lot of times for a long period of time and you don't see success.",
+      "context": "On consistency and volume leading to results",
+      "useful_for": "Persistence and compound effort"
+    },
+    {
+      "quote": "Don't think that you need to have these very polished videos. All our videos that got us from literally zero to 70k MRR just myself in my basement recording just a micro board like a whiteboard.",
+      "context": "Addressing the misconception that you need expensive production",
+      "useful_for": "Getting started - low barriers to entry"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "SEO is a tedious process that takes a lot of time. Customers want to shorten the time until they can see SEO results.",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "$99 to $700 per month with tiered pricing",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "YouTube videos rank not only on YouTube but also in Google Search results, creating a double discovery channel. Even a simple 'how to make a Wikipedia page' video posted 2 years ago still generates 300 views daily."
+  },
+  "_meta": {
+    "source_file": "I Built a $1M SaaS Using YouTube.txt",
+    "extracted_at": "2026-04-04 22:36:40",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4594,
+    "output_tokens": 3441,
+    "estimated_cost_usd": 0.017439
+  }
+}

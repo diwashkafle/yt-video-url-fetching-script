@@ -1,0 +1,133 @@
+{
+  "founder_name": "Samuel Rondo",
+  "product_name": "Multiple apps: Usimus, Story Short, Capacity.so",
+  "product_category": "SaaS - LinkedIn scraping tool, AI video generator, AI coding tool",
+  "revenue_stage": "$35,000 per month across three apps",
+  "distribution_tactics": [
+    {
+      "channel": "Google Ads",
+      "what_they_did": "Run Google Ads campaigns to validate market demand and test if the product resonates with customers. Started with ads as the first growth lever before moving to other channels.",
+      "actual_message_or_post": null,
+      "result": "Fastest way to validate and test the market, provides initial traction signal",
+      "timeline": "First thing done immediately after launch"
+    },
+    {
+      "channel": "Meta Ads (Facebook)",
+      "what_they_did": "Run Meta/Facebook Ads depending on product type. For Story Short, chose Facebook ads because all traffic from the original product came from Facebook ads, making it replicable in one week.",
+      "actual_message_or_post": null,
+      "result": "Story Short grew very fast with Facebook ads",
+      "timeline": "One week to replicate success with ads"
+    },
+    {
+      "channel": "SEO",
+      "what_they_did": "Build SEO as second phase after getting traction with ads. Use Href to analyze traffic sources of competitor products. Used SEO tools like outrank.so to automate article writing and posting on blog. Focus on products that rank via SEO in addition to ads.",
+      "actual_message_or_post": null,
+      "result": "Almost free traffic that compounds over time. Makes product more valuable if sold.",
+      "timeline": "Second phase, takes time but provides long-term compounding returns"
+    },
+    {
+      "channel": "Faceless YouTube Channels",
+      "what_they_did": "Create faceless YouTube channels that automatically publish daily UGC-style videos about the product. Built a feature in Story Short that automatically publishes videos on YouTube, TikTok, and Instagram daily. Create multiple channels talking about the product every day on autopilot.",
+      "actual_message_or_post": null,
+      "result": "Can bring crazy results over time depending on niche",
+      "timeline": "Ongoing automation, compounds over time"
+    },
+    {
+      "channel": "Affiliate Marketing",
+      "what_they_did": "Run affiliate program for all three apps, especially Story Short. Create incentive structure where affiliates earn commissions for referring customers.",
+      "actual_message_or_post": null,
+      "result": "Brings clients at fixed cost. Creates virality because many people do YouTube videos and write articles about product. People more likely to share if they earn commission. Zero results become positive through affiliate promotion.",
+      "timeline": "Ongoing program"
+    },
+    {
+      "channel": "Twitter",
+      "what_they_did": "Monitor Twitter for founders sharing MRR and Stripe screenshots in solopreneur and building public communities. Look for products that are already working and getting traction.",
+      "actual_message_or_post": null,
+      "result": "Number one source of validated product ideas with proof of traction",
+      "timeline": "Ongoing source for idea discovery"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Usimus - LinkedIn scraping email finding tool",
+      "how_long_wasted": null,
+      "why_it_failed": "Competed against big names like Apollo and Limb List. Product was difficult to maintain due to complex backend. Built without validating using the strategy he later developed.",
+      "the_moment_they_knew": "When he realized maintaining the complex backend was causing him problems and the market already had strong competitors"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Usimus: $15,000 per month revenue, 10,000 customers, $4,000 per month costs",
+      "Story Short: $20,000 per month revenue, 4,000 customers, $5,000 per month costs",
+      "Capacity.so: $900 per month revenue, 50 users",
+      "Total: $35,000 per month across three apps",
+      "Story Short cost less than Usimus because no instances needed",
+      "Capacity.so will have high costs due to instance deployment requirements"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I have one rule that is really crucial for me is to never build something that doesn't already exist and isn't already successful",
+      "context": "Explaining his core philosophy for finding product ideas",
+      "useful_for": "Idea validation framework and reducing failure risk"
+    },
+    {
+      "quote": "If they are growing with both ads and SEO, that's a very good sign because it shows a strong demand",
+      "context": "Describing how to analyze traffic sources of competitor products",
+      "useful_for": "Validation criteria for choosing which ideas to build"
+    },
+    {
+      "quote": "Simplicity is very important for me. I don't want to build a product that will make me lose sleep maintaining",
+      "context": "Explaining his criteria for technical feasibility of products",
+      "useful_for": "Product selection framework and sustainability"
+    },
+    {
+      "quote": "You just need to see what is working and build your own alternative, your own version of a product",
+      "context": "Main lesson learned from building three successful apps",
+      "useful_for": "Core business philosophy and idea sourcing strategy"
+    },
+    {
+      "quote": "Simple boring tools are what makes the most of money. You don't need to innovate.",
+      "context": "Reflection on what surprised him most while building businesses",
+      "useful_for": "Mindset shift for founders focused on innovation over validation"
+    },
+    {
+      "quote": "The best signal you can find on Twitter is when founders share their MRR screenshot or stripe screenshot",
+      "context": "Describing how to validate product ideas",
+      "useful_for": "Validation tactics and identifying proof of product-market fit"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": null,
+    "trigger_event": null,
+    "what_they_were_using_before": "For Story Short: founders were manually creating faceless videos on YouTube, TikTok, etc."
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "You don't need to innovate. You just need to see what is working and clone the idea. Build an MVP in two weeks and launch ads immediately."
+  },
+  "_meta": {
+    "source_file": "I cloned 3 apps and now make $35K-month.txt",
+    "extracted_at": "2026-04-04 22:48:50",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4320,
+    "output_tokens": 1808,
+    "estimated_cost_usd": 0.010688
+  }
+}

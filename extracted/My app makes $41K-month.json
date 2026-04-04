@@ -1,0 +1,105 @@
+{
+  "founder_name": "Joe",
+  "product_name": "Weightley",
+  "product_category": "Wait list and reservations platform",
+  "revenue_stage": "$40,000 MRR / $500,000+ ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Apple Search Ads",
+      "what_they_did": "Run ads on specific keywords to drive app downloads. Continuously allocate budget to maintain positive ROI.",
+      "actual_message_or_post": null,
+      "result": "Cost to acquire a customer is $130. Lifetime value of customers is $750-$1,000. Currently spending $500 per month on Apple Search Ads.",
+      "timeline": null
+    },
+    {
+      "channel": "Email nurture sequence",
+      "what_they_did": "Send emails with tips to get started and quick start videos. Include onboarding through Zoom and staff training of employees if necessary. Offer promotions near the end of trial periods to convert to paid.",
+      "actual_message_or_post": null,
+      "result": "High conversion from trial to paid customers through promotional offers at end of trial",
+      "timeline": null
+    },
+    {
+      "channel": "COVID pandemic expansion",
+      "what_they_did": "Pitched Weightley to retail chains that had limited capacity during COVID who needed a wait list so customers could wait outside. Deployed solution across multiple locations.",
+      "actual_message_or_post": null,
+      "result": "Put Weightley in over 700 locations around the United States and 10xed the business that year",
+      "timeline": "During COVID period"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": "Within the first week after launch, had 10 downloads",
+    "time_to_100_customers": null,
+    "conversion_rates": "Cost to acquire customer: $130. Customer lifetime value: $750-$1,000.",
+    "reply_rates": null,
+    "other_metrics": [
+      "Year 1: $0 revenue",
+      "Year 2: $14,500 revenue",
+      "Year 3: $116,000 revenue",
+      "Year 4: $186,000 revenue",
+      "Year 5: $307,000 revenue",
+      "Year 6: $354,000 revenue",
+      "Year 7: $445,000 revenue",
+      "Current year: on pace for over $500,000",
+      "Over 15,000 businesses have tried Weightley",
+      "700 paying customers in US and Canada",
+      "Over 59 million parties weight listed on wait lists since launch"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "You don't need a new idea. There's plenty of ideas out there, problems that have been solved that you could improve upon.",
+      "context": "Framework for looking for startup ideas",
+      "useful_for": "Idea validation and problem selection"
+    },
+    {
+      "quote": "When that self-doubt creeps in, when you're competing with giants, you're not sure if you can actually go forward, just keep going.",
+      "context": "Advice to younger self about perseverance",
+      "useful_for": "Founder mindset and handling doubt"
+    },
+    {
+      "quote": "Acknowledge that your doubts have no basis in reality because you cannot predict the future.",
+      "context": "Overcoming self-doubt when building",
+      "useful_for": "Mindset and emotional resilience"
+    },
+    {
+      "quote": "We compete a couple different ways. One is on price. We have a flat fee of $100 a month to unlock all the features.",
+      "context": "How Weightley competes against billion-dollar companies",
+      "useful_for": "Competitive positioning and pricing strategy"
+    },
+    {
+      "quote": "I competed with the giants like Open Table and found a little niche within that industry where I can serve the small restaurants that are underserved.",
+      "context": "Finding a niche in an existing market",
+      "useful_for": "Market positioning and niche discovery"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Small restaurants in the US and Canada that needed wait list management but were underserved by expensive solutions",
+    "exact_pain_being_solved": "Restaurants needed a simple way to manage wait lists and notify customers of their status without requiring customers to download an app or sign up for an account",
+    "trigger_event": "Joe's personal experience at a brunch restaurant where the wait list link forced him to download Yelp and create an account just to see his wait time",
+    "what_they_were_using_before": "Manual spreadsheets, Yelp wait list system, OpenTable (which charged hundreds per month plus cover fees)"
+  },
+  "pricing": {
+    "launch_price": "Free version",
+    "current_price": "$100 per month flat fee to unlock all features",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with free version in Year 1. Introduced paid in-app purchases around Year 2 (about 2 years after initial launch), which drove significant growth starting Year 3.",
+    "free_tier_decision": "Launched with a free version. Took 2 years before introducing in-app purchases which became the main monetization driver, resulting in growth from $0 to $14,500 in Year 2."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The belief to keep going despite self-doubt when competing against giants and not being sure if he could actually move forward",
+    "counterintuitive_insight": "A simple app solving one specific problem (wait lists and reservations) can successfully compete with and outperform billion-dollar companies like OpenTable and Yelp by focusing on a neglected niche (small restaurants) with better pricing, simplicity, and customer service."
+  },
+  "_meta": {
+    "source_file": "My app makes $41K-month.txt",
+    "extracted_at": "2026-04-04 22:54:03",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4064,
+    "output_tokens": 1522,
+    "estimated_cost_usd": 0.009339
+  }
+}

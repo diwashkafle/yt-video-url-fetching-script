@@ -1,0 +1,148 @@
+{
+  "founder_name": "Danny Miranda",
+  "product_name": "The Danny Miranda Podcast",
+  "product_category": "Podcast / Media",
+  "revenue_stage": null,
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Tweeted at dream guests publicly, shared blog posts about them, and used mentions strategically to get their attention. Sent direct messages to people of interest.",
+      "actual_message_or_post": "Tweeted that Gary Vaynerchuk was a dream guest, included a screenshot of a blog post written about him in 2009, which led to him following back and eventually appearing on the show.",
+      "result": "Successfully landed Gary Vaynerchuk as a guest on episode 39",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube Shorts",
+      "what_they_did": "Posted at least two YouTube shorts every single day, repurposing podcast content into short-form video clips.",
+      "actual_message_or_post": null,
+      "result": "Grew podcast listenership through increased distribution and discovery",
+      "timeline": "Ongoing, daily posting schedule"
+    },
+    {
+      "channel": "YouTube Full Videos",
+      "what_they_did": "Posted at least one full-length video (over one minute) or complete episode every single day on YouTube.",
+      "actual_message_or_post": null,
+      "result": "Consistent daily presence on the platform",
+      "timeline": "Daily"
+    },
+    {
+      "channel": "Instagram Reels",
+      "what_they_did": "Posted at least three Instagram reels every single day extracted from podcast content.",
+      "actual_message_or_post": null,
+      "result": "Expanded reach across Instagram platform",
+      "timeline": "Daily"
+    },
+    {
+      "channel": "Twitter Clips",
+      "what_they_did": "Posted at least five Twitter clips from the podcast every single day to tap into bigger conversations like entrepreneurship.",
+      "actual_message_or_post": null,
+      "result": "Increased conversation starters and audience engagement",
+      "timeline": "Daily"
+    },
+    {
+      "channel": "Direct Outreach via DMS",
+      "what_they_did": "Sent direct messages to people interested in having conversations on the podcast. Recommended sending 100 messages when starting out.",
+      "actual_message_or_post": null,
+      "result": "More people said yes than expected to come on the podcast",
+      "timeline": "Ongoing from September 2020 launch"
+    },
+    {
+      "channel": "Content Repurposing Strategy",
+      "what_they_did": "Took big concepts from episodes and chopped them down into short snippets, tapping into bigger conversations like entrepreneurship rather than promoting individual hosts.",
+      "actual_message_or_post": null,
+      "result": "People became interested in the broader topics even if unfamiliar with Danny Miranda or Pat Walls",
+      "timeline": null
+    },
+    {
+      "channel": "Anchor (Free Hosting)",
+      "what_they_did": "Used Anchor, a free podcast hosting platform, to upload and distribute podcast episodes to maintain low startup costs.",
+      "actual_message_or_post": null,
+      "result": "Distributed podcast content without additional hosting expenses",
+      "timeline": "Used from launch in September 2020 to interview date"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "30 to 50,000 downloads per month achieved",
+      "359 episodes in two and a half years (3 episodes per week)",
+      "Gary Vaynerchuk appeared on episode 39",
+      "Posts daily: 1+ full YouTube video, 2+ YouTube shorts, 3+ Instagram reels, 5+ Twitter clips"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "You underestimate the amount of people who will say yes to you. Just send 100 messages.",
+      "context": "Discussing how to get started with guest outreach for a new podcast",
+      "useful_for": "Guest acquisition and overcoming rejection fear"
+    },
+    {
+      "quote": "The odds of them saying yes are very low but if they do that's a home run.",
+      "context": "Explaining his comfort with public outreach on Twitter despite fear of rejection",
+      "useful_for": "Mindset and emotional resilience around cold outreach"
+    },
+    {
+      "quote": "I spend five to twenty hours of podcast episodes really stalking the hell out of them being my own private investigator.",
+      "context": "Describing his research process before interviewing guests",
+      "useful_for": "Guest interview preparation and becoming a great interviewer"
+    },
+    {
+      "quote": "It's not about having an amazing big time guest, marketing is something you have to do.",
+      "context": "Discussing why podcasts with big guests still fail at growing",
+      "useful_for": "Marketing strategy and distribution importance"
+    },
+    {
+      "quote": "Meditation and having presence is the key for being a successful podcaster.",
+      "context": "Discussing his daily routine and mindset practices",
+      "useful_for": "Founder mindset and sustainability"
+    },
+    {
+      "quote": "I look at each episode as going to the gym, showing up even when you don't feel like it.",
+      "context": "Explaining his approach to consistency with three episodes per week",
+      "useful_for": "Consistency and discipline"
+    },
+    {
+      "quote": "You care more than other people and that means caring about clips, guests, and giving them a good experience.",
+      "context": "Explaining how to stand out in a saturated podcast market",
+      "useful_for": "Differentiation and competitive advantage"
+    },
+    {
+      "quote": "Podcasting is only 20 years old. We're in the early days even though everyone has a podcast.",
+      "context": "Discussing the massive opportunity in podcasting",
+      "useful_for": "Market opportunity and timing"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "A friend he was already comfortable with and excited to talk to",
+    "exact_pain_being_solved": "The desire to have meaningful conversations with interesting people and share those insights",
+    "trigger_event": "He enjoyed having great phone conversations and thought: 'I would have such great phone conversations that I said I want to record this why don't I share this information even if no one listens'",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Used free tools from the beginning: free Anchor hosting, Zoom connection, Shure MV7 microphone. No pricing model mentioned for the podcast itself."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Landing Gary Vaynerchuk as a guest on episode 39 gave him confidence that he could talk to major figures and have great conversations",
+    "counterintuitive_insight": "People vastly underestimate how many high-profile individuals will say yes to appearing on a podcast. Most fear rejection prevents them from even asking."
+  },
+  "_meta": {
+    "source_file": "How To Build A $100M Podcast Empire.txt",
+    "extracted_at": "2026-04-04 22:31:05",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4417,
+    "output_tokens": 1918,
+    "estimated_cost_usd": 0.011206
+  }
+}

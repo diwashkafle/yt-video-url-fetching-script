@@ -1,0 +1,146 @@
+{
+  "founder_name": "Joseph and Teimmo",
+  "product_name": "Cedari / Setter AI",
+  "product_category": "AI appointment setter B2B SaaS",
+  "revenue_stage": "$10,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "SEO with fake landing page",
+      "what_they_did": "Created a landing page on an already-indexed warm domain with 'cold call automation' as the H1 keyword. Added a fake AI caller demo video generated with 11 Labs. Put a calendar link as call-to-action. Researched low-difficulty, high-search-volume keywords using Ahrefs. Submitted page to Google Search Console for immediate indexing.",
+      "actual_message_or_post": null,
+      "result": "Ranked on Google within a week, ranked #1 worldwide for the keyword. Got first $500 Stripe payment before writing any code.",
+      "timeline": "Validated idea in February 2024"
+    },
+    {
+      "channel": "YouTube long-form content",
+      "what_they_did": "Created long-format YouTube videos about the product and space. Used Answer the Public to find video ideas. Built trust through educational content.",
+      "actual_message_or_post": null,
+      "result": "Most customers closed had watched at least one YouTube video before jumping on a call. Built 600 subscribers on the channel.",
+      "timeline": null
+    },
+    {
+      "channel": "Free tools",
+      "what_they_did": "Built free sales script generator as a searchable tool to drive inbound traffic.",
+      "actual_message_or_post": null,
+      "result": "Generated inbound traffic from people searching for sales script solutions.",
+      "timeline": null
+    },
+    {
+      "channel": "Comparison articles",
+      "what_they_did": "Created long-form articles comparing Setter AI to big tools in the space, such as HubSpot alternatives.",
+      "actual_message_or_post": null,
+      "result": "Ranked for competitive keywords and captured intent from people evaluating alternatives.",
+      "timeline": null
+    },
+    {
+      "channel": "Direct sales calls",
+      "what_they_did": "When prospects booked demo calls from the fake landing page, they had direct sales conversations to understand needs and close on deposits.",
+      "actual_message_or_post": null,
+      "result": "Closed first customer paying $500 refundable deposit. Closed 38 paying customers by time of interview.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Building without validation",
+      "how_long_wasted": "One year",
+      "why_it_failed": "Joseph quit his job and spent a whole year building without any traction, indicating the product wasn't validated before development.",
+      "the_moment_they_knew": "They realized they had 'builder's disease' and decided to get paid before building anything."
+    },
+    {
+      "what_failed": "Paid advertising",
+      "how_long_wasted": null,
+      "why_it_failed": "Not explicitly stated why ads didn't work, but they abandoned it in favor of inbound.",
+      "the_moment_they_knew": "Switched strategy to focus on what already worked: SEO and content."
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Before writing any code, validated with first $500 payment in February 2024",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "2,000 total signups",
+      "38 paying customers",
+      "600 YouTube subscribers",
+      "$50 to $500+ per month pricing range",
+      "Biggest customer pays $5,000 per month",
+      "90+ percent margins without ads",
+      "80 percent margins with ads and freelancers",
+      "$250 per month OpenAI API cost",
+      "$500 per month max Upwork freelancer costs",
+      "$150 per month database hosting costs"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I quit my job and spent a whole year building without any traction.",
+      "context": "Describing their past experience with builder's disease before learning validation",
+      "useful_for": "Why validation before building is critical"
+    },
+    {
+      "quote": "We made $500 before we wrote a single line of code.",
+      "context": "Their validation strategy success",
+      "useful_for": "Proof that pre-launch validation works"
+    },
+    {
+      "quote": "The only way to validate is when buyers swipe their credit card.",
+      "context": "Defining what true validation means",
+      "useful_for": "Validation metrics and framework"
+    },
+    {
+      "quote": "Charge early on. Don't be afraid to charge because charging creates urgency.",
+      "context": "Final advice to other founders",
+      "useful_for": "Pricing and customer commitment strategy"
+    },
+    {
+      "quote": "Go high ticket. Sell to rich people, they pay better.",
+      "context": "Pricing strategy advice",
+      "useful_for": "Customer segmentation and pricing decisions"
+    },
+    {
+      "quote": "Most of the customers we closed came through watching at least one YouTube video.",
+      "context": "Distribution channel effectiveness",
+      "useful_for": "YouTube as growth channel"
+    },
+    {
+      "quote": "Having a job, I think, is actually an absolute advantage compared to indie hackers.",
+      "context": "Finding B2B pain points",
+      "useful_for": "Idea sourcing and market understanding"
+    },
+    {
+      "quote": "If I can rank with a fake landing page and a big company books a call, I should do this.",
+      "context": "Realizing the opportunity was real",
+      "useful_for": "Market validation signals"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "A company with a billion dollar revenue that booked a call after finding the landing page on Google",
+    "exact_pain_being_solved": "Automating cold calls and appointment setting, replacing the need for sales representatives",
+    "trigger_event": "Searching for 'cold call automation' on Google",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "$500 refundable deposit (one-time payment at launch)",
+    "current_price": "Starts at $50 per month, ranges from $50 to $5,000 per month depending on customer",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with $500 refundable deposit for pre-launch customers, then moved to recurring subscription model starting at $50/month",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": "The year Joseph spent building without traction before learning about validation",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Getting the first $500 payment validated the idea and gave them confidence to build",
+    "counterintuitive_insight": "You don't need to build anything to prove market demand exists. A fake landing page and demo video can validate demand and generate revenue before writing code."
+  },
+  "_meta": {
+    "source_file": "How We Built a $10K-mo SaaS.txt",
+    "extracted_at": "2026-04-04 22:31:56",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4456,
+    "output_tokens": 1861,
+    "estimated_cost_usd": 0.011009
+  }
+}

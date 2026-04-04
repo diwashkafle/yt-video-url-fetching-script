@@ -1,0 +1,121 @@
+{
+  "founder_name": "Thomas",
+  "product_name": "Flippa / Empire Flippers",
+  "product_category": "M&A / Business Acquisition Platform",
+  "revenue_stage": null,
+  "distribution_tactics": [
+    {
+      "channel": "Email Outreach",
+      "what_they_did": "Identify business owners via the internet, reach out via email in a human, personalized way explaining what you're doing and why their business is a good fit. Avoid generic messages.",
+      "actual_message_or_post": "Hey I'm starting out I'm looking to acquire a business yours looks like a great fit are you interested in a conversation",
+      "result": "If it's a potential good fit and they're interested, they will reply to you",
+      "timeline": null
+    },
+    {
+      "channel": "Referrals",
+      "what_they_did": "Leverage past client relationships to get introduced to larger deal opportunities. Build trust through successful smaller deals first.",
+      "actual_message_or_post": null,
+      "result": "First eight-figure deal came from a referral from a past client who had worked with them on a smaller business sale",
+      "timeline": null
+    },
+    {
+      "channel": "Books and Courses",
+      "what_they_did": "Write educational content about buying and selling websites and domains. Create online courses and membership areas teaching the process.",
+      "actual_message_or_post": null,
+      "result": "Got enough revenue from courses to pay rent. Course students then asked him to sell their businesses for them, which became the core M&A business.",
+      "timeline": null
+    },
+    {
+      "channel": "Direct Website Purchases",
+      "what_they_did": "Buy established websites that were already generating revenue, improve them, and resell them for profit. Start with smaller deals to learn the process.",
+      "actual_message_or_post": null,
+      "result": "First deal: bought for $100, sold for $500. Scaled to eventually doing eight-figure transactions regularly.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Spending time on unprofitable business activities",
+      "how_long_wasted": null,
+      "why_it_failed": "Not analyzing data to understand what actually made money. Thomas was spending 80% of his time on activities that made no money while spending only 20% on the activity that made 80% of the revenue.",
+      "the_moment_they_knew": "A business partner pointed out the Pareto principle - that he was working on four different parts of the business but only one part was generating the money."
+    },
+    {
+      "what_failed": "Assuming you need to be technical to buy and sell online businesses",
+      "how_long_wasted": null,
+      "why_it_failed": "Thomas was not technical but still successfully flipped websites and businesses. Technical knowledge was not the limiting factor.",
+      "the_moment_they_knew": "He realized he could hire technical people while he focused on sales and business development, which were his strengths."
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "First deal: $100 to $500",
+      "Course revenue: $30,000 (mentioned as reinvestment capital)",
+      "First eight-figure deal: over $10 million",
+      "M&A fee structure: 15% on small transactions, tiering down on larger deals",
+      "Valuation multiples for small businesses: 4-10x annual profit",
+      "Example business: $50,000/month revenue with $5,000/month expenses",
+      "Now regularly closes eight-figure transactions"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "All you're really trying to do is learn the process. You are not going to make your living long-term buying things for a hundred dollars and selling them for 200.",
+      "context": "Advice on starting small when you have no capital",
+      "useful_for": "Getting started with zero money section"
+    },
+    {
+      "quote": "Once you have some scale, you have to look at things very objectively. Look at the data and make a decision what is most profitable.",
+      "context": "Key learning from early business operations",
+      "useful_for": "Optimization and scaling section"
+    },
+    {
+      "quote": "Good businesses have repeat and recurring customers. It's always better to spend money making more out of customers you already have.",
+      "context": "What characteristics make a good business to buy",
+      "useful_for": "Business evaluation criteria"
+    },
+    {
+      "quote": "The thing with negotiation is you need to decide what matters to you the most. Pick your battles and give the other side some wins.",
+      "context": "Negotiation strategy for buying or selling businesses",
+      "useful_for": "Negotiation tactics section"
+    },
+    {
+      "quote": "Growing businesses have advantages. Buyers are almost always willing to pay more for a company that's growing than one that's not.",
+      "context": "What makes businesses valuable to acquirers",
+      "useful_for": "Valuation and scaling section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Course students who had read his books and watched his videos about buying and selling websites. They had already acquired their own online business but didn't know how to sell it.",
+    "exact_pain_being_solved": "Existing website and online business owners needed a way to sell their established, revenue-generating businesses. They didn't know how to navigate the sale process or find qualified buyers.",
+    "trigger_event": "Students completed his course and acquired their own websites, but then realized they needed help selling them.",
+    "what_they_were_using_before": "There were no business brokers or M&A firms serving small online business owners. Large investment banks would not even return their phone calls for deals under a certain size."
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "M&A fees: 15% on small transactions, tiering down to lower percentages on larger deals",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with flipping websites for small profits ($100-$500). Moved to book/course sales for $30,000+. Now charges percentage-based fees on M&A transactions ranging from 15% down depending on deal size.",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The ability to turn small amounts of money into larger amounts. The financial incentive of putting money on credit card at the start of the month and needing to sell by end of month to avoid interest charges.",
+    "counterintuitive_insight": "The difference between selling a $1 million business and a $20 million business isn't actually that different - it's just slightly more technical, takes more time, and involves more lawyers and accountants, but the fundamentals are the same."
+  },
+  "_meta": {
+    "source_file": "Zero to $1.1B from Flipping Websites.txt",
+    "extracted_at": "2026-04-04 23:03:03",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5457,
+    "output_tokens": 1797,
+    "estimated_cost_usd": 0.011554
+  }
+}

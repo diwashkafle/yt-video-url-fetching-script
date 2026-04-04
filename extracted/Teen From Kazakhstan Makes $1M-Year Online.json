@@ -1,0 +1,131 @@
+{
+  "founder_name": "Mark",
+  "product_name": "Design Agency (unnamed)",
+  "product_category": "Design Agency / Creative Services",
+  "revenue_stage": "$80,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "X (Twitter)",
+      "what_they_did": "Opened X account in January 2024 and started posting consistently. Spent summer 2024 creating free redesigns of big brand landing pages and posting about them publicly.",
+      "actual_message_or_post": null,
+      "result": "Reached 5-6k followers after a few months. One post about a free redesign for a brand got 110k views overnight, resulting in 10-12 call bookings. Another redesign post got 15-16 call bookings. Now has 25k followers with 25+ million views throughout the year.",
+      "timeline": "January 2024 to November 2024 (10 months)"
+    },
+    {
+      "channel": "X (Twitter) - Engagement",
+      "what_they_did": "Left 50 comments per day on other designers' posts in niche to build initial audience",
+      "actual_message_or_post": null,
+      "result": "Helped build initial follower base to start with giveaway strategy",
+      "timeline": "Early 2024"
+    },
+    {
+      "channel": "X (Twitter) - Giveaways",
+      "what_they_did": "Created giveaways offering knowledge, product, or service. Required followers to: follow account, leave comment, retweet, and they would send it via DMs. Did 3 giveaways total.",
+      "actual_message_or_post": null,
+      "result": "Grew from 500 followers to 5k followers in couple of months",
+      "timeline": "Couple of months during 2024"
+    },
+    {
+      "channel": "X (Twitter) - Free Work Strategy",
+      "what_they_did": "Found trending brands and spent significant time creating highest quality free redesigns for their websites/landing pages. Posted the before/after on X publicly. Targeted brands like Bnew Korea AI.",
+      "actual_message_or_post": null,
+      "result": "Free redesign of Aquedition.com landing page got noticed by Alex Hormosi himself who responded, resulting in post generating 15-16 call bookings. Aquedition redesign post described as 'probably the highest conversion post of my life.'",
+      "timeline": "Throughout 2024"
+    },
+    {
+      "channel": "In-person networking",
+      "what_they_did": "Flew from Kazakhstan to San Francisco for a Boat event, met the Boat team in person and showed them work",
+      "actual_message_or_post": null,
+      "result": "Boat team reached out a week later and they started working together",
+      "timeline": "2024"
+    },
+    {
+      "channel": "Content experimentation",
+      "what_they_did": "Used 3-5k follower range to test new content ideas and posts rapidly. Experimented with different content formats to see what would go viral.",
+      "actual_message_or_post": null,
+      "result": "Identified high-performing content without damaging reputation since audience small enough that failed posts wouldn't hurt credibility",
+      "timeline": "During growth phase in 2024"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Traditional job application approach - applying for UX/UI/web design roles",
+      "how_long_wasted": "Entire summer 2024",
+      "why_it_failed": "All applications were rejected",
+      "the_moment_they_knew": "When every single application failed to get hired"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "10 months (started January 2024 with X account, agency opened November 2024)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "Free redesign of brand landing page converted 10-12 call bookings from single 110k view post. Aquedition redesign post generated 15-16 call bookings per night.",
+    "reply_rates": null,
+    "other_metrics": [
+      "25k followers on X",
+      "25+ million views on X throughout the year",
+      "5-6k followers after few months of posting",
+      "500 to 5k followers growth from giveaway strategy",
+      "6-7 clients juggled per month on average",
+      "Average retainer price: $20,000/month",
+      "Revenue doubled every 2 months: $10k → $20k → $40k → $80k",
+      "Team size: 20 people",
+      "Expected to break $100k next month"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "People usually underestimate the amount of work you actually need to put in.",
+      "context": "Advice for aspiring designers/entrepreneurs",
+      "useful_for": "Mindset - Managing expectations about effort required"
+    },
+    {
+      "quote": "We help to make something that will go viral. We usually don't focus on conversions or little tweaks in landing page.",
+      "context": "Explaining what the design agency does",
+      "useful_for": "Product positioning - differentiation strategy"
+    },
+    {
+      "quote": "3 to 5k followers is actually the best range of followers you can have. You're big enough to make some of your content blow up, right?",
+      "context": "Explaining the value of experimenting at mid-size audience range",
+      "useful_for": "Growth strategy - when to experiment vs optimize"
+    },
+    {
+      "quote": "You first of all need to have an ex account. Spend a lot of time uh engaging with other people in your niche.",
+      "context": "Step one of free work strategy playbook",
+      "useful_for": "Distribution - building initial platform presence"
+    },
+    {
+      "quote": "Everything is free. Figma is free. You can pay like a 30 bucks a month for frame subscription.",
+      "context": "What tools are needed to get started",
+      "useful_for": "Startup resources - low barrier to entry"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Boat team (met at Boat event in San Francisco - they reached out after seeing his design work in person)",
+    "exact_pain_being_solved": "Getting noticed and going viral - helping brands and AI companies make work that will go viral rather than small conversion optimizations",
+    "trigger_event": "Saw his free redesign work when they met in person at Boat event",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "$20,000/month average for retainers",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Used free work strategy extensively - did free redesigns of big brand landing pages publicly on X to showcase quality and generate leads, though these were marketing/lead generation, not a sustainable free tier product offering"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": "All applications for UX/UI/web design roles were rejected during summer 2024",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Decision to pivot strategy from job applications to building portfolio through free work on X platform",
+    "counterintuitive_insight": "Audience size of 3-5k followers is actually optimal for experimentation because you're big enough to go viral but small enough that failed content won't damage reputation"
+  },
+  "_meta": {
+    "source_file": "Teen From Kazakhstan Makes $1M-Year Online.txt",
+    "extracted_at": "2026-04-04 22:55:55",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3614,
+    "output_tokens": 1961,
+    "estimated_cost_usd": 0.010735
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "founder_name": "Abhishek",
+  "product_name": "Euform",
+  "product_category": "Form builder / Typeform alternative",
+  "revenue_stage": "$11,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter, Reddit, Typeform's own forum",
+      "what_they_did": "Searched social platforms using keywords like 'X alternative' where X is the product. In this case searched for 'Typeform alternative' to find users with pain points about the existing solution.",
+      "actual_message_or_post": null,
+      "result": "Identified gaps in market including pricing complaints and missing features that users wanted",
+      "timeline": null
+    },
+    {
+      "channel": "Landing page with migration tool",
+      "what_they_did": "Created a basic landing page explaining the solution. Built a one-click migration tool where users could paste their Typeform URL and it would generate a Euform within seconds, allowing users to see the value immediately.",
+      "actual_message_or_post": null,
+      "result": "Attracted early users who could easily migrate from competitor",
+      "timeline": null
+    },
+    {
+      "channel": "Direct outreach to existing users",
+      "what_they_did": "Reached out to users from previous product (Bflow) who were using it as a conversational form builder / Typeform alternative with the new Euform solution.",
+      "actual_message_or_post": null,
+      "result": "Converted 200 existing users from previous product as early adopters",
+      "timeline": null
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "1.5 to less than 2%",
+    "reply_rates": null,
+    "other_metrics": [
+      "35,000 registered users",
+      "500+ paying customers",
+      "35,000 unique visitors per month",
+      "4 million form submissions",
+      "MVP built in 2 weeks",
+      "200+ users before hiring wife for improved landing page"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Finding the gap is something where you can take something which is already working but there are some gaps.",
+      "context": "Explaining the core strategy of finding underserved markets in existing categories",
+      "useful_for": "Idea validation and market research section"
+    },
+    {
+      "quote": "As an indie hacker, you can't create the next Uber. You need to approve the market which is already validated.",
+      "context": "Advising on why indie hackers should build in existing categories rather than invent new ones",
+      "useful_for": "Product strategy and founder mindset"
+    },
+    {
+      "quote": "The messaging is important with your app. The message about what your product does should resonate with your ideal customer.",
+      "context": "Key lesson learned from building Euform",
+      "useful_for": "Marketing and positioning section"
+    },
+    {
+      "quote": "Don't build things because you can. Search for what people are looking for and then build it.",
+      "context": "Final advice to aspiring founders",
+      "useful_for": "Founder mindset and validation"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Users from previous Bflow product who were already using it as a conversational form builder",
+    "exact_pain_being_solved": "Users wanted a Typeform alternative because Typeform recently raised their pricing and was missing conversational form features",
+    "trigger_event": "Typeform's recent price increase",
+    "what_they_were_using_before": "Typeform as their primary form builder tool"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "90% plus of features are free with a freemium model",
+    "free_tier_decision": "Used freemium model where majority of features are free. This resulted in 1.5-2% conversion rate of 35,000 users to 500+ paying customers"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "Pricing alone cannot be the only reason to build an alternative. There must be additional gaps and missing features that competitors are not solving."
+  },
+  "_meta": {
+    "source_file": "How I Built a $10K-Month SaaS (Beginner Strategy).txt",
+    "extracted_at": "2026-04-04 22:25:25",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3653,
+    "output_tokens": 1178,
+    "estimated_cost_usd": 0.007634
+  }
+}

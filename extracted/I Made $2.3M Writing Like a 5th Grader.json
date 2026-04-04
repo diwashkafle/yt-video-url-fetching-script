@@ -1,0 +1,162 @@
+{
+  "founder_name": "Mason (Cardinal Mason)",
+  "product_name": "Copy MBA",
+  "product_category": "Education / SaaS - Copywriting Training Program",
+  "revenue_stage": "Copy MBA did $1 million in 96 days; Freelance copywriting peaked at $48K/month; Agency did multiple six figures a year",
+  "distribution_tactics": [
+    {
+      "channel": "Instagram Ad Scrolling / Prospecting",
+      "what_they_did": "Scrolled through Instagram ads every 3-4 posts, identified companies running ads, found the founder on Instagram, researched their email address, sent cold emails offering copywriting services",
+      "actual_message_or_post": null,
+      "result": "Got response from a company interested in hiring for emails, ads, and blogs; landed first $2,500/month retainer client",
+      "timeline": "Early in freelance career"
+    },
+    {
+      "channel": "Cold Email Outreach",
+      "what_they_did": "After finding companies via Instagram ads, identified the founder and figured out their email address, then sent unsolicited cold emails pitching copywriting services",
+      "actual_message_or_post": null,
+      "result": "One company responded: 'Hey, Mason, thanks for reaching out. Would love to get on a call and talk about what this would look like'",
+      "timeline": null
+    },
+    {
+      "channel": "Network Building / Relationship Development",
+      "what_they_did": "Identified Chase, a well-known copywriting influencer he followed on Twitter. Got Chase's address from a team member, made a custom onesie for Chase's newborn daughter with the text 'email marketing is dead' crossed out and replaced with 'email marketing is dad'. Sent it unsolicited. Later told Chase directly: 'I'm a fan and I think I could help you a lot so if there's anything you need you let me know and I'll just write it like blogs emails tweets'",
+      "actual_message_or_post": "I'm trying not trying to pump your tires or anything but like I'm a fan and like I think I could help you a lot so like if there's anything you need you let me know and I'll just write it like blogs emails tweets",
+      "result": "Chase hired him for his first major gig; eventually co-created series 'Alex in my Inbox' together",
+      "timeline": null
+    },
+    {
+      "channel": "Content Creation / Social Media",
+      "what_they_did": "Creates content through TikTok videos, going live once or twice daily, making videos about copywriting and marketing, communicating with students and team on social platforms",
+      "actual_message_or_post": null,
+      "result": "Video mentioned had 100,000 views; drives awareness and student acquisition for Copy MBA",
+      "timeline": "Ongoing as part of daily routine"
+    },
+    {
+      "channel": "Email List",
+      "what_they_did": "Writes to email list regularly as part of morning routine, sends long messages to students",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": "Daily communication"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Starting with one-off gigs and project-based work",
+      "how_long_wasted": null,
+      "why_it_failed": "One-off projects like writing 100 product descriptions for $1,000 creates constant chasing for next client instead of predictable recurring revenue",
+      "the_moment_they_knew": "When he realized he could get recurring retainers of $2,000-$4,000/month instead, which is 'the way better way to go'"
+    },
+    {
+      "what_failed": "Trying to maximize freelance income by taking on too many clients",
+      "how_long_wasted": null,
+      "why_it_failed": "Freelance income caps out around $30K-$40K/month; to reach $100K-$500K/month you need to build something else and hire people",
+      "the_moment_they_knew": "When he realized 'you're probably not going to be a freelancer for like the rest of your life' and needed to scale beyond individual service delivery"
+    },
+    {
+      "what_failed": "His first client - a music blog",
+      "how_long_wasted": null,
+      "why_it_failed": "They made no money and paid only 1.5 cents per word, which meant $15 for 1,000 words - essentially minimum wage",
+      "the_moment_they_knew": "When he calculated the per-word rate and realized it was not viable income"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Not specified; happened relatively early when he was scrolling Instagram and cold emailing",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "First freelance client paid $2,500/month",
+      "Freelance copywriting peaked at $48K/month",
+      "Agency generated multiple six figures a year",
+      "Copy MBA did $1 million in 96 days",
+      "35 million small businesses in US alone",
+      "4,500-5,000 freelance copywriters in America",
+      "Only need 4-6 clients to make six figures as copywriter",
+      "Content video had 100,000 views",
+      "First music blog gig: 1.5 cents per word = $15 for 1,000 words",
+      "One client paying $800/month for one email per week is 'probably kind of fair'"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Copywriting is writing marketing materials for companies. Basically all communications from business to consumer is written by a copywriter.",
+      "context": "Explaining what copywriting is and why it matters",
+      "useful_for": "Defining the market opportunity and customer pain point"
+    },
+    {
+      "quote": "AI is a tool that copywriters can use to write better, write clear, think better. But people are hiring a copywriter because they don't know where to start.",
+      "context": "Addressing fears that AI will kill copywriting opportunity",
+      "useful_for": "Positioning copywriting skills as defensible against automation"
+    },
+    {
+      "quote": "You don't really need much. The bare minimum you can do copywriting with is like 40 bucks. Domain and a website.",
+      "context": "What tools are needed to start copywriting",
+      "useful_for": "Low barrier to entry narrative in playbook"
+    },
+    {
+      "quote": "Hundreds thousands of people are using this model to make money. It's the way better way to go.",
+      "context": "Advocating for retainer-based recurring revenue over one-off projects",
+      "useful_for": "Monetization strategy section"
+    },
+    {
+      "quote": "To get good fast you just have to write so much. I was like cracked out just writing 8 hours a day straight.",
+      "context": "Advice on skill development speed",
+      "useful_for": "Founder work ethic and hustle narrative"
+    },
+    {
+      "quote": "If you give someone 10 hours to do a task, it's going to take them 10 hours. But if you give them 1 hour, it will take them about an hour.",
+      "context": "How adding more clients forces efficiency rather than proportional time increase",
+      "useful_for": "Productivity and scaling insights"
+    },
+    {
+      "quote": "Instead of squeezing juice out of being a freelancer, work with a couple dozen companies over 2-3 years to learn how different businesses work.",
+      "context": "Transition strategy from freelance to agency",
+      "useful_for": "Growth playbook for scaling beyond freelance ceiling"
+    },
+    {
+      "quote": "Don't be afraid of what you think is going to happen. Just try it and see. Nothing's ever that bad.",
+      "context": "Advice to younger self about overcoming hesitation",
+      "useful_for": "Mindset section for first-time entrepreneurs"
+    },
+    {
+      "quote": "Every single thing that I've done has led to this exact moment. I wouldn't change anything.",
+      "context": "Reflecting on past mistakes and their value",
+      "useful_for": "Resilience and learning from failure narrative"
+    },
+    {
+      "quote": "The regret of sending the wrong message to a client or prospect - every single thing has led to this exact moment.",
+      "context": "Normalizing small failures as part of the journey",
+      "useful_for": "Permission structure for founders to move fast"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "A company found via Instagram ads that Mason cold emailed after identifying the founder. They wanted help writing emails, ads, and blogs.",
+    "exact_pain_being_solved": "Companies need someone to write their marketing materials (emails, ads, social posts) but don't know where to start and don't have the skill in-house",
+    "trigger_event": "The company was actively running ads on Instagram, indicating they were in growth mode and needed marketing support",
+    "what_they_were_using_before": "Implied they were either writing copy in-house poorly, not writing any copy, or using internal staff without copywriting expertise"
+  },
+  "pricing": {
+    "launch_price": "His first client: $2,500/month retainer for emails, ads, and blogs",
+    "current_price": null,
+    "pricing_mistakes": "Early on he took one-off project work at rates like 1.5 cents per word ($15 for 1,000 words) before realizing retainer model was better; music blog gig was essentially minimum wage",
+    "pricing_evolution": "Moved from per-word rates on one-off projects to monthly retainers ($2,500-$4,000/month range mentioned as standard for recurring work). Noted that $800/month for one email per week is 'probably kind of fair'",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When he got his first client quote of $2,500/month and felt imposter syndrome: 'To me, bro, like that was like a year of income for me. I felt like I like snuck in somewhere and I was like, That is imposter syndrome'",
+    "what_almost_made_them_quit": "Taking the first client too seriously and overdressing for the call shows initial nervousness, but no explicit moment of almost quitting is mentioned",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Fell in love with copywriting 'at first sight'; gave himself a pep talk early on: 'All right, if I'm going to do this, let's do it, right?'; desire to make as many people wealthy as possible",
+    "counterintuitive_insight": "That you can earn six figures as a copywriter with only 4-6 clients on retainer, not hundreds of clients; that adding more clients forces efficiency rather than proportional time increase; that there are 35 million small businesses but only 4,500-5,000 copywriters in America so the market is wide open"
+  },
+  "_meta": {
+    "source_file": "I Made $2.3M Writing Like a 5th Grader.txt",
+    "extracted_at": "2026-04-04 22:39:39",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5059,
+    "output_tokens": 2799,
+    "estimated_cost_usd": 0.015243
+  }
+}

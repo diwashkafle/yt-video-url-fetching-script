@@ -1,0 +1,115 @@
+{
+  "founder_name": "Alex Pettis",
+  "product_name": "Syndicate",
+  "product_category": "Venture Capital / Investment Platform",
+  "revenue_stage": null,
+  "distribution_tactics": [
+    {
+      "channel": "Co-syndication with other Syndicate leads",
+      "what_they_did": "Partnered with other Syndicate managers who had larger allocations than they could fill, combining deal flow and investor bases to complete larger rounds together",
+      "actual_message_or_post": null,
+      "result": "Significant increase in deal volume and capital deployment, described as the point when 'things really started to take off'",
+      "timeline": "End of 2020, past 3.5 years of major growth"
+    },
+    {
+      "channel": "Relationship building with Venture Capital funds",
+      "what_they_did": "Built a personal brand as 'deal flow hustle guy' by sharing deals with VCs, learning what deals they wanted to see and how they thought about investing, grinding for a couple years before getting access to their deal flow",
+      "actual_message_or_post": null,
+      "result": "Gained access to deals alongside VCs when they lead rounds or set terms; some VCs now proactively share unique deal access",
+      "timeline": "Couple years of deal sharing before VCs reciprocated with access"
+    },
+    {
+      "channel": "Portfolio founder referrals",
+      "what_they_did": "Built relationships with invested founders by being helpful and easy to work with, enabling them to refer founder friends to the Syndicate",
+      "actual_message_or_post": null,
+      "result": "Access to deals early on and in a positive light through trusted founder networks",
+      "timeline": null
+    },
+    {
+      "channel": "Angel investor networks",
+      "what_they_did": "Built relationships with angel investors, who take small slivers of rounds and are non-competitive; sourced deals their way and they reciprocated by sharing their own deals",
+      "actual_message_or_post": null,
+      "result": "Additional deal flow and shared access to deals angels were participating in or had participated in",
+      "timeline": null
+    },
+    {
+      "channel": "Investor base sourcing",
+      "what_they_did": "Leveraged the investor base (founders, CEOs, heads of product/engineering/sales, small business owners) to source new deals since these investors often have unique market exposure",
+      "actual_message_or_post": null,
+      "result": "Access to deals through portfolio investors' professional networks",
+      "timeline": null
+    },
+    {
+      "channel": "Direct founder outreach and meetings",
+      "what_they_did": "Met founders for coffee on weekends and scheduled early morning and late evening meetings to build relationships and learn about their companies",
+      "actual_message_or_post": null,
+      "result": "Secured allocations in companies when they were raising, built relationships that enabled future deal access",
+      "timeline": "Early mornings and evenings while maintaining full-time job"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "270+ companies invested in",
+      "60 million dollars total capital deployed",
+      "First deal: $1,000 invested, company later raised at $500 million valuation (2,000-3,000% return)",
+      "First deal details: $2 million round at $6 million valuation, deployed $150,000 as final tranche",
+      "70% time allocation to full-time job, 30% to Syndicate side hustle"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Most VCs aren't going to give a shit about me, my check is small, but if you source a deal they do, the relationship changes.",
+      "context": "Explaining how to build relationships with VCs as a small individual investor",
+      "useful_for": "Relationship building strategy for unknown investors accessing deal flow"
+    },
+    {
+      "quote": "When I say big winner I mean 50, 100, 250X ROI in your investment and that company makes up for the other 10-20-30 losers.",
+      "context": "Explaining venture capital returns and portfolio diversification strategy",
+      "useful_for": "Risk and return expectations for early-stage startup investing"
+    },
+    {
+      "quote": "I'm not built like an institutional fund with management fees to work 9-5, so piggybacking on tier one funds that lead and underwrite deals is important.",
+      "context": "Explaining their diligence approach as a part-time operator",
+      "useful_for": "Deal evaluation criteria for individual syndicate leads"
+    },
+    {
+      "quote": "The earlier and faster you build a network, the quicker you'll show success in this venture capital ecosystem.",
+      "context": "Advice to founders wanting to start their own syndicate",
+      "useful_for": "Early growth strategy advice for new syndicate leads"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Accredited investors who wanted exposure to early-stage venture deals but lacked direct access and relationships with founders",
+    "exact_pain_being_solved": "Inability to invest in early-stage startups with small capital amounts ($1,000+) and lack of access to deal flow and founder relationships needed to get on cap tables of quality companies",
+    "trigger_event": "Investor desire to diversify net worth beyond single company equity stakes and access to venture capital returns previously only available to high net worth individuals or institutional funds",
+    "what_they_were_using_before": "Limited to either backing established VC funds with high minimums or having no access to early-stage deal flow"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Minimum investment of $1,000 per deal with 20% carried interest (founder takes 20% of profits above principal)",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Long-term vision of being known as a top syndicate lead in a growing category, and belief in the bigger opportunity ahead",
+    "counterintuitive_insight": "Pay it forward mentality with deal sharing and VC relationships - spending years sharing deals with VCs with no immediate reciprocation, until eventually they became proactive about keeping you top of mind and sharing unique deal access"
+  },
+  "_meta": {
+    "source_file": "I Became A Venture Capitalist With Only $1,000.txt",
+    "extracted_at": "2026-04-04 22:32:59",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4996,
+    "output_tokens": 1694,
+    "estimated_cost_usd": 0.010773
+  }
+}

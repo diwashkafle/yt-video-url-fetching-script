@@ -1,0 +1,157 @@
+{
+  "founder_name": "Alejandro and Mario",
+  "product_name": "Push School",
+  "product_category": "Fitness/Productivity App",
+  "revenue_stage": "$30,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "TikTok",
+      "what_they_did": "Created a fake product demo video using AI push-up detection footage found on YouTube, showing a phone placed against a wall to detect push-ups, with visual demonstration of the value proposition. Posted daily videos validating ideas until one took off.",
+      "actual_message_or_post": "Hook: 'What if you could stop your doom scrolling addiction by doing 20 push-ups'",
+      "result": "One video got 80,000 views and 500 comments begging them to build the app. One video got 6 million views and converted to around 10K MRR.",
+      "timeline": "Posted daily until one video went viral"
+    },
+    {
+      "channel": "TikTok - Launch Video",
+      "what_they_did": "Posted another TikTok video announcing the app was free for all users who downloaded within the first week.",
+      "actual_message_or_post": "App would be free for users downloading within first week",
+      "result": "Got 20k to 30k downloads from that single video",
+      "timeline": "After building 2-week MVP"
+    },
+    {
+      "channel": "Discord Community",
+      "what_they_did": "Created a Discord community to keep early users updated before the app was fully built and to convert potential customers into users.",
+      "actual_message_or_post": null,
+      "result": "Provided traction that was important for launch",
+      "timeline": "Created while building MVP"
+    },
+    {
+      "channel": "Organic Content - Post-Launch",
+      "what_they_did": "Posted organic content themselves, experimenting with different formats daily until finding what goes viral repeatedly. Scaled from launch until reaching 5-10k MRR.",
+      "actual_message_or_post": null,
+      "result": "Scaled to 30k revenue per month through organic formats",
+      "timeline": "From launch until scaling to 30k MRR"
+    },
+    {
+      "channel": "Paid Ads and Influencer Collabs",
+      "what_they_did": "After reaching 5-10k MRR through organic, scaled using paid ads and influencer collaborations.",
+      "actual_message_or_post": null,
+      "result": "Seeing extremely good results with ads",
+      "timeline": "After organic reached 5-10k MRR"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Building without distribution strategy",
+      "how_long_wasted": "Months of creating TikTok videos without knowing audience or approach",
+      "why_it_failed": "Spent months making TikToks without really knowing what audience to build it for or how to do it",
+      "the_moment_they_knew": "Hit a wall with distribution after building a silly app that reached 5 million downloads"
+    },
+    {
+      "what_failed": "Building the product before validating through content",
+      "how_long_wasted": null,
+      "why_it_failed": "The biggest mistake most founders make is they build first and then they try to market later",
+      "the_moment_they_knew": "Learning from previous startup failures that ignored distribution"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_100_customers": null,
+    "time_to_10_customers": null,
+    "conversion_rates": "4,000 paying customers out of 300,000 downloads",
+    "reply_rates": null,
+    "other_metrics": [
+      "300,000 downloads across App Store and Play Store",
+      "4,000 paying customers",
+      "One viral video got 80,000 views",
+      "One video got 500 comments asking them to build the app",
+      "One video got 6 million views converting to 10K MRR",
+      "20k to 30k downloads from launch video",
+      "App built in 2 weeks",
+      "MVP had only 3 screens",
+      "Launched 4 months ago at time of interview",
+      "$30 per year pricing",
+      "$30,000 monthly revenue"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I basically made a fake product demo and it got 80K views.",
+      "context": "Describing how they validated the idea before building the actual app",
+      "useful_for": "Validation strategy and content-first approach"
+    },
+    {
+      "quote": "The biggest mistake most founders make is they build first and then they try to market later.",
+      "context": "Explaining why their reverse approach was successful",
+      "useful_for": "Foundational principle of content-first strategy"
+    },
+    {
+      "quote": "All revenue at the beginning came from organic content.",
+      "context": "Discussing their early growth channels",
+      "useful_for": "Growth and distribution tactics"
+    },
+    {
+      "quote": "Before you can open social media, you literally need to do a short workout like push-ups.",
+      "context": "Explaining core product functionality",
+      "useful_for": "Product positioning and pain point articulation"
+    },
+    {
+      "quote": "People don't really care how you solve the problem. It's just that you solve the problem.",
+      "context": "Explaining why showing the benefit matters more than product mechanics",
+      "useful_for": "Video content creation and messaging strategy"
+    },
+    {
+      "quote": "If you cannot explain your app in three words, it's too complex for the short attention span of TikTok users.",
+      "context": "Step two of their viral idea process",
+      "useful_for": "Product positioning and simplicity principle"
+    },
+    {
+      "quote": "Build your consumer product with distribution in mind first and foremost.",
+      "context": "Final advice to other founders",
+      "useful_for": "Core strategic principle and mindset"
+    },
+    {
+      "quote": "It will literally make your life 10 times easier in the long run.",
+      "context": "On building with distribution in mind first",
+      "useful_for": "Strategic prioritization messaging"
+    },
+    {
+      "quote": "Doom scrolling is a growing problem and many people are actually looking for a solution.",
+      "context": "Explaining why their video resonated",
+      "useful_for": "Market validation and problem relevance"
+    },
+    {
+      "quote": "One video got 500 comments begging me to build this up.",
+      "context": "Describing the demand signal that validated the idea",
+      "useful_for": "Validation metrics and customer demand signals"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "People struggling with doom scrolling addiction who wanted to replace it with fitness",
+    "exact_pain_being_solved": "Wasting life doom scrolling on social media while being unable to build fitness habits",
+    "trigger_event": "Growing awareness of social media addiction and desire to break the cycle while getting fit",
+    "what_they_were_using_before": "Manual willpower or other app blockers that didn't provide the fitness incentive"
+  },
+  "pricing": {
+    "launch_price": "Free for first week of launch, then hard paywall",
+    "current_price": "$30 per year",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with free launch week to get initial users, then switched to hard paywall of $30/year",
+    "free_tier_decision": "Used free tier for first week of launch only. Everyone else faced a hard paywall. This was intentional validation that people would pay."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Spent months creating videos without knowing audience direction",
+    "what_almost_made_them_quit": "Hit a wall with distribution after building a silly app that reached 5 million downloads but had no way to monetize or market it",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Decision to master virality first before building, finding early success with viral videos, and seeing community demand in comments",
+    "counterintuitive_insight": "Building a fake product demo that went viral before building the actual app was more effective than building first and marketing second"
+  },
+  "_meta": {
+    "source_file": "How We Grew Our App to $30K-Month - (done posted in X howtogrowsaas).txt",
+    "extracted_at": "2026-04-04 22:32:17",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4765,
+    "output_tokens": 2109,
+    "estimated_cost_usd": 0.012248
+  }
+}

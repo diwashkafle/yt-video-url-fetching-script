@@ -1,0 +1,158 @@
+{
+  "founder_name": "Angus Chang",
+  "product_name": "Bank Statement Converter",
+  "product_category": "SaaS / Financial Data Tool",
+  "revenue_stage": "$40,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Google Search Ads",
+      "what_they_did": "Bought Google search ads to drive traffic to the website and get people to upload bank statements",
+      "actual_message_or_post": null,
+      "result": "Got initial users and validated the problem. However, spent $1,000 on ads to bring in $300 in sales. Never achieved profitability despite significant optimization efforts.",
+      "timeline": "About 6 months of running ads before stopping"
+    },
+    {
+      "channel": "Blogging and Building in Public",
+      "what_they_did": "Wrote blog posts and shared progress on social media (Twitter implied)",
+      "actual_message_or_post": null,
+      "result": "Got a lot of attention but very few actual users, as target users didn't appear to use Twitter or read the blog",
+      "timeline": null
+    },
+    {
+      "channel": "Cold Email",
+      "what_they_did": "Sent cold emails to potential customers over a 3-month period",
+      "actual_message_or_post": null,
+      "result": "Got one sale and annoyed many people with angry messages in return",
+      "timeline": "3 months"
+    },
+    {
+      "channel": "Organic / Word of Mouth",
+      "what_they_did": "Stopped paying for ads and focused on improving the product based on customer feedback. Customers complained about things and he fixed them.",
+      "actual_message_or_post": null,
+      "result": "Started getting 2-3 new signups per day from organic users. This became the primary growth driver.",
+      "timeline": "After 6 months of paid ads, switched to this approach"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Google Search Ads",
+      "how_long_wasted": "6 months",
+      "why_it_failed": "Never achieved profitable unit economics despite optimization attempts. Spent $1,000 to make $300 in sales.",
+      "the_moment_they_knew": "After 6 months of running campaigns and trying to optimize, he realized it wasn't working and stopped entirely"
+    },
+    {
+      "what_failed": "Blogging and Building in Public",
+      "how_long_wasted": null,
+      "why_it_failed": "Target users don't use Twitter or read blogs, so despite getting attention, very few actual conversions occurred",
+      "the_moment_they_knew": "Noticed analytics showed attention but no user acquisition from these channels"
+    },
+    {
+      "what_failed": "Cold Email",
+      "how_long_wasted": "3 months",
+      "why_it_failed": "People don't like cold emails and it annoyed many prospects",
+      "the_moment_they_knew": "Got angry messages back and only 1 sale from the entire campaign"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "2021: Launched",
+      "2022: $6,000 MRR",
+      "2023: $14,000 MRR",
+      "2024: $27,000 MRR",
+      "Current: $40,000 MRR",
+      "Total users: 75,000",
+      "Paying customers: 1,000",
+      "Traffic per month: 40,000",
+      "Profit margin: ~97.5% ($39 of $40K)",
+      "Google Ads: $1,000 spend = $300 revenue",
+      "Cold Email: 1 sale from 3 months of outreach",
+      "Organic signups: 2-3 per day after cutting ads",
+      "First two years: Making basically no money while working extremely hard"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I built a website that literally does one thing.",
+      "context": "Describing the simplicity of his product",
+      "useful_for": "Product simplicity and focus philosophy"
+    },
+    {
+      "quote": "I bootstrapped this entire business by myself.",
+      "context": "Describing his funding approach",
+      "useful_for": "Bootstrap and solopreneur playbook"
+    },
+    {
+      "quote": "I figured it must be a real problem.",
+      "context": "Realizing customer need when he struggled with bank statement conversion himself",
+      "useful_for": "Problem validation approach"
+    },
+    {
+      "quote": "Don't show it to your friends and family, they will just lie to you.",
+      "context": "Advice on MVP testing and validation",
+      "useful_for": "User testing and feedback collection"
+    },
+    {
+      "quote": "I was never able to run an ad campaign profitably.",
+      "context": "Discussing why paid ads didn't work for his business",
+      "useful_for": "Channel selection and marketing ROI"
+    },
+    {
+      "quote": "I stopped paying for ads and I knew everyone who was clicking was an organic user.",
+      "context": "The moment he realized the business could grow without paid acquisition",
+      "useful_for": "Pivot to organic growth strategy"
+    },
+    {
+      "quote": "You go from being a developer who cares about nice code to one who cares about business features.",
+      "context": "Shift in mindset when becoming a solopreneur",
+      "useful_for": "Founder mindset and prioritization"
+    },
+    {
+      "quote": "Those first two years of hard work, you get paid for that in years four and onwards.",
+      "context": "Reflecting on the delayed gratification of SaaS",
+      "useful_for": "Long-term thinking and patience"
+    },
+    {
+      "quote": "Make sure you save enough money to survive multiple years of no income.",
+      "context": "Advice to past self when quitting job",
+      "useful_for": "Runway and financial planning"
+    },
+    {
+      "quote": "Ignore social media. Building a following is hard work and your business might still not be very good.",
+      "context": "Advice on where not to spend time as a founder",
+      "useful_for": "Marketing prioritization"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Angus himself - he needed to analyze multiple years of bank data to understand his spending patterns",
+    "exact_pain_being_solved": "Banks only provide PDF bank statements, but users need their transaction data in Excel spreadsheet format to analyze spending patterns and runway",
+    "trigger_event": "Angus quit his job and wanted to know how long he could continue living on his savings by analyzing historical spending",
+    "what_they_were_using_before": "Manually extracting transaction data from PDF bank statements provided by banks"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After 6 months of running unprofitable Google ads, he considered quitting the business entirely",
+    "what_almost_made_them_quit": "Inability to achieve profitable customer acquisition through ads, combined with low revenue. He thought 'maybe I might not even do this app anymore. I might go back to work.'",
+    "what_the_silence_felt_like": "In the first two years he was making basically no money while working extremely hard. People didn't understand why he did it and would tell him 'this is a crappy business.'",
+    "what_kept_them_going": "Having enough savings to survive. He emphasizes you need to save enough money to survive multiple years with no income.",
+    "counterintuitive_insight": "Stopping paid advertising and focusing entirely on organic growth and product improvement was what made the business work. Those first two years of hard work with no income payment came as rewards in years four and onwards."
+  },
+  "_meta": {
+    "source_file": "I make $40K-month with this one website.txt",
+    "extracted_at": "2026-04-04 22:50:17",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4411,
+    "output_tokens": 2078,
+    "estimated_cost_usd": 0.011841
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "founder_name": "Brett",
+  "product_name": "Design Joy",
+  "product_category": "Design subscription service / Product-High Service",
+  "revenue_stage": "$1.3M ARR / $80,000 MRR at time of quitting job",
+  "distribution_tactics": [
+    {
+      "channel": "Product Hunt",
+      "what_they_did": "Posted Design Joy on Product Hunt as a new product launch. The platform has an upvoting system and generates tons of hits per day. If mildly successful, you get interest and clients right away.",
+      "actual_message_or_post": null,
+      "result": "Got interest and some clients right away from being mildly successful on the platform",
+      "timeline": "At launch / 24 hours"
+    },
+    {
+      "channel": "Building in public / Community participation",
+      "what_they_did": "Started building in public and joined a bunch of communities to share his work and progress",
+      "actual_message_or_post": null,
+      "result": "Generated awareness and leads over time",
+      "timeline": "Ongoing after initial launch"
+    },
+    {
+      "channel": "Twitter",
+      "what_they_did": "Built a following on Twitter by tweeting and engaging. Came late to the platform about a year before the interview but developed a mild following.",
+      "actual_message_or_post": null,
+      "result": "Twitter became his primary means of getting leads by the time of the interview - 'that's basically where most of my leads are generated today'",
+      "timeline": "About 1 year of activity before interview"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Not quitting his 9-5 job sooner despite having strong revenue from Design Joy",
+      "how_long_wasted": "3.5 years of keeping the full-time job while running Design Joy",
+      "why_it_failed": "Insecurity and lack of belief in himself. He was afraid the business would not last and wanted a backup plan. He equated Design Joy to a shooting star that could dissipate quickly.",
+      "the_moment_they_knew": "When he finally quit at $80,000/month and his revenue doubled the next month, he realized he had wasted time and effort maintaining both jobs"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "20 clients at time of interview",
+      "$5,000 per month per subscription package",
+      "$1.3 million annual revenue",
+      "$80,000 monthly revenue when quit job",
+      "$176 monthly cost to run the business",
+      "6-7 hours to build initial website at launch",
+      "30 minutes to 1 hour per design request",
+      "Works 11:30 AM to 4-5 PM daily",
+      "Processes one design request per client every couple of days"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I did all of my work during my zoom calls that I had with my team",
+      "context": "Explaining how he ran Design Joy while still employed full-time",
+      "useful_for": "Time management and productivity tactics for solopreneurs"
+    },
+    {
+      "quote": "It's basically like instead of charging hourly... you pick a plan and no matter how much or how little you use it you end up paying the same price",
+      "context": "Explaining the product-high service pricing model",
+      "useful_for": "Pricing strategy and business model"
+    },
+    {
+      "quote": "Find the things that you're good at and niche down",
+      "context": "Giving advice on how to productize your work and build a business",
+      "useful_for": "Positioning and niching strategy"
+    },
+    {
+      "quote": "I'd rather just release something minimally viable out there and see if it bites",
+      "context": "Discussing his philosophy on launching and testing new ideas",
+      "useful_for": "Lean launch tactics and MVP philosophy"
+    },
+    {
+      "quote": "The big thing is just doing it... as long as you're pushing pixels every day you'll eventually get there",
+      "context": "Answering how designers can get good at design",
+      "useful_for": "Skill development and persistence"
+    },
+    {
+      "quote": "Believe in yourself that like you're capable of doing this... if I just had confidence in myself I could have been where I was today 2 years earlier",
+      "context": "His final advice to his past self when starting out",
+      "useful_for": "Mindset and overcoming self-doubt"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Clients need ongoing design work but don't want to manage hourly contracts, quotes, and proposals. They want predictable monthly cost with unlimited requests and immediate access to design work.",
+    "trigger_event": null,
+    "what_they_were_using_before": "Traditional freelance designers charging by the hour or per project with individual proposals and quotes"
+  },
+  "pricing": {
+    "launch_price": "$5,000 per month",
+    "current_price": "$5,000 per month",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "For 3.5 years while running Design Joy alongside his 9-5 job, even as it grew to $80,000/month",
+    "what_almost_made_them_quit": "Insecurity about whether the business could sustain itself long-term. Fear of losing stable income despite strong revenue from Design Joy.",
+    "what_the_silence_felt_like": "He equated Design Joy to a shooting star that could dissipate so quickly, which prevented him from making the leap to full-time commitment",
+    "what_kept_them_going": "The consistent revenue growth and validation from customers kept the business alive, even as he doubted it",
+    "counterintuitive_insight": "When he finally quit his job full-time, his Design Joy revenue doubled the next month - proving that his insecurity and part-time effort were actually holding him back more than a safety net was helping him"
+  },
+  "_meta": {
+    "source_file": "I Make $1.3M-Year With One Skill.txt",
+    "extracted_at": "2026-04-04 22:40:53",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3786,
+    "output_tokens": 1626,
+    "estimated_cost_usd": 0.009533
+  }
+}

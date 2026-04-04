@@ -1,0 +1,129 @@
+{
+  "founder_name": "Henry and Dylan",
+  "product_name": "Clip.co",
+  "product_category": "Animation and video production agency / Content studio",
+  "revenue_stage": "$2 million ARR / $1.8 million year business",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter outreach + direct engagement",
+      "what_they_did": "Saw a poll from Sam Parr and Sean Puri on Twitter asking who could help with video podcasting. Responded that they would do it for free and showed up the next day with forged plane tickets to offer their services in person.",
+      "actual_message_or_post": "Yo who's going to help us with video? Should we do video? Vote in this poll or whatever — and they responded: dude we'll do it for free and we're there tomorrow",
+      "result": "Successfully landed My First Million as a client",
+      "timeline": "Immediate next day execution"
+    },
+    {
+      "channel": "Squatter marketing / Free work blitzes",
+      "what_they_did": "Made multiple free videos for high-profile podcasts and creators (All-In Podcast, Will Smith, Ali Abdal, Naval) without being hired first. Made videos continuously for a year straight, unpaid, betting that the creators would share the content and that their networks would see the work and assume they were official partners.",
+      "actual_message_or_post": "We're just going to pretend like they hired us and be the crazy person that like makes videos for them for a year straight just not getting paid but because they share all our stuff everyone thinks we work with them",
+      "result": "Created perception of legitimacy. Got All-In Podcast as paid client. Jason Kalanick said after first video: 'I don't know what you want but like you're hired.' Generated client leads from these networks.",
+      "timeline": "Year-long unpaid blitz with month of free work budget"
+    },
+    {
+      "channel": "YouTube Shorts",
+      "what_they_did": "Launched daily animated shorts (60-second videos) explaining complex ideas in simple, funny ways. Called it 'South Park for nerds.' One short per day, turned shorts into illustrated emails for double content.",
+      "actual_message_or_post": null,
+      "result": "1 billion combined views in one year. 1 million YouTube subscribers. 20,000 newsletter subscribers in 3 weeks after launch.",
+      "timeline": "One year of daily content"
+    },
+    {
+      "channel": "Newsletter (Smart Nonsense)",
+      "what_they_did": "Launched illustrated email newsletter based on YouTube short scripts. Double the content from their video library.",
+      "actual_message_or_post": null,
+      "result": "10,000 subscribers in first month, 20,000 subscribers 3 weeks later",
+      "timeline": "3 weeks from launch to 20k"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Podcast (Smart Nonsense)",
+      "how_long_wasted": "3 months",
+      "why_it_failed": "No clear mechanism to reach audience. Too abstract. Talking about book quotes without narrative structure.",
+      "the_moment_they_knew": "After 3 months they had 14 views and ran out of unemployment money from government. Realized they needed to make money and pivot."
+    },
+    {
+      "what_failed": "Abstract animated content before story-focused shorts",
+      "how_long_wasted": null,
+      "why_it_failed": "Dylan told Henry: 'just tell a really good story. Humans are wired to listen to stories.' The abstract content wasn't hooking people.",
+      "the_moment_they_knew": "When Dylan pointed out that humans have watched stories for tens of thousands of years and will for 50,000 more. Realized story structure was the missing element."
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "3 months (with 14 views to podcast, then pivoted to service business)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "14 podcast views after 3 months",
+      "1 billion combined YouTube views in one year",
+      "1 million YouTube subscribers",
+      "10,000 newsletter subscribers in first month",
+      "20,000 newsletter subscribers in 3 weeks",
+      "50 animators and editors on team",
+      "25-30k per month spent on personal content team",
+      "5k per month revenue from shorts",
+      "40,000 dollars in credit card debt for months",
+      "2 million dollars ARR"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Humans are wired to listen to stories. If your story is good on a 60-second clip you can get people to watch for 55 seconds.",
+      "context": "Explaining their breakthrough in creating viral content",
+      "useful_for": "Content strategy and virality mechanics"
+    },
+    {
+      "quote": "Our principle has always been hire better. We're not going to accept them unless they wow you.",
+      "context": "Discussing how they built a 50-person team of animators and editors",
+      "useful_for": "Hiring and team building"
+    },
+    {
+      "quote": "We're just like let's make enough money we don't need a billion dollars and just funnel all our money into content.",
+      "context": "Explaining why they choose not to be profitable and reinvest everything",
+      "useful_for": "Business philosophy and growth strategy"
+    },
+    {
+      "quote": "If we can match an animator with a client for 2 years everything else goes to zero nothing else matters.",
+      "context": "Dylan's advice on simplifying business operations",
+      "useful_for": "Business simplification and focus"
+    },
+    {
+      "quote": "How do I make money 10 hours in the future? How do I do something now and make money today?",
+      "context": "Dylan's perspective on moving fast and testing ideas immediately",
+      "useful_for": "Founder mindset and execution speed"
+    },
+    {
+      "quote": "You could just go and pitch your idea and try and make 10 bucks off it. Just go do it.",
+      "context": "Final advice to aspiring entrepreneurs",
+      "useful_for": "Overcoming analysis paralysis"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "My First Million podcast (Sam Parr and Sean Puri) — they were looking for video podcast production help",
+    "exact_pain_being_solved": "Creating high-quality video content for their podcast without having the in-house capability or team to produce it",
+    "trigger_event": "Sam Parr and Sean Puri posted on Twitter asking: 'Who's going to help us with video podcasting?'",
+    "what_they_were_using_before": "They had no one to execute on their video podcast needs. They were asking for help on Twitter."
+  },
+  "pricing": {
+    "launch_price": "Free for first client and subsequent high-profile creators",
+    "current_price": "Thousands of dollars per engagement (implied from 'sell them that product for couple thousand bucks')",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with free work to build credibility and land clients, then transitioned to paid engagements. Used free blitzes as customer acquisition.",
+    "free_tier_decision": "Did not use free tier. Instead used free high-effort work as marketing to land paid clients. Made year of unpaid videos betting on network effects and creator sharing."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When running out of unemployment money after 3 months with only 14 podcast views",
+    "what_almost_made_them_quit": "Government unemployment money ran out, podcast had failed to gain traction, no revenue",
+    "what_the_silence_felt_like": "After 3 months we're running out of like unemployment money from the government and the podcast has 14 views",
+    "what_kept_them_going": "Reframed as opportunity to build a service business to fund their actual passion. Humor: 'lucky we going to make 50 Grand by tomorrow how do we do that and he's like dude I don't know but we do it every time'",
+    "counterintuitive_insight": "The richest, most powerful people they met were jealous of their ability to build personal brands and create content. They could shortcut to success by funding content creation rather than chasing profits."
+  },
+  "_meta": {
+    "source_file": "They Built A $2M Business To Fund Their Dreams.txt",
+    "extracted_at": "2026-04-04 23:01:26",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4689,
+    "output_tokens": 2155,
+    "estimated_cost_usd": 0.012371
+  }
+}

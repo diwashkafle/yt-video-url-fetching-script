@@ -1,0 +1,135 @@
+{
+  "founder_name": "Sherman",
+  "product_name": "YouTube Channel",
+  "product_category": "Content Creation / YouTube Creator",
+  "revenue_stage": "$125,000 per year",
+  "distribution_tactics": [
+    {
+      "channel": "YouTube",
+      "what_they_did": "Posted daily vlogs initially, then switched to twice per week and once per week publishing cadence. Created 30-day and 90-day challenges. Recorded during the day and edited at night to publish the next morning.",
+      "actual_message_or_post": null,
+      "result": "Took 2-3 years to reach 1,000 subscribers. First viral video 'I replaced my iPhone with an Apple Watch Ultra' received 1.56 million views.",
+      "timeline": "Years of consistent posting before breakthrough"
+    },
+    {
+      "channel": "Search-based video optimization",
+      "what_they_did": "Searched YouTube for topics like fitness tracker bands and product reviews. Researched how to frame videos by looking at related videos and analyzing what searches were performing well. Created product review videos targeting search intent.",
+      "actual_message_or_post": null,
+      "result": "Generated affiliate revenue through product reviews and discovered affiliate program opportunities from companies featured in videos.",
+      "timeline": null
+    },
+    {
+      "channel": "Timing-based launches",
+      "what_they_did": "Coordinated video release with product launch hype. Released 'Apple Watch Ultra' video the day after getting the device, syncing with Apple Watch Ultra hype cycle.",
+      "actual_message_or_post": null,
+      "result": "Video went viral with 1.56 million views",
+      "timeline": "Video released the next day after receiving product"
+    },
+    {
+      "channel": "Affiliate marketing",
+      "what_they_did": "Started with referral links from companies offering free months as compensation. When referral links accumulated value (10 years of membership), company reached out with affiliate program invite. Placed affiliate links in video descriptions for product reviews.",
+      "actual_message_or_post": null,
+      "result": "Transitioned from $30 per month equivalent value to $50 per referral. Now affiliate marketing comprises 80% of income.",
+      "timeline": "Started within first year of YouTube monetization"
+    },
+    {
+      "channel": "Creator networking events",
+      "what_they_did": "Attended creator meetups found through Meetup.com and random online searches. Once meeting first creator friends, attended dinners and events they organized. Built network through word of mouth.",
+      "actual_message_or_post": null,
+      "result": "Found 2-3 roommates who were also creators. Built community of serious creators who provide feedback and support.",
+      "timeline": "Ongoing process starting before moving to NYC"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial monetization attempts before hitting YouTube's monetization threshold",
+      "how_long_wasted": "First year of YouTube posting",
+      "why_it_failed": "YouTube required 1,000 subscribers and 4,000 watch hours for monetization. Had referral links but minimal views.",
+      "the_moment_they_knew": "Made only $300 in first year, saw earnings cut off when new YouTube policies implemented"
+    },
+    {
+      "what_failed": "Publishing daily Vlogs cadence",
+      "how_long_wasted": null,
+      "why_it_failed": "Unsustainable pace compared to once or twice weekly publishing",
+      "the_moment_they_knew": "Experimented with twice weekly for 3 months, then scaled back to once weekly"
+    },
+    {
+      "what_failed": "Creating content without analyzing what brings subscribers",
+      "how_long_wasted": "2-3 years to first 1,000 subscribers",
+      "why_it_failed": "Posted content based on enjoyment rather than search intent and audience demand",
+      "the_moment_they_knew": "Realized after years that he wasn't analyzing what was bringing subscribers"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Within first year - made $10 per month before monetization threshold",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Made $300 in first year through AdSense",
+      "Was making $2,000-$3,000 per month from YouTube when he quit his job",
+      "Now makes $125,000 per year",
+      "80% of income from affiliate marketing, 20% from YouTube AdSense",
+      "Viral video received 1.56 million views",
+      "Fastest mile time achieved: 5:26",
+      "Pays $1,600 per month for rent (split 3 ways at $4,500 total)",
+      "Took 2-3 years to reach 1,000 subscribers"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If you put in the work day in day out there's nothing stopping you",
+      "context": "Discussing what separates successful creators from those who fail",
+      "useful_for": "Mindset and persistence section - what actually determines success"
+    },
+    {
+      "quote": "It's not about the views like yeah having one viral video is cool but I want consistently a hundred thousand views than one video that gets 10 million views",
+      "context": "Reflecting on his viral video success",
+      "useful_for": "Long-term growth strategy - prioritizing audience retention over viral moments"
+    },
+    {
+      "quote": "You must surround yourself with people who are also doing the same thing",
+      "context": "Explaining importance of creator community",
+      "useful_for": "Distribution and network building section"
+    },
+    {
+      "quote": "I watched the garyvee video and he's like this is the time to be high risk",
+      "context": "Explaining what motivated him to quit his job",
+      "useful_for": "Decision-making and timing section"
+    },
+    {
+      "quote": "A lot of people don't want it they say they want it but no one wants it",
+      "context": "Discussing hunger and commitment required from creators",
+      "useful_for": "Identifying truly committed founders versus those just talking about it"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "YouTube viewers searching for product reviews and fitness tracker information",
+    "exact_pain_being_solved": "People researching whether to purchase specific products like fitness trackers and needing honest reviews before buying",
+    "trigger_event": "Product launches and new gadgets becoming available in the market",
+    "what_they_were_using_before": "Presumably reading articles, other YouTube reviews, or making decisions without third-party validation"
+  },
+  "pricing": {
+    "launch_price": "$0 - free YouTube content with AdSense revenue model",
+    "current_price": "$0 - free YouTube content with AdSense + affiliate commissions",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with AdSense ($10/month), then added affiliate referral links ($30-$50 per conversion), now 80% affiliate 20% AdSense",
+    "free_tier_decision": "Completely free content model. Monetization through ads and affiliate links rather than paid tiers."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When earnings were cut off after YouTube changed monetization policy requiring 1,000 subscribers and 4,000 watch hours",
+    "what_almost_made_them_quit": "Making only $300 in first year while watching earnings get cut due to new YouTube policies",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Watching Gary Vee video about timing of being young with low obligations. Having asset backing and 5-10k in savings. Making 2-3k per month from YouTube before quitting job. Living with parents to reduce expenses.",
+    "counterintuitive_insight": "You don't need expensive equipment or money to start YouTube - it's all hard work and dedication. Also: one viral video with disengaged viewers is less valuable than consistent smaller audiences of engaged followers."
+  },
+  "_meta": {
+    "source_file": "He Makes $125,000-year As A Niche YouTuber.txt",
+    "extracted_at": "2026-04-04 22:19:37",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5320,
+    "output_tokens": 2054,
+    "estimated_cost_usd": 0.012472
+  }
+}

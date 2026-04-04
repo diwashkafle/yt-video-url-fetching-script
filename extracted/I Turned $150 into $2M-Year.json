@@ -1,0 +1,111 @@
+{
+  "founder_name": "Joseph",
+  "product_name": "Stealth GPT",
+  "product_category": "AI SaaS - AI Text Detection/Undetectable Content Generation",
+  "revenue_stage": "$190,000 MRR (recently achieved, ~15 months to reach this)",
+  "distribution_tactics": [
+    {
+      "channel": "Futurepedia listing",
+      "what_they_did": "Listed the website on Futurepedia, a product directory platform where new software is tracked and shared",
+      "actual_message_or_post": null,
+      "result": "Got first customers through Phil, a Tik Tok creator who covers products obsessively and follows Futurepedia daily, creating a video about Stealth GPT",
+      "timeline": "By March (2 months after buying domain)"
+    },
+    {
+      "channel": "User-Generated Content (UGC) on TikTok and Instagram",
+      "what_they_did": "Created UGC strategy focused on market education, explaining what Stealth GPT is, what it does, and why people need it. Intrigue-based content to get people interested in the novel product category.",
+      "actual_message_or_post": null,
+      "result": "Achieved initial traction through education-focused content, though specific conversion metrics not stated for this phase",
+      "timeline": "Early growth phase (before summer)"
+    },
+    {
+      "channel": "Google Ads",
+      "what_they_did": "Started heavily investigating and leaning into Google Ads after summer. Ran paid search campaigns to drive conversions.",
+      "actual_message_or_post": null,
+      "result": "Found tremendous success with insanely low cost per conversion at $10, $15, $20 in early days. Scaled by reinvesting all revenue into more Google Ads.",
+      "timeline": "After summer onwards"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "J Squared Invest - crypto education company",
+      "how_long_wasted": "Approximately 2017-2018, plus 2-3 years dealing with regulatory aftermath",
+      "why_it_failed": "Market crashed in 2018. Client took on crypto market risk that resulted in total loss. Also faced CFTC accusations of mishandling client money.",
+      "the_moment_they_knew": "Got hit with email from CFTC out of nowhere in 2018 with accusations of taking client money"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "2 months (from domain purchase in February to first customers in March)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "Google Ads converting at $10-$20 cost per conversion in early days",
+    "reply_rates": null,
+    "other_metrics": [
+      "400,000 total signups across lifetime of Stealth GPT",
+      "15,000-20,000 total subscribers",
+      "8,500 active subscribers",
+      "$190,000 MRR",
+      "$10,000-$30,000 monthly profit after all expenses",
+      "15 months to reach $190,000 MRR",
+      "6-7 person team at time of interview, hiring 2 more",
+      "$50,000-$60,000 monthly salaries",
+      "$100,000 monthly marketing spend (on pace, adjusting upward)",
+      "$5,000 additional monthly for database, hosting, AI stack"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Think about a problem that you have dealt with, something that bothered you, something that pisses you off.",
+      "context": "Advice on finding startup ideas",
+      "useful_for": "Ideation and problem-finding section"
+    },
+    {
+      "quote": "The marketing really is just important if not more important than the product itself.",
+      "context": "Advice he would give to his younger self when starting out",
+      "useful_for": "Marketing mindset and distribution strategy"
+    },
+    {
+      "quote": "You need to be able to critique your idea and be honest with yourself to say is this actually good.",
+      "context": "Advice on validating startup ideas before committing",
+      "useful_for": "Idea validation section"
+    },
+    {
+      "quote": "After a few days of like trialing it I cracked it like eventually every single response was coming up human.",
+      "context": "Discovering the core insight for Stealth GPT by reverse engineering an AI detector",
+      "useful_for": "Product discovery and technical validation"
+    },
+    {
+      "quote": "People want to use the internet like this: give me your problem and in one click get that problem solved.",
+      "context": "Philosophy on product design and user experience",
+      "useful_for": "Product design principles"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Found through Futurepedia listing, heard about product from Phil, a TikTok creator who covers new products daily",
+    "exact_pain_being_solved": "Ability to generate AI-written text that cannot be detected as AI-generated, or take existing AI-generated content (from Claude, ChatGPT, Gemini) and make it undetectable",
+    "trigger_event": "Emergence of AI detection tools (specifically GPT-0 with 99% accuracy claims) created urgency around needing undetectable AI content as AI adoption increased online",
+    "what_they_were_using_before": "Manual rewriting of AI content, accepting detected AI signatures, or not using AI-generated content at all"
+  },
+  "pricing": {
+    "launch_price": "$4.99 to $15 per subscription tier",
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Offered 10 free tries before requiring paid subscription. This freemium approach allowed users to trial the product risk-free."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "During the 2-3 year period dealing with CFTC settlement from J Squared Invest crypto venture, uncertain about government's next action",
+    "what_almost_made_them_quit": "CFTC investigation and $400,000 settlement requirement ($50,000 in legal fees alone before trial) when completely broke and had to borrow from parents",
+    "what_the_silence_felt_like": "Every email from CFTC was devastating. Living in constant uncertainty about whether government would email that day with new action. Being at full mercy of government with no control.",
+    "what_kept_them_going": "Supportive parents who lent him money and believed in him despite the failure. Eventually the settlement resolved after 2-3 years of uncertainty.",
+    "counterintuitive_insight": "The regulatory failure and crypto crash taught him new perspective that eventually led to Stealth GPT idea. Seeing problem emerge in real-time (AI detection need) from TikTok served to him unexpectedly, showing value of consuming content and staying aware of market problems."
+  },
+  "_meta": {
+    "source_file": "I Turned $150 into $2M-Year.txt",
+    "extracted_at": "2026-04-04 22:47:36",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4952,
+    "output_tokens": 1772,
+    "estimated_cost_usd": 0.01105
+  }
+}

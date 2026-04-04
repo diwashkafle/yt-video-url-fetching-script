@@ -1,0 +1,147 @@
+{
+  "founder_name": "Pauline",
+  "product_name": "AI Crea",
+  "product_category": "AI-powered home interior design / image renovation SaaS",
+  "revenue_stage": "$8,000 MRR / $96,000 ARR at time of interview",
+  "distribution_tactics": [
+    {
+      "channel": "Facebook",
+      "what_they_did": "Identified real estate agents as target customers and found them through Facebook searches and communities, then directly reached out to them",
+      "actual_message_or_post": null,
+      "result": "Facebook became their best marketing channel for AI Crea",
+      "timeline": null
+    },
+    {
+      "channel": "LinkedIn",
+      "what_they_did": "Searched for real estate agents on LinkedIn and contacted them directly to validate the product and ask detailed questions about their problems",
+      "actual_message_or_post": null,
+      "result": "Successfully found early customers willing to pay",
+      "timeline": null
+    },
+    {
+      "channel": "Personal network",
+      "what_they_did": "Asked friends about their problems, questioned them about frequency and severity, then asked if she could build something to solve it",
+      "actual_message_or_post": null,
+      "result": "Generated ideas that turned into products",
+      "timeline": null
+    },
+    {
+      "channel": "Product Hunt",
+      "what_they_did": "Launched on Product Hunt to get backlinks for SEO purposes",
+      "actual_message_or_post": null,
+      "result": "Good for backlinks but less visibility than previously",
+      "timeline": null
+    },
+    {
+      "channel": "Twitter",
+      "what_they_did": "Launched on Twitter leveraging existing audience of developers and indie hackers; shared journey and product updates",
+      "actual_message_or_post": null,
+      "result": "Main marketing channel for their other product Nextory",
+      "timeline": null
+    },
+    {
+      "channel": "Newsletter",
+      "what_they_did": "Planned to use newsletter as a launch channel",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Physical events",
+      "what_they_did": "Attended in-person events to connect with real estate agents and other target customers",
+      "actual_message_or_post": null,
+      "result": "Became one of the best marketing channels for AI Crea",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Multiple side projects while working at IBM",
+      "how_long_wasted": "Several years",
+      "why_it_failed": "She didn't encounter genuine customer problems or validate ideas properly",
+      "the_moment_they_knew": "When she started asking customers detailed questions about their problems"
+    },
+    {
+      "what_failed": "High churn rate in the early days",
+      "how_long_wasted": "Most of the first year",
+      "why_it_failed": "Customers were not engaged enough and could easily cancel subscriptions",
+      "the_moment_they_knew": "When she realized yearly plans dramatically reduced churn"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_first_paying_customer": "Showed MVP to real estate agents, received immediate paid validation",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "current_users": "8,000 users",
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "8,000 monthly recurring revenue",
+      "MVP development took about 1 month",
+      "Took approximately 1 year to improve beyond MVP quality",
+      "Business cost approximately 3,000-4,000 EUR per month to run",
+      "Churn rate was drastically reduced after implementing yearly plans and free trials"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The sooner you ship the better because sometime you imagine your client want this but what they actually want is this",
+      "context": "Discussing the importance of building MVP quickly and validating with real customers",
+      "useful_for": "MVP development and validation strategy section"
+    },
+    {
+      "quote": "You have to think about where your clients are",
+      "context": "Explaining how to find customers online",
+      "useful_for": "Distribution and customer acquisition channels"
+    },
+    {
+      "quote": "I really think am I able to do better am I able to build something around it am I able to monetize it and to find clients",
+      "context": "Her framework for evaluating if an idea is worth pursuing",
+      "useful_for": "Idea validation framework"
+    },
+    {
+      "quote": "Don't wait for the perfect product challenge just start to do something",
+      "context": "Advice to younger founders considering indie hacking",
+      "useful_for": "Mindset and getting started section"
+    },
+    {
+      "quote": "I think it's really important to earn trust from your customer as well",
+      "context": "Explaining why she offers easy subscription cancellation options",
+      "useful_for": "Trust building and retention strategies"
+    },
+    {
+      "quote": "Think about how you could build genuine connection to your customers",
+      "context": "Final advice about customer relationship building",
+      "useful_for": "Customer relationship and retention section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Real estate agents found through LinkedIn and personal network",
+    "exact_pain_being_solved": "Real estate agents need to show home interiors in different styles to clients without expensive professional renovations or photo shoots",
+    "trigger_event": "Real estate agents struggling to showcase multiple design possibilities for properties to potential buyers",
+    "what_they_were_using_before": "Professional interior designers, expensive renovations, or limited single-style photography"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Tiered: one-time payment with certain number of photos, or monthly subscription with extra features",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Added yearly plan mid-way which drastically reduced churn; implemented both one-time and subscription options to avoid losing customers who dislike recurring billing",
+    "free_tier_decision": "Implemented free trial so customers could try the service before subscribing to verify it fit their needs"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The validation from early customers paying for the MVP gave her confidence to continue and improve the product over time",
+    "counterintuitive_insight": "Adding a yearly subscription plan sounds stupid but drastically reduced churn because customers became more engaged for a full year"
+  },
+  "_meta": {
+    "source_file": "How I Built It: $10K-Month AI Image Generator.txt",
+    "extracted_at": "2026-04-04 22:21:35",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3843,
+    "output_tokens": 1753,
+    "estimated_cost_usd": 0.010086
+  }
+}

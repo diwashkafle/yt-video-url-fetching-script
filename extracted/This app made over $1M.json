@@ -1,0 +1,140 @@
+{
+  "founder_name": "Anya",
+  "product_name": "Rooted",
+  "product_category": "Mental Health / Anxiety Relief Mobile App",
+  "revenue_stage": "Over $1 million in total revenue",
+  "distribution_tactics": [
+    {
+      "channel": "Social Media Engagement",
+      "what_they_did": "Spent hours going through posts in communities related to anxiety and panic attacks, writing helpful comments and leaving links back to Rooted while being genuinely helpful in the content",
+      "actual_message_or_post": null,
+      "result": "Drove organic traffic and user engagement to the app",
+      "timeline": "Early years, ongoing practice"
+    },
+    {
+      "channel": "Cold Email Outreach to Journalists",
+      "what_they_did": "Found journalists who wrote about mental health, read their articles, then found their email address or LinkedIn and sent personalized pitches about Rooted. Did not lead with app download request but with the story behind Rooted",
+      "actual_message_or_post": null,
+      "result": "Featured in Cosmopolitan, Women's Health, and Time magazine. Time magazine was described as 'the big one'",
+      "timeline": "Early years, described as 'tons of work' with low response rate initially"
+    },
+    {
+      "channel": "App Store Optimization (ASO)",
+      "what_they_did": "Focused on making sure the product matched what users were looking for on the product page, ensured users would download and use it, then tracked that users used the same keywords to describe their experience in user reviews to create a 'holy circle'",
+      "actual_message_or_post": null,
+      "result": "Strong presence in app store search results, contributing to 4 million+ downloads",
+      "timeline": "Continuous, throughout growth"
+    },
+    {
+      "channel": "Weekly App Updates",
+      "what_they_did": "Released updates to the app once per week, showing continuous work on bug fixes and user experience improvements",
+      "actual_message_or_post": null,
+      "result": "Demonstrated active development, likely improved app store ranking and user retention",
+      "timeline": "Ongoing practice in 2025"
+    },
+    {
+      "channel": "Strategic Partnerships (B2B)",
+      "what_they_did": "Partnered with wellness organizations, therapy groups, and psychologist offices who recommended and used Rooted with their clients",
+      "actual_message_or_post": null,
+      "result": "Expanded distribution through professional networks",
+      "timeline": "Ongoing, particularly in 2025"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Working with a professional agency to build the MVP",
+      "how_long_wasted": null,
+      "why_it_failed": "Could not afford the agency's rates",
+      "the_moment_they_knew": "When realizing the cost was prohibitive"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "First 100 users gave encouraging feedback on the MVP despite bugs",
+    "conversion_rates": null,
+    "reply_rates": "Most journalists did not respond to cold email pitches, but 'every now and then we'd get featured in a pretty major way'",
+    "other_metrics": [
+      "4 million+ downloads",
+      "Over $1 million in revenue",
+      "10,000 downloads in year one",
+      "100,000 downloads in year two",
+      "1 million downloads in year three",
+      "4.8 out of 5 star rating maintained",
+      "Users feel better from panic attacks in under 2 minutes",
+      "Over 100 visualizations and sleep sounds in app",
+      "Had worked full-time job 4 days per week and Rooted 3 days per week initially",
+      "Went full-time on Rooted at approximately 2.5 to 3 years in"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If you're passionate about solving a problem then really launching with just an MVP to get that feedback out there.",
+      "context": "Advice on validating if a personal problem is worth building into a product",
+      "useful_for": "MVP validation and early launch strategy"
+    },
+    {
+      "quote": "I basically started taking what I thought would be helpful and I started drawing it out in a notebook.",
+      "context": "How she designed the app without technical background",
+      "useful_for": "Non-technical founder approach to product design"
+    },
+    {
+      "quote": "I just sort of focused a lot on the design, making sure all that was really simple.",
+      "context": "Focus areas during MVP development",
+      "useful_for": "Design priorities for anxiety/mental health apps"
+    },
+    {
+      "quote": "Listen to your users. So user reviews are super important. Oftentimes everything you need to know is written in the user reviews.",
+      "context": "Second step of her four-step playbook for success",
+      "useful_for": "User feedback strategy and product development"
+    },
+    {
+      "quote": "I wish I celebrated a few of the smaller moments more because now I realize that those were like the most awesome moments.",
+      "context": "Advice on founder mindset and sustainability",
+      "useful_for": "Founder wellbeing and avoiding burnout"
+    },
+    {
+      "quote": "Every now and then we'd get featured in a pretty major way for small apps.",
+      "context": "Results from cold emailing journalists",
+      "useful_for": "PR and press coverage strategy"
+    },
+    {
+      "quote": "I'd say not leading with, hey, this is my app. Go download it, but actually maybe even answering something like a question online.",
+      "context": "Advice on being helpful on social media",
+      "useful_for": "Social media engagement and community building"
+    },
+    {
+      "quote": "I think that's just something I had to go through. I don't think there's any shortcuts though.",
+      "context": "On working full-time job while building Rooted, having no weekends or social life",
+      "useful_for": "Founder expectations and work intensity"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "The first few hundred users who downloaded the early MVP and gave feedback despite bugs and incomplete features",
+    "exact_pain_being_solved": "People experiencing panic attacks who needed to identify what a panic attack is and find solutions for how to get through a panic attack in the moment",
+    "trigger_event": "Anya herself had a panic attack in her fourth year of university with no warning, was far from home with no family doctor, and struggled to find helpful resources",
+    "what_they_were_using_before": "Clinical apps and hypnosis-based apps in the app store that did not feel relevant or helpful to users"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Considered going full-time on Rooted for a year before actually making the decision",
+    "what_almost_made_them_quit": "Shifts at the other full-time job made it less enjoyable, eventually triggering the decision to go full-time on Rooted",
+    "what_the_silence_felt_like": "Most journalists did not respond to cold email pitches, but she persisted because even occasional responses resulted in major press",
+    "what_kept_them_going": "Early user feedback on the MVP was encouraging. Early adopters said 'even though there was still some lagging, some bugs, some incomplete parts, they really wanted me to keep going with it'. Revenue was there to sustain her within a year",
+    "counterintuitive_insight": "User reviews and user rating (maintaining 4.8 out of 5) became more important to focus on than revenue, and that focus on quality over revenue was 'a big factor as to why we've grown'"
+  },
+  "_meta": {
+    "source_file": "This app made over $1M.txt",
+    "extracted_at": "2026-04-04 23:02:24",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4889,
+    "output_tokens": 2022,
+    "estimated_cost_usd": 0.011999
+  }
+}

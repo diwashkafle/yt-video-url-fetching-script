@@ -1,0 +1,132 @@
+{
+  "founder_name": "Justin",
+  "product_name": null,
+  "product_category": "Online Courses, Newsletter, Information Products",
+  "revenue_stage": "1.7M ARR (2018-2023), projected 2.5M ARR (upcoming year)",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Post content 2-3 times per day at consistent time (8:15 AM Eastern), engage with audience for 45 minutes to 1 hour every morning, use discovery strategy to reach new people who have never seen his name and face before",
+      "actual_message_or_post": null,
+      "result": "Reached millions to potentially billions of impressions, built hundreds of thousands of followers",
+      "timeline": "Daily posting, years to build"
+    },
+    {
+      "channel": "LinkedIn",
+      "what_they_did": "Post content 2-3 times per day at consistent time (8:15 AM Eastern), engage with audience for 45 minutes to 1 hour every morning, focus on showing how his brain works through longer form content",
+      "actual_message_or_post": null,
+      "result": "Reached millions to potentially billions of impressions, built hundreds of thousands of followers",
+      "timeline": "Daily posting, years to build"
+    },
+    {
+      "channel": "Newsletter",
+      "what_they_did": "Send weekly newsletter approaching 100,000 subscribers, use newsletter for trust building and demonstrating expertise, include longer form content to move people down funnel from social media",
+      "actual_message_or_post": null,
+      "result": "Approaching 100,000 subscribers, used for sponsorship revenue and trust building",
+      "timeline": "Weekly cadence, built over time"
+    },
+    {
+      "channel": "Subscription Email Product",
+      "what_they_did": "Send monthly subscription email showing copywriting techniques for writing better copy on social media, present as affordable option after trust established",
+      "actual_message_or_post": null,
+      "result": "Generated revenue from subscription product",
+      "timeline": null
+    },
+    {
+      "channel": "Website/Blog",
+      "what_they_did": "Create guides and articles on website, move people from Twitter and LinkedIn to website through longer form content, present offers after demonstrating expertise",
+      "actual_message_or_post": null,
+      "result": "Served as trust and authority building stage of funnel",
+      "timeline": null
+    },
+    {
+      "channel": "Content Idea Sourcing",
+      "what_they_did": "Subscribe to aggregator newsletters, watch popular YouTube channels in relevant space, listen to podcasts, capture ideas from phone during walks, look for popular topics and put spin on them rather than copying",
+      "actual_message_or_post": null,
+      "result": "Consistent stream of content ideas to fuel daily posting",
+      "timeline": "Ongoing daily practice"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "1-2% of followers purchase products",
+    "reply_rates": null,
+    "other_metrics": [
+      "1.7 million ARR previous year",
+      "2.5 million ARR projected",
+      "Newsletter approaching 100,000 subscribers",
+      "620 dollars monthly business expenses",
+      "399 dollars monthly Kajabi cost",
+      "5 hours per day work",
+      "Million followers mentioned as benchmark"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I have a portfolio of products, online courses on LinkedIn and content systems, newsletter with 100K subscribers, sponsorships, and subscription email.",
+      "context": "Explaining his multiple revenue streams",
+      "useful_for": "Diversified revenue model section"
+    },
+    {
+      "quote": "If you have a million followers and 1% or 2% buy a product at a few hundred dollars, it becomes relatively possible.",
+      "context": "Explaining how one person can make 1.7M",
+      "useful_for": "Scaling and unit economics"
+    },
+    {
+      "quote": "You can't just wake up and say what do I do Monday, Tuesday, Wednesday. I know exactly what I'm doing.",
+      "context": "Discussing systems and processes for solopreneurs",
+      "useful_for": "Operations and daily routines"
+    },
+    {
+      "quote": "Discovery, trust, expertise, and authority, then presentation of offer. My offers aren't aggressive.",
+      "context": "Describing his marketing funnel",
+      "useful_for": "Funnel design and sales approach"
+    },
+    {
+      "quote": "I'm a hypothesis-driven creator. Make hypothesis, test it, if it works do it 5x more, if not eliminate it.",
+      "context": "Discussing how he levels up and improves",
+      "useful_for": "Experimentation and growth methodology"
+    },
+    {
+      "quote": "Start will teach you a hundred times more than reading my story or listening to what I have to say.",
+      "context": "Giving advice to aspiring entrepreneurs",
+      "useful_for": "Mindset and getting started"
+    },
+    {
+      "quote": "Show up on two platforms every single day, two to three times a day. It's not as complex as folks assume.",
+      "context": "Explaining his core marketing strategy",
+      "useful_for": "Content strategy and distribution"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "People wanting to build their own business, use LinkedIn effectively, build content systems, improve copywriting on social media",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Online courses at few hundred dollars, monthly subscription for copywriting techniques, newsletter sponsorships",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "December 16, 2018 - severe panic attack where he thought he was dying",
+    "what_almost_made_them_quit": "10 consecutive years of high anxiety, high stress, board meetings, targets at previous tech job leading to severe burnout and panic attack",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The panic attack forced him out of tech and became the catalyst to build his own thing",
+    "counterintuitive_insight": "One person with no employees can make 1.7 million dollars annually by focusing on content, systems, and tools rather than hiring"
+  },
+  "_meta": {
+    "source_file": "The Solopreneur: He Makes $1.7M With 0 Employees.txt",
+    "extracted_at": "2026-04-04 22:58:05",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4122,
+    "output_tokens": 1709,
+    "estimated_cost_usd": 0.010134
+  }
+}

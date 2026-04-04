@@ -1,0 +1,100 @@
+{
+  "founder_name": "Anton",
+  "product_name": "Letterly",
+  "product_category": "Speech-to-text transcription and note-taking application",
+  "revenue_stage": "$250,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Advertising",
+      "what_they_did": "Invested in paid advertising to grow the user base and increase awareness",
+      "actual_message_or_post": null,
+      "result": "$200,000 monthly ad spend with continued growth",
+      "timeline": "Ongoing at time of interview"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Multiple startup attempts before Letterly",
+      "how_long_wasted": "15 years",
+      "why_it_failed": "He was trying to build something unique and novel that didn't exist, which resulted in building things people didn't really need",
+      "the_moment_they_knew": "Realized that trying to create completely new ideas without validation was the wrong approach"
+    },
+    {
+      "what_failed": "Building unique, untested features",
+      "how_long_wasted": null,
+      "why_it_failed": "People don't need products that are too novel or unproven",
+      "the_moment_they_knew": "Learned from previous 6-7 failed startups that this strategy doesn't work"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "30,000 monthly active users",
+      "20,000 paid subscribers",
+      "150,000 downloads over 2 years",
+      "Team size: 10 people",
+      "Monthly salary costs: $30,000",
+      "Monthly AI costs: $5,000",
+      "Monthly advertising spend: $200,000"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Every point of friction kills your revenue.",
+      "context": "Explaining the core philosophy behind Letterly's success",
+      "useful_for": "Product design and user experience optimization"
+    },
+    {
+      "quote": "Simplicity is quite expensive. You should treat it as a separate feature.",
+      "context": "Discussing how to build a simple product from scratch",
+      "useful_for": "Product development strategy and resource allocation"
+    },
+    {
+      "quote": "The number one goal with Letterly is to make it really simple. It's all about making it more simple, eliminate friction.",
+      "context": "Explaining their competitive advantage",
+      "useful_for": "Core product strategy and differentiation"
+    },
+    {
+      "quote": "User experience is quite expensive. You should treat it as a separate feature.",
+      "context": "Describing the playbook for building simple products",
+      "useful_for": "Product development budgeting"
+    },
+    {
+      "quote": "It's better to find something that is already working and make it much better and simpler.",
+      "context": "Discussing their product selection strategy",
+      "useful_for": "Idea validation and market selection"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "People for whom speaking is easier than typing due to speed, thinking style, or difficulty with typing want to convert their speech into written text for notes, messages, emails, and social media posts",
+    "trigger_event": null,
+    "what_they_were_using_before": "ChatGPT and other speech-to-text apps that existed as prototypes but were not implemented well enough to actually use"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Paid application with free trial available",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Offer free trial to allow users to test the product before paying"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "Most founders think more features equals more value, but Anton proved the opposite—simplicity and elimination of friction is the real competitive advantage, not feature richness"
+  },
+  "_meta": {
+    "source_file": "How he makes $250K per month from a simple app (Letterly Breakdown).txt",
+    "extracted_at": "2026-04-04 22:32:27",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4276,
+    "output_tokens": 1141,
+    "estimated_cost_usd": 0.007985
+  }
+}

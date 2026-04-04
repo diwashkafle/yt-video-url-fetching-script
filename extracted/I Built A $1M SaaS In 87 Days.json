@@ -1,0 +1,148 @@
+{
+  "founder_name": "Andre Heckle Jr",
+  "product_name": "ListKit",
+  "product_category": "Cold email lead generation SaaS",
+  "revenue_stage": "$200,000+ MRR, $2.4M ARR at time of interview",
+  "distribution_tactics": [
+    {
+      "channel": "Cold email to existing customer base",
+      "what_they_did": "Sent cold emails to customers from their agency and coaching program offering 50 free leads from ListKit and asking them to respond with who they wanted leads for, positioning it as a lead magnet",
+      "actual_message_or_post": "If you respond to this email and tell us who you want leads of we'll send you 50 leads from list kit and if they're good let's talk about how you can get more",
+      "result": "Lead magnet in cold email campaigns took off and competitors began copying the strategy",
+      "timeline": "Used during launch and early growth phase"
+    },
+    {
+      "channel": "Email to existing customers",
+      "what_they_did": "Sent emails to list of paying customers from coaching program, agency, and product-as-a-service offering to announce the SaaS launch",
+      "actual_message_or_post": null,
+      "result": "Customers rushed to support them immediately upon launch due to being on the journey with them",
+      "timeline": "At launch"
+    },
+    {
+      "channel": "Twitter/Social media",
+      "what_they_did": "Tweeted about their story from product-as-service through failures and rebuilding, then relaunched publicly",
+      "actual_message_or_post": null,
+      "result": "Customers responded to the narrative and transparency",
+      "timeline": "Before and at launch"
+    },
+    {
+      "channel": "Live calls/webinars",
+      "what_they_did": "Did live calls to promote the launch",
+      "actual_message_or_post": null,
+      "result": "Generated sign-ups and customer interest",
+      "timeline": "At launch"
+    },
+    {
+      "channel": "Paid ads (Facebook/Instagram/other platforms)",
+      "what_they_did": "Ran ad campaigns with rotating creatives. Testing almost 20 new creatives every week: 10 different static images and 10 different video variations with different headlines, copy, and people. Mix of videos with founder speaking direct to camera about cold email and lead generation, plus static images",
+      "actual_message_or_post": null,
+      "result": "Scaled ad spend from $0 to significant monthly spend. Had to constantly refresh creatives as they stopped performing after $300-400 daily spend",
+      "timeline": "After initial launch phase, scaled as company grew"
+    },
+    {
+      "channel": "Setup/onboarding service with ads",
+      "what_they_did": "Realized not all sign-ups knew how to use ListKit properly, so created a setup offer promoted through ads where they would come into the business, set up a cold email system the same way they set up their own, and provide leads on a recurring basis",
+      "actual_message_or_post": null,
+      "result": "Converted low-ticket product buyers into higher-value customers with recurring lead generation service",
+      "timeline": "Developed after initial launch"
+    },
+    {
+      "channel": "Affiliate partnerships",
+      "what_they_did": "Grew through affiliate partnerships and their existing product ecosystem (coaching program and agency business)",
+      "actual_message_or_post": null,
+      "result": "One of three primary growth channels alongside cold email and ads",
+      "timeline": "Ongoing throughout growth"
+    },
+    {
+      "channel": "Content marketing",
+      "what_they_did": "Used content marketing as a growth channel",
+      "actual_message_or_post": null,
+      "result": "One of three primary growth channels",
+      "timeline": "Ongoing throughout growth"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Hiring external developers and designers to build the SaaS product",
+      "how_long_wasted": "Several months, burned through $50,000-$110,000 per month in development costs",
+      "why_it_failed": "Developers and designers couldn't deliver on the vision. Andre states: I was pretty much at the point of giving up like this list kit thing it's not working out I know this idea can work I just can't find someone to execute on the idea",
+      "the_moment_they_knew": "When month after month the app they were paying for never saw the light of day and became very demotivating"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "1,000 paying customers within first 6 months",
+      "1,500+ paying customers almost a year into business",
+      "$97/month base pricing tier",
+      "Pricing goes up to couple hundred dollars for Enterprise users",
+      "Zero to $1M ARR in 87 days after relaunch",
+      "$2.4M ARR at time of interview (~1 year after launch)",
+      "$200,000+ MRR at time of interview",
+      "Team size: 40 people total (5 co-founders + 20 in CS/sales + remainder in development)",
+      "Monthly operational costs: $150,000-$175,000 including ads and marketing acquisition",
+      "International developer salaries: $1,000-$2,000/month from Ukraine",
+      "International CS rep salaries: $1,000-$2,000/month from Lebanon",
+      "US equivalent salary: $5,000-$8,000/month"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The biggest secret to all the success is my team of co-founders",
+      "context": "When asked what enabled the rapid growth to $1M ARR",
+      "useful_for": "Co-founder strategy and team building section"
+    },
+    {
+      "quote": "The way we built SaaS is the way I think everyone should build a SaaS",
+      "context": "When discussing their approach and their product-as-service model first",
+      "useful_for": "Launch strategy and MVP validation section"
+    },
+    {
+      "quote": "It attracts the wrong buyer or person because they're not a buyer, you're attracting freebie seekers",
+      "context": "When explaining why they don't offer free trials",
+      "useful_for": "Pricing and conversion optimization section"
+    },
+    {
+      "quote": "It's an inputs game I like to say over an outputs because you can control the inputs",
+      "context": "When giving advice to young entrepreneurs about what to focus on",
+      "useful_for": "Founder mindset and consistency section"
+    },
+    {
+      "quote": "SaaS is a game of keeping churn low so we're always talking to our customers",
+      "context": "When explaining how they stay ahead of competition through customer conversations",
+      "useful_for": "Customer retention and success section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Customers from their existing agency business and product-as-service offering who had been on the journey with them through failures and rebuilding",
+    "exact_pain_being_solved": "Cold email leads are not verified. Apollo leads specifically were not verified, and people wanted verified email addresses for cold outreach campaigns",
+    "trigger_event": "They had been using Apollo and experienced the pain of unverified leads, and other users also complained about this problem",
+    "what_they_were_using_before": "Apollo (competitor product with unverified leads), Zoom Info (large competitor with similar model but different perceived bottlenecks)"
+  },
+  "pricing": {
+    "launch_price": "$97/month for base tier",
+    "current_price": "$97/month base tier with pricing that goes up to couple hundred dollars for Enterprise users",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Pricing structured as credit-based: how many credits do you want and we'll put a price per credit behind that. Moved from credits model to tiered structure based on usage level",
+    "free_tier_decision": "No free trial offered. Instead, they offer a money-back guarantee to frame it like a free trial while collecting money upfront. Reasoning: free trials attract freebie seekers rather than real buyers. The $97 price is low commitment enough that no free trial is needed"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When spending $50,000-$110,000 per month on developers and designers for months with nothing to show for it",
+    "what_almost_made_them_quit": "The app they were paying for never saw the light of day despite months of investment. Andre states: I was pretty much at the point of giving up",
+    "what_the_silence_felt_like": "Very demotivating. They knew the idea could work but couldn't find someone to execute on it",
+    "what_kept_them_going": "A student named Oliver from their coaching program flew out to Tampa and said I have the exact understanding that you need to see this thing through and actually build it. This person believed in them when they were at their lowest",
+    "counterintuitive_insight": "Building a product-as-service first before building the SaaS allowed them to prove the idea, gather market research on what customers actually wanted, and generate cash flow to fund development without VC money or massive startup capital"
+  },
+  "_meta": {
+    "source_file": "I Built A $1M SaaS In 87 Days.txt",
+    "extracted_at": "2026-04-04 22:34:27",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5647,
+    "output_tokens": 2365,
+    "estimated_cost_usd": 0.013978
+  }
+}

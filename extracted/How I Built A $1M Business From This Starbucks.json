@@ -1,0 +1,117 @@
+{
+  "founder_name": "Pat Walls",
+  "product_name": "Starter Story",
+  "product_category": "Business case studies and educational content platform",
+  "revenue_stage": "$1M+ ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Published case study stories on the website that were shared to Reddit, which drove significant traffic back to the site",
+      "actual_message_or_post": null,
+      "result": "One story went viral on Reddit, thousands of people crashed the site and joined the newsletter",
+      "timeline": "4 months after launch"
+    },
+    {
+      "channel": "Newsletter",
+      "what_they_did": "Started a newsletter to build an audience around the case studies being published",
+      "actual_message_or_post": null,
+      "result": "Got first 100 subscribers after 2 months of publishing stories",
+      "timeline": "2 months after initial launch"
+    },
+    {
+      "channel": "Blog/Website",
+      "what_they_did": "Published dozens of case study stories on starterstory.com about how successful online businesses were started",
+      "actual_message_or_post": null,
+      "result": "A few hundred people visited after initial launch with a few stories, then dozens of stories published, building a tiny audience",
+      "timeline": "1-2 months"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Taking action on the business idea",
+      "how_long_wasted": "Months of procrastination",
+      "why_it_failed": "Self-doubt and fear of the unknown; the idea represented an intimidating step",
+      "the_moment_they_knew": "Every day walking by the Starbucks and choosing not to go in, instead going home to watch Netflix"
+    },
+    {
+      "what_failed": "Monetization strategy uncertainty",
+      "how_long_wasted": "First 6 months with no monetization",
+      "why_it_failed": "Didn't know how to turn audience into revenue; felt lost looking at VC-backed Tech Giants raising $100M",
+      "the_moment_they_knew": "After 6 months of building with no income, realized needed to figure out monetization path"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "2 months for first 100 newsletter subscribers",
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Domain cost: $12 per year",
+      "First sponsorship deal: $112,000",
+      "4,000+ case studies on platform",
+      "Started with 2 hours per day of work",
+      "Later added 6am work sessions before full-time job"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I can turn these questions into a product. I'll research successful businesses and share them with others.",
+      "context": "Describing the moment he realized what to build",
+      "useful_for": "Identifying problems worth solving and validating business ideas"
+    },
+    {
+      "quote": "Deep work is a state of focus you must learn if you want to do hard things.",
+      "context": "The key insight from reading Cal Newport's book that changed everything",
+      "useful_for": "Mindset and execution discipline section"
+    },
+    {
+      "quote": "I was in Flow State. I was actually doing deep work.",
+      "context": "First day at Starbucks when the 2-hour timer went off",
+      "useful_for": "Building consistent execution habits and focus"
+    },
+    {
+      "quote": "This money was the direct result of that. I felt like I had just become a millionaire.",
+      "context": "Receiving the $112,000 sponsorship from Klaviyo while at Starbucks",
+      "useful_for": "Validation and the power of consistent effort"
+    },
+    {
+      "quote": "If I don't make this decision right now I might never do it. I might get old and wonder what if.",
+      "context": "The moment he decided to quit his job and go all in",
+      "useful_for": "Making the leap from side project to full-time business"
+    },
+    {
+      "quote": "I was just giving myself a chance to become lucky.",
+      "context": "Reflecting on the importance of taking action daily",
+      "useful_for": "Persistence and creating your own luck through action"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "CEO of Klaviyo who reached out via email after discovering the newsletter",
+    "exact_pain_being_solved": "How do I find a good business idea? How do I know it can make money? How do I take the first step?",
+    "trigger_event": "CEO of Klaviyo loved the content and Starter Story's approach to sharing real business breakdowns",
+    "what_they_were_using_before": "Case studies about VC-backed Tech Giants raising $100M; nothing about businesses going from $0 to $5-10K per month"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with sponsorships, then added affiliate revenue",
+    "free_tier_decision": "Offered free content (blog posts and case studies) to build audience before monetizing through sponsorships and affiliate marketing"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After receiving $112,000 from Klaviyo, wondered if it was an accident or luck",
+    "what_almost_made_them_quit": "Sat on the fence for months after the sponsorship deal, torn between keeping safe full-time job or going all in on Starter Story",
+    "what_the_silence_felt_like": "Self-doubt suffocated him; the unknown represented by the Starbucks felt too scary to confront",
+    "what_kept_them_going": "Reading Deep Work by Cal Newport and making a contract with himself to show up for 2 hours daily; remembering why he started and not wanting to look back later wondering 'what if'",
+    "counterintuitive_insight": "The most important thing was just going inside the Starbucks and taking action every single day. Success came from consistent daily execution and creating your own luck, not from a perfect plan or overnight breakthrough."
+  },
+  "_meta": {
+    "source_file": "How I Built A $1M Business From This Starbucks.txt",
+    "extracted_at": "2026-04-04 22:20:57",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3123,
+    "output_tokens": 1625,
+    "estimated_cost_usd": 0.008998
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "founder_name": "Kevin Espiritu",
+  "product_name": "Epic Gardening",
+  "product_category": "Gardening / Educational Content + E-commerce (raised beds, seeds, gardening products)",
+  "revenue_stage": "$7.3 million ARR in 2021, now does tens of millions a year",
+  "distribution_tactics": [
+    {
+      "channel": "Blog",
+      "what_they_did": "Registered a blog and wrote blog articles while researching gardening topics. Spent 12 hours a day writing articles, commenting in forums, dropping links to build traffic.",
+      "actual_message_or_post": null,
+      "result": "Blog made $400/month initially, grew to $2-3k/month in 2-3 months, then $4-5k/month by later 2016",
+      "timeline": "2-3 months to reach $2-3k/month, several more months to reach $4-5k/month"
+    },
+    {
+      "channel": "Instagram",
+      "what_they_did": "Put up an Instagram story showing the corrugated raised bed product they were distributing. Had no prior e-commerce experience, used a basic Shopify store.",
+      "actual_message_or_post": null,
+      "result": "Sold out all 250 units in 2 weeks",
+      "timeline": "2 weeks"
+    },
+    {
+      "channel": "YouTube/Video Content",
+      "what_they_did": "Created educational content about gardening. Featured products in videos that audiences kept asking about.",
+      "actual_message_or_post": null,
+      "result": "Built a loyal audience that requested specific products, which led to product development",
+      "timeline": null
+    },
+    {
+      "channel": "Brand Partnerships",
+      "what_they_did": "Received offers from media brands and product companies wanting to sponsor content or do brand deals. Realized he could create his own product line instead of just reviewing others' products.",
+      "actual_message_or_post": null,
+      "result": "Generated revenue while building brand awareness, then pivoted to selling own products",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Trying many different hobbies and side projects without committing",
+      "how_long_wasted": "Years of exploration including night photography, drumming, video games, various other projects",
+      "why_it_failed": "He was spinning his wheels learning without taking action, not testing if anyone wanted what he was making",
+      "the_moment_they_knew": "Realized pattern of 'spinning cycles' - deciding to learn about things, considering different business ideas, but never validating if people actually wanted them"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "By 2016, making $400/month from blog monetization",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "2016: $4-5k/month from blog",
+      "2016 first 6 months full-time: $70,400 revenue",
+      "2017: $75,000",
+      "2018: $225,000",
+      "2019: $540,000 (with $250k media revenue and $250k product revenue)",
+      "2020: $2.8 million",
+      "2021: $7.3 million",
+      "Growth pattern: roughly tripled or more every year until that point",
+      "First product launch: 250 units sold in 2 weeks via Instagram story",
+      "Homestead: 1/3 acre, 1,000 sq ft house, 9 hens, 300+ plants, 25 fruit trees"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I think curiosity as an entrepreneur is what propels you and if you innately have it then you're sort of good to go",
+      "context": "Discussing what makes an entrepreneur successful",
+      "useful_for": "Mindset and founder selection"
+    },
+    {
+      "quote": "you don't need to know as much as you think you need to know before you start",
+      "context": "Advice to beginners on starting a business without a fully baked plan",
+      "useful_for": "Getting started section of playbook"
+    },
+    {
+      "quote": "I would really try to immediately put it into action after you consume because I spent so many times just spinning my cycles",
+      "context": "Learning vs doing - the danger of over-preparation",
+      "useful_for": "Action-taking and avoiding analysis paralysis"
+    },
+    {
+      "quote": "why would I not just be the brand who would sponsor my own content doesn't make sense nothing is preventing me from offering my own product line",
+      "context": "Realization that led to product business pivot",
+      "useful_for": "Business model evolution and vertical integration"
+    },
+    {
+      "quote": "they want this product you have it in your garden so why wouldn't I just offer it directly to your audience",
+      "context": "Decision to launch raised bed product based on audience demand",
+      "useful_for": "Customer-driven product development"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "YouTube/Instagram followers asking for a specific corrugated metal raised bed product that Kevin was already using and featuring in his content",
+    "exact_pain_being_solved": "People wanted an easy, organized way to garden in small spaces - the raised bed system solved the problem of how to 'put soil in and put plants in' with a ready-made solution",
+    "trigger_event": "Viewers kept asking about the specific raised bed product featured in Epic Gardening educational content",
+    "what_they_were_using_before": "Likely traditional in-ground gardening or no gardening setup at all; the raised bed was not available in America before Kevin distributed it"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "When blog reached $4-5k/month in 2016, he recognized 'okay like this is maybe an accountant salary I was going to make so maybe there's something here' - validation that the side project could become real",
+    "counterintuitive_insight": "The actual business wasn't the educational content itself - the business was the product beneath the educational material. The blog built the audience and credibility that made the product business possible."
+  },
+  "_meta": {
+    "source_file": "I Made $30M With My Side Project.txt",
+    "extracted_at": "2026-04-04 22:40:22",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3226,
+    "output_tokens": 1710,
+    "estimated_cost_usd": 0.009421
+  }
+}

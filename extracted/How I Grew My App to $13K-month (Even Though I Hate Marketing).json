@@ -1,0 +1,100 @@
+{
+  "founder_name": "Banu",
+  "product_name": "Site GPT",
+  "product_category": "AI chatbot SaaS",
+  "revenue_stage": "$13,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Free Tools Marketing / Engineering as Marketing",
+      "what_they_did": "Built approximately 50 free tools related to AI generation that rank for low-competition keywords. Each tool has a call-to-action directing users to the main Site GPT product. Tools include: PDF to markdown converter, chatbot name generator, and various AI generators (AI reply generator, etc.). Used Ahrefs to research keywords with high search volume (1000+ monthly searches) and low keyword difficulty (under 10 KD). Built each tool in under 5 minutes using AI coding assistants by referencing existing tools as templates.",
+      "actual_message_or_post": "Example CTA: 'You have tried chatting with one PDF. What if you can create a chatbot with all of your business content? So if you want to do that, try Site GPT.'",
+      "result": "50,000 visitors per month to website. 50,000 clicks from Google per month. 90% of Google traffic comes from these free tools. 300 leads per month generated. 200 leads convert to trials, 60 convert to paid trials, 25-40% of trials convert to customers. Total: nearly 1 million people have visited the website since launch. 60-70% of all traffic is from Google.",
+      "timeline": "Launched in March 2023. Generated 10,000 MRR within first month."
+    },
+    {
+      "channel": "Organic SEO via content ranking",
+      "what_they_did": "Free tools naturally rank in Google search results for targeted keywords. The tools themselves serve as SEO assets that drive organic traffic without paid advertising.",
+      "actual_message_or_post": null,
+      "result": "60-70% of traffic is from Google organic search. Almost 90% of Google traffic is from the free tools.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "200 leads → 60 trials → 25-40% conversion to customers (15-24 customers per 60 trials)",
+    "reply_rates": null,
+    "other_metrics": [
+      "50,000 monthly website visitors",
+      "50,000 monthly Google clicks",
+      "300 monthly leads from free tools",
+      "130 total business customers",
+      "$100 average revenue per customer",
+      "$1,700-$1,800 customer lifetime value",
+      "~50 free tools built",
+      "Each free tool takes under 5 minutes to build with AI",
+      "10,000 MRR achieved within first month of launch (March 2023)",
+      "500,000 total revenue generated since launch",
+      "Nearly 1 million people visited website since launch",
+      "90% of Google traffic from free tools",
+      "60-70% of total traffic from Google"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I'm a builder. I'm not a marketer.",
+      "context": "Describing his identity and approach to growth",
+      "useful_for": "Positioning engineering as marketing for builders who dislike traditional marketing"
+    },
+    {
+      "quote": "This is the cheapest and low-effort way to drive traffic to your SaaS.",
+      "context": "Describing free tools marketing strategy",
+      "useful_for": "Value proposition of the free tools approach"
+    },
+    {
+      "quote": "If I want to create a new tool, it takes less than 5 minutes for me to do it because I already have all these tools.",
+      "context": "Explaining scalability of free tool creation with AI",
+      "useful_for": "Demonstrating efficiency gains from AI-assisted development"
+    },
+    {
+      "quote": "I would not spend months and months on launching something. I would say just launch with a very core feature.",
+      "context": "Advice for founders building SaaS products",
+      "useful_for": "Launch strategy and getting early feedback"
+    },
+    {
+      "quote": "Let users feedback guide you to figure out how the product should go forward.",
+      "context": "Product development philosophy",
+      "useful_for": "Product iteration and customer-driven development"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "100 existing customers from his previous SaaS product called Feather",
+    "exact_pain_being_solved": "Business owners need a 24/7 AI assistant on their website that can answer customer questions about their business content and blog posts",
+    "trigger_event": "AI boom in early 2023 with ChatGPT and similar tools becoming popular on social media",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Monthly subscription based on: number of chatbots needed, amount of content, or expected number of monthly messages. Averaging $100 per customer.",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "No free tier mentioned. Uses free tools as lead generation mechanism instead of freemium model."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The rapid traction (10,000 MRR in first month) of Site GPT motivated him to sell his previous product Feather to fully focus on growing Site GPT.",
+    "counterintuitive_insight": "Engineers and builders can drive customer acquisition through building more products and tools rather than traditional marketing activities like cold email, sales, and content writing - playing to their strengths instead of weaknesses."
+  },
+  "_meta": {
+    "source_file": "How I Grew My App to $13K-month (Even Though I Hate Marketing).txt",
+    "extracted_at": "2026-04-04 22:27:01",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4760,
+    "output_tokens": 1506,
+    "estimated_cost_usd": 0.009832
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "founder_name": "Mark and Julia",
+  "product_name": "Papermark",
+  "product_category": "Document analytics and sharing platform / open-source alternative to Docsend",
+  "revenue_stage": "$75,000 MRR at time of interview, approaching $1 million ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Posted a tweet announcing intention to build an open source alternative to Docsend. Built first MVP over the weekend and launched with a follow-up tweet on Monday.",
+      "actual_message_or_post": "I'm going to build an open source alternative to Docsend",
+      "result": "First tweet got 40,000 views within a couple hours. Launch tweet on Monday got 100,000 views. First customers came asking if they could pay for the service.",
+      "timeline": "Weekend to build MVP, launched Monday"
+    },
+    {
+      "channel": "Building in public / Twitter and LinkedIn",
+      "what_they_did": "Shared small progress updates on Twitter and LinkedIn, even when features were not 100% complete. Built with nothing to hide behind.",
+      "actual_message_or_post": null,
+      "result": "Slowly gathered community around the project",
+      "timeline": null
+    },
+    {
+      "channel": "Hacktoberfest",
+      "what_they_did": "Participated in month-long open-source hackathon called Hacktoberfest",
+      "actual_message_or_post": null,
+      "result": "Built faster, customers noticed shipping features while incumbents were slow, customers started switching when feature parity was reached and surpassed",
+      "timeline": "Month-long cycle"
+    },
+    {
+      "channel": "Open source community contributions",
+      "what_they_did": "Made the core product open source and self-hostable. Allowed community to contribute, monitor issues, and provide solutions.",
+      "actual_message_or_post": null,
+      "result": "30,000 users, 2,500 customers, 60 contributors, 7,000 GitHub stars by middle of second year",
+      "timeline": "Ongoing throughout growth"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": "Within hours of launch tweet",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Year 1: $20,000 MRR",
+      "Middle of Year 2: $75,000 MRR",
+      "30,000 users by middle of year 2",
+      "2,500 customers by middle of year 2",
+      "60 contributors",
+      "7,000 GitHub stars",
+      "800,000 views on shared documents",
+      "1.5 years to reach near $1 million ARR"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Being open source was the right bet for us. Building in public with open source is extremely natural.",
+      "context": "Discussing growth strategy and early decisions",
+      "useful_for": "Distribution and growth strategy section"
+    },
+    {
+      "quote": "You need to reach at least feature parity with existing tools then out ship them. Be better than current offering.",
+      "context": "Advice for building open source businesses",
+      "useful_for": "Competitive positioning and product strategy"
+    },
+    {
+      "quote": "Open source is highly defensible because you have nothing to hide behind. Zero need for anyone else to build same project.",
+      "context": "Benefits of open source model",
+      "useful_for": "Moat and defensibility section"
+    },
+    {
+      "quote": "Community-driven R&D velocity is immense compared to incumbents who only have their employees maintaining software.",
+      "context": "Comparing open source advantages to traditional competitors",
+      "useful_for": "Operations and scaling section"
+    },
+    {
+      "quote": "If you want to try open source, you need to jump into it. Just do it from the beginning.",
+      "context": "Final advice for developers considering open source",
+      "useful_for": "Mindset and getting started section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Users who wanted a document sharing and analytics platform but found existing options like Docsend complex or expensive",
+    "exact_pain_being_solved": "Need to share documents securely with detailed analytics showing exactly how long someone spent on each slide and specific sections",
+    "trigger_event": "Awareness of expensive, stagnant incumbents (Docsend and other data room providers) that had not innovated in 10+ years",
+    "what_they_were_using_before": "Docsend and other enterprise data room providers"
+  },
+  "pricing": {
+    "launch_price": "Free open source self-hosted version",
+    "current_price": "Free self-hosted open source version OR paid hosted version at papermark.com with advanced features and enterprise license option",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with free open source, added hosted SaaS tier for users who don't want to self-host. Added enterprise license for self-hosted customers wanting advanced features.",
+    "free_tier_decision": "Core product is free and open source. Free tier drives adoption (30,000 users) while paid hosted version and enterprise licenses monetize."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Community push and support from open source contributors and community members",
+    "counterintuitive_insight": "Being open source is defensible and scalable because it's so low cost that no one else needs to build a competing free version. The community-driven development velocity far exceeds what incumbents can achieve."
+  },
+  "_meta": {
+    "source_file": "How We Built It: $900K Open Source SaaS.txt",
+    "extracted_at": "2026-04-04 22:31:37",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4351,
+    "output_tokens": 1502,
+    "estimated_cost_usd": 0.009489
+  }
+}

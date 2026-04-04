@@ -1,0 +1,131 @@
+{
+  "founder_name": "Jeremy",
+  "product_name": "Van Man",
+  "product_category": "Natural hygiene products (toothpaste, deodorant, mouthwash, hair oil, balms, soap)",
+  "revenue_stage": "$5M+ ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Built audience by posting about health topics and anti-fluoride content. Started with personal account @vanman documenting experiments with baking soda toothbrush dipping and ingredient additions. People engaged and asked to buy.",
+      "actual_message_or_post": null,
+      "result": "Initial community asked to purchase, leading to first product launch",
+      "timeline": null
+    },
+    {
+      "channel": "Instagram meme marketing",
+      "what_they_did": "Found divisive posts that generate comments and traction on Instagram. Created meme posts with recognizable faces (Mel Gibson, Mark Wahlberg) and wrote relatable dialogue relating back to products. Identified fresh current events and turned them into memes within 24 hours.",
+      "actual_message_or_post": "Picture of Mel Gibson talking to Mark Wahlberg with custom voice dialogue",
+      "result": "Posts went viral and drove significant sales spikes. Sales increased noticeably after posting.",
+      "timeline": "5 minutes of work to create post, sometimes browsed 3-4 days to find good content"
+    },
+    {
+      "channel": "Email marketing",
+      "what_they_did": "Sent email campaigns to customer list",
+      "actual_message_or_post": null,
+      "result": "Email performed better than expected, generating significant revenue",
+      "timeline": null
+    },
+    {
+      "channel": "Shopify store",
+      "what_they_did": "Launched toothpaste product directly on Shopify to existing Twitter community",
+      "actual_message_or_post": null,
+      "result": "Sold approximately 100 tooth powders in first 20 minutes of launch",
+      "timeline": "20 minutes to near sell-out"
+    },
+    {
+      "channel": "Product reviews and word-of-mouth",
+      "what_they_did": "Customers shared products organically because they loved them. Focused on customer service to generate repeat purchases and advocacy.",
+      "actual_message_or_post": null,
+      "result": "Strong organic sharing with no paid promotion. Reviews went 'nuts' and people kept sharing.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Multiple previous startup attempts before Van Man",
+      "how_long_wasted": null,
+      "why_it_failed": "None of them made any money",
+      "the_moment_they_knew": "When he sold all belongings and quit job because he was 'down on my luck' and wanted to reset"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "20 minutes from launch",
+    "time_to_10_customers": null,
+    "time_to_100_customers": "First day (approximately 100 units sold)",
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "First month revenue: $5,000",
+      "First million dollar month achieved",
+      "Over $5 million in annual revenue",
+      "500-600 orders shipped per day on average",
+      "40% customer repeat purchase rate",
+      "Approximately 100 tooth powder units sold on launch day"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Getting good at marketing the sales just go nuts",
+      "context": "Explaining the correlation between marketing efforts and revenue impact",
+      "useful_for": "Distribution and marketing strategy section"
+    },
+    {
+      "quote": "The reviews are going nuts and people just keep sharing it for no money",
+      "context": "Describing organic word-of-mouth growth of Tallow Honey Bomb product",
+      "useful_for": "Product-market fit and organic growth"
+    },
+    {
+      "quote": "It was like selling to that community that all kind of lived in that same Paradigm",
+      "context": "Explaining how he found first customers through existing Twitter audience aligned with animal-based lifestyle",
+      "useful_for": "Customer targeting and community building"
+    },
+    {
+      "quote": "That's where you could start to like make more money than Ecom, higher average orders",
+      "context": "Explaining how product expansion increased revenue per transaction",
+      "useful_for": "Product expansion and revenue growth strategy"
+    },
+    {
+      "quote": "Being perpetually online, getting current events and turning them into memes",
+      "context": "Describing the actual time commitment required for meme marketing success",
+      "useful_for": "Marketing tactics and time investment"
+    },
+    {
+      "quote": "I think Etsy is the best place to start, browse for product ideas and sell it back",
+      "context": "His advice to new founders on where to start",
+      "useful_for": "Launch and distribution advice"
+    },
+    {
+      "quote": "Just never stop, some people get failures and give up",
+      "context": "His core philosophy on persistence and not accepting mediocre life",
+      "useful_for": "Founder mindset and perseverance"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "People from existing Twitter community who shared the animal-based lifestyle paradigm and anti-fluoride philosophy",
+    "exact_pain_being_solved": "Need for natural toothpaste alternative without fluoride that works effectively without being harsh",
+    "trigger_event": "People saw Jeremy's Twitter posts about his baking soda experiments and asked to purchase",
+    "what_they_were_using_before": "Commercial fluoride toothpaste; some using plain baking soda (harsh and salty); accidental purchase of Florida toothpaste"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Tooth powder under $20, Tallow Honey Bomb under $20",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Living in a van, selling all belongings, committing fully to reset his life. Early success with Twitter community validation.",
+    "counterintuitive_insight": "Email marketing performed much better than expected. Organic word-of-mouth from passionate customers is more powerful than paid promotion. Being perpetually online and engaged in comments drives more sales than delegating community management."
+  },
+  "_meta": {
+    "source_file": "I Built This $5M-Year Business From A Van.txt",
+    "extracted_at": "2026-04-04 22:34:43",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3852,
+    "output_tokens": 1701,
+    "estimated_cost_usd": 0.009886
+  }
+}

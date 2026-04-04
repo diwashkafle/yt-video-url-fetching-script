@@ -1,0 +1,151 @@
+{
+  "founder_name": "Thomas Frank",
+  "product_name": "Ultimate Brain and Creators Companion",
+  "product_category": "Notion Templates (Digital Products)",
+  "revenue_stage": "$100,000-$155,000 per month at time of interview; $2.5M lifetime revenue",
+  "distribution_tactics": [
+    {
+      "channel": "YouTube (Thomas Frank Explains channel)",
+      "what_they_did": "Created a dedicated niche channel focused on teaching Notion for free. Produced multiple types of content: build guides showing how to build specific features, new feature release content, fundamental tutorials, and listicle-style content. All content included either free templates or pitches to premium templates or free template resource pages.",
+      "actual_message_or_post": "In video descriptions and throughout content: pitch paid templates, pitch free templates from build guides, or direct viewers to resource page with email opt-in",
+      "result": "Ultimate Brain launched with $90,000 in revenue within 30 days from a waitlist of 3,200 people. A 45-minute video that was entirely an ad but educational in nature scaled the business to $100,000 per month.",
+      "timeline": "Within first couple months for Creators Companion; Ultimate Brain launch generated $90,000 in 30 days"
+    },
+    {
+      "channel": "Email list (ConvertKit)",
+      "what_they_did": "Built email list through YouTube channel resource pages and free template offers. Set up autoresponder sequence that: 1) Confirmed free templates were sent, 2) Linked to all other free templates, 3) Pitched paid template with discount code for email subscribers.",
+      "actual_message_or_post": "Autoresponder message: 'hey enjoy your free templates here's a link to all my other free templates but if you want to upgrade to full productivity and notion you can get ultimate brain here's a discount code for being a subscriber'",
+      "result": "60,000-70,000 subscribers on core notion email list; 200,000 on full email list. Email funnel was primary conversion driver.",
+      "timeline": "Developed over time; email became primary distribution by interview time"
+    },
+    {
+      "channel": "YouTube (build guides)",
+      "what_they_did": "Created detailed tutorial videos teaching how to build specific Notion features like habit trackers or task managers. Each build guide included a free downloadable template that viewers could duplicate.",
+      "actual_message_or_post": null,
+      "result": "Build guides drove traffic and email list growth; provided entry point for free-to-paid conversion funnel",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube (free content - fundamentals course)",
+      "what_they_did": "Created beginner-focused content teaching Notion fundamentals from scratch, including cheat sheets and resources. Positioned as free educational content with call-to-action to join email list.",
+      "actual_message_or_post": null,
+      "result": "Drove email list growth and established authority in Notion niche",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube (listicle/entertainment content)",
+      "what_they_did": "Created fun, shareable content like '10 ways you're using Notion wrong' - popcorn content designed to be entertaining while teaching Notion",
+      "actual_message_or_post": null,
+      "result": "Expanded reach and engagement beyond core productivity audience",
+      "timeline": null
+    },
+    {
+      "channel": "Customer Support (Circle.so community)",
+      "what_they_did": "Offered active support to all template customers through Circle.so platform. Founder personally provided 8 hours per day of support for at least one full month, handling refunds for customers who weren't satisfied and helping customers customize and troubleshoot.",
+      "actual_message_or_post": null,
+      "result": "Direct insight into customer pain points and sticking points; improved product-market fit; built customer loyalty",
+      "timeline": "At least 1 full month of daily support at launch"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Perfectionism preventing publication on main YouTube channel",
+      "how_long_wasted": "Weeks spent on individual videos that were never published",
+      "why_it_failed": "Founder's perfectionist tendency made him want everything perfect before publishing; this blocked the feedback loop needed to improve",
+      "the_moment_they_knew": "Realized that spending weeks on 'perfect' videos meant never publishing and getting zero feedback, which prevented growth"
+    },
+    {
+      "what_failed": "Maintaining creative freedom on main YouTube channel while dealing with sponsorship pressure",
+      "how_long_wasted": null,
+      "why_it_failed": "Every video was sponsored and needed 100,000-200,000 views to justify sponsor requirements; creative pressure and job-like pressure sucked out fun",
+      "the_moment_they_knew": "Recognized the pressure to hit view targets made it feel like 'the job' and 'sort of had sucked a little bit of the creative freedom out of it'"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Main YouTube channel: almost 3 million subscribers, 180 million lifetime views",
+      "Thomas Frank Explains channel: 230,000 subscribers, few hundred thousand views per month",
+      "Core Notion email list: 60,000-70,000 subscribers",
+      "Full email list: 200,000 subscribers",
+      "Total template customers: 30,000",
+      "Lifetime template revenue: $2.5 million",
+      "Creators Companion revenue: $3,000/month initially, scaled to $155,000/month within 6 months",
+      "Ultimate Brain first launch: $90,000 in first 30 days from 3,200 person waitlist",
+      "Ultimate Brain after video: $100,000+ per month",
+      "Current revenue range: $100,000-$120,000 per month",
+      "Creators Companion launch price: $99 and $149 for higher tier",
+      "Current pricing: $19 for Ultimate Brain alone, $229 for full bundle",
+      "Price increase result: volume dipped but overall revenue increased"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I made a template for myself launched it and we did $90,000 within 30 days from email launch to 3,000 people",
+      "context": "Describing the launch of Ultimate Brain template",
+      "useful_for": "Launch strategy and power of email lists"
+    },
+    {
+      "quote": "it was purely for fun just I was like building up stuff I wanted to share all the little life hacks",
+      "context": "Describing early motivation for College Info Box blog",
+      "useful_for": "Founder mindset and intrinsic motivation"
+    },
+    {
+      "quote": "I started having fun again when starting the niche channel about Notion",
+      "context": "Explaining transition from main channel to niche channel",
+      "useful_for": "Importance of enjoying what you build"
+    },
+    {
+      "quote": "you need to get reps you need to go through a feedback cycle where you learn you try stuff out",
+      "context": "Advice for people starting on YouTube",
+      "useful_for": "Content creation strategy and iteration"
+    },
+    {
+      "quote": "the power of a niche channel is you're not necessarily trying to interest people in you You're Building content about something that they're probably already interested in",
+      "context": "Explaining why niche channel outperforms main channel",
+      "useful_for": "Niche selection and product-market fit"
+    },
+    {
+      "quote": "become a fan of people that you're interested in share their stuff be commenting",
+      "context": "Advice for building business network and relationships",
+      "useful_for": "Networking and business relationships"
+    },
+    {
+      "quote": "it doesn't matter if you get harsh feedback because you're going to learn from it and it's going to make the thing you publish next better",
+      "context": "Overcoming perfectionism and shipping work",
+      "useful_for": "Mindset around failure and feedback"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "People already interested in Notion software who were searching for answers and solutions",
+    "exact_pain_being_solved": "Need to organize tasks, take notes, manage projects, track goals, and run creator businesses more efficiently using Notion as a single source of truth",
+    "trigger_event": "Customers were already using Notion and looking for templates and workflows to accomplish specific goals like task management, content calendars, or productivity systems",
+    "what_they_were_using_before": "Notion without templates; spreadsheets; manual workflows; multiple disconnected tools"
+  },
+  "pricing": {
+    "launch_price": "Creators Companion: $99 and $149 for higher tier at launch",
+    "current_price": "Ultimate Brain: $19 alone; $229 for full bundle (most common purchase)",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Increased prices from launch prices to current. Price increase resulted in volume dip but overall revenue increase.",
+    "free_tier_decision": "No free tier for paid templates. Instead used free templates as lead magnets and free educational content to drive email list; paid templates were monetization point"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Perfectionism prevented publishing for weeks at a time; felt pressure on main channel to hit 100,000-200,000 views per video",
+    "what_almost_made_them_quit": "Pressure from sponsorship requirements to hit specific view counts; creative freedom being sucked out by job-like pressure on main channel",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Ability to start fresh with niche channel where he 'started having fun again'; focus on learning from people he admired rather than taking courses",
+    "counterintuitive_insight": "A smaller niche channel can make more money than a larger general audience channel if it solves specific demand; 230,000 subscribers on niche channel outperformed 3 million subscriber main channel"
+  },
+  "_meta": {
+    "source_file": "I Made $2.5M Selling A Digital Product.txt",
+    "extracted_at": "2026-04-04 22:40:05",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4764,
+    "output_tokens": 2561,
+    "estimated_cost_usd": 0.014055
+  }
+}

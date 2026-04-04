@@ -1,0 +1,118 @@
+{
+  "founder_name": "Brett Williams",
+  "product_name": "Design Joy",
+  "product_category": "Graphic Design Service / Subscription-based Design Agency",
+  "revenue_stage": "$1.8M - $2M annually",
+  "distribution_tactics": [
+    {
+      "channel": "Simple Landing Page",
+      "what_they_did": "Created a basic landing page for Design Joy offering unlimited graphic design requests via subscription. Spent 12 hours and $29 to build it.",
+      "actual_message_or_post": null,
+      "result": "Got first paying customer within 24 hours",
+      "timeline": "24 hours to first customer"
+    },
+    {
+      "channel": "Word of Mouth / Reputation Building",
+      "what_they_did": "Built reputation through quality work and years of experience. As demand increased from existing work, raised prices progressively while attracting higher-quality clients.",
+      "actual_message_or_post": null,
+      "result": "Progressed from $449/month pricing to $5,000/month to $88,000/month per client. Now has 16 clients at $5,000/month generating ~$1M annually",
+      "timeline": null
+    },
+    {
+      "channel": "Info Products (Downloadable Templates)",
+      "what_they_did": "Created Scribbles, a downloadable collection of templates for designers to use in their own projects. Priced at $4.99.",
+      "actual_message_or_post": null,
+      "result": "Downloaded over 25,000 times. Info products now make up 29% of total income",
+      "timeline": "6 hours to create; launched in 2019"
+    },
+    {
+      "channel": "Course / Educational Product",
+      "what_they_did": "Created 'Productize Yourself' course to teach other designers how to start their own productized services. Charged significantly more than the $4.99 template product.",
+      "actual_message_or_post": null,
+      "result": "Became part of income diversification strategy. Info products now represent 29% of annual revenue",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": null,
+      "how_long_wasted": null,
+      "why_it_failed": null,
+      "the_moment_they_knew": null
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "24 hours",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Initial price: $449/month",
+      "Progressed to $1,000/month",
+      "Then to $3,000/month",
+      "Then to $5,000/month",
+      "Now charges $88,000/month for some clients",
+      "16 clients at $5,000/month = ~$1M annually",
+      "Works 6 hours per day",
+      "Scribbles templates downloaded 25,000+ times",
+      "Info products: 29% of income",
+      "Initial investment: $29 and 12 hours"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "he grossly undercharges for his service... this price is too good to be true but guess what it gets him his first customer in less than 24 hours",
+      "context": "Explaining how Brett's initial $449/month pricing strategy helped him get immediate momentum",
+      "useful_for": "Launch pricing strategy and demand-based pricing"
+    },
+    {
+      "quote": "he's willing to put his ego aside so he can put in thousands of reps even though he's basically working for free",
+      "context": "Describing Brett's willingness to undercharge in exchange for volume and experience",
+      "useful_for": "Mindset and early-stage prioritization"
+    },
+    {
+      "quote": "without these boundaries he wouldn't be able to make over a million dollars with zero employees",
+      "context": "Explaining the importance of operational boundaries with clients",
+      "useful_for": "Systems and solopreneur scalability"
+    },
+    {
+      "quote": "he picked a service that is both high demand and low touch... that is the reason design Joy is so profitable",
+      "context": "Analyzing why Design Joy works at scale without hiring",
+      "useful_for": "Service selection and business model sustainability"
+    },
+    {
+      "quote": "Brett finds a way to monetize this... he turns his knowledge into a purchasable product",
+      "context": "Describing how Brett created Scribbles and courses to diversify income",
+      "useful_for": "Scaling beyond hourly/subscription model"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Businesses that need graphic design and branding services; specifically companies large enough to have a budget ($5,000+/month) who wouldn't blink at the invoice",
+    "exact_pain_being_solved": "Getting high-quality graphic design work quickly without the hassle of hiring a $200k/year designer, going through a fancy agency, or sorting through cheap freelancers on Upwork",
+    "trigger_event": "Companies recognizing that website design and branding are critical to success and first impressions; the difference between high and low conversion rates",
+    "what_they_were_using_before": "Either hiring expensive full-time designers ($200k/year), using agencies ($30-40k per project with weeks/months timeline), or searching through cheap freelancers on Upwork/Fiverr"
+  },
+  "pricing": {
+    "launch_price": "$449/month for unlimited design requests",
+    "current_price": "$5,000/month standard; up to $88,000/month for premium clients",
+    "pricing_mistakes": null,
+    "pricing_evolution": "$449 → $1,000 → $3,000 → $5,000 → $88,000/month. Prices increased as demand increased and Brett's niche recognized his value",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Brett found himself working 16-hour days on the verge of burnout when he had too many clients",
+    "what_almost_made_them_quit": "Working excessive hours (16-hour days) as a one-man band while scaling the business",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The desire to remain a solopreneur and build a business on his own terms, which drove him to create boundaries instead of hiring",
+    "counterintuitive_insight": "By grossly undercharging and willing to work for near-free rates early on, Brett gained the momentum and reps that eventually made him one of the highest-paid solopreneurs. Speed and momentum mattered more than profit margin initially."
+  },
+  "_meta": {
+    "source_file": "The $1.8M Solopreneur Playbook.txt",
+    "extracted_at": "2026-04-04 22:56:11",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3403,
+    "output_tokens": 1722,
+    "estimated_cost_usd": 0.00961
+  }
+}

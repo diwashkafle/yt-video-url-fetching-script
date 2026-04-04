@@ -1,0 +1,111 @@
+{
+  "founder_name": null,
+  "product_name": "Starter Story",
+  "product_category": "Content/Business Information Platform",
+  "revenue_stage": "$1M (mentioned in title as 'million-dollar business')",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Posted content directly to Reddit instead of linking to website. Created self-posts with full content embedded on the platform, then placed a small link at the end directing to the product for more information. Posted repeatedly to hit the front page multiple times.",
+      "actual_message_or_post": null,
+      "result": "Hundreds of upvotes, dozens of comments, thousands of people reading content. Hundreds of thousands visiting website, millions reading content. Post eventually received petition to ban from subreddit.",
+      "timeline": "Started with failed initial attempt, then succeeded with revised strategy. Continued posting 'again and again and again' with ongoing success until banned."
+    },
+    {
+      "channel": "Email List",
+      "what_they_did": "Optimized a signup box on website to capture emails from Reddit traffic. Converted attention into owned audience through email collection.",
+      "actual_message_or_post": null,
+      "result": "Built email list to tens of thousands of subscribers. Collected 100, 200, 500+ email subscribers as initial milestones.",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial launch of Starter Story with perfect landing page and design",
+      "how_long_wasted": "Months of work nights and weekends",
+      "why_it_failed": "Nobody gives a f about a random launch. No audience or attention strategy. Zero understanding of distribution.",
+      "the_moment_they_knew": "Pressed publish and refreshed analytics expecting success but got 'nothing zilch NADA zero users' despite meticulously crafting everything."
+    },
+    {
+      "what_failed": "First Reddit strategy of posting direct links to website",
+      "how_long_wasted": null,
+      "why_it_failed": "Violated subreddit rules against link posts. Moderators removed the post for breaking rules.",
+      "the_moment_they_knew": "Post was removed and received message 'Your post has been removed' from moderators."
+    },
+    {
+      "what_failed": "Initial attempt at revised Reddit strategy using self-posts",
+      "how_long_wasted": "Few minutes of waiting after pressing publish",
+      "why_it_failed": null,
+      "the_moment_they_knew": "Watched for a few minutes after posting and 'it didn't work' so went to bed before waking to find it had actually worked."
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Initial traffic from first successful post: 10 users, 20 users, 100 users",
+      "Successful post engagement: hundreds of upvotes, dozens of comments, thousands reading",
+      "Website traffic from successful posts: thousands visiting website simultaneously",
+      "Email subscribers reached: 100, 200, 500+, eventually tens of thousands",
+      "Content reach: millions reading content across multiple posts"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The smartest companies in the world started by leveraging one thing and one thing only: attention.",
+      "context": "Studying how successful businesses actually got traction",
+      "useful_for": "Distribution strategy foundation, positioning attention as core lever"
+    },
+    {
+      "quote": "Nobody gives a f about me or the thing that I launched.",
+      "context": "Realizing why his perfect launch failed with zero users",
+      "useful_for": "Mindset section on harsh reality of launching without audience"
+    },
+    {
+      "quote": "An email list would allow me to own my audience. I could sell them whatever I wanted whenever I wanted without Reddit's permission.",
+      "context": "Explaining why email conversion was critical before Reddit banned him",
+      "useful_for": "Audience ownership strategy, email list importance"
+    },
+    {
+      "quote": "The engagement was like crack to me. This is product market fit.",
+      "context": "Moment he realized the hacked Reddit strategy worked",
+      "useful_for": "Product market fit recognition, emotional validation of strategy"
+    },
+    {
+      "quote": "If I didn't focus on that then I wouldn't be here today. I'd still be building things and hoping people would magically show up.",
+      "context": "Reflecting on importance of distribution vs just building product",
+      "useful_for": "Core lesson about distribution being critical differentiator"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Redditors on subreddit interested in startup stories and business content",
+    "exact_pain_being_solved": null,
+    "trigger_event": "Presence of their content on Reddit front page",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Content was given away free on Reddit to build audience and attention, with email signup as conversion mechanism"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When his first post got deleted by Reddit moderators",
+    "what_almost_made_them_quit": "Post removal by moderators, seeing all his efforts deleted and thinking 'all my hopes and dreams ruined by some mod on a power trip'",
+    "what_the_silence_felt_like": "Initial launch getting zero users despite months of perfect preparation felt like total failure and made him realize 'everything I was told about startups and business was a lie'",
+    "what_kept_them_going": "Determination to find the workaround to Reddit rules. The moment he saw the first successful post get traction: 'I'm jumping around the room. I could see my future quitting my job traveling the world a new life.'",
+    "counterintuitive_insight": "You don't need a perfect product or perfect launch. You need to figure out how to get attention first. Distribution and audience hacking matter infinitely more than product perfection."
+  },
+  "_meta": {
+    "source_file": "I Hacked Reddit To Build A $1M Business.txt",
+    "extracted_at": "2026-04-04 22:38:47",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 2468,
+    "output_tokens": 1594,
+    "estimated_cost_usd": 0.00835
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "founder_name": "Carl Hughes",
+  "product_name": "Draft.dev",
+  "product_category": "Productized Service - Technical Content Writing for Software Engineers",
+  "revenue_stage": "$2.5M ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Personal Network & Relationship Building",
+      "what_they_did": "Created a spreadsheet of 50 people he had met professionally before. Set up a weekly reminder to reach out to a couple of those people either for lunch, email, or a quick call to check in and stay in touch. Used this network to get his first 5-10 customers.",
+      "actual_message_or_post": null,
+      "result": "First 5-10 customers came from this network. This strategy has been one of the most powerful things in his career - it got him his last two startup jobs and got him started with Draft.dev.",
+      "timeline": "Ongoing since college, strategy proved effective within 3 months of starting Draft.dev when he had way more work than he could handle"
+    },
+    {
+      "channel": "Direct Outreach & Cold Calls",
+      "what_they_did": "Reached out to people randomly in his professional network. Had phone calls with people who worked in developer relations - a field he didn't even know existed at the time.",
+      "actual_message_or_post": null,
+      "result": "Started to figure out there was demand for technical writing services in this space",
+      "timeline": "Early 2020, within 3 months had way more work than he could handle"
+    },
+    {
+      "channel": "Personal Website Landing Page",
+      "what_they_did": "Created a single page on his personal website called 'Carl's Writing' that showcased a bunch of things he had written recently. Sent this page around to people in his network asking 'Would you pay me to write for you?'",
+      "actual_message_or_post": "Here's a bunch of things I've written recently would you pay me to write for you",
+      "result": "This was the starting point that led to initial customers and discovering the demand for developer relations content",
+      "timeline": "Started 2020, deliberately kept it minimal - no website, no landing page, just a single page"
+    },
+    {
+      "channel": "Organic Search",
+      "what_they_did": "Wrote blog posts optimized for certain search terms related to developer relations and roles. Example: blog post about 'developer advocate what do a developer advocate do'",
+      "actual_message_or_post": null,
+      "result": "Organic search brings in about one-third of their business",
+      "timeline": null
+    },
+    {
+      "channel": "Social Media Content",
+      "what_they_did": "Wrote social media posts that help push people toward the same topics and keywords covered in blog posts. Social media feeds into organic search strategy.",
+      "actual_message_or_post": null,
+      "result": "Social media and organic search roughly split one-third of their business together",
+      "timeline": null
+    },
+    {
+      "channel": "Referrals & Word of Mouth",
+      "what_they_did": "Positioned themselves as the premium service provider. Did not do discounting or one-off trials. Made people sign quarterly commitments. This positioning carried through all marketing efforts and encouraged referrals.",
+      "actual_message_or_post": null,
+      "result": "Referrals and word of mouth bring in about one-third of their business. Existing clients tell their friends and colleagues, or marketing people who leave for new companies bring them along.",
+      "timeline": null
+    },
+    {
+      "channel": "Premium Positioning Strategy",
+      "what_they_did": "Deliberately positioned as premium provider - no discounting, no one-off trials, quarterly commitment requirements. This positioning philosophy was applied across all marketing channels.",
+      "actual_message_or_post": null,
+      "result": "When people come to them, they've usually heard through multiple channels but the premium positioning meant higher quality leads and less price negotiation",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Started 10+ side projects before Draft.dev that never took off",
+      "how_long_wasted": "At least a couple years before Draft.dev worked - 7 years trying to build 24 different businesses with only Draft.dev succeeding",
+      "why_it_failed": "Carl tried many different ideas but hadn't found the right combination of what he was interested in AND what customers would actually pay for, or pursued things customers wanted without caring about it himself",
+      "the_moment_they_knew": "Documentation exists showing what he tried, how it didn't work, and what he learned. But the pattern became clear after multiple iterations that he needed to find the intersection of personal interest and customer demand."
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Within 3 months of starting in 2020",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Within 3 months of starting: had way more work than could handle",
+      "Grew to over $2.5 million in revenue in 3 years",
+      "$2.5 million ARR achieved in basically 2 years",
+      "Full-time team of 6-7 employees",
+      "Hundreds of contractors in 54 countries",
+      "Clients include: Red Panda, Cloudflare, Dropbox and other major brands"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The first 5 to 10 customers were all people I had met at some point in my professional journey before",
+      "context": "Explaining how he got early customers",
+      "useful_for": "Early customer acquisition section of playbook"
+    },
+    {
+      "quote": "I just didn't have the confidence to think I could do it. I didn't believe I was the kind of person who could start their own company",
+      "context": "Discussing initial self-doubt before starting businesses",
+      "useful_for": "Mindset and overcoming doubt section"
+    },
+    {
+      "quote": "It divides roughly evenly into thirds - referrals, organic search and social media, and cold outreach",
+      "context": "Explaining their marketing channels at $2.5M ARR",
+      "useful_for": "Distribution strategy section"
+    },
+    {
+      "quote": "We've always positioned ourselves as the premium service in this Niche therefore we don't do a lot of discounting",
+      "context": "Explaining their positioning and pricing strategy",
+      "useful_for": "Pricing and positioning section"
+    },
+    {
+      "quote": "Talk to more potential customers and learn what are they paying for today that they're unsatisfied with",
+      "context": "Giving advice on starting a productized service",
+      "useful_for": "Market validation and niche selection"
+    },
+    {
+      "quote": "That network list has been one of the most powerful things in my career",
+      "context": "Describing the spreadsheet of 50 people he stays in touch with",
+      "useful_for": "Customer acquisition and networking strategy"
+    },
+    {
+      "quote": "Surrounding yourself with other entrepreneurs, people who are maybe one step ahead of you is super powerful",
+      "context": "Explaining how he gained confidence and skills to start",
+      "useful_for": "Mindset and learning section"
+    },
+    {
+      "quote": "Market timing was a big factor. Covid had just happened and tech companies redirected conference budgets into content",
+      "context": "Explaining why Draft.dev succeeded when it did",
+      "useful_for": "Market conditions and timing section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Early stage startups trying to get their first marketing efforts underway, connected through his professional network in the tech industry",
+    "exact_pain_being_solved": "Companies wanting to sell software tools, IDEs, testing tools, and security tools needed to build authority and trust with software engineers - achieved through technical content that speaks to developers authentically",
+    "trigger_event": "Market timing - COVID forced tech companies to redirect their conference and in-person budgets into content marketing while they still had funding",
+    "what_they_were_using_before": "General purpose content agencies that didn't understand developer audiences, or attempting to create developer-focused content without using actual practicing software engineers"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Clients buy packages of 12, 24, or 48 pieces of content. Requires quarterly commitments. Described as 'tens of thousands of dollars per month' for select clients",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with freelance rate model, evolved to productized packages with quarterly minimums to position as premium provider",
+    "free_tier_decision": "Explicitly no free tier or one-off trials - designed to attract only serious, committed customers"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Took a month off when his second son was born and had an existential crisis about what he was building and why",
+    "what_almost_made_them_quit": "Had achieved his initial goal of being able to take a month off with the company running without him, which made him question the point of continuing to scale",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Surrounded himself with other entrepreneurs and founders who were successful. Witnessing that 'founders do that firsthand who were no different than me - they weren't smarter they weren't more educated' gave him confidence to keep trying",
+    "counterintuitive_insight": "That it's possible to skip years of work by buying an existing business (entrepreneurship through acquisition) rather than always having to build from scratch, and that you can successfully run someone else's business model"
+  },
+  "_meta": {
+    "source_file": "He Built A $2.5M-Year Business In 2 Years.txt",
+    "extracted_at": "2026-04-04 22:18:28",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4936,
+    "output_tokens": 2444,
+    "estimated_cost_usd": 0.013725
+  }
+}

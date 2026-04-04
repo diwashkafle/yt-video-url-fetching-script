@@ -1,0 +1,162 @@
+{
+  "founder_name": "Ben Boz",
+  "product_name": "Tech Lockdown",
+  "product_category": "Internet blocking and digital wellness SaaS",
+  "revenue_stage": "$15,000 MRR with 1,300 customers",
+  "distribution_tactics": [
+    {
+      "channel": "Content Marketing (YouTube videos)",
+      "what_they_did": "Created detailed, well-researched guides on the topic of internet addiction and digital wellness. Published a step-by-step guide on converting an iPhone into a dumb phone that became one of the top performing guides.",
+      "actual_message_or_post": null,
+      "result": "The iPhone dumb phone article was read hundreds of thousands of times and became one of the top performing guides ever published. Generated significant organic traffic.",
+      "timeline": "Ongoing over 2 years"
+    },
+    {
+      "channel": "Reddit",
+      "what_they_did": "Posted on Reddit with a subtle approach - put all the good content in the Reddit post itself and only tacked on a reference to YouTube videos or guides at the end. Avoided being overly promotional.",
+      "actual_message_or_post": "Put like all of the good stuff in that Reddit post. I would kind of just tack on a reference to like the YouTube video or the guide.",
+      "result": "More engagement, higher likelihood of reaching the front page, and users would explore the topic further and click through to other resources.",
+      "timeline": null
+    },
+    {
+      "channel": "Google Search (Organic SEO)",
+      "what_they_did": "Created comprehensive, well-researched content optimized for search. Over 2 million people found the site organically through Google search over 2 years.",
+      "actual_message_or_post": null,
+      "result": "2 million organic visitors from Google search, referrals, and social channels combined over 2 years",
+      "timeline": "2 years"
+    },
+    {
+      "channel": "Email list building",
+      "what_they_did": "Built an audience around the topic before monetizing. Kept creating free content for about a year before starting to monetize.",
+      "actual_message_or_post": null,
+      "result": "Built a mailing list of around 20,000 contacts that became a pre-qualified audience for product launch",
+      "timeline": "About 1 year before monetization"
+    },
+    {
+      "channel": "Social referrals and word of mouth",
+      "what_they_did": "Made content shareable and authentic. Put personal face on the product rather than presenting as faceless corporate entity.",
+      "actual_message_or_post": null,
+      "result": "2 million people found the site through referrals and social channels",
+      "timeline": "Ongoing over 2 years"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Lead generation platform for freelance developers",
+      "how_long_wasted": null,
+      "why_it_failed": "Got way too obsessive over colors on the website, logo, and name. Didn't think about the business model enough or how to get customers.",
+      "the_moment_they_knew": "It just didn't go anywhere"
+    },
+    {
+      "what_failed": "Landing page builder",
+      "how_long_wasted": null,
+      "why_it_failed": "Didn't think about how to launch it. Over-complicated the product and burned out before launching.",
+      "the_moment_they_knew": "Burned himself out before even launching the product"
+    },
+    {
+      "what_failed": "Web agency (co-founded with designer and developer)",
+      "how_long_wasted": "2.5 years",
+      "why_it_failed": "It was really difficult and a hard business to run",
+      "the_moment_they_knew": "After 2.5 years of operation, realized it was too difficult to manage"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "Had a few hundred customers before getting a logo",
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "2 million organic visitors over 2 years",
+      "1,300 paying customers",
+      "$15,000 monthly recurring revenue",
+      "20,000 email list contacts",
+      "$3,000 MRR at the time of layoff",
+      "5x growth from time of layoff to interview",
+      "$15/month for monthly plan, $10/month for annual plan",
+      "14-day free trial",
+      "70% profit margin achievable with optional tools",
+      "One top-performing guide read hundreds of thousands of times"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Don't go full-time on your project until you do this.",
+      "context": "The core lesson of his story about what to do before leaving your job",
+      "useful_for": "Pre-launch preparation and customer acquisition strategy"
+    },
+    {
+      "quote": "Make sure that you have a way to get customers. The customer acquisition problem is a thing you have to solve before you leave your job.",
+      "context": "Advice for anyone thinking about going full-time on a side project",
+      "useful_for": "Go-to-market strategy and pre-launch validation"
+    },
+    {
+      "quote": "Pick an idea that you can make a very simple version of that's still complete that you can use to validate and bring to market quickly.",
+      "context": "Strategy for finding and validating a good side project idea",
+      "useful_for": "MVP development and product strategy"
+    },
+    {
+      "quote": "Start off by building an audience, don't wait to have the product before you build the audience.",
+      "context": "Advice on sequencing product and audience development",
+      "useful_for": "Growth strategy and audience building"
+    },
+    {
+      "quote": "It's actually not that hard to make money with a side project. The hard part is making it into a viable business.",
+      "context": "Reflection on what surprised him about building side projects",
+      "useful_for": "Scaling and business viability section"
+    },
+    {
+      "quote": "It's less about being really innovative or inventive. It's just coming up with a smart strategy where your customer acquisition cost is low enough.",
+      "context": "Key lesson about what actually matters for success",
+      "useful_for": "Unit economics and growth strategy"
+    },
+    {
+      "quote": "Not over complicated things and find the simplest version of the product to prove the concept first.",
+      "context": "Final advice if he could go back to his earlier self",
+      "useful_for": "MVP and product development strategy"
+    },
+    {
+      "quote": "It needs to be something you're genuinely passionate and excited about so that at the end of a long workday, you're not resentful of this thing.",
+      "context": "Advice on choosing what to build when you have limited time and energy",
+      "useful_for": "Founder mindset and choosing what to build"
+    },
+    {
+      "quote": "If I have 40 hours a week to throw at this, I know that there's going to be an extra output.",
+      "context": "Explaining why having a proven customer acquisition strategy matters",
+      "useful_for": "Scaling strategy"
+    },
+    {
+      "quote": "People don't know who you are. You're not a big company. And it helps to just put your face on it and own what you're building.",
+      "context": "Strategy for creating authentic content as a solo founder",
+      "useful_for": "Content and marketing strategy"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Adults trying to be more careful with how they use the internet who have developed unwanted habits or compulsive behaviors",
+    "exact_pain_being_solved": "Adults wanting to block websites and apps and be more intentional with their internet use. People who are tired of being addicted to their smartphones and developed compulsive internet habits.",
+    "trigger_event": "Work from home became normalized in 2020 and everyone was getting way too much internet time. People realized they needed guard rails around their internet use but found it really hard to do.",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "$15/month for month-to-month plan or $10/month if paying annually",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Offers both month-to-month and annual options because many people give up after about a month, so monthly provides lower friction entry point",
+    "free_tier_decision": "Uses 14-day free trial to allow people to try things out, set things up, and decide if it's a good fit before paying"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When laid off in 2023, had to decide between going full-time on side project or accepting a job offer",
+    "what_almost_made_them_quit": "Income from Tech Lockdown was only $3,000 at the time of layoff, which would not have covered expenses. Natural instinct was to go back to the safety net of W2 income.",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Realized he would only get this opportunity probably once. Figured if it didn't work out, he could always get another job. This gave him the confidence to go all-in.",
+    "counterintuitive_insight": "It's actually not that hard to make money with a side project. The hard part is making it into a viable business. It's less about being innovative and more about smart customer acquisition strategy."
+  },
+  "_meta": {
+    "source_file": "My Side Project Makes $15K-Month (Quit My 9-5).txt",
+    "extracted_at": "2026-04-04 22:53:34",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5036,
+    "output_tokens": 2419,
+    "estimated_cost_usd": 0.013705
+  }
+}

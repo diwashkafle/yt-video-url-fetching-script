@@ -1,0 +1,139 @@
+{
+  "founder_name": "Katie Keith",
+  "product_name": "Barn 2 (portfolio of 20 WordPress plugins and 1 Shopify app)",
+  "product_category": "WordPress plugins, WooCommerce plugins, Shopify app",
+  "revenue_stage": "$1.8 million ARR ($150,000 MRR average)",
+  "distribution_tactics": [
+    {
+      "channel": "Organic search",
+      "what_they_did": "Published blog posts and tutorials about solving specific WordPress/WooCommerce problems. Identified gaps in the market where no competitor existed yet, then created content targeting those use cases.",
+      "actual_message_or_post": "Blog posts and tutorials about how to password protect categories in Woo Commerce",
+      "result": "Ranked at the top of Google immediately due to unique positioning, got first sales within a few days",
+      "timeline": "Within a few days of launching first plugin"
+    },
+    {
+      "channel": "Cross-promotion between related plugins",
+      "what_they_did": "For each plugin, selected a closely related plugin and created cross-sell opportunities. Sent post-purchase emails 3 days after purchase offering 50% off the next plugin. Used targeted language on product pages and created plugin bundles.",
+      "actual_message_or_post": "50% off your next plugin (targeted to existing customers)",
+      "result": "Multiple sales from same customer by targeting related products",
+      "timeline": "Ongoing after each purchase"
+    },
+    {
+      "channel": "Email campaigns segmented by customer type",
+      "what_they_did": "Created separate Black Friday email campaigns for potential customers vs. existing customers. For existing customers, used language offering discount on next plugin. Segmented email list to recommend closely related products to what they already use.",
+      "actual_message_or_post": "Discount off your next plugin (Black Friday campaigns for existing customers)",
+      "result": "Maximized likelihood of customers buying complementary products",
+      "timeline": "Seasonal campaigns (Black Friday)"
+    },
+    {
+      "channel": "In-product promotion",
+      "what_they_did": "Added banners on plugin settings pages and in documentation about complementary products. Constantly reminded users about available related plugins they could install.",
+      "actual_message_or_post": null,
+      "result": "Ongoing visibility of related products to users",
+      "timeline": null
+    },
+    {
+      "channel": "Ideas from user requests",
+      "what_they_did": "Listened to customer feature requests for existing plugins. When requests came in, evaluated whether a new separate plugin would be better than adding a feature to existing plugin.",
+      "actual_message_or_post": null,
+      "result": "Generated 18 additional product ideas organically from customer feedback",
+      "timeline": "Ongoing after launching first 2 products"
+    },
+    {
+      "channel": "WordPress ideas forum (competitor research)",
+      "what_they_did": "Researched on WooCommerce ideas forum, found feature request that many people were voting for, built a plugin to solve it.",
+      "actual_message_or_post": null,
+      "result": "Built first plugin (WooCommerce Protected Categories) which had confirmed demand",
+      "timeline": "Before first launch"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": "A few days after launching first plugin",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "19 of 20 products are WordPress plugins",
+      "1 product is a Shopify app",
+      "2025 revenue: $1.7 million",
+      "Average monthly revenue: $150,000",
+      "Lifetime revenue: $9.8 million",
+      "Plugins used on over 90,000 sites",
+      "17,000 active subscription paying customers",
+      "Additional 15% of revenue from lifetime deals",
+      "10 years of building this portfolio"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "All our software products compound on each other.",
+      "context": "Discussing the benefits of having a portfolio of related products",
+      "useful_for": "Multi-product strategy and cross-selling section"
+    },
+    {
+      "quote": "We never had 19 ideas. It happened much more organic than that.",
+      "context": "Explaining how they didn't plan to build 19 plugins upfront",
+      "useful_for": "Idea generation and portfolio building mindset"
+    },
+    {
+      "quote": "Get a product out there and keep your ears open to get ideas from your users.",
+      "context": "On sourcing ideas for new products after launch",
+      "useful_for": "Idea generation playbook"
+    },
+    {
+      "quote": "If you're smart and think creatively, that can lead to more ideas.",
+      "context": "Discussing how to extract product ideas from customer feature requests",
+      "useful_for": "Idea generation and customer listening"
+    },
+    {
+      "quote": "Just do it, which means get to work and launch a product.",
+      "context": "Final advice to new founders about execution",
+      "useful_for": "Mindset and overcoming perfectionism"
+    },
+    {
+      "quote": "Once you get something out into the world, opportunities start coming your way.",
+      "context": "Advice about the benefits of shipping fast",
+      "useful_for": "Execution and shipping playbook"
+    },
+    {
+      "quote": "Prioritize ideas that have overlapping market so you get cross promotion opportunity.",
+      "context": "On selecting which plugins to build in sequence",
+      "useful_for": "Multi-product strategy and market selection"
+    },
+    {
+      "quote": "The trick is to target customers and segment your list so you recommend closely related products.",
+      "context": "On cross-selling between plugins",
+      "useful_for": "Cross-selling and customer segmentation tactics"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "WordPress/WooCommerce store owners looking to password protect product categories",
+    "exact_pain_being_solved": "Need to restrict access to specific product categories in WooCommerce stores",
+    "trigger_event": "A gap was identified in the WooCommerce ideas forum where many people were voting for this feature",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Choice of plans: 1 site, 5 sites, or 20 sites. Can choose annual subscription or lifetime deal",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Free versions of some plugins exist, but this includes lifetime deal model which represents 15% of revenue"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Getting first sales within days of launch and receiving ongoing customer feature requests",
+    "counterintuitive_insight": "Having 19-20 related products is better than one monolithic product. Customers don't need everything, and separate plugins are easier to manage and cross-sell than adding everything as features to one large product."
+  },
+  "_meta": {
+    "source_file": "I Make $150K-Month From 20 Tiny Apps.txt",
+    "extracted_at": "2026-04-04 22:41:46",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5197,
+    "output_tokens": 1844,
+    "estimated_cost_usd": 0.011534
+  }
+}

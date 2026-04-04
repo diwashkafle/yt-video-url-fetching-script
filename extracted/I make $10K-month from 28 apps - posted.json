@@ -1,0 +1,110 @@
+{
+  "founder_name": "Max",
+  "product_name": null,
+  "product_category": "iOS mobile apps (portfolio of 28 apps)",
+  "revenue_stage": "$10,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "App Store Optimization (ASO)",
+      "what_they_did": "Used Astro ASO tool to identify high-potential keywords by searching random categories and related keywords. Selected keywords with at least 20% popularity and 60-70% difficulty ratio. Studied top competitors in the category and verified their monthly revenue using Sensor Tower. Only built apps in markets where competitors made at least $100-200 per month. Targeted closely related keywords to quickly build apps for the same user group solving slightly different problems (e.g., physics AI, chemistry AI, math AI for students).",
+      "actual_message_or_post": null,
+      "result": "Built 28 apps generating $10,000 monthly revenue with 1,000+ total subscribers and 4,000-5,000 daily active users across all apps",
+      "timeline": "8 months"
+    },
+    {
+      "channel": "App Store initial release and organic boost",
+      "what_they_did": "Shipped clean, polished MVP with only necessary features. Released app to App Store to capture the initial app store boost period. Monitored organic traction by letting data decide which apps would sink or float over time.",
+      "actual_message_or_post": null,
+      "result": "Apps received initial traffic boost upon release. Data showed which apps had potential to grow versus those declining",
+      "timeline": "Immediate upon launch through ongoing monitoring"
+    },
+    {
+      "channel": "App Store ads and scaling winners",
+      "what_they_did": "Revisited apps that showed organic traction or retention after initial launch period. Improved winning apps, did polishing and bug fixes, then added ads to double down on results.",
+      "actual_message_or_post": null,
+      "result": "Revenue concentrated in 4 apps each bringing approximately $1,500 per month, with remaining apps generating small numbers",
+      "timeline": "After initial launch period, once organic traction stabilized"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Building one perfect app with focus on growth",
+      "how_long_wasted": "Years before February of interview year",
+      "why_it_failed": "Spent so much time trying different techniques on one pet project with no success",
+      "the_moment_they_knew": "After watching Adam Slles video on YouTube showing alternative approach of building multiple simple apps instead"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "28 apps built in 8 months",
+      "$10,000 monthly revenue",
+      "1,000+ total subscribers across all apps",
+      "4,000-5,000 daily active users",
+      "4 apps generating $1,500 per month each",
+      "Fastest app built: 2 hours from idea to App Store submission",
+      "20% minimum keyword popularity threshold",
+      "60-70% difficulty ratio for keywords",
+      "$100-200 minimum monthly revenue benchmark for competitor apps"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Once the app is live, just let it go and move on to the next project.",
+      "context": "Explaining his approach to shipping apps quickly without overpolishing",
+      "useful_for": "Launch strategy and letting go of perfectionism"
+    },
+    {
+      "quote": "I really wanted to grow and I like spent so much time on it like try different techniques. Nothing worked out.",
+      "context": "Describing his years of failed attempts before changing approach",
+      "useful_for": "Mindset section on pivoting strategy"
+    },
+    {
+      "quote": "The old understanding was you have your one project, you have to grow it and just focus all your time into it.",
+      "context": "Explaining the flawed assumption he had before learning about portfolio approach",
+      "useful_for": "Mindset shift and counterintuitive insights"
+    },
+    {
+      "quote": "Don't waste your time on polishing it up, thinking about adding one more killer feature that would definitely get you a ton of users. No, don't do it.",
+      "context": "His final advice to anyone wanting to replicate his success",
+      "useful_for": "MVP philosophy and shipping muscle"
+    },
+    {
+      "quote": "Get it ready bugs free, just one single feature, ship it, and let users tell you what they think about it.",
+      "context": "Describing the minimal viable approach to building and launching",
+      "useful_for": "Product development and launch strategy"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": null,
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Years of failed attempts with one pet project before discovering the portfolio approach",
+    "what_almost_made_them_quit": "Spending years trying different techniques on a single mobile app with nothing working out",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Discovering Adam Slles video on YouTube showing alternative approach of building multiple simple apps changed his entire understanding",
+    "counterintuitive_insight": "Most people think you need one big app to win, but you can be successful with a portfolio of tiny bets. The 80/20 rule applies where biggest chunk of revenue comes from just 4 apps out of 28."
+  },
+  "_meta": {
+    "source_file": "I make $10K-month from 28 apps - posted.txt",
+    "extracted_at": "2026-04-04 22:49:45",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4615,
+    "output_tokens": 1509,
+    "estimated_cost_usd": 0.009728
+  }
+}

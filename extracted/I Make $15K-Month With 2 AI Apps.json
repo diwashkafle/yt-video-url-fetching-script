@@ -1,0 +1,119 @@
+{
+  "founder_name": "Fernando",
+  "product_name": "Resume Maker Online, AI Carousels",
+  "product_category": "SaaS - Design/AI tools",
+  "revenue_stage": "$15,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Product Hunt",
+      "what_they_did": "Launched Resume Maker Online on Product Hunt and won Product of the Week, which drove significant traffic and user acquisition",
+      "actual_message_or_post": null,
+      "result": "Resume Maker Online spread very quickly with many signups after winning first Product of the Week",
+      "timeline": null
+    },
+    {
+      "channel": "SEO / Free Tools",
+      "what_they_did": "Built approximately 30 free complementary tools for both products that act as natural extensions to the main product, designed to bring in organic traffic",
+      "actual_message_or_post": null,
+      "result": "Generated consistent traffic, especially effective as a SEO strategy. Described as the main channel alongside Product Hunt",
+      "timeline": null
+    },
+    {
+      "channel": "Building in Public",
+      "what_they_did": "Shared progress on Twitter and LinkedIn while building, making content personal to stand out",
+      "actual_message_or_post": null,
+      "result": "Helped spread the word about products on Twitter and LinkedIn",
+      "timeline": null
+    },
+    {
+      "channel": "Affiliate Program",
+      "what_they_did": "Launched an affiliate program for both Resume Maker Online and AI Carousels",
+      "actual_message_or_post": null,
+      "result": "Working but still in progress, described as 'okay'",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "One-time purchase model for Resume Maker Online",
+      "how_long_wasted": null,
+      "why_it_failed": "Revenue was unpredictable - went back to zero after each purchase, which was scary",
+      "the_moment_they_knew": "After implementing the one-time purchase model and noticing high churn and unpredictable revenue"
+    },
+    {
+      "what_failed": "High churn rate on AI Carousels",
+      "how_long_wasted": null,
+      "why_it_failed": "Users were only coming for one feature and had no reason to stay",
+      "the_moment_they_knew": "When analyzing why customers were canceling"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "5 days (launched AI Carousels on day 10 challenge, got first 5 paying customers after Product Hunt launch)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Current MRR: $15,000",
+      "Current monthly costs: ~$1,000",
+      "Profit margin: Above 90%",
+      "First 5 paying customers signed up after Product Hunt launch",
+      "AI Carousels MVP had 30 free complementary tools built"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I only need 0.1% of the market and I'm good",
+      "context": "Explaining his niching strategy as a solo entrepreneur",
+      "useful_for": "Market sizing and niche validation playbook section"
+    },
+    {
+      "quote": "I don't sell design I sell time",
+      "context": "Explaining the core value proposition of his products",
+      "useful_for": "Value proposition and messaging framework"
+    },
+    {
+      "quote": "The biggest value that I get from this challenge is that if he would have failed I could have moved on into the next thing without any issues",
+      "context": "Discussing the 10-day build challenge for AI Carousels",
+      "useful_for": "MVP validation and rapid prototyping section"
+    },
+    {
+      "quote": "If they pay for this buggy product there's really an opportunity here",
+      "context": "After getting first 5 paid customers on a buggy product",
+      "useful_for": "Product validation and customer validation tactics"
+    },
+    {
+      "quote": "By working less time so I decided to stick with this 4 hours of deep work each morning",
+      "context": "Describing his current work schedule after achieving success",
+      "useful_for": "Founder lifestyle and productivity management"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Users who needed to create social media carousels quickly without design knowledge, and professionals needing to build resumes without bloated resume builders",
+    "exact_pain_being_solved": "People who find it time-consuming to create social media carousels and resumes, and want the simplest way to achieve something without complex features",
+    "trigger_event": null,
+    "what_they_were_using_before": "Bloated resume builders that required signup before seeing results; manual design tools for creating social media carousels"
+  },
+  "pricing": {
+    "launch_price": "Resume Maker Online: one-time purchase model. AI Carousels: $9.99",
+    "current_price": "AI Carousels: $4.95. Resume Maker Online: converted to SaaS subscription model",
+    "pricing_mistakes": "Starting with $9.99 for AI Carousels and later lowering to $4.95 indicates possible pricing miscalibration",
+    "pricing_evolution": "AI Carousels launched at $9.99 per month, reduced to $4.95 after adding features and product maturity. Resume Maker Online changed from one-time purchase to SaaS subscription model in relaunch",
+    "free_tier_decision": "Both products run on freemium model - users can start for free but subscriptions unlock all AI and pro features"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After getting fired from 9-to-5 job unexpectedly, one day before planned vacation, felt burned out",
+    "what_almost_made_them_quit": "Being fired from 9-to-5 job left a sour taste and he was not optimistic about finding another job",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The 10-day build challenge created urgency and stakes - being fired meant he couldn't rely on 9-to-5 income anymore, forcing him to show up and build something",
+    "counterintuitive_insight": "Working only 4 hours a day made the business perform better - having constraint forced intentionality about priorities, eliminated opportunity cost anxiety, improved mood and mental clarity"
+  },
+  "_meta": {
+    "source_file": "I Make $15K-Month With 2 AI Apps.txt",
+    "extracted_at": "2026-04-04 22:42:24",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4615,
+    "output_tokens": 1692,
+    "estimated_cost_usd": 0.01046
+  }
+}

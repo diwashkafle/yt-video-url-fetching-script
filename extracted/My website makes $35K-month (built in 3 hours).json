@@ -1,0 +1,114 @@
+{
+  "founder_name": "Pontis",
+  "product_name": "Cursor Directory",
+  "product_category": "Directory / Developer Tools",
+  "revenue_stage": "$35,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "X (Twitter)",
+      "what_they_did": "Posted about the cursor directory on X with building in public approach, sharing code and everything publicly",
+      "actual_message_or_post": null,
+      "result": "1 million impressions on initial posts, steady growth because they share knowledge along the way",
+      "timeline": "First week after launch"
+    },
+    {
+      "channel": "Hacker News",
+      "what_they_did": "Posted the cursor directory on Hacker News",
+      "actual_message_or_post": null,
+      "result": "Ended up on front page, significant traffic and coverage",
+      "timeline": "First week after launch"
+    },
+    {
+      "channel": "YouTube Coverage",
+      "what_they_did": "YouTubers discovered and covered the cursor directory in their videos",
+      "actual_message_or_post": null,
+      "result": "Lot of coverage around cursor directory from multiple YouTubers",
+      "timeline": "First week after launch"
+    },
+    {
+      "channel": "Open Source Community",
+      "what_they_did": "Made all code fully open source, merged all rules on GitHub, shared publicly",
+      "actual_message_or_post": null,
+      "result": "Built developer following, attracted community contributions and trust",
+      "timeline": "From launch onwards"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "49,000 registered users",
+      "2.2 million unique visitors since launch",
+      "99.8% gross margin",
+      "Operating cost: under $500/month",
+      "Maintenance: 3 hours per month",
+      "$35,000 monthly revenue",
+      "1 million impressions on X posts",
+      "525 bucks total monthly spend"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "We build it in a weekend and now it makes 35k per month.",
+      "context": "Describing the cursor directory project and its success",
+      "useful_for": "Rapid MVP development and speed to market"
+    },
+    {
+      "quote": "I posted the cursor directory on X and it instantly took off. I have never seen something like that before.",
+      "context": "Explaining how the directory gained traction through social distribution",
+      "useful_for": "Organic social media growth and distribution"
+    },
+    {
+      "quote": "Design will actually be the things that puts you apart from the competitors right because it's easy to create a website today but all of them usually looks the same.",
+      "context": "Discussing why design is a competitive advantage",
+      "useful_for": "Product design philosophy and differentiation"
+    },
+    {
+      "quote": "Start. It sounds simple, but here's the thing. When you start building and when you commit to something, you eventually getting dialed in.",
+      "context": "Giving final advice to aspiring builders",
+      "useful_for": "Mindset and execution advice"
+    },
+    {
+      "quote": "There's really no such thing as failure. When you build something, the worst thing that can happen is you learn.",
+      "context": "Discussing risk and learning from building",
+      "useful_for": "Resilience and learning from failures"
+    },
+    {
+      "quote": "Directories still is incredibly successful in 2025 especially if you build something for the right audience.",
+      "context": "Responding to whether directories are dead",
+      "useful_for": "Market timing and audience fit"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Cursor developers looking for cursor rules",
+    "exact_pain_being_solved": "No single place to find cursor rules. Users had to Google and find obscure GitHub gists or forums with no clear answer to finding rules in one place.",
+    "trigger_event": "Explosion of cursor adoption and developer interest in AI coding tools",
+    "what_they_were_using_before": "Googling for obscure GitHub gists and forums"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Companies pay for job listings and to get MCPs/rules featured on the site",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with free directory, then added paid job listings, then added paid featured listings for MCPs and rules",
+    "free_tier_decision": "Free tier for browsing and registering. Users can post for free and get upvotes. Paid tier for companies to list jobs and get featured placement."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Building in public on X, sharing everything, having a design system and reusable components from previous startups made it easy to iterate",
+    "counterintuitive_insight": "Directories are not dead in 2025. They work incredibly well when built for the right audience at the right time, especially in the AI/cursor wave."
+  },
+  "_meta": {
+    "source_file": "My website makes $35K-month (built in 3 hours).txt",
+    "extracted_at": "2026-04-04 22:55:02",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4866,
+    "output_tokens": 1387,
+    "estimated_cost_usd": 0.009441
+  }
+}

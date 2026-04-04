@@ -1,0 +1,143 @@
+{
+  "founder_name": "Mike",
+  "product_name": "curator.io, frill.co, juno.co, fluke.co, soonmile.co",
+  "product_category": "SaaS (Social media aggregation, Customer feedback, Digital signage, No-code tours, Group ecards)",
+  "revenue_stage": "$200,000 MRR across 5 apps",
+  "distribution_tactics": [
+    {
+      "channel": "Private Lifetime Deal (LTD) in niche communities",
+      "what_they_did": "Work in Reddit groups, private Facebook groups, X, and dedicated LTD groups to sell lifetime deals to early adopters. For Frill, they launched a private LTD and raised approximately $30,000 from this channel.",
+      "actual_message_or_post": null,
+      "result": "Raised $30,000 from private LTD for Frill; aim to close LTD with $100,000 in pocket",
+      "timeline": "Early stage, before AppSumo launch"
+    },
+    {
+      "channel": "Content marketing (blog posts, landing pages, competitor pages)",
+      "what_they_did": "Start writing content as early as possible including landing pages, blog posts, and 'alternative to' pages for competitors. Use the money from private LTD to fund this content. The longer content is up, the more Google and ChatGPT index it and send traffic.",
+      "actual_message_or_post": null,
+      "result": "Organic search traffic from Google indexing; mentioned as core to their strategy",
+      "timeline": "Started immediately, never too early"
+    },
+    {
+      "channel": "AppSumo marketplace",
+      "what_they_did": "Launch on AppSumo using either their marketplace (lower fee) or work with their sales team on the select offering. AppSumo has a huge database of customers to email.",
+      "actual_message_or_post": null,
+      "result": "Way more users and significant capital raised; helped close LTD with ~$100,000",
+      "timeline": "After private LTD and initial content"
+    },
+    {
+      "channel": "Second private LTD closing",
+      "what_they_did": "Run one final private lifetime deal after AppSumo, messaging people who don't want to miss out. Increase prices slightly and send to mailing list, then close LTD forever.",
+      "actual_message_or_post": null,
+      "result": "Additional revenue from FOMO; closes lifetime deal permanently",
+      "timeline": "After AppSumo launch"
+    },
+    {
+      "channel": "Review platforms (Trustpilot, G2)",
+      "what_they_did": "Get LTD customers to write honest reviews on Trustpilot and G2. LTD community are early ambassadors willing to help because they want the business to succeed.",
+      "actual_message_or_post": null,
+      "result": "Boosted domain ranking and honest customer reviews",
+      "timeline": "After raising ~$100,000 from LTD"
+    },
+    {
+      "channel": "Reddit",
+      "what_they_did": "Scan Reddit for people asking about competitors. Answer honestly and authentically on Reddit posts. Find subreddits where customers are hanging out.",
+      "actual_message_or_post": null,
+      "result": "Customer acquisition and brand awareness; increasingly important vs Quora",
+      "timeline": "Ongoing, especially important at stage 9"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Building AI-focused businesses",
+      "how_long_wasted": null,
+      "why_it_failed": "Relies on APIs you don't control, creating massive platform risk",
+      "the_moment_they_knew": "They decided as a policy to never go after AI-focused businesses"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "$200,000 MRR across 5 apps",
+      "$30,000 raised from private LTD for Frill",
+      "Target of $100,000 from private LTD + AppSumo",
+      "Goal of $1,000,000 MRR within 5 years",
+      "4 co-founders per app (25% equity each)",
+      "Scale to $10,000 MRR before paying founders"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I like to build ideas that can't fail.",
+      "context": "Describing his approach to choosing which ideas to pursue",
+      "useful_for": "Idea validation and risk minimization philosophy"
+    },
+    {
+      "quote": "We have a much higher rate of success. We haven't had a failure.",
+      "context": "Explaining their track record with the repeatable framework",
+      "useful_for": "Confidence in the playbook validation"
+    },
+    {
+      "quote": "Good design sells.",
+      "context": "Explaining why they prioritize hiring a designer on every team",
+      "useful_for": "Team composition and product strategy"
+    },
+    {
+      "quote": "If people pay for it, they'll use it.",
+      "context": "Explaining why they never give away accounts for free in early stage",
+      "useful_for": "Pricing strategy for MVP stage"
+    },
+    {
+      "quote": "It is never, ever, ever, ever too early to start writing content.",
+      "context": "Discussing step 6 of their 10-step playbook",
+      "useful_for": "Content marketing timing and strategy"
+    },
+    {
+      "quote": "These businesses are about bigger salaries, not big exits.",
+      "context": "Explaining their philosophy on keeping profits as founder salary vs reinvestment",
+      "useful_for": "Business model philosophy and founder motivation"
+    },
+    {
+      "quote": "Just work with people you enjoy working with.",
+      "context": "Advice to younger founders starting out",
+      "useful_for": "Co-founder selection and company culture"
+    },
+    {
+      "quote": "New ideas are risky. New ideas need validation.",
+      "context": "First step of 10-step playbook about picking proven ideas",
+      "useful_for": "Idea selection and risk minimization"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": null,
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "$59-$100 for lifetime deal at launch",
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "Increase prices slightly for second private LTD closing",
+    "free_tier_decision": "Never give away accounts for free; always charge people so they'll use it and provide feedback"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Working with people you enjoy and building products you love",
+    "counterintuitive_insight": "Boring businesses that crush it make more money than sexy ideas; pick proven ideas that have already been done rather than inventing new categories"
+  },
+  "_meta": {
+    "source_file": "I Built 3 SaaS Apps to $200K MRR: Here's My Exact Playbook.txt",
+    "extracted_at": "2026-04-04 22:33:17",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4643,
+    "output_tokens": 1887,
+    "estimated_cost_usd": 0.011262
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "founder_name": "Polus",
+  "product_name": "Creator Hunter",
+  "product_category": "B2B SaaS - Influencer Matching Platform",
+  "revenue_stage": "$30,000 total revenue at time of interview, 350+ paid users",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter/X",
+      "what_they_did": "Posted about building Creator Hunter using AI tools, tapped into trending conversations about AI coding capabilities, shared viral demos and raw human reactions, shipped often with multiple posts rather than one big release, found angles to attach to larger conversations happening in the space",
+      "actual_message_or_post": null,
+      "result": "One post got close to 500k impressions, consistent traction and user acquisition through the platform",
+      "timeline": "Building in public strategy executed over 7 months from launch"
+    },
+    {
+      "channel": "Building in Public",
+      "what_they_did": "Shipped often with frequent updates and posts, tapped into influencer conversation trends, got inspiration from similar creators like Mark Lou and adapted their format for Creator Hunter, maintained raw and authentic presentation of progress",
+      "actual_message_or_post": null,
+      "result": "Attracted 1,000+ users with 350+ paid users, validated product through public feedback",
+      "timeline": "7 months from launch to interview"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Competitors and copycats attempting to replicate the same approach",
+      "how_long_wasted": null,
+      "why_it_failed": "They copied the exact same thing and people saw through it, lacked a unique edge that couldn't be easily replicated with AI tools",
+      "the_moment_they_knew": "When observing that copycats never gained traction despite similar execution"
+    },
+    {
+      "what_failed": "Previous business models and side hustles before Creator Hunter",
+      "how_long_wasted": "Multiple years pursuing various approaches including web design, copywriting, sales funnels, and creator-led services",
+      "why_it_failed": "None of them generated enough revenue to break free from a 9 to 5 job",
+      "the_moment_they_knew": "Got frustrated one day realizing none of the things he did really got him where he wanted to be"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Launched 7 months before interview, first sales on launch night approximately",
+    "time_to_10_customers": "Approximately the first night of launch - got 20-30 sales in one evening",
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "1,000+ users at time of interview",
+      "350+ paid users",
+      "One viral tweet reached close to 500k impressions",
+      "$30,000 total revenue",
+      "90% profit margins",
+      "Built during morning commute while maintaining employment"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I prompted my way to $30,000 without writing a single line of code.",
+      "context": "Introduction to how he built the app",
+      "useful_for": "AI-powered development section, proving non-technical founders can build"
+    },
+    {
+      "quote": "AI can do the heavy lifting in terms of code and patch up areas where I'm not the best at.",
+      "context": "Explaining how AI tools solved his coding limitation",
+      "useful_for": "Overcoming technical barriers section"
+    },
+    {
+      "quote": "I pull up my phone. I just see sale after sale. That night got about 20 or 30 different sales.",
+      "context": "First launch experience",
+      "useful_for": "Launch momentum and validation section"
+    },
+    {
+      "quote": "It's 100 times easier to just bring your ideas to where the focus is already happening.",
+      "context": "Twitter strategy explanation",
+      "useful_for": "Social media distribution and trend-jacking tactics"
+    },
+    {
+      "quote": "You can probably execute it in a weekend if you just figure out the most scrappy idea possible.",
+      "context": "Advice to aspiring builders",
+      "useful_for": "Speed to market and MVP mindset section"
+    },
+    {
+      "quote": "Never underestimate how much you can do solo. AI as your CTO is like a superpower.",
+      "context": "Final advice to young entrepreneurs",
+      "useful_for": "Solo founder advantage and AI leverage section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Not specifically identified in transcript",
+    "exact_pain_being_solved": "Startups struggling to find and match with the right influencers for partnerships and marketing",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Going through a rough patch trying different business models, frustrated that none were working",
+    "what_almost_made_them_quit": "Attempting multiple side hustles and business models without breaking free from 9 to 5 employment, rough period of frustration",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Building something he would use himself, validation from first sales motivating him to keep going",
+    "counterintuitive_insight": "People underestimate the knowledge and ideas they already have. With AI tools, most winning ideas can be executed via prompting without traditional coding skills, and surprisingly many people want to buy scrappy solutions if you put a buy button on it and share on social media."
+  },
+  "_meta": {
+    "source_file": "I Built an App with Cursor, Made $30K, and Quit My Job..txt",
+    "extracted_at": "2026-04-04 22:37:58",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4671,
+    "output_tokens": 1484,
+    "estimated_cost_usd": 0.009673
+  }
+}

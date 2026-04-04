@@ -1,0 +1,129 @@
+{
+  "founder_name": "Dustin",
+  "product_name": "Magi",
+  "product_category": "AI Chat Platform / Unified AI Interface",
+  "revenue_stage": "$100,000 MRR / $1,200,000+ ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Personal Email List",
+      "what_they_did": "Leveraged an email subscriber list built over 10 years of building in public and maintaining a personal blog. When launching Magi, he sent to this existing audience of 100,000+ email subscribers.",
+      "actual_message_or_post": null,
+      "result": "First customers on day one of launch, $3,000 in first month revenue",
+      "timeline": "10 years of list building before launch"
+    },
+    {
+      "channel": "Affiliate Program",
+      "what_they_did": "Built a generous affiliate program into the product from day one. Created a recurring revenue affiliate model where affiliates get paid multiple times if the referred customer maintains their subscription. Not a one-time commission structure.",
+      "actual_message_or_post": null,
+      "result": "Significant initial momentum and early customer acquisition",
+      "timeline": "Implemented at launch"
+    },
+    {
+      "channel": "Personal Relationships and Industry Network",
+      "what_they_did": "Leveraged genuine relationships built with other marketers and industry friends. Used personal credibility and authentic connections in the industry to get product recommendations and endorsements.",
+      "actual_message_or_post": null,
+      "result": "Early adoption and word-of-mouth growth",
+      "timeline": "Built over years prior to launch"
+    },
+    {
+      "channel": "Building in Public",
+      "what_they_did": "Shared the journey publicly including imperfect, non-polished content. Documented the build and launch process transparently.",
+      "actual_message_or_post": null,
+      "result": "Attracted audience interest and trust",
+      "timeline": "Ongoing throughout product development"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "WordPress Plugin Company with partners",
+      "how_long_wasted": null,
+      "why_it_failed": "Partnership dissolved - founders grew apart",
+      "the_moment_they_knew": null
+    },
+    {
+      "what_failed": "Multiple digital products after initial WordPress plugin exit",
+      "how_long_wasted": null,
+      "why_it_failed": "Products failed to gain traction",
+      "the_moment_they_knew": "Found himself unsure if he had anything left to give"
+    },
+    {
+      "what_failed": "Agency business",
+      "how_long_wasted": null,
+      "why_it_failed": "Perfectionism did not scale with client-by-client model",
+      "the_moment_they_knew": "Realized he could help hundreds of thousands with digital products vs one client at a time"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Day 1 of launch",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Month 1: $3,000 revenue",
+      "Month 2: $4,000 revenue",
+      "Month 3: $10,000 revenue",
+      "Year 1: $30,000 MRR",
+      "At interview: $100,000 MRR",
+      "Total revenue: $1,000,000+",
+      "Build time: 8 weeks from idea to MVP launch",
+      "Email subscriber base: 100,000+",
+      "Years of list building: 10 years"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "People want to see the journey. Even if it's not pretty, if it's not Instagram polished, people want to see.",
+      "context": "Discussing the importance of building in public and sharing progress",
+      "useful_for": "Growth and distribution strategy section"
+    },
+    {
+      "quote": "I knew that people were completely burnt out on subscriptions.",
+      "context": "Explaining the market insight that led to Magi's unified AI platform idea",
+      "useful_for": "Market research and customer insight section"
+    },
+    {
+      "quote": "The biggest problem that founders face is letting their past failures define them.",
+      "context": "Final advice to aspiring founders watching the interview",
+      "useful_for": "Mindset and resilience section"
+    },
+    {
+      "quote": "People rejected the products. They didn't reject you.",
+      "context": "Advice about handling product rejection and past failures",
+      "useful_for": "Mindset and emotional resilience section"
+    },
+    {
+      "quote": "I had to find a way to build it myself without spending any money.",
+      "context": "Describing his situation when launching Magi - broke with no developer resources",
+      "useful_for": "Lean startup and bootstrapping section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Users of ChatGPT and other AI models who wanted better functionality and access to multiple AI models in one place",
+    "exact_pain_being_solved": "Quality of life features missing from existing AI chat applications (search chats, organize into folders) and subscription fatigue from needing multiple AI subscriptions for best-in-class models",
+    "trigger_event": "Using ChatGPT and realizing missing features and the broader need for unified access to all top AI models",
+    "what_they_were_using_before": "Individual AI platforms (ChatGPT, Claude, etc.) - requiring multiple separate subscriptions"
+  },
+  "pricing": {
+    "launch_price": "$20/month for solo users, $40/month for team plan with up to 5 users",
+    "current_price": "$20/month for solo users, $40/month for team plan with up to 5 users, $20 per additional team member per month",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Strictly paid model with no free tier or freemium option"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After two product failures crashed and burned, his confidence was shot",
+    "what_almost_made_them_quit": "Two previous failed product launches and the weight of those failures on his confidence",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Having lived through several technology booms and seeing the writing on the wall for AI, which gave him conviction",
+    "counterintuitive_insight": "Launched Magi thinking nobody would buy it, but got first customers on day one of release"
+  },
+  "_meta": {
+    "source_file": "I built a $100K-month AI app.txt",
+    "extracted_at": "2026-04-04 22:48:14",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3992,
+    "output_tokens": 1708,
+    "estimated_cost_usd": 0.010026
+  }
+}

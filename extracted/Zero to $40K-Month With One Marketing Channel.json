@@ -1,0 +1,109 @@
+{
+  "founder_name": "Mickey",
+  "product_name": "Late",
+  "product_category": "Social Media API",
+  "revenue_stage": "$40,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Google Organic Search (SEO)",
+      "what_they_did": "1) Found high-intent, low-competition keywords with 300-800 monthly searches using tools like ahrefs. 2) Created in-depth guides answering user intent (e.g., 'how to schedule Instagram posts automatically'). 3) Maintained clean site structure, fast load times, mobile optimization, and proper metadata. 4) Built backlinks through tools and manual outreach, paying some people for links. 5) Tracked rankings with ahrefs and Google Search Console. 6) Continuously optimized click-through rate based on results.",
+      "actual_message_or_post": null,
+      "result": "$8,000 MRR from organic revenue",
+      "timeline": "7 months to reach $40K MRR total"
+    },
+    {
+      "channel": "Google Search Ads (Paid Search)",
+      "what_they_did": "1) Bid on same high-intent commercial keywords targeting organically. 2) Created custom landing page for each ad group tailored to keyword and intent (e.g., specific page for Instagram API). 3) Used automated bidding with target CPA of $120 (average customer threshold). 4) Focused ad copy on value propositions: 'Scale 30 days of social media in 1 hour' or 'Reach 100k followers fast with our API'. 5) Continuous A/B testing of headlines, descriptions, and landing pages tracked through PostHook. 6) Increased budget month-over-month as long as ROAS stayed positive.",
+      "actual_message_or_post": "Scale 30 days of social media in 1 hour. Reach 100k followers fast with our API.",
+      "result": "$15,000 MRR from paid search. $8,000/month ad spend. $2.50 revenue per $1 spent.",
+      "timeline": "7 months to reach $40K MRR total"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Attempting multiple growth channels simultaneously",
+      "how_long_wasted": null,
+      "why_it_failed": "Being mediocre at 10 channels was 100 times worse than being excellent at one",
+      "the_moment_they_knew": "Realized focusing on one growth channel and getting really good at it was far superior to diversification"
+    },
+    {
+      "what_failed": "Organic social media marketing",
+      "how_long_wasted": null,
+      "why_it_failed": "Social media is noisy, oversaturated, and organic reach is dead for most businesses",
+      "the_moment_they_knew": "Recognized that organic reach on social platforms was very difficult to achieve"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "August of launch year (within 7 months of starting)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "50,000 total signups since launch",
+      "700+ paying users",
+      "Churn rate: less than 10%",
+      "$8,000/month ad spend on Google Ads",
+      "$2.50 revenue per $1 spent on paid ads",
+      "$120 target CPA",
+      "8,000 MRR from organic",
+      "15,000 MRR from paid search",
+      "Targeted keywords: 300-800 monthly searches"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Picking one growth channel, getting really good at it. In our case, paid search, was 100 times better than being mediocre at 10 channels.",
+      "context": "Final advice about growth strategy focus",
+      "useful_for": "Channel selection and prioritization strategy"
+    },
+    {
+      "quote": "We are capturing the intent that already exists rather than trying to create it through viral content.",
+      "context": "Explaining why they chose Google search over social media",
+      "useful_for": "Strategic thinking about distribution channels"
+    },
+    {
+      "quote": "People that are actively searching have a 10x higher intent to buy.",
+      "context": "Why search intent-based marketing outperforms organic social",
+      "useful_for": "Customer acquisition psychology"
+    },
+    {
+      "quote": "Google search ads give us immediate results and feedback while SEO compounds over time.",
+      "context": "Explaining the combination of organic and paid search",
+      "useful_for": "Integration of multiple channels strategy"
+    },
+    {
+      "quote": "Good CAC is 20-40% of lifetime value. Your goal is basically to keep CAC under 30% of first year revenue.",
+      "context": "Economics benchmarking for SaaS businesses",
+      "useful_for": "Unit economics and CAC target-setting"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Developers and brands looking for social media automation and API solutions",
+    "exact_pain_being_solved": "Need for simple, affordable API for social media automation without expensive, complicated, poorly-documented solutions",
+    "trigger_event": "Actively searching for terms like 'social media API', 'scheduling API', 'Twitter automation tool'",
+    "what_they_were_using_before": "Either expensive alternatives, complicated tools, or tools with poor documentation"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Three tier model: Build plan (starter), Accelerate plan (more connected accounts), Unlimited plan (unlimited connected accounts). Charges users per connected account.",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Focus on a single, proven distribution channel with measurable ROI",
+    "counterintuitive_insight": "Google search is not dead if you focus on commercial intent keywords rather than informational queries. People still search for tools and products they want to buy on Google."
+  },
+  "_meta": {
+    "source_file": "Zero to $40K-Month With One Marketing Channel.txt",
+    "extracted_at": "2026-04-04 23:03:19",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 6026,
+    "output_tokens": 1623,
+    "estimated_cost_usd": 0.011313
+  }
+}

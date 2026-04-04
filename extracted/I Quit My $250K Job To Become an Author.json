@@ -1,0 +1,139 @@
+{
+  "founder_name": "Paul",
+  "product_name": "The Pathless Path",
+  "product_category": "Self-published book",
+  "revenue_stage": "ARR ~$249,000 (year prior to interview), on track to beat that in current year",
+  "distribution_tactics": [
+    {
+      "channel": "Quora",
+      "what_they_did": "Wrote on Quora every day before starting work for 100 days while still employed",
+      "actual_message_or_post": null,
+      "result": "Something clicked; realized he was a writer",
+      "timeline": "100 days, approximately one year before quitting job"
+    },
+    {
+      "channel": "Personal blog",
+      "what_they_did": "Started a blog called 'lime sucks' about his Lyme disease experience and sent it to people",
+      "actual_message_or_post": null,
+      "result": "Built initial audience as he quit his job",
+      "timeline": "Started when quitting job in 2017"
+    },
+    {
+      "channel": "Content publishing frequency escalation",
+      "what_they_did": "Gradually increased publishing frequency from every 3 months to every 2 months to every month to every week",
+      "actual_message_or_post": null,
+      "result": "Now writes all the time; built consistent audience",
+      "timeline": "Progressive over several years"
+    },
+    {
+      "channel": "Podcast appearances",
+      "what_they_did": "Talked on podcasts about the ideas in the book",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Book gifting",
+      "what_they_did": "Sent physical copies of the book as gifts; can ship anywhere in US for $4.50 including shipping",
+      "actual_message_or_post": null,
+      "result": "Easy distribution channel with self-publishing",
+      "timeline": null
+    },
+    {
+      "channel": "Direct sales through Amazon",
+      "what_they_did": "Published book on Amazon; made available in multiple formats (ebook, paperback, hardcover, audiobook)",
+      "actual_message_or_post": null,
+      "result": "Year 1: sold 10,000 copies for $50,000; Year 2 first 6 months: sold 15,000 copies for $75,000",
+      "timeline": "Year 1 and Year 2"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Traditional publishing deal with Penguin Random House",
+      "how_long_wasted": null,
+      "why_it_failed": "Paul rejected it due to unwillingness to give up creative control despite wider audience potential; royalty rate (10% of list price) was too low compared to self-publishing margins",
+      "the_moment_they_knew": "When evaluating the offer, realized creative control was non-negotiable despite lower book sales potential"
+    },
+    {
+      "what_failed": "Job search for alternative corporate positions",
+      "how_long_wasted": null,
+      "why_it_failed": "One company offered much less salary than current position; other companies rejected him",
+      "the_moment_they_knew": "After rejections and low-ball offer, decided to just quit instead"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Year 1 book revenue: $50,000 from 10,000 copies sold",
+      "Year 2 (first 6 months) book revenue: $75,000 from 15,000 copies sold",
+      "Year prior to interview total revenue: $249,000",
+      "Hardcover royalty: $8.24 per book through Amazon",
+      "Paperback royalty: $7.45 per book through Amazon",
+      "Ebook royalty: $3.98 per book (Kindle)",
+      "Audiobook royalty: $3.98 per audiobook",
+      "Sales breakdown: 50% ebook, 29% print, 21% audio",
+      "Total profit from book so far: $125,000-$130,000",
+      "Book production costs: editing/coaching $3,900; cover design $742; publishing fee $250; audiobook production $1,280; total $6,172",
+      "Cost to ship physical books: $4.50 including shipping"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I sort of just like quit it was the first time in my life that I just let life emerge",
+      "context": "Explaining his decision to leave his $250K consulting job",
+      "useful_for": "Mindset and emotional section on taking bold action without a plan"
+    },
+    {
+      "quote": "You can't actually escape work you ultimately need to find work that can sustain your soul",
+      "context": "Core theme of his book about finding meaningful work",
+      "useful_for": "Product positioning and core value proposition"
+    },
+    {
+      "quote": "I don't want to give up any creative control even if it means less book sales for me",
+      "context": "Explaining why he rejected Penguin Random House deal",
+      "useful_for": "Pricing and business model decisions section"
+    },
+    {
+      "quote": "The only thing that will let deeper things you can commit to emerge is creating space in your life",
+      "context": "Advice on finding meaningful work by taking sabbaticals",
+      "useful_for": "Mindset and value proposition"
+    },
+    {
+      "quote": "You basically just is brute force you need to get in the reps such that you can deal with the fear",
+      "context": "How to become a confident writer",
+      "useful_for": "Product development and persistence tactics"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Making sense of life after leaving the default corporate path; finding meaningful work that sustains the soul",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Varies by format: Hardcover $8.24 royalty per sale, Paperback $7.45, Ebook $3.98, Audiobook $3.98",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Rejected Penguin Random House offer of 10% of list price (~$2 per hardcover) to maintain self-publishing margins of $7-$8 per hardcover",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Had to pay back $24,000 signing bonus and relocation to his former company after not completing 3-year commitment",
+    "what_almost_made_them_quit": "Had to buy his freedom with $24,000 payment; was uncertain about path forward with only $50-60K in savings",
+    "what_the_silence_felt_like": "People still asked what the plan was and how he would make money; initially didn't have answer",
+    "what_kept_them_going": "Savings gave him permission to wander; belief that something would emerge; discovering writing as his path",
+    "counterintuitive_insight": "The uncertainty and not knowing what comes next is the adventure itself; the value of removing money from work search as long as possible"
+  },
+  "_meta": {
+    "source_file": "I Quit My $250K Job To Become an Author.txt",
+    "extracted_at": "2026-04-04 22:46:19",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4025,
+    "output_tokens": 1924,
+    "estimated_cost_usd": 0.010916
+  }
+}

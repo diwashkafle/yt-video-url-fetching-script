@@ -1,0 +1,128 @@
+{
+  "founder_name": "Alex Garcia",
+  "product_name": "Marketing Examine, Content Examine, Social Examine, Landing Page Examine, DTC Examine",
+  "product_category": "Newsletter/Email Publications",
+  "revenue_stage": "$845,601 annually ($65k-$70k monthly from sponsorships + $15k-$20k from products/services)",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter Threads",
+      "what_they_did": "Published 50 marketing threads over 50 consecutive days, one thread per day, containing marketing content and insights",
+      "actual_message_or_post": null,
+      "result": "Grew from 500 Twitter followers to 40,000 followers and grew newsletter from 2,000 subscribers to 8,000-9,000 subscribers",
+      "timeline": "50 days to grow from 500 to 40k followers"
+    },
+    {
+      "channel": "Twitter",
+      "what_they_did": "Made Twitter primary channel of distribution, tweaking and testing different content ideas to see what worked",
+      "actual_message_or_post": null,
+      "result": "Used Twitter threads to segment people to the newsletter",
+      "timeline": "Ongoing after leaving The Hustle"
+    },
+    {
+      "channel": "Facebook",
+      "what_they_did": "Leveraged existing Facebook friend list of 500-800 people by sharing newsletter link and asking them to subscribe and support",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Paid Acquisition (Facebook Ads, Instagram Ads, TikTok Ads, Reddit)",
+      "what_they_did": "Tested running paid ads across multiple platforms. Used successful CTAs from Twitter threads as basis for paid ad creative",
+      "actual_message_or_post": null,
+      "result": "Paid acquisition became second major growth channel over the last year and a half",
+      "timeline": "Last year and a half before interview"
+    },
+    {
+      "channel": "Cross-promotions via SparkLoop and Beehive",
+      "what_they_did": "Set monthly budget of $10,000 to piggyback off other newsletters' content and audiences using cross-promotion platforms",
+      "actual_message_or_post": null,
+      "result": "Third main acquisition channel developed",
+      "timeline": null
+    },
+    {
+      "channel": "Outbound to Newsletter Advertisers",
+      "what_they_did": "Identified all newsletters in their niche that already had advertisers, then reached out directly to those existing advertisers",
+      "actual_message_or_post": null,
+      "result": "Generated sponsorship deals and monetization",
+      "timeline": null
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Current total subscribers across 5 newsletters: 150,000-160,000",
+      "Monthly revenue from sponsorships: $65,000-$70,000",
+      "Monthly revenue from products/services: $15,000-$20,000",
+      "Twitter follower growth: 500 to 40,000 in 50 days",
+      "Newsletter growth via Twitter threads: 2,000 to 8,000-9,000 subscribers in 50 days",
+      "Minimum ad sponsorship price point: $1,000 for 10,000 subscribers",
+      "Marketing Examine subscriber count: part of 150k-160k total",
+      "Time at The Hustle before starting own newsletters: 1 year 2 months"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I think you could build a nine figure company with newsletters especially in the B2B space",
+      "context": "Discussing the scale and opportunity of newsletter businesses",
+      "useful_for": "Market opportunity and potential section"
+    },
+    {
+      "quote": "The part that nobody talks about with newsletters is top of funnel for anything else you want to build",
+      "context": "Explaining how newsletters serve as distribution for other business ventures",
+      "useful_for": "Business model and leverage section"
+    },
+    {
+      "quote": "If you have those four things you have just about everything you need to run a successful newsletter",
+      "context": "Referring to Zapier, Notion, Slack, and an ESP",
+      "useful_for": "Tools and infrastructure section"
+    },
+    {
+      "quote": "The idea of like you walk into Golden Corral and see all this food, then go back for what you like",
+      "context": "Explaining Buffet Marketing approach to finding what works",
+      "useful_for": "Testing and optimization section"
+    },
+    {
+      "quote": "Be very intentional in the things that you give your time and energy to because they're gonna Propel you to where you want to be",
+      "context": "Final advice to aspiring entrepreneurs",
+      "useful_for": "Mindset and strategic decisions section"
+    },
+    {
+      "quote": "You do the things that aren't scalable when trying to get your first 100 or 1000 subscribers",
+      "context": "Explaining hand-to-hand combat approach for early growth",
+      "useful_for": "Early growth tactics section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Marketing professionals and business people wanting curated, research-based insights about marketing campaigns, content, social media, landing pages, and DTC strategies",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Sponsorship pricing: $1,000+ per ad for 10,000 subscriber base. Free newsletter with paid sponsorships model.",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Built free newsletters as top of funnel, monetizing through sponsorships and testing services/products"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "You don't need to be as data-driven as a marketer might assume—intuition driven decision-making is equally important"
+  },
+  "_meta": {
+    "source_file": "I Make $845,601 Writing This Online....txt",
+    "extracted_at": "2026-04-04 22:46:01",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4186,
+    "output_tokens": 1681,
+    "estimated_cost_usd": 0.010073
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "founder_name": "Ivan (Ivonne)",
+  "product_name": "Lancer",
+  "product_category": "AI Agent / SaaS - Platform Automation",
+  "revenue_stage": "$10,000 MRR in third or fourth month after launching",
+  "distribution_tactics": [
+    {
+      "channel": "Affiliate/Connector Strategy - Upwork Coaches",
+      "what_they_did": "Identified Upwork coaches as connectors who have networks of ideal customers (agency owners and freelancers). Reached out to coaches, demonstrated the product, and offered them commission-based affiliate arrangements. First coach came through a beta user's referral. Second coach was contacted via LinkedIn with a paid offer to jump on a call.",
+      "actual_message_or_post": "Offered $1,000 to jump on a call with the second coach and essentially pay them to be a user initially",
+      "result": "Most of Lancer's growth came from just two Upwork coaches. One coach started referring every client since the demo. Coaches have between 5-10 to 20 paying customers each month, paying between $600 to $1,000+ monthly for lead generation help.",
+      "timeline": "By third or fourth month after launch, reached $10,000 MRR"
+    },
+    {
+      "channel": "Word of mouth from Beta users",
+      "what_they_did": "Invited several friends who are also agency owners to beta test the product. Observed their results closely.",
+      "actual_message_or_post": null,
+      "result": "Beta users closed between 3-5 figure clients within two weeks of using the tool, which validated that the product had real market fit",
+      "timeline": "Before official launch"
+    },
+    {
+      "channel": "Zero paid ads",
+      "what_they_did": "Explicitly chose not to run any paid advertising campaigns",
+      "actual_message_or_post": null,
+      "result": "Reached $10,000 MRR without any paid advertising spend",
+      "timeline": "Entire growth phase"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "200,000 jobs posted on Upwork platform each month",
+      "10 minutes required to qualify a job and write a personalized proposal",
+      "AI agent outperforms human by 10x or more in this task",
+      "Affiliate commission: 30% lifetime for full onboarding and setup, 20% for referrals only",
+      "Upwork coaches have 5-10 to 20 new paying customers each month",
+      "Coaches charge customers $600 to $1,000+ monthly",
+      "Beta users closed 3-5 figure clients within two weeks",
+      "Development took 3 months for MVP after initial weekend build"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "AI agents and automating parts of workflows on existing software platforms is very powerful",
+      "context": "Discussing the opportunity in the AI agent space and platform automation",
+      "useful_for": "Opportunity Recognition section in playbook"
+    },
+    {
+      "quote": "The most interesting part of how we grew Lancer is that we used something I call connectors, and we did zero paid ads",
+      "context": "Explaining their growth strategy",
+      "useful_for": "Distribution strategy and growth hacking section"
+    },
+    {
+      "quote": "Instead of going out to them directly using paid ads or cold email at scale, I identify the layer above them",
+      "context": "Explaining the connector/affiliate strategy",
+      "useful_for": "Distribution strategy - why connectors work better than direct outreach"
+    },
+    {
+      "quote": "It's a high-ticket sales call compared to jumping on hundreds of calls to convince people to try our $200 a month SaaS",
+      "context": "Explaining why the connector strategy saves time and resources",
+      "useful_for": "Efficiency in customer acquisition section"
+    },
+    {
+      "quote": "This seemed like a perfect case where an AI agent would outperform a human by like 10 times or even more",
+      "context": "Identifying the opportunity for Lancer while running their agency",
+      "useful_for": "Idea validation and product-market fit"
+    },
+    {
+      "quote": "We are still very early in this tech revolution which is AI and we have decades in front of us",
+      "context": "Advice to young entrepreneurs about building AI products",
+      "useful_for": "Mindset and motivation section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Agency owners and freelancers on Upwork who actively bid on jobs and do high volume of proposals, particularly those working with Upwork coaches",
+    "exact_pain_being_solved": "The process of finding qualified jobs on Upwork, qualifying them, and writing personalized proposals takes around 10 minutes per job and is boring and repetitive work. Freelancers and agencies spend over 10 hours per week on this task.",
+    "trigger_event": "When customers started working with Upwork coaches who recommended Lancer as the best way to automate job discovery and bidding on Upwork",
+    "what_they_were_using_before": "Manual job hunting and proposal writing on Upwork - checking the platform multiple times throughout the day since jobs are posted across 24 hours"
+  },
+  "pricing": {
+    "launch_price": "$500/month for unlimited plan (initial launch offer)",
+    "current_price": "Three tiers: Pay-as-you-go ($79 for 30 proposals + $2 each extra), Light plan ($300 for 250 proposals + $1.50 each extra), Unlimited plan ($500/month)",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with unlimited plan at $500/month, then introduced tiered pricing with pay-as-you-go and light options",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": "Ivan and his co-founder debated going all-in on AI products when OpenAI released their initial API, but decided to focus on growing the agency instead",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Seeing beta users close 3-5 figure clients within two weeks of using the tool gave confidence that they had something real",
+    "counterintuitive_insight": "Building software products and solving leveraged problems while learning high-leverage skills is worth more than any income from a high-paying job or agency work, even six-figure salaries"
+  },
+  "_meta": {
+    "source_file": "I Built a $10K-Month SaaS Using Other People's Customers.txt",
+    "extracted_at": "2026-04-04 22:35:29",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5449,
+    "output_tokens": 1714,
+    "estimated_cost_usd": 0.011215
+  }
+}

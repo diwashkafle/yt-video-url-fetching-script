@@ -1,0 +1,3436 @@
+{
+  "bundle_name": "bundle_07_conversion_onboarding",
+  "description": "Feeds Part 6. Demo calls, trial-to-paid conversion, onboarding sequences, objection handling, churn.",
+  "total_entries": 97,
+  "data": [
+    {
+      "founder_name": "Sajila Mazafir (CJZ)",
+      "product_name": "Code Guide",
+      "product_category": "AI developer tools / Documentation generation",
+      "revenue_stage": "$42,000 MRR at time of interview, projecting $90,000 MRR",
+      "source_file": "From Zero to $42K-Month in 90 Days with AI.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Tutorial Marketing via Twitter threads",
+          "what_they_did": "Wrote 4 threads per week and 3 long-form posts. Each tutorial followed a specific structure: hook talking about the problem, show exact blueprint/ideal solution, then position product as part of the solution. Designed assets using Canva and Figma. Wrote draft one day, edited with clear mind the next day.",
+          "actual_message_or_post": null,
+          "result": "Low churn rate and massive growth. Content became bookmarkable and shareable, which improved algorithm visibility.",
+          "timeline": "Ongoing daily content strategy"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "1,800 waitlist signups within 2 weeks of landing page",
+        "400 retweets and 300 signups from single tweet",
+        "42,000 MRR after 3 months",
+        "4,800 AI developers in community",
+        "Projecting 90,000 MRR",
+        "100 users first day of launch",
+        "14 days to build initial product",
+        "49 days to $17,000 MRR (mentioned in intro)",
+        "500,000 ARR mentioned",
+        "3,500 per month in operating costs",
+        "2,800 per month in OpenAI API costs"
+      ]
+    },
+    {
+      "founder_name": "Carl Hughes",
+      "product_name": "Draft.dev",
+      "product_category": "Productized Service - Technical Content Writing for Software Engineers",
+      "revenue_stage": "$2.5M ARR",
+      "source_file": "He Built A $2.5M-Year Business In 2 Years.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Referrals & Word of Mouth",
+          "what_they_did": "Positioned themselves as the premium service provider. Did not do discounting or one-off trials. Made people sign quarterly commitments. This positioning carried through all marketing efforts and encouraged referrals.",
+          "actual_message_or_post": null,
+          "result": "Referrals and word of mouth bring in about one-third of their business. Existing clients tell their friends and colleagues, or marketing people who leave for new companies bring them along.",
+          "timeline": null
+        },
+        {
+          "channel": "Premium Positioning Strategy",
+          "what_they_did": "Deliberately positioned as premium provider - no discounting, no one-off trials, quarterly commitment requirements. This positioning philosophy was applied across all marketing channels.",
+          "actual_message_or_post": null,
+          "result": "When people come to them, they've usually heard through multiple channels but the premium positioning meant higher quality leads and less price negotiation",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Within 3 months of starting: had way more work than could handle",
+        "Grew to over $2.5 million in revenue in 3 years",
+        "$2.5 million ARR achieved in basically 2 years",
+        "Full-time team of 6-7 employees",
+        "Hundreds of contractors in 54 countries",
+        "Clients include: Red Panda, Cloudflare, Dropbox and other major brands"
+      ]
+    },
+    {
+      "founder_name": "Scott",
+      "product_name": null,
+      "product_category": "Productized Service - B2B SaaS Video Production",
+      "revenue_stage": "$50,000 MRR / $600,000 ARR",
+      "source_file": "He Built A $600,000 One Person Business (with video editing).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid Ads",
+          "what_they_did": "Ran paid advertising campaigns",
+          "actual_message_or_post": null,
+          "result": "Mentioned as part of top-of-funnel strategy but no specific metrics provided",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "You're being paid for your expertise not your actual time so you can sell what person A is doing for 500 an hour for five thousand dollars.",
+          "context": "Comparing productized services to hourly billing",
+          "useful_for": "Pricing strategy and business model section"
+        }
+      ],
+      "conversion_rate": "4% reply rate on cold emails; not all replies convert to demos; unknown final close rate",
+      "other_metrics": [
+        "First video sold for $500",
+        "Average order value grew to $3,000",
+        "New packages selling for $6,000-$12,000",
+        "Monthly revenue progression: $7K → $5K → $9K → $12K → $23K → $33K",
+        "Current monthly revenue: $50,000 (bounces between $35K-$55K)",
+        "Gross profit margins: 65%",
+        "Net profit margins: 40-50%",
+        "Tech stack costs: $1,200/month",
+        "Team size: 4 people (2 full-time contractors, some fractional roles)",
+        "Pre-college earnings: $40,000-$50,000 per year (pre-tax)",
+        "Time from college dropout to first business: 3.5 years of learning with minimal earnings"
+      ]
+    },
+    {
+      "founder_name": "Blake Anderson",
+      "product_name": "Riz GPT, Umax, CI, Apex",
+      "product_category": "AI mobile apps",
+      "revenue_stage": "Riz GPT: $2-2.5M ARR; Umax: ~$5M ARR; CI: $1M+ MRR (~$12M+ ARR); Total: ~$20M ARR across three apps",
+      "source_file": "He Made $10M with 3 iPhone Apps.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Influencer marketing (underground creators)",
+          "what_they_did": "Identified two underground, undiscovered creators with engaged audiences. Paid each creator $50 for a promo (total $100). These creators made content promoting Riz GPT to their followers.",
+          "actual_message_or_post": null,
+          "result": "Overnight generated 5-10 million total views. 45,000 downloads on first big day. 200,000 downloads in the first week. 500,000 downloads in the first month. Generated $80k MRR from the jump.",
+          "timeline": "July 2023 launch; reached scale within first month"
+        },
+        {
+          "channel": "Unconventional creator outreach (family contact)",
+          "what_they_did": "DMed the mothers of young creators saying 'get me a contact with your son I want to pay him money' to establish contact and offer payment for promotions.",
+          "actual_message_or_post": "get me a contact with your son I want to pay him money",
+          "result": "Established contact with creators for paid promotions",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I would send a message every 10 minutes until the person responded",
+          "context": "Describing persistence in creator outreach",
+          "useful_for": "Overcoming objection and persistence"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Riz GPT first day: 45,000 downloads",
+        "Riz GPT first week: 200,000 downloads",
+        "Riz GPT first month: 500,000 downloads",
+        "Riz GPT first day MRR: $80,000",
+        "Riz GPT scaled to 250k MRR, then plateaued at 150-200k MRR",
+        "Umax annual revenue: almost $5M",
+        "CI monthly revenue: over $1M",
+        "Influencer promo cost: $100 total ($50 per creator)",
+        "Total views from initial promo: 5-10 million",
+        "Apple takes 15-20% of revenue up to first $1M, then 30-33%",
+        "AI backend costs: sub 3% of revenue",
+        "Influencer marketing profit margins: 25-70%",
+        "Internal UGC profit margins: 50-80%",
+        "Paid ads profit margins: 0-30%",
+        "Umax monthly profit: little bit over $100,000 consistently",
+        "CI monthly profit: few hundred thousand",
+        "Duolingo market size: $33M per month or $400M per year; 1% market capture = $4M annual"
+      ]
+    },
+    {
+      "founder_name": "Dicky Bush",
+      "product_name": "Ship 30 for 30",
+      "product_category": "Online Writing Education / Community",
+      "revenue_stage": "$10M ARR across portfolio (Ship 30 for 30: $3M, Premium Ghost Writing Academy: $5M, Write with AI: $500K, Typeshare: remainder)",
+      "source_file": "He Quit His Job And Makes $10M-Year Writing Online.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "There's never a perfect time to start anything. That's a big fallacy.",
+          "context": "Final advice about overcoming perfectionism and excuses",
+          "useful_for": "Overcoming objections and getting started"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Newsletter grew from 250 to 1,000 subscribers from single viral post",
+        "First ghost writing project: $5,000",
+        "Ghost writing follow-up pace: $5-10K per month",
+        "$50 Slack accountability channel: made $30,000 in December 2020",
+        "$99 digital course (Ship 30 for 30): 90% margin",
+        "Ship 30 for 30 did $1 million in 2021",
+        "Ship 30 for 30 current: $3 million per year",
+        "Premium Ghost Writing Academy: $5 million per year",
+        "Write with AI: $500K on pace for year",
+        "Total portfolio: $10 million annual run rate in 2024"
+      ]
+    },
+    {
+      "founder_name": "Karthik",
+      "product_name": "Athlete's Thread, Greek House, College Thread, Threadly",
+      "product_category": "Custom and Licensed Apparel E-commerce",
+      "revenue_stage": "Approximately $1 million in sales when audited in 2016; $10 million by time of interview",
+      "source_file": "He Turned $500 Into $10M.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid search marketing",
+          "what_they_did": "Used Google paid search for high-intent keywords like 'Bryce Young t-shirt' where people were specifically looking for those items",
+          "actual_message_or_post": null,
+          "result": "Found paid search on Google to be highly effective due to high intent",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I'd go in at 8 AM and I'd get off around 5 36 and then I'll be working till midnight",
+          "context": "Describing his work schedule while working full-time at Salesforce and building the business",
+          "useful_for": "Founder mindset and persistence section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "First year revenue: $50,000",
+        "Second year revenue: $100,000",
+        "Revenue at licensing audit (4 months full-time): under $1 million",
+        "Licensing bill (4 months in): $40,000",
+        "Licensing bill as percentage of costs: 4%",
+        "College licenses obtained: 300",
+        "Total revenue by interview: $10 million",
+        "Customer response time SLA: under 4 hours",
+        "Product shipping SLA: 2-3 business days",
+        "Number of brands: 4"
+      ]
+    },
+    {
+      "founder_name": "Yaser",
+      "product_name": "Chatbase",
+      "product_category": "AI Chat Interface / Product-Led Growth SaaS",
+      "revenue_stage": "6.8 million ARR at time of interview",
+      "source_file": "How I Built A $1M Business in 117 Days.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Subreddit communities (books-focused)",
+          "what_they_did": "Created free ChatGPT versions for popular books in book subreddits. Posted these free versions to gain domain authority and drive traffic to landing page where users could see the paid product offering. Did this for multiple books despite losing money on the free instances.",
+          "actual_message_or_post": null,
+          "result": "Increased domain authority, drove new users to landing page who then saw the paid offering",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Minimizing the seconds to like the aha moment. I think I did that well here.",
+          "context": "Explaining what made the viral tweet successful",
+          "useful_for": "Product demo and marketing messaging section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Zero to 1 million ARR in 117 days",
+        "6.8 million ARR at time of interview",
+        "10,000 paying customers at $40-500/month range",
+        "600,000 registered users",
+        "Started with 16 followers on Twitter",
+        "Built to 7 million ARR in 2.5 years",
+        "$4,000 revenue from single sponsored LinkedIn post"
+      ]
+    },
+    {
+      "founder_name": "Nevo",
+      "product_name": "Posties",
+      "product_category": "Social media scheduling tool",
+      "revenue_stage": "$17,000 MRR with 472 subscribers",
+      "source_file": "How I Built It: $17K-Month Open Source SaaS.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [],
+      "conversion_rate": "Trial to conversion rate: 21%",
+      "other_metrics": [
+        "472 subscribers",
+        "19% churn rate",
+        "3,830 trials since August 2025",
+        "5 million downloads",
+        "32,000 GitHub stars achieved at previous open source job",
+        "25 social media platforms supported",
+        "80% profit margins",
+        "Approximately 10,000 views from a single successful Hacker News post"
+      ]
+    },
+    {
+      "founder_name": "Colin Macintosh",
+      "product_name": "Sheets Resume",
+      "product_category": "AI Resume Builder",
+      "revenue_stage": "$20,000 MRR in second month of business",
+      "source_file": "How I Built It: $20K-Month AI App as a Non-Technical Founder.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Reddit - Existing Post",
+          "what_they_did": "Edited an existing Reddit post from 2018 about resume advice that was already the top result for resume advice on Google and the top post on the job subreddit. Added a note about the new AI Resume Builder they built.",
+          "actual_message_or_post": "Edited into post: 'hey there's this new Builder we built and and I'm really proud of it'",
+          "result": "Built thousands of resumes in the first week for free, huge boost of word of mouth, immediate paid conversions after pricing was turned on",
+          "timeline": "Week 1 of launch"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Prove out that you're solving a person's problem and especially if you can prove out you're solving a lot of people's problems then eventually you can monetize",
+          "context": "Explaining how to move from free to paid",
+          "useful_for": "Monetization and pricing strategy"
+        },
+        {
+          "quote": "It's not about the money it's about like helping people on this journey",
+          "context": "Explaining focus on word of mouth over paid channels",
+          "useful_for": "Growth mindset and customer-centric approach"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "$1,000 first day - achieved within one week of launch",
+        "$220,000 in second month of business",
+        "$20,000 monthly revenue run rate in second month",
+        "Nearly 100% margin",
+        "90% net margins after operating costs",
+        "Thousands of resumes built in first week (free)",
+        "500 upvotes on original 2018 Reddit post",
+        "20,000 questions answered on Reddit post over 6 years",
+        "Multiple thousands of resumes built for free in first week",
+        "5-10 hours per week spent by founder on project"
+      ]
+    },
+    {
+      "founder_name": "S",
+      "product_name": "Superpower ChatGPT",
+      "product_category": "Browser Extension / AI Tool",
+      "revenue_stage": "$20,000-$30,000 MRR",
+      "source_file": "How I Built It: $20K-Month Chrome Extension.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "Either building for an existing really big platform like Gmail, or going after platforms with existing Marketplace but smaller user base like Zoom or Salesforce",
+          "context": "Best strategy for building browser extensions",
+          "useful_for": "Platform selection and market entry strategy"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Built and launched first extension within 2-3 days",
+        "Close to 260,000-270,000 total downloads",
+        "150,000 weekly active users",
+        "Free for first 9-10 months before monetization",
+        "Newsletter: initially took 6-7 hours per day to write, now takes 2 hours per day",
+        "First sponsor came within 1-2 weeks of posting newsletter on sponsorship websites"
+      ]
+    },
+    {
+      "founder_name": "Gil",
+      "product_name": "Subscribr",
+      "product_category": "AI script writing tool for YouTube creators",
+      "revenue_stage": "$30,000 MRR",
+      "source_file": "How I Built It: $30K-month Micro-SaaS (Subscribr Breakdown).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Pre-sale/Direct sales",
+          "what_they_did": "Set up email sequence for seven days teasing benefits of the product, focused on emotional impact and benefits rather than just features, sent multiple emails on launch day with exact timing of when pre-sale goes live, sent reminders when pre-sale was about to end, fired on all cylinders across all social media channels during launch",
+          "actual_message_or_post": null,
+          "result": "Sold 50 lifetime subscription licenses within 2-3 days, made $20,000 before product was built",
+          "timeline": "2-3 days to sell out"
+        },
+        {
+          "channel": "Paid ads",
+          "what_they_did": "Ran paid advertising campaigns",
+          "actual_message_or_post": null,
+          "result": null,
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "The only way to really get validation is to collect money from people.",
+          "context": "Discussing why monetary validation from pre-sales is better than asking friends for feedback",
+          "useful_for": "Validation and pre-sale strategy section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "4,000+ total customers after 18 months",
+        "$30,000 monthly recurring revenue",
+        "$700,000+ total sales in past year",
+        "Over 30,000 monthly views from SEO",
+        "1,000+ person email list built before pre-sale",
+        "50 licenses sold in pre-sale within 2-3 days",
+        "$20,000 revenue from pre-sale before product was built",
+        "$3,500/month AI compute costs",
+        "$2,000/month ad spend",
+        "$1,500/month other costs (web scraping, hosting, emails)"
+      ]
+    },
+    {
+      "founder_name": "Julian Nom",
+      "product_name": "Notion Forms",
+      "product_category": "Form builder for Notion users",
+      "revenue_stage": "$37,000 MRR",
+      "source_file": "How I Built It: $37K-Month Notion App.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "The most important thing you can do is start. If you spend too much time thinking about it you'll just get demotivated",
+          "context": "His final advice to younger entrepreneurs",
+          "useful_for": "Overcoming analysis paralysis and founder mindset"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Close to 100K registered users at time of interview",
+        "$37,000 monthly recurring revenue",
+        "$400,000+ annual revenue",
+        "6 days to build initial MVP",
+        "Team of 3 fulltime and 1 parttime employee",
+        "$90 first sale from yearly subscription",
+        "4% lifetime discount offered to early users"
+      ]
+    },
+    {
+      "founder_name": "Julian",
+      "product_name": "Gravel",
+      "product_category": "AI Fitness App",
+      "revenue_stage": "$440K MRR (over $400K per month, $4M+ ARR)",
+      "source_file": "How I Built It: $400K-Month Mobile App (Gravl).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid Meta/TikTok Ads",
+          "what_they_did": "Started running paid ads on Meta and TikTok after adding subscription model. Spent less than $50 per day initially. Later translated app to Spanish and ran ads in South America.",
+          "actual_message_or_post": null,
+          "result": "Got first subscription within 10 minutes of activating ads. Continued to be main distribution channel. Now spends approximately 1/3 of revenue on Meta and TikTok ads.",
+          "timeline": "Started after MVP launched and subscription model was added"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "The hard thing is is creating the volume.",
+          "context": "On creating ads and content for paid acquisition",
+          "useful_for": "Scaling challenges and production challenges"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "70,000+ subscribers at time of interview",
+        "Over 300,000 impressions from Reddit post",
+        "Couple hundred likes on Reddit post within first couple hours",
+        "First couple thousand users from Reddit post",
+        "$440K revenue last month",
+        "Over $400K monthly recurring revenue",
+        "1/3 of revenue spent on Meta and TikTok ads",
+        "15% Apple tax on revenue",
+        "1% payment processor fee",
+        "Team size: 13-14 people (some part-time, some contractors)",
+        "Salaries expense: $50-80K monthly",
+        "MMPS (likely infrastructure): ~$1K monthly",
+        "Infrastructure/servers/AI bills/tools: ~$1K monthly",
+        "Average daily ad spend when starting: under $50"
+      ]
+    },
+    {
+      "founder_name": "Steven Creada",
+      "product_name": "Puff Count",
+      "product_category": "Health & Wellness App (Quit Vaping/Smoking)",
+      "revenue_stage": "$40,000 MRR",
+      "source_file": "How I Built It: $40K-Month iPhone App.txt",
+      "conversion_tactics": [
+        {
+          "channel": "TikTok Paid Ads",
+          "what_they_did": "Used high-performing organic TikTok videos as paid creative. Uploaded successful organic content to TikTok ads platform and scaled ad spend.",
+          "actual_message_or_post": null,
+          "result": "The algorithm optimized around good creative to find customers efficiently",
+          "timeline": null
+        },
+        {
+          "channel": "Facebook Ads",
+          "what_they_did": "Took high-performing TikTok creative and ran it on Facebook ads platform to scale paid advertising.",
+          "actual_message_or_post": null,
+          "result": "Scaling worked as long as creative was strong",
+          "timeline": null
+        },
+        {
+          "channel": "Influencer Partnerships",
+          "what_they_did": "Found creators on TikTok platforms and paid them to make content for the app. Focused on finding 'diamond in the rough creators' rather than established influencers.",
+          "actual_message_or_post": null,
+          "result": "Got cheaper content compared to working with established influencers, then scaled that content via paid ads",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "20-25% conversion rate after implementing hard paywall",
+      "other_metrics": [
+        "12 million total downloads across all apps",
+        "$43,000 in sales in last 30 days",
+        "$112,000 in sales in last 90 days",
+        "8.3 million views on one viral TikTok video",
+        "One viral video drove tens of thousands of downloads",
+        "4 years since Puff Count launch, but only last 6-7 months made decent revenue"
+      ]
+    },
+    {
+      "founder_name": "Abhishek",
+      "product_name": "Euform",
+      "product_category": "Form builder / Typeform alternative",
+      "revenue_stage": "$11,000 MRR",
+      "source_file": "How I Built a $10K-Month SaaS (Beginner Strategy).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Direct outreach to existing users",
+          "what_they_did": "Reached out to users from previous product (Bflow) who were using it as a conversational form builder / Typeform alternative with the new Euform solution.",
+          "actual_message_or_post": null,
+          "result": "Converted 200 existing users from previous product as early adopters",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "1.5 to less than 2%",
+      "other_metrics": [
+        "35,000 registered users",
+        "500+ paying customers",
+        "35,000 unique visitors per month",
+        "4 million form submissions",
+        "MVP built in 2 weeks",
+        "200+ users before hiring wife for improved landing page"
+      ]
+    },
+    {
+      "founder_name": "Vikash",
+      "product_name": "Bulk Mockup",
+      "product_category": "Photoshop Plugin",
+      "revenue_stage": "$12,000 MRR",
+      "source_file": "How I Built a $12K-Month Micro-SaaS.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Onboarding Emails",
+          "what_they_did": "Sent email to new customers asking 'Do you want any custom tutorial just meant for you?' Collected tutorial ideas and confusion points directly from customers.",
+          "actual_message_or_post": "Do you want any custom tutorial just meant for you",
+          "result": "Received longtail problem submissions from customers that became content",
+          "timeline": null
+        },
+        {
+          "channel": "YouTube Comments",
+          "what_they_did": "Found videos in niche with high comments but low views (high comments signal unresolved customer pain). Made list of all customer objections in comments. Created better content answering all those objections.",
+          "actual_message_or_post": null,
+          "result": "Identified content gaps and customer concerns",
+          "timeline": null
+        },
+        {
+          "channel": "Upwork",
+          "what_they_did": "Started as freelancer taking Photoshop jobs on Upwork. One client wanted to automate Photoshop work. Learned JavaScript in one day on Stack Overflow, built a script solving the client's problem.",
+          "actual_message_or_post": null,
+          "result": "Built initial tool that became internal process for faster completion. One project asking for 1,800 mockups expected 3-4 days, completed in 30 minutes. Customer paid $300 for the script without explanation needed.",
+          "timeline": "Learned JavaScript in one day"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "These don't get a lot of views, but they convert and bring us customers every day.",
+          "context": "Talking about his YouTube videos and their effectiveness despite low view counts",
+          "useful_for": "Distribution and Growth Metrics section"
+        }
+      ],
+      "conversion_rate": "3 customers from 370 views on one video. 22% of YouTube views come from Google search.",
+      "other_metrics": [
+        "Monthly recurring revenue: $12,000-$13,000 consistently",
+        "One video: 370 views over 4 months, 3 customers, $345 MRR generated",
+        "Second video: 12,000 views over 6 months, $213 revenue",
+        "1,500+ recorded support videos over 3 years",
+        "100+ five-star reviews on website",
+        "Product saves 30-40 minutes on 50 mockups, completes in 1 minute"
+      ]
+    },
+    {
+      "founder_name": "Aayush",
+      "product_name": "LFS (Elephas)",
+      "product_category": "Mac AI Assistant / Knowledge Management App",
+      "revenue_stage": "$150,000 ARR (annually), $12,000 MRR at time of interview",
+      "source_file": "How I Built a $13K-Month SaaS.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Reddit",
+          "what_they_did": "1) Created list of 15+ niche subreddits where ICP hangs out using Map of Reddit tool. 2) Identified one feature or pain point product solves. 3) Made short video demo explaining why feature was built. 4) Posted on one subreddit per day with UTM links tracking feature, date, and subreddit. 5) Analyzed performance and tweaked copy. 6) Repeated on different subreddit next day. 7) Added 30-day free trial offer at bottom with call to action asking for feedback.",
+          "actual_message_or_post": "Problem-solution framing: 'Me or my friend was facing this problem. So I built this feature to solve it. See, this is how it works. If you want to try, you can try it for 30 days for free. I'm just looking for feedback. You know, if I should improve this feature in any way, please give your inputs.'",
+          "result": "Grew from $0 to $3,000 MRR within 6 months. Posted example on super brain feature with no upvotes but got positive feedback and feature requests that became main product feature used by thousands.",
+          "timeline": "6 months to reach $3,000 MRR"
+        },
+        {
+          "channel": "SEO / Blog Content",
+          "what_they_did": "1) Wrote support articles to help initial customers use product. 2) Articles accidentally ranked on Google. 3) Did keyword research using Ahrefs filtering for difficulty <20 and search volume >500. 4) Created list of 30-50 low competition, high intent keywords. 5) Wrote 2-3 blog posts per week. 6) Used AI as research assistant for outlining and scaffolding but added personal insights and new information. 7) Used Neuron Writer for pre-publish checks. 8) Created listicle articles in underserved niches.",
+          "actual_message_or_post": null,
+          "result": "Made $70,000 from Google search traffic alone in 12-month period of 2023. Example: ranked #1 for '18 best ChatGPT Mac apps free and paid' getting high intent traffic and conversions. Also getting AI answer engine traffic from ChatGPT, Claude, etc. referencing articles.",
+          "timeline": "Accidental discovery early on, then systematic SEO from 2023 onward over 12 months"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Video demos do well. Eventually you want a sustainable scalable way of getting high intent traffic.",
+          "context": "Comparing Reddit to SEO as scaling channel",
+          "useful_for": "Playbook progression - when to shift channels"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Reached $3,000 MRR within 6 months through Reddit",
+        "Made $70,000 from SEO in 12-month period of 2023",
+        "Currently at $12,000 MRR at time of interview",
+        "$150,000 ARR over 3 years",
+        "180,000 website visits per year",
+        "$110,000 revenue from Gumroad this year",
+        "$12,000 from Mac App Store",
+        "Multiple revenue channels: own website, Setapp, Mac App Store, iOS App Store",
+        "Reddit posts ranged from 0 upvotes to 300-400 upvotes for viral posts",
+        "Typical posts got 30-50 upvotes"
+      ]
+    },
+    {
+      "founder_name": "Sean",
+      "product_name": "Alia",
+      "product_category": "E-commerce pop-up software",
+      "revenue_stage": "$4M ARR",
+      "source_file": "How I Built a $4M Business (Simple Strategy).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Sales calls",
+          "what_they_did": "Changed the pitch on sales calls to focus exclusively on pop-ups. Started calls by saying 'Hey, I'm Sean. We do pop-ups.' and measured close rates and call quality.",
+          "actual_message_or_post": "Hey, I'm Sean. I'm the CEO. We do pop-ups.",
+          "result": "Calls became shorter, more succinct, and closed more often",
+          "timeline": "Tested before making other positioning changes"
+        },
+        {
+          "channel": "Content marketing / Social media",
+          "what_they_did": "Created content about pop-ups specifically. Pinned a bookmark post about pop-ups to profile that read '3.5 million ARR pop-ups. That's all we do. Pop-ups equals Alia. Alia equals pop-ups.'",
+          "actual_message_or_post": "3.5 million ARR pop-ups. That's all we do. Pop-ups equals Alia. Alia equals pop-ups.",
+          "result": "Content performed better than previous content; created inbound demand and brand association",
+          "timeline": "Implemented after seeing sales call success"
+        },
+        {
+          "channel": "Website",
+          "what_they_did": "Changed website copy and tagline to focus on pop-ups. Changed website tagline to 'the next generation of pop-ups' and product section header to 'pop-up features' instead of 'product features'.",
+          "actual_message_or_post": "the next generation of pop-ups",
+          "result": "Clarified positioning and helped prospects understand the product immediately",
+          "timeline": "Implemented as part of overall repositioning after validating on sales calls"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "2 customers at start",
+        "20 customers before repositioning",
+        "1500 brands using pop-up tool at time of interview",
+        "$0 to $4M ARR in approximately one year after repositioning",
+        "Team of 12 people",
+        "3 co-founders"
+      ]
+    },
+    {
+      "founder_name": "Banu",
+      "product_name": "Site GPT",
+      "product_category": "AI chatbot SaaS",
+      "revenue_stage": "$13,000 MRR",
+      "source_file": "How I Grew My App to $13K-month (Even Though I Hate Marketing).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Free Tools Marketing / Engineering as Marketing",
+          "what_they_did": "Built approximately 50 free tools related to AI generation that rank for low-competition keywords. Each tool has a call-to-action directing users to the main Site GPT product. Tools include: PDF to markdown converter, chatbot name generator, and various AI generators (AI reply generator, etc.). Used Ahrefs to research keywords with high search volume (1000+ monthly searches) and low keyword difficulty (under 10 KD). Built each tool in under 5 minutes using AI coding assistants by referencing existing tools as templates.",
+          "actual_message_or_post": "Example CTA: 'You have tried chatting with one PDF. What if you can create a chatbot with all of your business content? So if you want to do that, try Site GPT.'",
+          "result": "50,000 visitors per month to website. 50,000 clicks from Google per month. 90% of Google traffic comes from these free tools. 300 leads per month generated. 200 leads convert to trials, 60 convert to paid trials, 25-40% of trials convert to customers. Total: nearly 1 million people have visited the website since launch. 60-70% of all traffic is from Google.",
+          "timeline": "Launched in March 2023. Generated 10,000 MRR within first month."
+        },
+        {
+          "channel": "Organic SEO via content ranking",
+          "what_they_did": "Free tools naturally rank in Google search results for targeted keywords. The tools themselves serve as SEO assets that drive organic traffic without paid advertising.",
+          "actual_message_or_post": null,
+          "result": "60-70% of traffic is from Google organic search. Almost 90% of Google traffic is from the free tools.",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "If I want to create a new tool, it takes less than 5 minutes for me to do it because I already have all these tools.",
+          "context": "Explaining scalability of free tool creation with AI",
+          "useful_for": "Demonstrating efficiency gains from AI-assisted development"
+        }
+      ],
+      "conversion_rate": "200 leads → 60 trials → 25-40% conversion to customers (15-24 customers per 60 trials)",
+      "other_metrics": [
+        "50,000 monthly website visitors",
+        "50,000 monthly Google clicks",
+        "300 monthly leads from free tools",
+        "130 total business customers",
+        "$100 average revenue per customer",
+        "$1,700-$1,800 customer lifetime value",
+        "~50 free tools built",
+        "Each free tool takes under 5 minutes to build with AI",
+        "10,000 MRR achieved within first month of launch (March 2023)",
+        "500,000 total revenue generated since launch",
+        "Nearly 1 million people visited website since launch",
+        "90% of Google traffic from free tools",
+        "60-70% of total traffic from Google"
+      ]
+    },
+    {
+      "founder_name": "Devon (Din)",
+      "product_name": "Supergrow",
+      "product_category": "SaaS - LinkedIn personal branding and content creation tool",
+      "revenue_stage": "$230,000 ARR / $19,000+ MRR with 800+ recurring customers",
+      "source_file": "How I Made $65K in 3 Days.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Customer Success and Word of Mouth",
+          "what_they_did": "After LTD launch, spent 1-2 hours daily on Intercom answering customer questions and helping with content creation. Manually helped customers then converted those workflows into product features. Added Clarity and Mixpanel to understand customer behavior. Happy LTD customers became organic evangelists sharing product on social platforms.",
+          "actual_message_or_post": null,
+          "result": "Created 10-15 ambassadors who promoted product, contributed to Product Hunt success, improved product roadmap based on feedback",
+          "timeline": "Couple months post-LTD launch"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Free users don't actually validate your product. They will just consume it and if something doesn't work, they will just ghost you.",
+          "context": "Comparing free vs paid early customers for feedback",
+          "useful_for": "Customer feedback and validation section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "$65,000 generated in 3 days from lifetime deal",
+        "250+ LTD customers acquired",
+        "10% of LTD customers actively used product long-term",
+        "20-25 LTD customers used product every week",
+        "800+ recurring subscription customers at time of interview",
+        "15,000+ visits per month to landing page",
+        "$19,000+ monthly recurring revenue",
+        "$230,000 annual recurring revenue",
+        "40% cut taken by Rocket Up platform ($40,000 of the $65k)",
+        "60-70% profit margin",
+        "$3,000 monthly marketing and affiliate spend",
+        "1,000+ monthly freelancer spend for design and product"
+      ]
+    },
+    {
+      "founder_name": "Roman",
+      "product_name": "Goji Berry AI",
+      "product_category": "Intent-based outreach tool / LinkedIn lead generation SaaS",
+      "revenue_stage": "$30K MRR at time of interview (4 months after launch)",
+      "source_file": "How I Used Reddit to Build a $34K-Month SaaS.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Reddit",
+          "what_they_did": "Created multiple Reddit posts sharing business stories and personal experiences. Used a 7-step account warming process: 1) Create fresh account with profile picture and SaaS link in bio, hide feed. 2) Spend 7-14 days only commenting and upvoting to build karma. 3) Start posting after karma is established. 4) Get at least 10 upvotes in first 10 minutes by coordinating with a group of 15 marketers who upvote each other's posts. 5) Reply to every single comment to drive engagement. 6) Change the angle with each post - redirect to YouTube, Twitter, or other platforms. 7) Use ChatGPT voice-to-text to write posts (Roman is not a native English speaker), then have ChatGPT translate and correct. Include proof in every post.",
+          "actual_message_or_post": "Post 1: 'I paid five inferences on LinkedIn to promote my SAS. Here's what $1,250 got me.' Post 2: 'We got rejected from the Y Combinator interview' (turned into a story post)",
+          "result": "11 million impressions on Reddit. 40,000+ visitors to website. Post 1 got 160K views, 543 upvotes, 2,000 visitors, 10-15 customers. Post 2 got 179,000 views, 15 customers. Described as 'insane' and noted that if paid for that reach it would cost hundreds of thousands of dollars.",
+          "timeline": "Generated over 11 million impressions in 'just a few months'"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "If we would have paid for that, that would have cost us hundreds of thousands of dollars.",
+          "context": "Valuing the 11 million impressions from organic Reddit reach",
+          "useful_for": "ROI of Reddit vs paid advertising"
+        },
+        {
+          "quote": "The more your leads see you, the more you are likely to close them during a call.",
+          "context": "Explaining why Reddit visibility matters beyond direct conversions",
+          "useful_for": "Brand awareness and sales psychology"
+        }
+      ],
+      "conversion_rate": "Out of 2,000 visitors from single post, got 10-15 customers (0.5-0.75% conversion rate)",
+      "other_metrics": [
+        "11 million impressions on Reddit",
+        "40,000+ website visitors from Reddit",
+        "160K views on single post",
+        "543 upvotes on single post",
+        "179,000 views on Y Combinator rejection post",
+        "2,000 visitors from single $1,250 LinkedIn test post",
+        "15 clients from Y Combinator post",
+        "24K MRR shown on dashboard (approaching 30K)",
+        "Zero revenue 4 months before interview"
+      ]
+    },
+    {
+      "founder_name": "Rob Hallum",
+      "product_name": "SuperX",
+      "product_category": "SaaS - X/Twitter Growth Tool",
+      "revenue_stage": "$13,000 MRR with approximately 450 active subscribers at $29/month",
+      "source_file": "How I Used Twitter to Hit $10K-Month.txt",
+      "conversion_tactics": [
+        {
+          "channel": "X (Twitter) - Systematic Content Loop Strategy",
+          "what_they_did": "Implemented a four-part content loop: (1) Entertaining post for viral engagement, (2) Educational or selling follow-up leveraging the attention, (3) Inspirational screenshot post showing results, (4) Repeat. Tracked performance of every post and analyzed top-performing posts in niche using SuperX Chrome extension to identify viral concepts (not copying exact posts).",
+          "actual_message_or_post": null,
+          "result": "Systemized growth from $1,000 to $13,000 MRR. Maintained consistent 100,000 impressions per day. Grew from zero followers to 34,000+ in one year.",
+          "timeline": "Ongoing system that generated results month-over-month at 25% growth rate"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "30% trial rate for SuperX subscription; 30% churn rate; 26 signups from launch post with screen recording (32,000 views); more signups from selfie post with 46,000 views",
+      "other_metrics": [
+        "Current MRR: $13,000",
+        "Active subscribers: ~450 at $29/month",
+        "X followers: 34,000+ (gained in just over a year)",
+        "Daily impressions: 100,000+ (maintained since April)",
+        "Month-over-month growth: 25%",
+        "Active trials: 60",
+        "First viral post views: 150,000",
+        "Million-view post: 1,000,000 views (vlogging post from Amsterdam to Rio)",
+        "Launch post views: 32,000",
+        "Selfie post views: 46,000",
+        "MRR added in 24 hours from selfie post: $1,000",
+        "Text to video reach multiplier: 10x",
+        "API costs: $2,000-$3,000 per month",
+        "AI API costs: $1,000 per month",
+        "AWS costs: $200 per month",
+        "Revenue from first development agency client: $3,000",
+        "Video format reach increase: 10x compared to text posts"
+      ]
+    },
+    {
+      "founder_name": "John Makavoy",
+      "product_name": "Mumigo",
+      "product_category": "Mobile app - Public transportation tracking",
+      "revenue_stage": "$30,000 MRR",
+      "source_file": "How I built a $30K-month mobile app.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Keyword research via Apple Search Ads and App Store search",
+          "what_they_did": "Tested keywords using Apple Search Ads, testing a few keywords at a time to see which ones convert. Also used the App Store search function directly - typed in the first few characters of search terms and observed what autocomplete suggestions appeared, as most users tap on the first or second entry in the list.",
+          "actual_message_or_post": null,
+          "result": "Identified high-impact, specific keywords that had lower popularity but high intent, making it easier to rank in top 5 for those keywords",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "Increased from 0.5% to 8% through A/B testing paywall optimization over 2-3 months with 10 experiments",
+      "other_metrics": [
+        "5.2 million total downloads since 2017",
+        "400,000 monthly active users",
+        "75,000 ratings",
+        "$30,000 monthly recurring revenue",
+        "$8,000 per month from banner ads before pivot",
+        "Grew from $8,000/month to $30,000/month after subscription paywall optimization",
+        "160+ cities covered",
+        "20 dedicated servers running ($2,500/month)",
+        "Mapping API costs $1,000/month",
+        "Cloudflare costs $90/month",
+        "ChatGPT subscription $20/month"
+      ]
+    },
+    {
+      "founder_name": "George Lampropolis",
+      "product_name": "Wrestle AI",
+      "product_category": "Mobile App - AI Wrestling Coach",
+      "revenue_stage": "$17,000 MRR (Monthly Recurring Revenue at time of interview)",
+      "source_file": "How I grew my mobile app to $17K per month.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Influencer Marketing - Direct DM Outreach",
+          "what_they_did": "Step 1: DM 100 people per day. Step 2: Start DM with 'paid promo' as first two words. Step 3: Bot personal Instagram with followers and pay to verify for credibility. Step 4: Once they respond, immediately text them phone number and say 'Hey, let's hop on a call soon' instead of negotiating via DM. Step 5: Close deals for 20-50% upfront for 4-5 videos with view guarantee based on $2-5 CPM. When scaling, hire VA to handle mass DMs.",
+          "actual_message_or_post": "Hey, let's hop on a call soon",
+          "result": "Generated 13K in revenue in month 2 from $500 initial ad spend. Over 2 million impressions on social media. 17,000 downloads.",
+          "timeline": "Month 2 onwards after saturating co-founder's audience"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I truly believe that anyone can build a mobile app these days.",
+          "context": "Speaking about how AI and no-code tools democratize app development",
+          "useful_for": "Mindset and democratization of building"
+        }
+      ],
+      "conversion_rate": "Green app: 100 downloads from 1.8 million impressions (~0.006%). Wrestle AI: Strong conversions from 1-2 million impressions (exact percentage not stated but described as 'getting conversions')",
+      "other_metrics": [
+        "2+ million impressions on social media",
+        "17,000 downloads",
+        "$9.99/month and $59.99/year pricing",
+        "$8,000 MRR from monthly subscriptions",
+        "Remaining revenue from yearly subscriptions (total $17,000 MRR)",
+        "Ranked #18 on App Store on launch day",
+        "Ranked #19 on App Store when he woke up after launch night",
+        "$13,000 revenue in month 2 from $500 initial ad spend",
+        "3,000-4,000 pre-orders at launch",
+        "Spent $250 on Fiverr for payment/authentication integration",
+        "Initial ROR subscription: $25/month",
+        "Superbase backend: ~$30/month",
+        "OpenAI inference costs: $40-60/month",
+        "ChatGPT Premium: $20/month"
+      ]
+    },
+    {
+      "founder_name": "Lara Costa",
+      "product_name": "Cleo",
+      "product_category": "B2B SaaS — AI-powered LinkedIn content creation tool",
+      "revenue_stage": "$60,000 MRR in less than 2 months; $62,000 MRR at time of interview with 932 active subscriptions",
+      "source_file": "How My App Hit $60K-Month in 2 Months.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Email nurture sequences pre-launch",
+          "what_they_did": "Sent 10+ emails over 4 weeks before product launch to warm up the list. First email addressed the problem with AI content — specifically that everyone can write with AI, and the real problem is differentiation, not AI itself. Emails emphasized problems customers had without CTAs or 'coming soon' language. Goal was building trust rather than selling.",
+          "actual_message_or_post": "First email subject/content: 'The problem with AI content and why we're different' and 'Why most AI content fails before it even starts' — laying out that the differentiation problem makes people agree with them.",
+          "result": "Built urgency, scarcity, and desire for product that solved every problem they mentioned (writing, building personal brand, LinkedIn algorithms, using AI). When launch email went out saying 'Cleo 2.0 is live. Try it now.' it converted at scale due to pre-built trust.",
+          "timeline": "4 weeks of daily/regular emails before launch; 10+ emails sent"
+        },
+        {
+          "channel": "LinkedIn Live webinar",
+          "what_they_did": "Conducted one LinkedIn Live broadcast during first launch. Created simple post highlighting the topic. Notified people via direct LinkedIn notification that live was happening. Structure: first 20 minutes educating on one topic, next 20 minutes walkthrough/demo of product, final section pitching product and sending purchase link.",
+          "actual_message_or_post": null,
+          "result": "Hit $30,000 MRR in 4 days. Being human on camera with mannerisms, appearance, voice, and location allowed people to connect and convert.",
+          "timeline": "One LinkedIn Live during launch week; contributed to $30K in 4 days"
+        },
+        {
+          "channel": "VIP white glove onboarding calls",
+          "what_they_did": "Co-founders went on calls with customers to walk them through the product so they could use it correctly. Also recorded calls to spot patterns in customer thinking, problems, bugs, and issues for rapid product iteration.",
+          "actual_message_or_post": null,
+          "result": "Ensured customers understood product (reason most people stop using software is lack of understanding, not product failure). Customers stayed longer, gave amazing testimonials, became Cleo evangelists. Also enabled rapid product fixes based on customer feedback patterns.",
+          "timeline": "Conducted during early launch phase; ongoing VIP support approach"
+        },
+        {
+          "channel": "Scarcity and exclusive pricing offers",
+          "what_they_did": "Incentivized purchases using psychological triggers. Tested curiosity, scarcity, and FOMO. Scarcity worked best: told people only 500 spots available. Also offered lifetime discount — 50% off for life if purchased during launch window.",
+          "actual_message_or_post": "'We only have 500 spots available' and 'This is 50% off for a lifetime. If you buy now, you will never have to pay the newer price ever again.'",
+          "result": "Drove immediate action and purchase. Something easily available doesn't create urgency; scarcity and exclusivity drove conversions.",
+          "timeline": "Implemented at launch; contributed to $30K in 4 days conversion"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "The reason why most people stop using software is because they don't understand it. It's not because it doesn't work.",
+          "context": "Explaining why they did VIP white glove onboarding calls",
+          "useful_for": "Customer success and retention section"
+        }
+      ],
+      "conversion_rate": "Estimated 1% conversion rate mentioned in producer commentary on waitlist to customer conversion",
+      "other_metrics": [
+        "$30,000 MRR in 4 days",
+        "$60,000 MRR in less than 2 months",
+        "$62,000 MRR at interview time",
+        "932 active subscriptions",
+        "Over 1,000 total subscriptions",
+        "Clear spike in active users from October 1st launch",
+        "Two distinct revenue spikes from two launches to waitlist"
+      ]
+    },
+    {
+      "founder_name": "Joseph",
+      "product_name": "Super Demo",
+      "product_category": "AI-powered product demo automation tool for B2B SaaS",
+      "revenue_stage": "$250,000 MRR / $3,000,000+ ARR",
+      "source_file": "How This $250K-Month SaaS Got Its First 100 Users (Steal This Playbook).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Free Tools - Mid Funnel",
+          "what_they_did": "Created dozens of free tools in adjacent spaces like screenshots and SOPs. Made entire product experience ungated so users could access certain product sections without signup or trial setup. People could create screenshots or tutorials directly.",
+          "actual_message_or_post": null,
+          "result": "Free tools bring in roughly 20% of all traffic and convert 15-20% of visitors into signups",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "Free tools convert 15-20% of visitors into signups",
+      "other_metrics": [
+        "150,000+ total users",
+        "$3,000,000+ annual recurring revenue",
+        "$250,000 monthly recurring revenue",
+        "G2's number five fastest growing product in 2025",
+        "30-40% of visitors from SEO and LLM",
+        "30% from word of mouth and referrals",
+        "20% from building in public on LinkedIn",
+        "20% of traffic from free tools",
+        "Discussed 100+ founders during validation phase"
+      ]
+    },
+    {
+      "founder_name": "Aayall and Yali",
+      "product_name": "PropGBT",
+      "product_category": "Sports betting analytics platform",
+      "revenue_stage": "$30,000 MRR",
+      "source_file": "How We Built It: $30K-month Mobile App.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Influencer marketing",
+          "what_they_did": "Spent a few thousand dollars on influencer marketing to test conversion rates. Used influencers to promote the app to their engaged followers.",
+          "actual_message_or_post": null,
+          "result": "Averaged 20 downloads a day initially. One video (their 70th) hit 600,000 views and raised ARR from 8K to 38K in about 3 days.",
+          "timeline": "Initial phase: 20 downloads/day. After rebuild and going all-in on marketing for NBA playoffs: 2,000 downloads in a single day 2.5 months later."
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "If your product is [ __ ] nobody's going to buy it.",
+          "context": "Discussing why their initial app wasn't converting despite good distribution",
+          "useful_for": "Product quality section — emphasizing that distribution means nothing without a good product"
+        },
+        {
+          "quote": "Their followers engage deeply and convert faster when they see someone that they admire using your product.",
+          "context": "Explaining why influencer marketing works best",
+          "useful_for": "Distribution tactics section — why influencer marketing is effective"
+        }
+      ],
+      "conversion_rate": "48% conversion to trial rate. Initial: 45% conversion to trial, 13% trial to paid. After rebuild: over 50% conversion rate to paid.",
+      "other_metrics": [
+        "20 downloads per day initially",
+        "5-10 users per day converting from downloads",
+        "40,000+ total downloads",
+        "3,000+ paying customers",
+        "$3.30 earned per user download",
+        "$1,700 MRR when launched rebuilt version on April 15th",
+        "15 downloads per day after 4 months of no marketing (before rebuild relaunched)",
+        "2,000 downloads in a single day at peak",
+        "Peak of $40K MRR",
+        "2.5 months to go from $1,700 MRR to $40K MRR after rebuild",
+        "One viral video: 600,000 views, raised ARR from 8K to 38K in 3 days",
+        "50% profit margins"
+      ]
+    },
+    {
+      "founder_name": "Mark and Julia",
+      "product_name": "Papermark",
+      "product_category": "Document analytics and sharing platform / open-source alternative to Docsend",
+      "revenue_stage": "$75,000 MRR at time of interview, approaching $1 million ARR",
+      "source_file": "How We Built It: $900K Open Source SaaS.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Twitter",
+          "what_they_did": "Posted a tweet announcing intention to build an open source alternative to Docsend. Built first MVP over the weekend and launched with a follow-up tweet on Monday.",
+          "actual_message_or_post": "I'm going to build an open source alternative to Docsend",
+          "result": "First tweet got 40,000 views within a couple hours. Launch tweet on Monday got 100,000 views. First customers came asking if they could pay for the service.",
+          "timeline": "Weekend to build MVP, launched Monday"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Year 1: $20,000 MRR",
+        "Middle of Year 2: $75,000 MRR",
+        "30,000 users by middle of year 2",
+        "2,500 customers by middle of year 2",
+        "60 contributors",
+        "7,000 GitHub stars",
+        "800,000 views on shared documents",
+        "1.5 years to reach near $1 million ARR"
+      ]
+    },
+    {
+      "founder_name": "Joseph and Teimmo",
+      "product_name": "Cedari / Setter AI",
+      "product_category": "AI appointment setter B2B SaaS",
+      "revenue_stage": "$10,000 MRR",
+      "source_file": "How We Built a $10K-mo SaaS.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Direct sales calls",
+          "what_they_did": "When prospects booked demo calls from the fake landing page, they had direct sales conversations to understand needs and close on deposits.",
+          "actual_message_or_post": null,
+          "result": "Closed first customer paying $500 refundable deposit. Closed 38 paying customers by time of interview.",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "2,000 total signups",
+        "38 paying customers",
+        "600 YouTube subscribers",
+        "$50 to $500+ per month pricing range",
+        "Biggest customer pays $5,000 per month",
+        "90+ percent margins without ads",
+        "80 percent margins with ads and freelancers",
+        "$250 per month OpenAI API cost",
+        "$500 per month max Upwork freelancer costs",
+        "$150 per month database hosting costs"
+      ]
+    },
+    {
+      "founder_name": "Alejandro and Mario",
+      "product_name": "Push School",
+      "product_category": "Fitness/Productivity App",
+      "revenue_stage": "$30,000 MRR",
+      "source_file": "How We Grew Our App to $30K-Month - (done posted in X howtogrowsaas).txt",
+      "conversion_tactics": [
+        {
+          "channel": "TikTok",
+          "what_they_did": "Created a fake product demo video using AI push-up detection footage found on YouTube, showing a phone placed against a wall to detect push-ups, with visual demonstration of the value proposition. Posted daily videos validating ideas until one took off.",
+          "actual_message_or_post": "Hook: 'What if you could stop your doom scrolling addiction by doing 20 push-ups'",
+          "result": "One video got 80,000 views and 500 comments begging them to build the app. One video got 6 million views and converted to around 10K MRR.",
+          "timeline": "Posted daily until one video went viral"
+        },
+        {
+          "channel": "Discord Community",
+          "what_they_did": "Created a Discord community to keep early users updated before the app was fully built and to convert potential customers into users.",
+          "actual_message_or_post": null,
+          "result": "Provided traction that was important for launch",
+          "timeline": "Created while building MVP"
+        },
+        {
+          "channel": "Paid Ads and Influencer Collabs",
+          "what_they_did": "After reaching 5-10k MRR through organic, scaled using paid ads and influencer collaborations.",
+          "actual_message_or_post": null,
+          "result": "Seeing extremely good results with ads",
+          "timeline": "After organic reached 5-10k MRR"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I basically made a fake product demo and it got 80K views.",
+          "context": "Describing how they validated the idea before building the actual app",
+          "useful_for": "Validation strategy and content-first approach"
+        }
+      ],
+      "conversion_rate": "4,000 paying customers out of 300,000 downloads",
+      "other_metrics": [
+        "300,000 downloads across App Store and Play Store",
+        "4,000 paying customers",
+        "One viral video got 80,000 views",
+        "One video got 500 comments asking them to build the app",
+        "One video got 6 million views converting to 10K MRR",
+        "20k to 30k downloads from launch video",
+        "App built in 2 weeks",
+        "MVP had only 3 screens",
+        "Launched 4 months ago at time of interview",
+        "$30 per year pricing",
+        "$30,000 monthly revenue"
+      ]
+    },
+    {
+      "founder_name": "Anton",
+      "product_name": "Letterly",
+      "product_category": "Speech-to-text transcription and note-taking application",
+      "revenue_stage": "$250,000 MRR",
+      "source_file": "How he makes $250K per month from a simple app (Letterly Breakdown).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Advertising",
+          "what_they_did": "Invested in paid advertising to grow the user base and increase awareness",
+          "actual_message_or_post": null,
+          "result": "$200,000 monthly ad spend with continued growth",
+          "timeline": "Ongoing at time of interview"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "30,000 monthly active users",
+        "20,000 paid subscribers",
+        "150,000 downloads over 2 years",
+        "Team size: 10 people",
+        "Monthly salary costs: $30,000",
+        "Monthly AI costs: $5,000",
+        "Monthly advertising spend: $200,000"
+      ]
+    },
+    {
+      "founder_name": "Tibo",
+      "product_name": "Revit.ai, Outrank, Super X, Postyncer, Feather",
+      "product_category": "SaaS - Video creation software, SEO software, Social media tools, Blogging tool",
+      "revenue_stage": "$700,000 MRR across five products (Revit.ai $400K MRR, Outrank $200K MRR, Super X $13K MRR, Postyncer $1.5K MRR, Feather $10K MRR)",
+      "source_file": "I Built 4 SaaS Apps to $100K MRR: Here's My Exact Playbook.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid Ads",
+          "what_they_did": "Once organic channels are working, test paid ads. If ads work with 1K per month budget, scale incrementally to 10K or 100K with ongoing optimization",
+          "actual_message_or_post": null,
+          "result": "Outrank grew from 20K to 200K per month using ads in combination with SEO and affiliate program",
+          "timeline": "Implemented after reaching initial revenue milestones"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "If you have working ads with 1K per month budget, it's likely you can go to 10K or even 100K by keeping optimization running.",
+          "context": "Step 11 - sustainable things that scale; ads as scalable channel",
+          "useful_for": "Paid acquisition and scaling section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "50,000 paying customers across all products",
+        "700K total monthly revenue across 5 products",
+        "20% month-over-month growth consistently for over 6 months",
+        "Revit.ai: 400K MRR with 10% MoM growth",
+        "Outrank: 200K MRR and fastest growing product, grew from 0 to 20K through content, then 20K to 200K with ads/SEO/affiliate",
+        "Super X: 13K MRR",
+        "Postyncer: 1.5K MRR",
+        "Feather: 10K MRR",
+        "90% failure rate for new products",
+        "5-10 minute response time for user-requested fixes creates immediate advocacy",
+        "Can build MVP in days or weeks using no-code tools like bubble.io or boilerplates",
+        "Can ship new product every week with compressed timeline"
+      ]
+    },
+    {
+      "founder_name": "Dawson",
+      "product_name": "NFY",
+      "product_category": "Web3/Ethereum Airdrop Finder",
+      "revenue_stage": "$1M+ ARR at exit",
+      "source_file": "I Built A $1M App In 5 Hours.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Email - Anti-Email Strategy",
+          "what_they_did": "Only sent emails when users matched money they could claim. Made email walled behind paywall so users had to pay to see airdrop details after initial discovery.",
+          "actual_message_or_post": null,
+          "result": "Through-the-roof open rates, converted free users to paid",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Built in 4-5 hours total",
+        "10,000 organic signups in 48 hours",
+        "250,000+ free users at scale",
+        "5,000 paid users at scale",
+        "$1M+ ARR",
+        "Average user got $750 in unclaimed airdrops",
+        "Grew over 2 years before acquisition"
+      ]
+    },
+    {
+      "founder_name": "Andre Heckle Jr",
+      "product_name": "ListKit",
+      "product_category": "Cold email lead generation SaaS",
+      "revenue_stage": "$200,000+ MRR, $2.4M ARR at time of interview",
+      "source_file": "I Built A $1M SaaS In 87 Days.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Live calls/webinars",
+          "what_they_did": "Did live calls to promote the launch",
+          "actual_message_or_post": null,
+          "result": "Generated sign-ups and customer interest",
+          "timeline": "At launch"
+        },
+        {
+          "channel": "Paid ads (Facebook/Instagram/other platforms)",
+          "what_they_did": "Ran ad campaigns with rotating creatives. Testing almost 20 new creatives every week: 10 different static images and 10 different video variations with different headlines, copy, and people. Mix of videos with founder speaking direct to camera about cold email and lead generation, plus static images",
+          "actual_message_or_post": null,
+          "result": "Scaled ad spend from $0 to significant monthly spend. Had to constantly refresh creatives as they stopped performing after $300-400 daily spend",
+          "timeline": "After initial launch phase, scaled as company grew"
+        },
+        {
+          "channel": "Setup/onboarding service with ads",
+          "what_they_did": "Realized not all sign-ups knew how to use ListKit properly, so created a setup offer promoted through ads where they would come into the business, set up a cold email system the same way they set up their own, and provide leads on a recurring basis",
+          "actual_message_or_post": null,
+          "result": "Converted low-ticket product buyers into higher-value customers with recurring lead generation service",
+          "timeline": "Developed after initial launch"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "It attracts the wrong buyer or person because they're not a buyer, you're attracting freebie seekers",
+          "context": "When explaining why they don't offer free trials",
+          "useful_for": "Pricing and conversion optimization section"
+        },
+        {
+          "quote": "SaaS is a game of keeping churn low so we're always talking to our customers",
+          "context": "When explaining how they stay ahead of competition through customer conversations",
+          "useful_for": "Customer retention and success section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "1,000 paying customers within first 6 months",
+        "1,500+ paying customers almost a year into business",
+        "$97/month base pricing tier",
+        "Pricing goes up to couple hundred dollars for Enterprise users",
+        "Zero to $1M ARR in 87 days after relaunch",
+        "$2.4M ARR at time of interview (~1 year after launch)",
+        "$200,000+ MRR at time of interview",
+        "Team size: 40 people total (5 co-founders + 20 in CS/sales + remainder in development)",
+        "Monthly operational costs: $150,000-$175,000 including ads and marketing acquisition",
+        "International developer salaries: $1,000-$2,000/month from Ukraine",
+        "International CS rep salaries: $1,000-$2,000/month from Lebanon",
+        "US equivalent salary: $5,000-$8,000/month"
+      ]
+    },
+    {
+      "founder_name": "Jeremy",
+      "product_name": "Van Man",
+      "product_category": "Natural hygiene products (toothpaste, deodorant, mouthwash, hair oil, balms, soap)",
+      "revenue_stage": "$5M+ ARR",
+      "source_file": "I Built This $5M-Year Business From A Van.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Product reviews and word-of-mouth",
+          "what_they_did": "Customers shared products organically because they loved them. Focused on customer service to generate repeat purchases and advocacy.",
+          "actual_message_or_post": null,
+          "result": "Strong organic sharing with no paid promotion. Reviews went 'nuts' and people kept sharing.",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Getting good at marketing the sales just go nuts",
+          "context": "Explaining the correlation between marketing efforts and revenue impact",
+          "useful_for": "Distribution and marketing strategy section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "First month revenue: $5,000",
+        "First million dollar month achieved",
+        "Over $5 million in annual revenue",
+        "500-600 orders shipped per day on average",
+        "40% customer repeat purchase rate",
+        "Approximately 100 tooth powder units sold on launch day"
+      ]
+    },
+    {
+      "founder_name": "Jack Ficks",
+      "product_name": "Curiosity Quench and PostBridge",
+      "product_category": "Mobile app (Curiosity Quench) and SaaS web application (PostBridge)",
+      "revenue_stage": "$10,000 MRR combined ($3,000 MRR from Curiosity Quench, $7,000 MRR from PostBridge)",
+      "source_file": "I Built a $10K-Month App from My Mom’s Basement.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "Before you show the paywall, tell them what the problem you're solving is and how you're going to solve it.",
+          "context": "Explaining mobile app onboarding strategy before monetization",
+          "useful_for": "Conversion and monetization strategy"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Curiosity Quench: 100,000+ downloads",
+        "Curiosity Quench: $3,000 MRR",
+        "Curiosity Quench: $60,000 revenue in first year",
+        "PostBridge: $7,000 MRR after 4.5 months",
+        "PostBridge: $40,000 revenue in first 5 months",
+        "TikTok/Instagram templates: 300+ posts created",
+        "Template performance: 60,000-70,000 signups from templates",
+        "Template reach: hundreds of millions of views",
+        "15 initial comments on first Curiosity Quench TikTok saying 'I need this'",
+        "Validation: hundreds of people commenting wanting the product before building"
+      ]
+    },
+    {
+      "founder_name": "Ivan (Ivonne)",
+      "product_name": "Lancer",
+      "product_category": "AI Agent / SaaS - Platform Automation",
+      "revenue_stage": "$10,000 MRR in third or fourth month after launching",
+      "source_file": "I Built a $10K-Month SaaS Using Other People's Customers.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Affiliate/Connector Strategy - Upwork Coaches",
+          "what_they_did": "Identified Upwork coaches as connectors who have networks of ideal customers (agency owners and freelancers). Reached out to coaches, demonstrated the product, and offered them commission-based affiliate arrangements. First coach came through a beta user's referral. Second coach was contacted via LinkedIn with a paid offer to jump on a call.",
+          "actual_message_or_post": "Offered $1,000 to jump on a call with the second coach and essentially pay them to be a user initially",
+          "result": "Most of Lancer's growth came from just two Upwork coaches. One coach started referring every client since the demo. Coaches have between 5-10 to 20 paying customers each month, paying between $600 to $1,000+ monthly for lead generation help.",
+          "timeline": "By third or fourth month after launch, reached $10,000 MRR"
+        },
+        {
+          "channel": "Zero paid ads",
+          "what_they_did": "Explicitly chose not to run any paid advertising campaigns",
+          "actual_message_or_post": null,
+          "result": "Reached $10,000 MRR without any paid advertising spend",
+          "timeline": "Entire growth phase"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "The most interesting part of how we grew Lancer is that we used something I call connectors, and we did zero paid ads",
+          "context": "Explaining their growth strategy",
+          "useful_for": "Distribution strategy and growth hacking section"
+        },
+        {
+          "quote": "Instead of going out to them directly using paid ads or cold email at scale, I identify the layer above them",
+          "context": "Explaining the connector/affiliate strategy",
+          "useful_for": "Distribution strategy - why connectors work better than direct outreach"
+        },
+        {
+          "quote": "It's a high-ticket sales call compared to jumping on hundreds of calls to convince people to try our $200 a month SaaS",
+          "context": "Explaining why the connector strategy saves time and resources",
+          "useful_for": "Efficiency in customer acquisition section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "200,000 jobs posted on Upwork platform each month",
+        "10 minutes required to qualify a job and write a personalized proposal",
+        "AI agent outperforms human by 10x or more in this task",
+        "Affiliate commission: 30% lifetime for full onboarding and setup, 20% for referrals only",
+        "Upwork coaches have 5-10 to 20 new paying customers each month",
+        "Coaches charge customers $600 to $1,000+ monthly",
+        "Beta users closed 3-5 figure clients within two weeks",
+        "Development took 3 months for MVP after initial weekend build"
+      ]
+    },
+    {
+      "founder_name": "David",
+      "product_name": "For Real Bot (formerly XL Formula Bot)",
+      "product_category": "AI-powered data analysis and spreadsheet automation SaaS",
+      "revenue_stage": "$226,000 MRR",
+      "source_file": "I Built a $1M AI App [No Code].txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [],
+      "conversion_rate": "5-10% of users choose the product over ChatGPT",
+      "other_metrics": [
+        "750,000 total users",
+        "5,000 paying customers for unlimited access",
+        "$226,000 monthly recurring revenue",
+        "MVP built in a couple weeks",
+        "Took just a couple of weeks to learn no-code through YouTube",
+        "First viral post got 10,000 upvotes and thousands of comments",
+        "$5,000 in OpenAI API costs blown through in days at peak virality",
+        "Recouped a few thousand dollars back through donations",
+        "Now about 5-10% of the app is coded, 90-95% is no-code"
+      ]
+    },
+    {
+      "founder_name": "Jacob",
+      "product_name": "Faceless Video",
+      "product_category": "SaaS - Video Automation Platform for Social Media",
+      "revenue_stage": "$1M+ ARR",
+      "source_file": "I Built a $1M SaaS 100% with No Code (Bubble).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid ads",
+          "what_they_did": "Ran various paid advertisement campaigns",
+          "actual_message_or_post": null,
+          "result": null,
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Total number of users signed up: over 1.1 million",
+        "Time to $1M ARR: 10 months",
+        "Thousands of videos generated every single day",
+        "Some videos had well over a million views",
+        "Plenty of videos had hundreds of thousands of views",
+        "Twitter ad spend: $200 for hundreds of thousands of views",
+        "Current ARR: over $1 million"
+      ]
+    },
+    {
+      "founder_name": "Vasco",
+      "product_name": "Arvo",
+      "product_category": "AI-powered SEO software",
+      "revenue_stage": "$70,000 MRR / ~$1,000,000 ARR",
+      "source_file": "I Built a $1M SaaS Using YouTube.txt",
+      "conversion_tactics": [
+        {
+          "channel": "YouTube - Multiple Creator Channels",
+          "what_they_did": "Created multiple owned YouTube channels (Vasco SEO tips, Tim SEO guru, SEO news, etc.). Found creators on Upwork by looking for profiles with video demonstrations showing comfort on camera. Paid creators per video produced. Expanded to Portuguese and Spanish language channels with native speakers.",
+          "actual_message_or_post": null,
+          "result": "Scaled content production beyond solo capacity. Multiplied reach across languages and channel varieties.",
+          "timeline": "Implemented after initial solo success, timeline not specified"
+        },
+        {
+          "channel": "YouTube - In-Feed Ads (Paid)",
+          "what_they_did": "Took videos that performed well organically, generated views and sales, then stagnated. Ran YouTube in-feed ads (appear on YouTube homepage and right sidebar of video pages) on those videos to extend their revenue-generating lifespan.",
+          "actual_message_or_post": null,
+          "result": "Extended profitable videos' earning potential beyond their organic lifespan plateau",
+          "timeline": "Applied after organic performance stagnation"
+        },
+        {
+          "channel": "YouTube - CTAs and Tracking (UTM Parameters)",
+          "what_they_did": "Placed dedicated UTM parameters in each video link. Approximately 1% of viewers click links in descriptions. Used unique UTM to track which video drove traffic.",
+          "actual_message_or_post": null,
+          "result": "Accurate tracking of which videos converted to sales. Enabled scaling decisions on which videos to promote with paid ads.",
+          "timeline": "Implemented throughout YouTube strategy"
+        },
+        {
+          "channel": "YouTube - Coupon Code Tracking",
+          "what_they_did": "Offered a unique coupon code in each video. Viewers could click support chat and say 'Vasco told me I can get a coupon code, I came from this video, give me a coupon code' to receive tracking.",
+          "actual_message_or_post": "Hey guys, if you want to check out arvogar.com and by the way, if you want a coupon code, just click the little chat bubble at the bottom and ask the guys from support saying, 'Hey, Vasco told me I can get a coupon code. I came from this video. Give me a coupon code.'",
+          "result": "Increased tracking accuracy on conversions from specific videos",
+          "timeline": "Implemented throughout strategy"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "1% of video viewers click links in descriptions",
+      "other_metrics": [
+        "600 paying customers at time of interview",
+        "$70,000 monthly recurring revenue",
+        "~$1,000,000 annual recurring revenue",
+        "Product pricing ranges from $99 to $700 per month",
+        "Wikipedia video: 1.2 million impressions total, 300 views per day, 65% from YouTube search, 20% from Google search",
+        "2 years from launch to $70,000 MRR",
+        "Created 20-30 minute videos every single day for almost a year"
+      ]
+    },
+    {
+      "founder_name": "Mal Baron",
+      "product_name": "Prayer Lock",
+      "product_category": "Christian mobile app / Phone blocking app",
+      "revenue_stage": "$21,000 MRR (December), $15,000 MRR (previous month), $10,000 MRR (October)",
+      "source_file": "I Built a $20K-Month Mobile App: Here’s My Entire Playbook.txt",
+      "conversion_tactics": [
+        {
+          "channel": "TikTok organic content",
+          "what_they_did": "Posted 40 times a day across 12 different accounts testing various formats. After 40 posts, found that GC girl reaction videos with app demo worked best. Started posting twice a day on wife's account with reactions to the app. Continued to spam this working format on both TikTok and Instagram.",
+          "actual_message_or_post": null,
+          "result": "10K views per day from wife's account alone, which converted to 200-300 downloads per day. Generated first $1K per month in revenue.",
+          "timeline": "40 posts before finding working hook, then continued posting twice daily"
+        },
+        {
+          "channel": "Meta (Facebook/Instagram) paid ads",
+          "what_they_did": "Started paid ads campaign on Meta. Initially optimized for downloads instead of trials with bad onboarding. Then upgraded onboarding from 5 minutes to 15 minutes. Started with $20 per day spend targeting US location.",
+          "actual_message_or_post": null,
+          "result": "Initial results were decent at $10 per trial started. After onboarding improvement, organic conversion rate more than 3x'd without paid ads.",
+          "timeline": null
+        },
+        {
+          "channel": "TikTok Spark Ads",
+          "what_they_did": "Created super broad campaign with no audience controls, only specified US location. Inserted top UGC girl reaction videos from organic content. Started with $20 per day. Later discovered a 15-year-old UGC creator (Matthew) whose videos performed exceptionally well. Applied Spark Ads to his videos which consistently got 10K+ views organically.",
+          "actual_message_or_post": null,
+          "result": "Initially got $4 per trial started (yearly subscription $49.99). With Matthew's videos, got $3 per trial started. Threw $4,000 into October ads reaching $10K revenue. Threw additional $6K in November reaching $15K. By December closed at $20K with plans for $40K in January.",
+          "timeline": "October to December progression"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "43% download to trial conversion rate. 10% download to trial conversion rate was minimum target for paid ads. Organic conversion rate more than 3x'd after onboarding improvement. 12% review rate (6.7K ratings from under 60K downloads).",
+      "other_metrics": [
+        "58,000 total downloads",
+        "6,700 ratings",
+        "4.9 star rating",
+        "200-300 downloads per day from wife's organic account",
+        "10K views per day organically from wife's account",
+        "20K views organically for second creator's top video",
+        "$23.60 proceeds per paying user",
+        "$41,000 total proceeds",
+        "Ranked #22 in reference category (November)",
+        "$4 per trial started with initial TikTok Spark Ads",
+        "$3 per trial started with Matthew's videos",
+        "10K+ views per video consistently with Matthew",
+        "$1.88 cost per trial in December",
+        "$360 per day ad spend in December",
+        "$9,000 spent in December to make $20,000 revenue",
+        "50% month-over-month growth rate",
+        "Projected $40K for January"
+      ]
+    },
+    {
+      "founder_name": "Alex Finn",
+      "product_name": "Creator Buddy",
+      "product_category": "AI content coaching app",
+      "revenue_stage": "$300,000 ARR at interview (reached within 2 weeks of launch)",
+      "source_file": "I Built an App with Cursor and Made $100K on Launch Day.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [],
+      "conversion_rate": "null",
+      "other_metrics": [
+        "Made $100,000 ARR in 15 minutes on launch day",
+        "Made $200,000 in 2 hours on launch day",
+        "Reached $300,000 ARR within 2 weeks of launch",
+        "Almost 500 active paid subscribers",
+        "150 beta testers in beta testing phase",
+        "Met individually with each of 150 beta testers",
+        "Built product over 7-8 months (August 2024 - January 2025)",
+        "Monthly costs: $5,300 (including $5,000 X API)",
+        "Monthly revenue: $25,000",
+        "Profit margins: approximately 80%"
+      ]
+    },
+    {
+      "founder_name": "Polus",
+      "product_name": "Creator Hunter",
+      "product_category": "B2B SaaS - Influencer Matching Platform",
+      "revenue_stage": "$30,000 total revenue at time of interview, 350+ paid users",
+      "source_file": "I Built an App with Cursor, Made $30K, and Quit My Job..txt",
+      "conversion_tactics": [
+        {
+          "channel": "Building in Public",
+          "what_they_did": "Shipped often with frequent updates and posts, tapped into influencer conversation trends, got inspiration from similar creators like Mark Lou and adapted their format for Creator Hunter, maintained raw and authentic presentation of progress",
+          "actual_message_or_post": null,
+          "result": "Attracted 1,000+ users with 350+ paid users, validated product through public feedback",
+          "timeline": "7 months from launch to interview"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I pull up my phone. I just see sale after sale. That night got about 20 or 30 different sales.",
+          "context": "First launch experience",
+          "useful_for": "Launch momentum and validation section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "1,000+ users at time of interview",
+        "350+ paid users",
+        "One viral tweet reached close to 500k impressions",
+        "$30,000 total revenue",
+        "90% profit margins",
+        "Built during morning commute while maintaining employment"
+      ]
+    },
+    {
+      "founder_name": "Saba Khalili",
+      "product_name": "V.io",
+      "product_category": "Video editing software",
+      "revenue_stage": "$40 million ARR",
+      "source_file": "I Got Rejected From YC, Then Built a $200M Startup.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Product-Market Fit Testing",
+          "what_they_did": "After YC rejection feedback about not charging users, implemented paid pricing over the weekend and went back to YC on Monday with evidence of 20 paid users.",
+          "actual_message_or_post": "Hey guys, thank you so much for your feedback. We implemented it. We got 20 paid users. Would you reconsider?",
+          "result": "Got rejected again by YC, but the act of implementing feedback and getting paid users validated the product direction.",
+          "timeline": "One weekend to implement, Monday morning follow-up"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "30,000 monthly users after 2 years of unpaid work",
+        "20 paid users after implementing pricing over one weekend",
+        "0 to 1 million in revenue in first year",
+        "1 to 2 million in 4 months",
+        "2 to 3 million in 2 months",
+        "3 to 6 million in 6 months",
+        "Eventual $40 million ARR",
+        "500 search terms identified for SEO targeting"
+      ]
+    },
+    {
+      "founder_name": null,
+      "product_name": "Starter Story",
+      "product_category": "Content/Business Information Platform",
+      "revenue_stage": "$1M (mentioned in title as 'million-dollar business')",
+      "source_file": "I Hacked Reddit To Build A $1M Business.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Email List",
+          "what_they_did": "Optimized a signup box on website to capture emails from Reddit traffic. Converted attention into owned audience through email collection.",
+          "actual_message_or_post": null,
+          "result": "Built email list to tens of thousands of subscribers. Collected 100, 200, 500+ email subscribers as initial milestones.",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Initial traffic from first successful post: 10 users, 20 users, 100 users",
+        "Successful post engagement: hundreds of upvotes, dozens of comments, thousands reading",
+        "Website traffic from successful posts: thousands visiting website simultaneously",
+        "Email subscribers reached: 100, 200, 500+, eventually tens of thousands",
+        "Content reach: millions reading content across multiple posts"
+      ]
+    },
+    {
+      "founder_name": "Nico",
+      "product_name": "Make Logo AI and Tor Notes",
+      "product_category": "SaaS - AI Logo Generation and Voice Note Transcription",
+      "revenue_stage": "Make Logo: $26,000 in sales + $65,000 from sale = $91,000 total. Tor Notes: $77,000 in sales + $200,000 from sale = $277,000 total",
+      "source_file": "I Locked Myself In A Room, Made 17 Apps, & Sold 2 for $265,000.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Organic growth (pre-ads)",
+          "what_they_did": "For Make Logo, relied on organic growth initially without paid ads. People were naturally curious about AI-generated logos at that time.",
+          "actual_message_or_post": null,
+          "result": "Generated 1,500 MRR organically before starting paid ads",
+          "timeline": "Initial phase before scaling with ads"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I grew my apps from 0 to 7,000 of monthly recurring revenue with Facebook ads when everyone said it wouldn't work",
+          "context": "Discussing his marketing success despite skepticism from others",
+          "useful_for": "Paid advertising strategy and overcoming objections"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Make Logo: $26,000 in sales before sale",
+        "Make Logo: Sold for $65,000",
+        "Make Logo: 6 months from start (November) to sale closure (March)",
+        "Tor Notes: $77,000 in sales before sale",
+        "Tor Notes: Sold for $200,000",
+        "Tor Notes: 10,000 users for the app",
+        "Tor Notes: Ad spend between $20-$100 per day",
+        "Make Logo: Reached 1,500 MRR organically before paid ads",
+        "Grew apps from 0 to 7,000 monthly recurring revenue with Facebook ads",
+        "Built 17 apps in one year",
+        "Locked himself in hotel room for 2 months to learn to code"
+      ]
+    },
+    {
+      "founder_name": "Mason (Cardinal Mason)",
+      "product_name": "Copy MBA",
+      "product_category": "Education / SaaS - Copywriting Training Program",
+      "revenue_stage": "Copy MBA did $1 million in 96 days; Freelance copywriting peaked at $48K/month; Agency did multiple six figures a year",
+      "source_file": "I Made $2.3M Writing Like a 5th Grader.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Instagram Ad Scrolling / Prospecting",
+          "what_they_did": "Scrolled through Instagram ads every 3-4 posts, identified companies running ads, found the founder on Instagram, researched their email address, sent cold emails offering copywriting services",
+          "actual_message_or_post": null,
+          "result": "Got response from a company interested in hiring for emails, ads, and blogs; landed first $2,500/month retainer client",
+          "timeline": "Early in freelance career"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Hundreds thousands of people are using this model to make money. It's the way better way to go.",
+          "context": "Advocating for retainer-based recurring revenue over one-off projects",
+          "useful_for": "Monetization strategy section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "First freelance client paid $2,500/month",
+        "Freelance copywriting peaked at $48K/month",
+        "Agency generated multiple six figures a year",
+        "Copy MBA did $1 million in 96 days",
+        "35 million small businesses in US alone",
+        "4,500-5,000 freelance copywriters in America",
+        "Only need 4-6 clients to make six figures as copywriter",
+        "Content video had 100,000 views",
+        "First music blog gig: 1.5 cents per word = $15 for 1,000 words",
+        "One client paying $800/month for one email per week is 'probably kind of fair'"
+      ]
+    },
+    {
+      "founder_name": "Thomas Frank",
+      "product_name": "Ultimate Brain and Creators Companion",
+      "product_category": "Notion Templates (Digital Products)",
+      "revenue_stage": "$100,000-$155,000 per month at time of interview; $2.5M lifetime revenue",
+      "source_file": "I Made $2.5M Selling A Digital Product.txt",
+      "conversion_tactics": [
+        {
+          "channel": "YouTube (Thomas Frank Explains channel)",
+          "what_they_did": "Created a dedicated niche channel focused on teaching Notion for free. Produced multiple types of content: build guides showing how to build specific features, new feature release content, fundamental tutorials, and listicle-style content. All content included either free templates or pitches to premium templates or free template resource pages.",
+          "actual_message_or_post": "In video descriptions and throughout content: pitch paid templates, pitch free templates from build guides, or direct viewers to resource page with email opt-in",
+          "result": "Ultimate Brain launched with $90,000 in revenue within 30 days from a waitlist of 3,200 people. A 45-minute video that was entirely an ad but educational in nature scaled the business to $100,000 per month.",
+          "timeline": "Within first couple months for Creators Companion; Ultimate Brain launch generated $90,000 in 30 days"
+        },
+        {
+          "channel": "Email list (ConvertKit)",
+          "what_they_did": "Built email list through YouTube channel resource pages and free template offers. Set up autoresponder sequence that: 1) Confirmed free templates were sent, 2) Linked to all other free templates, 3) Pitched paid template with discount code for email subscribers.",
+          "actual_message_or_post": "Autoresponder message: 'hey enjoy your free templates here's a link to all my other free templates but if you want to upgrade to full productivity and notion you can get ultimate brain here's a discount code for being a subscriber'",
+          "result": "60,000-70,000 subscribers on core notion email list; 200,000 on full email list. Email funnel was primary conversion driver.",
+          "timeline": "Developed over time; email became primary distribution by interview time"
+        },
+        {
+          "channel": "YouTube (build guides)",
+          "what_they_did": "Created detailed tutorial videos teaching how to build specific Notion features like habit trackers or task managers. Each build guide included a free downloadable template that viewers could duplicate.",
+          "actual_message_or_post": null,
+          "result": "Build guides drove traffic and email list growth; provided entry point for free-to-paid conversion funnel",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Main YouTube channel: almost 3 million subscribers, 180 million lifetime views",
+        "Thomas Frank Explains channel: 230,000 subscribers, few hundred thousand views per month",
+        "Core Notion email list: 60,000-70,000 subscribers",
+        "Full email list: 200,000 subscribers",
+        "Total template customers: 30,000",
+        "Lifetime template revenue: $2.5 million",
+        "Creators Companion revenue: $3,000/month initially, scaled to $155,000/month within 6 months",
+        "Ultimate Brain first launch: $90,000 in first 30 days from 3,200 person waitlist",
+        "Ultimate Brain after video: $100,000+ per month",
+        "Current revenue range: $100,000-$120,000 per month",
+        "Creators Companion launch price: $99 and $149 for higher tier",
+        "Current pricing: $19 for Ultimate Brain alone, $229 for full bundle",
+        "Price increase result: volume dipped but overall revenue increased"
+      ]
+    },
+    {
+      "founder_name": "Oliver Brocato",
+      "product_name": "Tabs Chocolate",
+      "product_category": "Edible supplements for sexual performance",
+      "revenue_stage": "$11M ARR",
+      "source_file": "I Make $11M-Year Selling One Product.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid reposting on meme pages",
+          "what_they_did": "Took validated organic creatives that performed well and paid meme pages with tens of millions of followers to repost the content.",
+          "actual_message_or_post": null,
+          "result": "Amplified reach of top-performing content across established audiences",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "First month revenue: $280,000",
+        "First month net margins: 50%",
+        "First year revenue: $4M despite being out of stock more months than in stock",
+        "Total annual revenue: $11M+",
+        "Content creators on payroll: 60+",
+        "Total people posting content across web of accounts: thousands",
+        "Hundreds of videos posted daily reaching millions of people",
+        "Original TikTok video that inspired the idea: 8 million views, 2 million likes",
+        "Startup cost: $30,000"
+      ]
+    },
+    {
+      "founder_name": "Maddox Schmidtoffer",
+      "product_name": "Duckmath.org",
+      "product_category": "Unblocked Games Website",
+      "revenue_stage": "$15,000 MRR",
+      "source_file": "I Make $15K-Month From One Website.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid content creation",
+          "what_they_did": "Hired girlfriend to create videos at $200 per week (or $200 per video). Founder mentored another person to produce videos following a specific format to save time on content creation.",
+          "actual_message_or_post": null,
+          "result": "Enabled consistent daily posting at scale (3 videos per day across 3 accounts)",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Took 1-2 weeks to build initial website",
+        "4.6 million all-time AdSense views on main account",
+        "1.5 million users per month",
+        "$0.01 per user average revenue",
+        "2.1 million views on highest-performing TikTok video",
+        "3.2 million views on same video on Instagram Reels",
+        "5 million total views across all platforms for one video",
+        "~$1,000 revenue estimated from single viral video",
+        "Grew from ~5,000 daily active users to 150,000 daily active users in 4 months",
+        "Grew from ~$1,000/month to $15,000/month in 4 months",
+        "Normal day revenue before viral growth: $600-700",
+        "7,000 Discord community members",
+        "Posted 3 times daily, 5 days a week = 15 videos per week minimum"
+      ]
+    },
+    {
+      "founder_name": "Fernando",
+      "product_name": "Resume Maker Online, AI Carousels",
+      "product_category": "SaaS - Design/AI tools",
+      "revenue_stage": "$15,000 MRR",
+      "source_file": "I Make $15K-Month With 2 AI Apps.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "If they pay for this buggy product there's really an opportunity here",
+          "context": "After getting first 5 paid customers on a buggy product",
+          "useful_for": "Product validation and customer validation tactics"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Current MRR: $15,000",
+        "Current monthly costs: ~$1,000",
+        "Profit margin: Above 90%",
+        "First 5 paying customers signed up after Product Hunt launch",
+        "AI Carousels MVP had 30 free complementary tools built"
+      ]
+    },
+    {
+      "founder_name": "Colin",
+      "product_name": "Sheets and Giggles",
+      "product_category": "Direct-to-consumer bedding and home goods",
+      "revenue_stage": "$1.2 million in monthly sales (November 2020)",
+      "source_file": "I Make $1M-Month From Bed.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Email list",
+          "what_they_did": "Built email list before launch with early access offer. Sold sheets at $69 on day one to email subscribers (vs $100 regular price). Calculated need for 10,000 emails at 3% conversion to hit $30,000 day one goal for $100k campaign. Sent highly personalized, different-style emails vs industry standard.",
+          "actual_message_or_post": "Sign up now and on May 1st when we launch you'll get the best price that you'll ever lock into for the best set of sheets you'll ever have",
+          "result": "11,000 emails captured (46% email capture rate). Email converted at 45% (vs expected 3%), got 450 customers at $100 AOV, $45,000 on day one, snowballed into $284,000 campaign in first 30 days",
+          "timeline": "Pre-launch email building phase, then day one of launch"
+        },
+        {
+          "channel": "Podcast sponsorships",
+          "what_they_did": "Sponsored podcasts that Colin personally loved and listened to. Created landing pages and copy in the voice/brand of each podcast.",
+          "actual_message_or_post": null,
+          "result": "Insane conversion rates compared to other pages on website. Podcasts channels worked as a surprising marketing channel.",
+          "timeline": null
+        },
+        {
+          "channel": "YouTube channel sponsorships",
+          "what_they_did": "Sponsored YouTube channels Colin actually watched. Created custom landing pages and copy aligned to each channel's voice.",
+          "actual_message_or_post": null,
+          "result": "High conversion rates. Viewers of channels Colin liked resonated with brand that was like them.",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "Email list converted at 45% (vs expected 2-4%). Landing pages from podcast/YouTube sponsorships had higher conversion than standard website pages.",
+      "other_metrics": [
+        "11,000 emails captured (46% email capture rate)",
+        "450 customers on day one of launch",
+        "$100 average order value on day one",
+        "$45,000 revenue on day one",
+        "$284,000 in first 30-day campaign",
+        "1.5 units per order average",
+        "$69 launch price for email subscribers",
+        "$100 regular price",
+        "About 25 months from incorporation (October 2017) to first $1 million month (November 2020)",
+        "First box shipped October 2018",
+        "Shipping 100 plus mattresses every day",
+        "Started with 5 colors and 5 sizes, expanded to 7 sizes and 17 colors",
+        "Hundreds of SKUs",
+        "About 40 people touch business daily",
+        "90/10 or 80/20 Shopify to Amazon split in sales",
+        "Site GPT chatbot cut customer care tickets by 30%",
+        "AI discount code (code AI for 10% off) is one of best-performing discount codes"
+      ]
+    },
+    {
+      "founder_name": "Marcos",
+      "product_name": "The Birdh House",
+      "product_category": "Twitter Ghost Writing Agency",
+      "revenue_stage": "$70,000 MRR at time of interview; reached $1M annual run rate",
+      "source_file": "I Make $1M-Year As An Introvert.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Twitter Cold DMs",
+          "what_they_did": "Sent 100-200 cold DMs per day to potential clients. Gave compliments based on checking out their profile, gave the offer, and said if interested let them know, if not you're good. Had everything tracked in Notion with follow-ups.",
+          "actual_message_or_post": "Hey [compliment based on profile], [offer], if you're interested let me know if not you're good don't even answer",
+          "result": "Took a few weeks before landing interest. Signed first $1K/month client, then $3K/month client",
+          "timeline": "Few weeks to land first meaningful interest"
+        },
+        {
+          "channel": "Case Studies and Testimonials",
+          "what_they_did": "Stacked case studies and testimonials from early clients. When first client got 7 free trial subscribers from Twitter work, Marcos used that as testimonial in DMs to other software founders.",
+          "actual_message_or_post": "Got seven free trial subscribers",
+          "result": "Testimonial led to landing first $3K/month client (a coach). First coach client went viral weekly and drove $20-30K in sales for client.",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I've never been a sales guy. I'm an introvert which is why I became a writer.",
+          "context": "Explaining his background and why ghost writing fit him",
+          "useful_for": "Founder mindset and choosing the right business for your strengths"
+        },
+        {
+          "quote": "Sales is really just about conviction. If you actually believe in what you're doing you can help someone make more money.",
+          "context": "His approach to closing sales without being a traditional salesman",
+          "useful_for": "Sales framework and closing tactics section"
+        },
+        {
+          "quote": "If you can just get on a call tell someone how you actually are going to help them and be honest and be a human most people actually vibe with that.",
+          "context": "Approach to sales calls and closing clients",
+          "useful_for": "Sales and closing framework section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "First client: $1,000 one-time or $1K/month unclear from transcript",
+        "Second client: $1,000",
+        "Third client: $3,000/month (coach)",
+        "Timeline from $0 to $65,000/month: 1 year",
+        "Timeline from $0 to $1,000,000/year: 2 years",
+        "10K month revenue: after 8 months of business",
+        "Current team: 5-6 people including Marcos",
+        "Current MRR: $70,000",
+        "Margins: 60%",
+        "Cold DMs sent daily: 100-200",
+        "Tweets per day: 2-3 including threads",
+        "Meetings per Monday: 12-15",
+        "Revenue from first coach client thread: $20-30K (paid Marcos $3K/month)",
+        "First client testimonial result: 7 free trial subscribers",
+        "Twitter followers at 8 months: 10K",
+        "Early followers at start: 3K-5K"
+      ]
+    },
+    {
+      "founder_name": "Alex",
+      "product_name": "Fin versus Fin",
+      "product_category": "Affiliate Marketing / Product Review Site",
+      "revenue_stage": "$1M+ ARR (seven figure revenue business)",
+      "source_file": "I Make $1M-Year With One Website.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid Advertising / Paid Media",
+          "what_they_did": "Approached partners and proposed testing paid advertising to drive more growth beyond organic search. Suggested test spend of a few thousand dollars on campaigns outside the realm of normal organic work. Scaled this to multiple sites in the portfolio.",
+          "actual_message_or_post": "I know you want more growth I have an idea for more growth it's outside of the realm of what we normally do and it will cost you know a test spend of a few a few thousand",
+          "result": "Extremely scalable if it works. Gave him ability to diversify traffic beyond organic and offer partners additional growth.",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "6 months to significant organic traffic before approaching brands",
+        "Made $150,000 in annual income from side business before quitting full-time job",
+        "6 sites in total portfolio",
+        "First 60 articles written by founder himself",
+        "Approximately 1 year before feeling comfortable about business legitimacy"
+      ]
+    },
+    {
+      "founder_name": "John Rush",
+      "product_name": "Unicorn Platform",
+      "product_category": "Website builder and directory builder for founders",
+      "revenue_stage": "3 million ARR across 26 products; Unicorn Platform has 600,000 users",
+      "source_file": "I Make $250K-Month From 20 Apps.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "I paid almost a million dollars for that startup and then he guided me and he was my mentor for a year.",
+          "context": "Explaining his transition from VC founder to bootstrap founder",
+          "useful_for": "Learning and mentorship strategy"
+        },
+        {
+          "quote": "The ideal marketing is where the product just drives the sales and drives the word of mouth.",
+          "context": "Discussing core marketing philosophy",
+          "useful_for": "Product-led growth strategy"
+        }
+      ],
+      "conversion_rate": "5 sales out of 100 signups needed to build first MVP (5%)",
+      "other_metrics": [
+        "26 startups running simultaneously",
+        "1 million combined B2B users",
+        "3 million annual recurring revenue across all products",
+        "7 products bring most revenue, other products channel audience to paid products",
+        "Unicorn Platform: 600,000 users",
+        "SEO bot: 100K MRR, grown in less than 12 months",
+        "SEO bot margins: 70% (100K revenue, 30K spent on APIs)",
+        "Non-AI tools margins: 90%",
+        "Sleep: 6 hours per day"
+      ]
+    },
+    {
+      "founder_name": "Tim Stoddard",
+      "product_name": "Stazzy Internet Marketing",
+      "product_category": "SEO Lead Generation Agency",
+      "revenue_stage": "$2.5 million ARR for Stazzy; $5.2-5.5 million total across portfolio",
+      "source_file": "I Make $5M-Year With 3 Businesses.txt",
+      "conversion_tactics": [
+        {
+          "channel": "SEO / Organic Search",
+          "what_they_did": "Ranked for specific keywords related to their service offering. Started with one keyword 'drug rehab marketing' and expanded to related keywords like 'drug rehab SEO' and 'drug rehab lead generation'. Used Google Trends to identify available keywords, then wrote articles solving the specific problems people searched for.",
+          "actual_message_or_post": null,
+          "result": "Generated leads that turned into clients. First client paid $2,000/month and business scaled from there. Still generating leads through SEO as primary distribution method.",
+          "timeline": "Ongoing since discovery of SEO during initial blog phase"
+        },
+        {
+          "channel": "Content/Blog",
+          "what_they_did": "Started a Blogspot blog writing random articles about personal experiences and the journey of getting sober. Discovered people were finding it through search and decided to focus on SEO to drive traffic. Later turned Sober Nation blog traffic into lead generation by having treatment centers and behavioral healthcare centers contact them about building audience and community.",
+          "actual_message_or_post": null,
+          "result": "Blog traffic converted into inbound inquiries from treatment centers wanting to understand how to build similar communities. These became the first paying clients.",
+          "timeline": "Started during recovery journey; monetized approximately 2,000+ month after first client contact"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Learn how to ask questions so that the person tells you their pain points.",
+          "context": "Sales advice on closing deals",
+          "useful_for": "Sales and closing tactics"
+        },
+        {
+          "quote": "Are you ready to get started and then I mute my phone and I put it in front of me and I just sit there.",
+          "context": "His specific closing line and technique for sales",
+          "useful_for": "Sales closing techniques"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "First client: $2,000/month",
+        "Stazzy 2024 projected: $2.5 million",
+        "Total portfolio 2024 projected: $5.2-5.5 million",
+        "Manages 5-6 equity positions across multiple companies"
+      ]
+    },
+    {
+      "founder_name": "Thomas",
+      "product_name": "Packager",
+      "product_category": "IT Administration / Microsoft Intune Application Deployment Tool",
+      "revenue_stage": "$60,000 MRR",
+      "source_file": "I Make $60K-Month From the Most Boring SaaS on the Internet.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "I'm really into like planting seeds for marketing. Someone could stumble across it 2 years later and become a customer.",
+          "context": "Explaining why partnering with Microsoft MVPs for YouTube demos was most effective",
+          "useful_for": "Long-term Content Marketing Strategy section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Monthly recurring revenue: $60,000",
+        "Annual revenue comparison: 447K vs 910K (prior period comparison mentioned as good growth)",
+        "Initial launch price: $25/month subscription fee",
+        "Thousands of paying customers"
+      ]
+    },
+    {
+      "founder_name": "Ure",
+      "product_name": "Rummer, Parakeet AI, Optivase, Parakeet AI Apply Agent",
+      "product_category": "Hardware/IoT, SaaS AI, SaaS AB Testing, SaaS AI Agent",
+      "revenue_stage": "$60,000 per month across four businesses",
+      "source_file": "I Make $60K-Month with 4 Apps.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "Bet on organic short form content. If you have a phone, you can make a TikTok that gets million views and converts into thousands in revenue.",
+          "context": "Advising on best marketing channels for new businesses",
+          "useful_for": "Distribution and marketing strategy"
+        }
+      ],
+      "conversion_rate": "200 million organic views converted to 600,000 page visits for Rummer (0.3% traffic to visits ratio), converted to 6,000 orders ($300,000 revenue)",
+      "other_metrics": [
+        "Rummer: 6,000 units sold in one year",
+        "Rummer: $300,000 revenue in one year",
+        "Parakeet AI: $35,000 revenue in last 30 days (6 months after launch)",
+        "Optivase: 6.5K MRR (1 year after launch)",
+        "Parakeet AI Apply Agent: $1,000 sales in 2 weeks after launch",
+        "Combined four businesses: $60,000 per month",
+        "Speech Matics transcription cost: $1 per hour, $2,000-$3,000 per month",
+        "ChatGPT API cost: $1,000-$2,000 per month"
+      ]
+    },
+    {
+      "founder_name": "Alex Garcia",
+      "product_name": "Marketing Examine, Content Examine, Social Examine, Landing Page Examine, DTC Examine",
+      "product_category": "Newsletter/Email Publications",
+      "revenue_stage": "$845,601 annually ($65k-$70k monthly from sponsorships + $15k-$20k from products/services)",
+      "source_file": "I Make $845,601 Writing This Online....txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid Acquisition (Facebook Ads, Instagram Ads, TikTok Ads, Reddit)",
+          "what_they_did": "Tested running paid ads across multiple platforms. Used successful CTAs from Twitter threads as basis for paid ad creative",
+          "actual_message_or_post": null,
+          "result": "Paid acquisition became second major growth channel over the last year and a half",
+          "timeline": "Last year and a half before interview"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "You do the things that aren't scalable when trying to get your first 100 or 1000 subscribers",
+          "context": "Explaining hand-to-hand combat approach for early growth",
+          "useful_for": "Early growth tactics section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Current total subscribers across 5 newsletters: 150,000-160,000",
+        "Monthly revenue from sponsorships: $65,000-$70,000",
+        "Monthly revenue from products/services: $15,000-$20,000",
+        "Twitter follower growth: 500 to 40,000 in 50 days",
+        "Newsletter growth via Twitter threads: 2,000 to 8,000-9,000 subscribers in 50 days",
+        "Minimum ad sponsorship price point: $1,000 for 10,000 subscribers",
+        "Marketing Examine subscriber count: part of 150k-160k total",
+        "Time at The Hustle before starting own newsletters: 1 year 2 months"
+      ]
+    },
+    {
+      "founder_name": "Paul",
+      "product_name": "The Pathless Path",
+      "product_category": "Self-published book",
+      "revenue_stage": "ARR ~$249,000 (year prior to interview), on track to beat that in current year",
+      "source_file": "I Quit My $250K Job To Become an Author.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "I don't want to give up any creative control even if it means less book sales for me",
+          "context": "Explaining why he rejected Penguin Random House deal",
+          "useful_for": "Pricing and business model decisions section"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Year 1 book revenue: $50,000 from 10,000 copies sold",
+        "Year 2 (first 6 months) book revenue: $75,000 from 15,000 copies sold",
+        "Year prior to interview total revenue: $249,000",
+        "Hardcover royalty: $8.24 per book through Amazon",
+        "Paperback royalty: $7.45 per book through Amazon",
+        "Ebook royalty: $3.98 per book (Kindle)",
+        "Audiobook royalty: $3.98 per audiobook",
+        "Sales breakdown: 50% ebook, 29% print, 21% audio",
+        "Total profit from book so far: $125,000-$130,000",
+        "Book production costs: editing/coaching $3,900; cover design $742; publishing fee $250; audiobook production $1,280; total $6,172",
+        "Cost to ship physical books: $4.50 including shipping"
+      ]
+    },
+    {
+      "founder_name": "Ian Meyers",
+      "product_name": "Oceans",
+      "product_category": "Offshore Talent / Virtual Assistant Services",
+      "revenue_stage": "$15 million ARR",
+      "source_file": "I Quit My Job & Accidentally Built A $10M Business.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Word of Mouth / Referrals",
+          "what_they_did": "Built exceptional service quality so customers would naturally recommend to their network. Positioned customers to be heroes to their friends by recommending the service. Focused on solving the core problem so well that referrals became organic.",
+          "actual_message_or_post": null,
+          "result": "Business grew from initial customer base through referrals without paid marketing. By year two, generating significant revenue through word of mouth.",
+          "timeline": "Ongoing from first customers through $15M ARR"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Year 1 revenue (2022): $650,000",
+        "Year 2 revenue (2023): $15 million",
+        "Current hiring rate: 30-40 people per month",
+        "Client pricing: $3,000-$4,000 per month per offshore headcount",
+        "First three customers: reduced pricing to test",
+        "Hiring growth from 3 initial trainees to team of hundreds"
+      ]
+    },
+    {
+      "founder_name": "Sebastian Georgu",
+      "product_name": null,
+      "product_category": "SaaS",
+      "revenue_stage": "250K MRR (as of June, approximately 9 months after launch)",
+      "source_file": "I Quit YouTube & Built a $1M App (Without My Audience).txt",
+      "conversion_tactics": [
+        {
+          "channel": "YouTube Videos",
+          "what_they_did": "Reached out to a couple people on YouTube to make videos about the product. Created a system where YouTube videos became the cornerstone of a content flywheel.",
+          "actual_message_or_post": null,
+          "result": "YouTube videos, short form content and paid ads make up 60-65% of total traffic",
+          "timeline": null
+        },
+        {
+          "channel": "Short Form Content",
+          "what_they_did": "Created short form content by repurposing YouTube videos. Initially weren't getting views, studied what others were doing, then created a system that would get a lot of views and go viral. Posted shorts across platforms.",
+          "actual_message_or_post": null,
+          "result": "Brought a lot of awareness to the brand; YouTube videos, short form content and paid ads make up 60-65% of total traffic",
+          "timeline": null
+        },
+        {
+          "channel": "Paid Ads",
+          "what_they_did": "Created ads using the video content. Used paid ads as part of a flywheel where YouTube videos were turned into ad content.",
+          "actual_message_or_post": null,
+          "result": "YouTube videos, short form content and paid ads make up 60-65% of total traffic",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I didn't want to do it anymore. I basically just went ghost on the internet.",
+          "context": "Explaining why he stopped making YouTube content despite having nearly 1 million subscribers",
+          "useful_for": "Mindset section about leaving comfort to build something real"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "13-14K MRR at the time of co-founder buyout in January",
+        "250K MRR by June (approximately 9 months after starting)",
+        "YouTube/short form/paid ads = 60-65% of total traffic",
+        "1 million YouTube subscribers before pivoting",
+        "100 million impressions on viral Lamborghini tweet on Twitter alone",
+        "Team of 10+ people"
+      ]
+    },
+    {
+      "founder_name": "Cole",
+      "product_name": "Hide or Die",
+      "product_category": "Roblox game",
+      "revenue_stage": "$70,000 MRR (on track for the month, split with business partner)",
+      "source_file": "I Spent 24 Hours With Roblox Millionaires.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Organic Roblox platform discovery",
+          "what_they_did": "Built a game with strong clickability, social features, and replayability mechanics that naturally appear in Roblox recommendations without paid advertising",
+          "actual_message_or_post": null,
+          "result": "1 million daily active users across all games, Hide or Die reached top 100 games on Roblox with 13,000 concurrent players",
+          "timeline": "6 months from launch to current state"
+        },
+        {
+          "channel": "In-game monetization through virtual currency purchases",
+          "what_they_did": "Created in-game items and power-ups that players can purchase with Robux currency, converted Robux to real money at 1 million Robux = $3,500",
+          "actual_message_or_post": null,
+          "result": "Hide or Die alone generates $45,000 per month",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "1 million daily active users across all games",
+        "13,000 concurrent players in Hide or Die at time of interview",
+        "Top 100 game on Roblox",
+        "$45,000 monthly revenue from Hide or Die alone",
+        "$70,000 monthly revenue total (split with business partner)",
+        "$6 million Robux current holdings (approximately $21,000 value)",
+        "$5,000 per month spent on contract work for modelers and graphics",
+        "6 months from Hide or Die launch to current success",
+        "$300,000 spent on failed game project",
+        "$500,000 total spent across failed projects"
+      ]
+    },
+    {
+      "founder_name": "Joseph",
+      "product_name": "Stealth GPT",
+      "product_category": "AI SaaS - AI Text Detection/Undetectable Content Generation",
+      "revenue_stage": "$190,000 MRR (recently achieved, ~15 months to reach this)",
+      "source_file": "I Turned $150 into $2M-Year.txt",
+      "conversion_tactics": [
+        {
+          "channel": "User-Generated Content (UGC) on TikTok and Instagram",
+          "what_they_did": "Created UGC strategy focused on market education, explaining what Stealth GPT is, what it does, and why people need it. Intrigue-based content to get people interested in the novel product category.",
+          "actual_message_or_post": null,
+          "result": "Achieved initial traction through education-focused content, though specific conversion metrics not stated for this phase",
+          "timeline": "Early growth phase (before summer)"
+        },
+        {
+          "channel": "Google Ads",
+          "what_they_did": "Started heavily investigating and leaning into Google Ads after summer. Ran paid search campaigns to drive conversions.",
+          "actual_message_or_post": null,
+          "result": "Found tremendous success with insanely low cost per conversion at $10, $15, $20 in early days. Scaled by reinvesting all revenue into more Google Ads.",
+          "timeline": "After summer onwards"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "After a few days of like trialing it I cracked it like eventually every single response was coming up human.",
+          "context": "Discovering the core insight for Stealth GPT by reverse engineering an AI detector",
+          "useful_for": "Product discovery and technical validation"
+        }
+      ],
+      "conversion_rate": "Google Ads converting at $10-$20 cost per conversion in early days",
+      "other_metrics": [
+        "400,000 total signups across lifetime of Stealth GPT",
+        "15,000-20,000 total subscribers",
+        "8,500 active subscribers",
+        "$190,000 MRR",
+        "$10,000-$30,000 monthly profit after all expenses",
+        "15 months to reach $190,000 MRR",
+        "6-7 person team at time of interview, hiring 2 more",
+        "$50,000-$60,000 monthly salaries",
+        "$100,000 monthly marketing spend (on pace, adjusting upward)",
+        "$5,000 additional monthly for database, hosting, AI stack"
+      ]
+    },
+    {
+      "founder_name": "Matt",
+      "product_name": "Swim University",
+      "product_category": "Online education media company focused on pool and hot tub care",
+      "revenue_stage": "$1M ARR at time of interview",
+      "source_file": "I Turned One Website Into $1M-Year.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid Advertising",
+          "what_they_did": "Ran ads to supplement organic content distribution and email efforts. Details of ad platforms and spend not specified.",
+          "actual_message_or_post": null,
+          "result": "Helped supplement organic traffic and email efforts",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "YouTube subscribers: 225,000",
+        "Email list: 100,000 pool owners",
+        "Year 1 revenue: $20,000 (while still working at pool company)",
+        "Year 2 revenue: $40,000",
+        "ARR at interview: $1,000,000",
+        "Roasty Coffee side business: reached 100,000 unique visits per month in 2 years before being sold",
+        "Business age: almost 20 years at time of interview"
+      ]
+    },
+    {
+      "founder_name": "Dustin",
+      "product_name": "Magi",
+      "product_category": "AI Chat Platform / Unified AI Interface",
+      "revenue_stage": "$100,000 MRR / $1,200,000+ ARR",
+      "source_file": "I built a $100K-month AI app.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Affiliate Program",
+          "what_they_did": "Built a generous affiliate program into the product from day one. Created a recurring revenue affiliate model where affiliates get paid multiple times if the referred customer maintains their subscription. Not a one-time commission structure.",
+          "actual_message_or_post": null,
+          "result": "Significant initial momentum and early customer acquisition",
+          "timeline": "Implemented at launch"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Month 1: $3,000 revenue",
+        "Month 2: $4,000 revenue",
+        "Month 3: $10,000 revenue",
+        "Year 1: $30,000 MRR",
+        "At interview: $100,000 MRR",
+        "Total revenue: $1,000,000+",
+        "Build time: 8 weeks from idea to MVP launch",
+        "Email subscriber base: 100,000+",
+        "Years of list building: 10 years"
+      ]
+    },
+    {
+      "founder_name": "Sam",
+      "product_name": "Algrow",
+      "product_category": "AI-powered content research and creation tool for creators",
+      "revenue_stage": "$14,000 MRR / $168,000 ARR",
+      "source_file": "I built a $14K-month SaaS using Discord.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Discord communities (via discboard.org)",
+          "what_they_did": "1) Used discboard.org to find Discord communities in target niche. 2) Searched for recurring pain points in server chat ('how do I find a niche'). 3) Joined Discord voice chats and screen-shared product without speaking. 4) Responded to questions about the tool when asked. 5) Built rapport by using tool to help community members find channels they were looking for. 6) Created a waitlist and posted it in Discord server chat. 7) Made own private Discord server to funnel ideal customers.",
+          "actual_message_or_post": "If you want to try the tool just sign up here and once it's released we'll get an email something like that",
+          "result": "Got first 400 users. Grew to 10,000+ users in 6 months. Discord server owner created unpaid YouTube promotional video. 480 new customers in most recent month.",
+          "timeline": "Week of screen-sharing in Discord, then weeks of sitting in server before launching waitlist"
+        },
+        {
+          "channel": "Word of mouth via early users",
+          "what_they_did": "Gave early access users free access to product so they could demonstrate it to friends who were skeptical. Friends would see it in action from trusted peer and convert to paid.",
+          "actual_message_or_post": null,
+          "result": "Viral growth through friend referrals. Founder asked new users 'Where did you come from?' and got responses like 'Oh, my friend told me.' This became major growth driver.",
+          "timeline": "From initial Discord users through full growth trajectory"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I think young people will go on Discord more than they check their emails.",
+          "context": "Explaining why Discord works better for younger creators",
+          "useful_for": "Distribution channel selection by audience demographics"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "10,000+ users in 6 months",
+        "400 first users came from Discord",
+        "$40,000 in revenue last month mentioned at start",
+        "$14,000 MRR at time of interview",
+        "480 new customers in most recent month",
+        "Three pricing tiers: $25/month, $45/month, $80/month"
+      ]
+    },
+    {
+      "founder_name": "Lots",
+      "product_name": "Multiple apps (Bible Buddy, Magic Music, Toxic Traits, Pray Screen)",
+      "product_category": "Mobile apps across AI, music, personality analysis, and productivity",
+      "revenue_stage": "10K-20K MRR per app at time of sale; 500K+ total revenue across four flips since 2022",
+      "source_file": "I flipped 4 apps and made $500,000.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Meta Ads (Facebook/Instagram)",
+          "what_they_did": "Launched paid ads on Meta using hooks validated from UGC content. Used lookalike audiences based on existing email list of 1.2 million Christians.",
+          "actual_message_or_post": null,
+          "result": "30-50 cents CPI in US market; described as very low",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "The highest price takes the longest and falls through the most.",
+          "context": "Explaining why he sells to third-highest bidder with fast close timeline",
+          "useful_for": "Negotiation and sales strategy"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Bible Buddy, Magic Music, Toxic Traits, Pray Screen: over 1 million users total across all apps",
+        "Bible Buddy: scaled to unknown user count before sale",
+        "Magic Music: scaled to unknown user count before sale",
+        "Toxic Traits: scaled to unknown user count before sale",
+        "Pray Screen: 60% day 30 retention rate",
+        "Pray Screen: 30-50 cents CPI in US market",
+        "Total revenue from 4 app flips: over 500,000 dollars since 2022",
+        "Valuations: 2-4x EBITDA for ARR",
+        "Target MRR at sale: 10K-20K per app",
+        "Email list from Christian apps: 1.2 million",
+        "App operating costs for 10K MRR target: max 1,000 per month",
+        "Expected profit margin: 70%"
+      ]
+    },
+    {
+      "founder_name": "Dominica (Dom)",
+      "product_name": "Subgen (SubgenAI)",
+      "product_category": "AI-powered coding applications",
+      "revenue_stage": "Half million ARR at time of sale (grew from 20K MRR to 500K ARR in 3 months)",
+      "source_file": "I made $1M flipping apps.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Landing page (yep.so)",
+          "what_they_did": "Created single landing page using yep.so, distributed on X channel, collected emails from interested people using building public strategy",
+          "actual_message_or_post": null,
+          "result": "Achieved 15% conversion rate on landing page which they considered a good benchmark",
+          "timeline": null
+        },
+        {
+          "channel": "Paid advertising (Tiny Adz)",
+          "what_they_did": "Ran smart advertising campaigns using tiny adz.com",
+          "actual_message_or_post": null,
+          "result": null,
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "15% conversion rate on landing page considered good benchmark",
+      "other_metrics": [
+        "Pitch 2.0: 45 days to build, $300 revenue, $2,500 sale price",
+        "Oneup.ai: $7,000 revenue, $25,000 sale price after 3 months",
+        "Your cover letter.com: $7,000 sale price after 40 days",
+        "Recapg.com: $34,000 sale price after 6 months",
+        "Quitsbot.io: $1,000 revenue, $5,000 sale price after 3 months",
+        "Webdesigner.io: $1,200 revenue, $12,000 sale price after 3 months",
+        "Subgen.ai: Grew from 20K MRR to 500K ARR in 3 months, sold for nearly 3x multiple of ARR",
+        "Total: Built and sold 6-7 different apps, earned over $1 million combined"
+      ]
+    },
+    {
+      "founder_name": "Pre",
+      "product_name": "The Wellness Company (portfolio of apps: Go Polar, SunSeek, Posture AI, Tempo)",
+      "product_category": "Health and Wellness Apps",
+      "revenue_stage": "$120K ARR / $10.4K MRR",
+      "source_file": "I make $120K-year from 3 mobile apps.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [],
+      "conversion_rate": "8% free-to-paid conversion rate (higher than average for niche apps)",
+      "other_metrics": [
+        "Over 20,000 total downloads",
+        "1,500+ paying subscribers",
+        "Day 30 free-to-paid retention: 61%",
+        "Monthly recurring revenue: $10.4K",
+        "Total tool costs: $300/month",
+        "Margins: 80-85% range",
+        "Apple takes 15% cut"
+      ]
+    },
+    {
+      "founder_name": "Angus Chang",
+      "product_name": "Bank Statement Converter",
+      "product_category": "SaaS / Financial Data Tool",
+      "revenue_stage": "$40,000 MRR",
+      "source_file": "I make $40K-month with this one website.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Organic / Word of Mouth",
+          "what_they_did": "Stopped paying for ads and focused on improving the product based on customer feedback. Customers complained about things and he fixed them.",
+          "actual_message_or_post": null,
+          "result": "Started getting 2-3 new signups per day from organic users. This became the primary growth driver.",
+          "timeline": "After 6 months of paid ads, switched to this approach"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I was never able to run an ad campaign profitably.",
+          "context": "Discussing why paid ads didn't work for his business",
+          "useful_for": "Channel selection and marketing ROI"
+        },
+        {
+          "quote": "I stopped paying for ads and I knew everyone who was clicking was an organic user.",
+          "context": "The moment he realized the business could grow without paid acquisition",
+          "useful_for": "Pivot to organic growth strategy"
+        },
+        {
+          "quote": "Those first two years of hard work, you get paid for that in years four and onwards.",
+          "context": "Reflecting on the delayed gratification of SaaS",
+          "useful_for": "Long-term thinking and patience"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "2021: Launched",
+        "2022: $6,000 MRR",
+        "2023: $14,000 MRR",
+        "2024: $27,000 MRR",
+        "Current: $40,000 MRR",
+        "Total users: 75,000",
+        "Paying customers: 1,000",
+        "Traffic per month: 40,000",
+        "Profit margin: ~97.5% ($39 of $40K)",
+        "Google Ads: $1,000 spend = $300 revenue",
+        "Cold Email: 1 sale from 3 months of outreach",
+        "Organic signups: 2-3 per day after cutting ads",
+        "First two years: Making basically no money while working extremely hard"
+      ]
+    },
+    {
+      "founder_name": "Dennis",
+      "product_name": "Yaphone",
+      "product_category": "VoIP/International Calling SaaS",
+      "revenue_stage": "$14,000 MRR after 7 months",
+      "source_file": "I rebuilt a $1B app and now make $14K-month.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "The most crazy thing is that I got the first sales minutes after my first Reddit post.",
+          "context": "About immediate validation from market",
+          "useful_for": "Distribution - power of Reddit for B2C launches"
+        },
+        {
+          "quote": "I built my enterprise plan in panic mode through the night because the next morning I had to live demo it.",
+          "context": "How B2B segment accidentally started",
+          "useful_for": "Product strategy - discovering new markets through customer requests"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Month 1: $4,000 MRR",
+        "Months 2-3: $10,800 MRR",
+        "Month 6: $13,300 MRR",
+        "7 months: 10,000 registered users total",
+        "7 months: 4,500 paying individual customers",
+        "7 months: 20 enterprise clients",
+        "September: 27,000 calls made by Yaphone users",
+        "First week on Reddit: 150 users",
+        "60 followers on Twitter before launch"
+      ]
+    },
+    {
+      "founder_name": "Connor",
+      "product_name": "Payout",
+      "product_category": "Class action lawsuit discovery app",
+      "revenue_stage": "$20,000 MRR",
+      "source_file": "I vibe coded a $20K-month mobile app in 14 days.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Influencer campaigns / UGC (User Generated Content)",
+          "what_they_did": "Partnered with content creators already in the niche to promote the app. Created relatable, viral content that came off as natural and unprocessed. Once videos performed well organically, replicated the format with other creators to build a library of ads for future paid campaigns.",
+          "actual_message_or_post": null,
+          "result": "Drove thousands of downloads. Built library of proven ad content that performed well when run as paid ads based on organic performance metrics.",
+          "timeline": "50 days to reach $20,000 MRR"
+        },
+        {
+          "channel": "Paid ads (Facebook/Meta)",
+          "what_they_did": "Ran paid advertising campaigns using video content created from UGC campaigns. Balanced entertaining content with conversion-focused messaging to align with Facebook's algorithm that favors entertaining videos while rewarding conversions.",
+          "actual_message_or_post": null,
+          "result": "Described as 'the most consistent way to drive revenue growth to your app'",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "90% of users will probably only ever see your onboarding if you have a paywalled section",
+          "context": "Explaining why onboarding design is critical for conversion",
+          "useful_for": "Onboarding and conversion optimization"
+        },
+        {
+          "quote": "Most purchases are made emotionally and are not logical when it comes to consumers",
+          "context": "Discussing onboarding design principles that work",
+          "useful_for": "Conversion copywriting and emotional messaging"
+        },
+        {
+          "quote": "Build something simple with a great onboarding. A simple app can make lots of money",
+          "context": "Final advice on what matters most for app success",
+          "useful_for": "Core principle for app product strategy"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "12,000+ downloads in 50 days",
+        "300+ new subscriptions",
+        "Over $1 million in total revenue across all apps built",
+        "6 apps built to date",
+        "55,000 hackathon entrants"
+      ]
+    },
+    {
+      "founder_name": "Joe Populus",
+      "product_name": "AI-generated ebook brand",
+      "product_category": "Digital products / AI-generated content",
+      "revenue_stage": "$390k profit, $930k business valuation",
+      "source_file": "Meet The Kid Who Made $1M with ChatGPT.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Pinterest ads",
+          "what_they_did": "Started with consideration campaigns to test different niches and identify which ones had traffic and ambitious people. Then moved to conversion campaigns where they dialed in every stat, tested landing page copy, and optimized for above and below-the-fold conversions.",
+          "actual_message_or_post": null,
+          "result": "Majority of money made off Pinterest ads. Eventually expanded to recognize untapped potential in Google ads and Facebook.",
+          "timeline": "Started October 3rd with first profitable day, hit $1K profit day by December 28th"
+        },
+        {
+          "channel": "Landing pages",
+          "what_they_did": "Created landing pages to show lead value stacks, chapter previews, and overall brand image. Used landing pages as first touchpoint for leads to understand brand professionalism.",
+          "actual_message_or_post": null,
+          "result": "Landing pages are critical to conversion. Poor landing pages result in 70-80%+ bounce rates. Good landing pages significantly improve conversions.",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "Landing page bounce rates of 70-80%+ indicate poor conversion; optimized pages convert significantly better",
+      "other_metrics": [
+        "$390,000 total profit",
+        "$930,000 business valuation",
+        "70-80% profit margin",
+        "$3 cost per book with GPT-3",
+        "$200/month premium extension subscriptions",
+        "$20 profit on October 3rd (first profitable day)",
+        "$40 profit on October 4th",
+        "$1,000 profit day on December 28th",
+        "Generated 40 books by end of September 2022",
+        "Publishing company they met with had $2 million revenue"
+      ]
+    },
+    {
+      "founder_name": "Kletchi",
+      "product_name": "Social Wizard",
+      "product_category": "AI-powered social skills application",
+      "revenue_stage": "$60,000 MRR at peak for Social Wizard; $10K revenue within 2 weeks for second app (Clin/Clean Eats)",
+      "source_file": "My 2 apps made $1.5M.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Micro-streamer collaborations on TikTok/social platforms",
+          "what_they_did": "Identified very small streamers (100K-200K view videos) in adjacent niches (Fortnite, reaction videos, etc.). Reached out with the viral format that was working. Paid them around $120 per video to recreate the format. The format showed a pretty girl's story screenshot, then asked viewers what to say, creating pause/intrigue before demonstrating the app solving the problem.",
+          "actual_message_or_post": "Hey, this is the format that is working. A lot of people like to see videos like this. Just recreate this.",
+          "result": "One $120 video with a micro-streamer hit 2 million views and brought in tens of thousands of dollars. Scaled this across multiple creators and videos repeatedly.",
+          "timeline": "Started with one successful creator, then scaled to multiple creators over time"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Distribution is always a show don't tell game. Demo what it does.",
+          "context": "Explaining why the streamer video worked - viewers saw the problem and solution organically",
+          "useful_for": "Distribution and marketing playbook section"
+        },
+        {
+          "quote": "I think distribution is really a show don't tell kind of game.",
+          "context": "Contrasting his approach to selling the app versus showing it working",
+          "useful_for": "Core distribution philosophy and sales messaging"
+        },
+        {
+          "quote": "You can't get this on paid ad. You can't get this on UGC.",
+          "context": "Explaining the ROI advantage of micro-creator collaborations versus traditional paid advertising",
+          "useful_for": "Channel selection and ROI analysis"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "600,000+ total downloads for Social Wizard",
+        "700,000+ total downloads across both apps",
+        "$10 first sale (late January)",
+        "$3,500 MRR within 2 weeks of cracking distribution",
+        "$25,000 MRR after 1 month",
+        "$250,000 cash collected by month 6",
+        "~$500,000 cash collected by end of year one",
+        "$1.5 million total revenue from both apps within 12 months",
+        "$120 paid per creator video",
+        "One $120 video reached 2 million views and generated tens of thousands in revenue",
+        "Infrastructure costs: $1-2K per month",
+        "Profit margins: over 90% after Apple's 30% cut",
+        "$10/week subscription (weekly tier)",
+        "$20/month subscription (monthly tier)",
+        "$80/year subscription (yearly tier)",
+        "Second app (Clin/Clean Eats) hit $10K revenue within 2 weeks",
+        "Second app exited to UK-based company after 4 months"
+      ]
+    },
+    {
+      "founder_name": "Loick",
+      "product_name": "Infuspy, Mania, Drop Magic",
+      "product_category": "SaaS for e-commerce",
+      "revenue_stage": "Drop Magic: $45K MRR within 4 months; Mania: $750K MRR within 2 years; Infuspy: $20K MRR in 2 months",
+      "source_file": "My Apps Failed Until I Discovered This Playbook ($35K-month apps).txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "YouTube is just a machine for conversion whereas TikTok is really good for brand awareness but it doesn't convert.",
+          "context": "Comparing platform effectiveness for SaaS customer acquisition",
+          "useful_for": "Channel selection and comparison"
+        }
+      ],
+      "conversion_rate": "Over 60% of new customers come from YouTube",
+      "other_metrics": [
+        "Infuspy: $20K MRR in 2 months",
+        "Mania: $750K MRR within 2 years",
+        "Drop Magic: $45K MRR within 4 months",
+        "All three apps reached at least $35K MRR within first month of activity",
+        "Engagement rate threshold: over 10%",
+        "Minimum 100 comments per video for creator evaluation",
+        "Server/compute costs: $100/month",
+        "AI costs: $1.5K/month (offering 5 free AI images per user)",
+        "Margin on Mania: 80%",
+        "Target margin range: 70-80%"
+      ]
+    },
+    {
+      "founder_name": "Ericos",
+      "product_name": "Kaching Bundles (and Kaching suite: post purchase upsell, pop-up upsell, card drawer upsell)",
+      "product_category": "Shopify apps in discount/upsell category",
+      "revenue_stage": "$4.5M ARR at time of interview",
+      "source_file": "My Apps Make $4.5M-Year With $0 Marketing.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Shopify app store organic search",
+          "what_they_did": "Optimized app to rank for specific keywords in Shopify app store, then launched as free app to get installs and reviews",
+          "actual_message_or_post": null,
+          "result": "Initial organic installs converted to reviews which improved ranking",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "95% of reviews come from customer support",
+      "other_metrics": [
+        "Kaching Bundles: $400k monthly recurring revenue",
+        "$4.5M annual recurring revenue across all 5 apps",
+        "90% profit margin",
+        "5 apps total in product suite",
+        "Generated $400M in additional revenue for all merchants using the apps since launch in August 2022",
+        "100+ likes and multiple comments on Facebook post with app design before launch"
+      ]
+    },
+    {
+      "founder_name": "Lane Wagner",
+      "product_name": "boot.dev",
+      "product_category": "Online learning platform for software engineers",
+      "revenue_stage": "$1M per month (currently around $30k per day); 25,332 active paying members",
+      "source_file": "My Coding Game Makes $1M Per Month.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "Let people really understand the product before we ask them to pay for it.",
+          "context": "Explaining free content strategy with paid interactive features",
+          "useful_for": "Monetization and pricing strategy"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Started at $2,000 per month",
+        "Currently at 25,332 active paying members",
+        "2024 total revenue: $5.7 million",
+        "Cost of goods sold 2024: $300k",
+        "Salaries and contractors 2024: $600-700k",
+        "Marketing expenses 2024: $2 million",
+        "Profit 2024: $2.5 million",
+        "Current burn rate: approximately $30k per day",
+        "Angel funding received: $330k"
+      ]
+    },
+    {
+      "founder_name": "Ben Boz",
+      "product_name": "Tech Lockdown",
+      "product_category": "Internet blocking and digital wellness SaaS",
+      "revenue_stage": "$15,000 MRR with 1,300 customers",
+      "source_file": "My Side Project Makes $15K-Month (Quit My 9-5).txt",
+      "conversion_tactics": [
+        {
+          "channel": "Content Marketing (YouTube videos)",
+          "what_they_did": "Created detailed, well-researched guides on the topic of internet addiction and digital wellness. Published a step-by-step guide on converting an iPhone into a dumb phone that became one of the top performing guides.",
+          "actual_message_or_post": null,
+          "result": "The iPhone dumb phone article was read hundreds of thousands of times and became one of the top performing guides ever published. Generated significant organic traffic.",
+          "timeline": "Ongoing over 2 years"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "2 million organic visitors over 2 years",
+        "1,300 paying customers",
+        "$15,000 monthly recurring revenue",
+        "20,000 email list contacts",
+        "$3,000 MRR at the time of layoff",
+        "5x growth from time of layoff to interview",
+        "$15/month for monthly plan, $10/month for annual plan",
+        "14-day free trial",
+        "70% profit margin achievable with optional tools",
+        "One top-performing guide read hundreds of thousands of times"
+      ]
+    },
+    {
+      "founder_name": "Joe",
+      "product_name": "Weightley",
+      "product_category": "Wait list and reservations platform",
+      "revenue_stage": "$40,000 MRR / $500,000+ ARR",
+      "source_file": "My app makes $41K-month.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Email nurture sequence",
+          "what_they_did": "Send emails with tips to get started and quick start videos. Include onboarding through Zoom and staff training of employees if necessary. Offer promotions near the end of trial periods to convert to paid.",
+          "actual_message_or_post": null,
+          "result": "High conversion from trial to paid customers through promotional offers at end of trial",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "Cost to acquire customer: $130. Customer lifetime value: $750-$1,000.",
+      "other_metrics": [
+        "Year 1: $0 revenue",
+        "Year 2: $14,500 revenue",
+        "Year 3: $116,000 revenue",
+        "Year 4: $186,000 revenue",
+        "Year 5: $307,000 revenue",
+        "Year 6: $354,000 revenue",
+        "Year 7: $445,000 revenue",
+        "Current year: on pace for over $500,000",
+        "Over 15,000 businesses have tried Weightley",
+        "700 paying customers in US and Canada",
+        "Over 59 million parties weight listed on wait lists since launch"
+      ]
+    },
+    {
+      "founder_name": "Louis",
+      "product_name": "Glow Up",
+      "product_category": "Mobile app - AI makeup virtual try-on",
+      "revenue_stage": "$15,000 MRR ($180,000 ARR) at time of interview; $800,000 total revenue in first 12 months",
+      "source_file": "My mobile app made $800K in 365 days.txt",
+      "conversion_tactics": [
+        {
+          "channel": "In-app referral mechanics",
+          "what_they_did": "Built referral code system into app. Users received free makeup look if they invited 3 friends. Users would watch TikTok video, download app, see referral offer, return to video, and share code in comments.",
+          "actual_message_or_post": null,
+          "result": "Exploded engagement in comments. Created loop of video views → download → app usage → code sharing → comment engagement → algorithm boost",
+          "timeline": "Implemented as core onboarding feature"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "2 million total users",
+        "70,000 paying customers",
+        "$15,000 MRR",
+        "$800,000 total revenue in 12 months",
+        "One video: 48 million views, 2 million likes, 60,000 downloads, $12,500 sales in one day",
+        "Ranked #1 in Lifestyle category on app store",
+        "Ranked #4 in free mobile apps category overall",
+        "7 TikTok accounts at peak posting 8-12 times per day",
+        "Subscription: $9.99 per week or $39.99 per year",
+        "90% profit margin",
+        "Backend costs: $1,000 per month",
+        "AI costs: $500 per month"
+      ]
+    },
+    {
+      "founder_name": "Will Cannon",
+      "product_name": "UpLead and Signaturely",
+      "product_category": "B2B SaaS - Data Provider and E-Signature Software",
+      "revenue_stage": "UpLead: $30M+ in sales, over $4,000 customers; Signaturely: 1.6M users, $1.5M+ in sales",
+      "source_file": "My two apps made $30M.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Cold Email",
+          "what_they_did": "Sent personalized cold emails with short, human-feeling subject lines and copy. Subject line: 'Hi, [first name].' Body: Checked their LinkedIn profile, mentioned the product as alternative to market leader with unique twist, offered free trial with easy ask. Kept emails short and direct without hype.",
+          "actual_message_or_post": "Subject: 'Hi, James.' Body: 'I was checking out your LinkedIn profile and thought this could be of value to you. We built a tool called Uple, which is like Zoom Info but with real-time email verification, and we're really affordable. Are you open to trying it out at no cost?'",
+          "result": "UpLead's first $1M in ARR came strictly from cold email",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "UpLead: $30M+ in total sales",
+        "UpLead: 4,000+ customers",
+        "UpLead: 100,000+ monthly website visits",
+        "UpLead: First $1M ARR from cold email",
+        "Signaturely: 1.6M+ users",
+        "Signaturely: $1.5M+ in sales",
+        "Signaturely: 800,000+ monthly website visits",
+        "Data quality from vendors at launch: 50-60% accurate",
+        "Scraped data accuracy: 40-50% accurate",
+        "Mortgage company: 10 years of operation (2007-2017) before pivot to SaaS"
+      ]
+    },
+    {
+      "founder_name": "Jack Sweeney and Nick Sweeney",
+      "product_name": "Coherence",
+      "product_category": "Mobile app for nervous system regulation and breathwork",
+      "revenue_stage": "$85,000 in 8 months, averaging $11,000/month, peak month $22,000",
+      "source_file": "Our Mobile App Made $85K in 8 months.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Paid social amplification",
+          "what_they_did": "Identified winning content pieces from organic posting and amplified them with paid advertising budget (Meta ads/Spark money).",
+          "actual_message_or_post": null,
+          "result": "Validated which content was worth paying to amplify",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "15,000 downloads",
+        "2,000+ paid users",
+        "$85,000 total revenue in 8 months",
+        "$11,000 average monthly revenue",
+        "$22,000 peak month revenue",
+        "8 million views on one viral content piece across all platforms",
+        "1 million views in single day for vortex breath tweet",
+        "Operating at 50% profit margin",
+        "Monthly operating costs: $5,000-$6,000"
+      ]
+    },
+    {
+      "founder_name": "Nikita and Yini",
+      "product_name": "Natural Right",
+      "product_category": "AI writing tool / AI humanizer",
+      "revenue_stage": "$100K in 3 months (Month 1: $41K, Month 2: $32K, Month 3: $27K)",
+      "source_file": "Our simple app made $100K in 90 days.txt",
+      "conversion_tactics": [
+        {
+          "channel": "TikTok",
+          "what_they_did": "Step 1: Do niche research on TikTok to find competitors with viral videos. Step 2: Create a TikTok account with VPN, iPhone, phone number from target location, new email, new Apple ID. Step 3: Warm up account by spending 30-50 minutes per day for 3-5 days engaging with content in niche (like videos, leave comments, follow creators, use search). Step 4: Recreate high-quality one-to-one copies of viral videos in niche with captions in TikTok editor. Step 5: Post one video per day at optimal time for target audience (usually second half of day). Step 6: Once videos go viral, begin experimenting with own ideas and formats. Step 7: Scale by creating more accounts and hiring creators.",
+          "actual_message_or_post": "First video example: 'you have an asset to submit in 5 minutes' - from popular American comedy with Jim Carrey showing the problem of having 1 minute to submit essay and the solution. Second video example: showing exact problem 'you have 100% generated text. You do this and you have like 100% human written text.'",
+          "result": "9 million total views across all accounts, 300K total visits, 250K signups, 100K revenue, 80% conversion rate from visit to signup. First viral video reached 4 million views. One copy video got 1.5 million views vs original 150K views.",
+          "timeline": "3 months from zero to $100K revenue. First sale came from first video. Just from first video got first sale, then things started to snowball."
+        },
+        {
+          "channel": "TikTok - Influencer approach (failed)",
+          "what_they_did": "Hired influencers and paid them to make videos promoting the product",
+          "actual_message_or_post": null,
+          "result": "Generated views but almost no conversions",
+          "timeline": "Attempted before switching to personal account approach"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Once it gets viral, we start getting a lot of sales immediately.",
+          "context": "Describing the direct connection between viral videos and revenue",
+          "useful_for": "Sales acceleration and virality section"
+        }
+      ],
+      "conversion_rate": "80% conversion rate from visit to signup",
+      "other_metrics": [
+        "9 million total TikTok views",
+        "300K total visits to website",
+        "250K total signups",
+        "$100K revenue in 3 months",
+        "$41K revenue month 1",
+        "$32K revenue month 2",
+        "$27K revenue month 3",
+        "4 million views on single viral video",
+        "1.5 million views on copied video",
+        "150K views on original video being copied"
+      ]
+    },
+    {
+      "founder_name": "Mark",
+      "product_name": "Design Agency (unnamed)",
+      "product_category": "Design Agency / Creative Services",
+      "revenue_stage": "$80,000 MRR",
+      "source_file": "Teen From Kazakhstan Makes $1M-Year Online.txt",
+      "conversion_tactics": [
+        {
+          "channel": "X (Twitter) - Free Work Strategy",
+          "what_they_did": "Found trending brands and spent significant time creating highest quality free redesigns for their websites/landing pages. Posted the before/after on X publicly. Targeted brands like Bnew Korea AI.",
+          "actual_message_or_post": null,
+          "result": "Free redesign of Aquedition.com landing page got noticed by Alex Hormosi himself who responded, resulting in post generating 15-16 call bookings. Aquedition redesign post described as 'probably the highest conversion post of my life.'",
+          "timeline": "Throughout 2024"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "Free redesign of brand landing page converted 10-12 call bookings from single 110k view post. Aquedition redesign post generated 15-16 call bookings per night.",
+      "other_metrics": [
+        "25k followers on X",
+        "25+ million views on X throughout the year",
+        "5-6k followers after few months of posting",
+        "500 to 5k followers growth from giveaway strategy",
+        "6-7 clients juggled per month on average",
+        "Average retainer price: $20,000/month",
+        "Revenue doubled every 2 months: $10k → $20k → $40k → $80k",
+        "Team size: 20 people",
+        "Expected to break $100k next month"
+      ]
+    },
+    {
+      "founder_name": "Steven",
+      "product_name": "Puff Count",
+      "product_category": "Mobile App - Health/Quit Vaping",
+      "revenue_stage": "$44,000 MRR",
+      "source_file": "The $1M Mobile App Playbook.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Creator Partnerships (Posted Platform)",
+          "what_they_did": "Built Posted platform to connect with creators efficiently. Created project briefs explaining the product and rules for content. Provided inspiration content from market research showing creators what was viral in the niche. Creators submitted videos for free, then Steven approved or rejected at proposed price. Only paid for videos he loved. Owned the videos and ad codes for scaling on paid ads.",
+          "actual_message_or_post": null,
+          "result": "Worked with creators ranging from 768 followers to 2.7 million followers. Paid $40-$110 per video. One creator with 552K followers made a video for $110 that got 30K views. Creator with 2.7M followers charged $110. Creator with 768 followers made content that got 53K views.",
+          "timeline": null
+        },
+        {
+          "channel": "TikTok Paid Ads",
+          "what_they_did": "Uploaded best performing organic videos to TikTok ads. Set up MMP (mobile measurement partner) like Adjust or Appsfire to send event data into the ad platform. Started by optimizing for top of funnel metrics (views) then progressively moved to clicks, installs, trials, and subscriptions. Tracked cost per click, cost per install, trial conversion rate, subscription rate, retention rate, and lifetime value.",
+          "actual_message_or_post": null,
+          "result": "Spent $82,000 total on paid ads. Scaled from $3K to $44,000 MRR. Cost per click ranged from 3 cents to 35 cents. Customer acquisition cost was $20-$24. Lifetime value was $55-$70 per customer. Achieved 1:2 CAC to LTV ratio (spent $1, got $2 back).",
+          "timeline": null
+        },
+        {
+          "channel": "Meta (Facebook) Paid Ads",
+          "what_they_did": "Ran paid ads on Facebook/Meta platform alongside TikTok ads. Noted traffic quality differences between platforms.",
+          "actual_message_or_post": null,
+          "result": "Traffic was more expensive on Meta but higher quality compared to TikTok's cheaper but lower quality traffic.",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Everything is a funnel. You don't have to go straight from a view to a sale.",
+          "context": "Explaining the importance of funnel thinking in ads and content",
+          "useful_for": "Conversion optimization and paid advertising"
+        }
+      ],
+      "conversion_rate": "View to install rate increased when running paid ads with call to action buttons",
+      "other_metrics": [
+        "120,000 followers on TikTok",
+        "50 million+ views on TikTok",
+        "Hundreds of thousands of app store installs",
+        "$44,000 MRR at exit",
+        "$82,000 total paid ad spend",
+        "Cost per click: 3 cents to 35 cents",
+        "Customer acquisition cost: $20-$24",
+        "Lifetime value: $55-$70",
+        "CAC to LTV ratio: 1:2 (profitable)",
+        "5 million views on single viral video",
+        "33,000 views on vape-in-water video",
+        "30,000 views from creator with 552K followers",
+        "53,000 views from creator with 768 followers",
+        "11.6 million views on lowest converting video",
+        "Close to 1 million likes on lowest converting video"
+      ]
+    },
+    {
+      "founder_name": "Greg Eisenberg",
+      "product_name": "Late Checkout (holding company with 6 businesses: LCA, You Probably Need A Robot, Design Scientist, Boring Holdings, Boring Marketing, Boring Ads, Multipreneur.dev)",
+      "product_category": "Innovation Agency, AI Communities, Design Agency, SEO Tool, Ads Management Tool",
+      "revenue_stage": "8 figures in revenue, mid 7 figures in profit annually",
+      "source_file": "The Multipreneur: He Makes $10M-Year With 6 Businesses.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Email",
+          "what_they_did": "Used ConvertKit for email automation and community engagement with automated sequences.",
+          "actual_message_or_post": null,
+          "result": null,
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "LCA first year: $1.5 million revenue from 1-2 clients",
+        "LCA second year: $5+ million in revenue",
+        "Dispatch first year: seven figures in revenue, $450,000 in profit",
+        "Boring Marketing first year: $350,000 in profit",
+        "Boring Marketing second year projection: $2-3 million in profit",
+        "Average client value for LCA: $1.5 million per year",
+        "Late Checkout total: 8 figures in revenue, mid 7 figures in profit"
+      ]
+    },
+    {
+      "founder_name": "Justin",
+      "product_name": null,
+      "product_category": "Online Courses, Newsletter, Information Products",
+      "revenue_stage": "1.7M ARR (2018-2023), projected 2.5M ARR (upcoming year)",
+      "source_file": "The Solopreneur: He Makes $1.7M With 0 Employees.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "I have a portfolio of products, online courses on LinkedIn and content systems, newsletter with 100K subscribers, sponsorships, and subscription email.",
+          "context": "Explaining his multiple revenue streams",
+          "useful_for": "Diversified revenue model section"
+        },
+        {
+          "quote": "Discovery, trust, expertise, and authority, then presentation of offer. My offers aren't aggressive.",
+          "context": "Describing his marketing funnel",
+          "useful_for": "Funnel design and sales approach"
+        }
+      ],
+      "conversion_rate": "1-2% of followers purchase products",
+      "other_metrics": [
+        "1.7 million ARR previous year",
+        "2.5 million ARR projected",
+        "Newsletter approaching 100,000 subscribers",
+        "620 dollars monthly business expenses",
+        "399 dollars monthly Kajabi cost",
+        "5 hours per day work",
+        "Million followers mentioned as benchmark"
+      ]
+    },
+    {
+      "founder_name": "Mark Lou",
+      "product_name": "ShipFast",
+      "product_category": "Developer Tools / SaaS Boilerplate",
+      "revenue_stage": "$80,000 MRR at time of interview",
+      "source_file": "The Underdog: From $10-hr to $1.5M-Year.txt",
+      "conversion_tactics": [],
+      "conversion_quotes": [
+        {
+          "quote": "I start to make painkiller apps where it's actually solving a problems like I try to focus on that and I also try to focus on apps that that are not free that like users at some point have a pay wall",
+          "context": "Shifting from free vitamin apps to paid painkiller apps",
+          "useful_for": "Product strategy - focusing on problems with paywall"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Habits Garden: 10,000 users",
+        "First escape room business: 42 minute call led to sale",
+        "Pre-ShipFast: $1,000/month revenue",
+        "Post viral tactics: $4,000/month revenue",
+        "ShipFast first 2 hours: $500",
+        "ShipFast day 2: $3,000-$4,000",
+        "ShipFast first month: $40,000",
+        "ShipFast November (Black Friday): $8,000 in one day",
+        "ShipFast month 2: $50,000",
+        "ShipFast month 3: $85,000",
+        "ShipFast month 4: $135,000",
+        "ShipFast month 5: $135,000",
+        "ShipFast current (at interview): $80,000/month",
+        "Old business peak: $4,000/month before COVID",
+        "Job salary offer: $9,000/month"
+      ]
+    },
+    {
+      "founder_name": "Adam Lidel",
+      "product_name": "Portfolio of mobile apps (50+ apps built)",
+      "product_category": "Mobile Applications / App Portfolio",
+      "revenue_stage": "$50,000-$60,000 MRR",
+      "source_file": "The Underdog: From $200K in Debt to $1M App Maker.txt",
+      "conversion_tactics": [
+        {
+          "channel": "YouTube",
+          "what_they_did": "Set up YouTube channel in July to test apps, showcase what works and doesn't work, provide feedback on the channel. Created new paywall and new onboarding flow based on learnings.",
+          "actual_message_or_post": null,
+          "result": "Revenue jumped from $10,000 per month to $50,000 per month. Consistent growth for last couple months at $50,000-$60,000 monthly.",
+          "timeline": "July channel launch to current (multiple months of growth)"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "I created a new pay wall and I created a new onboarding flow and that turned my revenue from generating $10,000 a month to $50,000 per month pretty much overnight",
+          "context": "YouTube strategy optimization results",
+          "useful_for": "Conversion optimization/onboarding impact"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "First successful app revenue: $11,000/month",
+        "Single app acquisition price: $224,000 (2x annual revenue)",
+        "Web agency peak profit: $300,000/year",
+        "Debt accumulated: $200,000",
+        "Time to debt freedom: Multiple years from $200k debt to 100% debt free",
+        "Apps built: 50+",
+        "Apps sold: Multiple (exact number not specified)",
+        "Revenue jump from YouTube optimization: $10,000 to $50,000/month overnight",
+        "Current MRR: $50,000-$60,000"
+      ]
+    },
+    {
+      "founder_name": "Casey Holiday",
+      "product_name": "Kalo",
+      "product_category": "Silicone wedding rings",
+      "revenue_stage": "$30 million ARR at time of interview",
+      "source_file": "The Underdog: From Dead Broke to $30,000,000.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Email marketing",
+          "what_they_did": "With no money for paid advertising, they used free email as their primary marketing tool. Built a website and started emailing people about the product.",
+          "actual_message_or_post": null,
+          "result": "Everything changed from this point forward according to Casey",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Emailing people's free and from that moment everything changed",
+          "context": "Explaining their marketing breakthrough when they couldn't afford paid advertising",
+          "useful_for": "Distribution tactics - low-cost marketing methods"
+        },
+        {
+          "quote": "The only thing that's stopping us from selling a ton of these Rings is a website",
+          "context": "Their assumption before launch about what would drive sales",
+          "useful_for": "Failures section - common founder misconceptions"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "50,000 rings needed to be hand-trimmed with eyebrow scissors",
+        "3-4x sales increase the day after Andy Dalton Hard Knocks episode",
+        "13 people in a 200 sq ft office during early scaling",
+        "Hiring 2-3 people per month during rapid growth phase",
+        "Close to 100 employees at $30 million revenue stage",
+        "20% profit margin at $30 million revenue",
+        "Over $100 million in total silicone rings sold"
+      ]
+    },
+    {
+      "founder_name": "David Park",
+      "product_name": "Jenny",
+      "product_category": "AI-powered content writing tool for agencies",
+      "revenue_stage": "$3 million ARR",
+      "source_file": "The Underdog: From His Parent’s Basement to $25M.txt",
+      "conversion_tactics": [
+        {
+          "channel": "TikTok and Instagram Reels",
+          "what_they_did": "Brought on college buddy to help with TikTok and Instagram Reels. Started TikTok account, tried bunch of different creative formats, found one format that works, turned it into a series, multiplied accounts. Paid creators baseline monthly salary plus incentives based on views and conversions.",
+          "actual_message_or_post": null,
+          "result": "Experienced second wave of virality. Grew from 2,000 MRR to 50,000-80,000+ MRR. Eventually reached $1 million ARR and beyond.",
+          "timeline": "Multiple months of testing and scaling"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Started at $2,000 MRR when plateau'd",
+        "Went from 2,000 to 10,000 MRR in one month after viral Twitter thread",
+        "Grew to 50,000-80,000+ MRR at peak growth",
+        "Reached $1 million ARR",
+        "Current valuation: $25 million",
+        "Current ARR: $3 million+",
+        "Received $100,000 funding check from Jason Calcanis",
+        "True worth now probably $10-30 million",
+        "Got tens of new users per minute during viral spike"
+      ]
+    },
+    {
+      "founder_name": "Guam Mubes",
+      "product_name": "lemlist",
+      "product_category": "Sales and Lead Generation Software",
+      "revenue_stage": "$30 million ARR, $10 million EBITDA",
+      "source_file": "The Underdog: He Turned His Last $1,000 Into $150M.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Direct Customer Engagement and Zoom Calls",
+          "what_they_did": "When product redesign caused customer backlash, took unhappy users directly onto Zoom calls, worked until 4 AM to understand complaints and fix issues in real-time.",
+          "actual_message_or_post": null,
+          "result": "Activation rate increased from 15% to 35%, leading to 60% month-over-month growth the next month",
+          "timeline": "One month to resolve"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": "Initial activation rate 15%, improved to 35% after redesign; first month had low conversion until magnet persona strategy implemented",
+      "other_metrics": [
+        "$600 revenue in first month",
+        "40% month-over-month growth early stage",
+        "Growth dropped to 0% month during redesign",
+        "60% month-over-month growth month after redesign",
+        "Reached $250,000 ARR in first year",
+        "$1 million ARR in year two",
+        "$8 million ARR in year three",
+        "$10 million ARR in 3.5 years",
+        "15-25% month-over-month growth for 7-8 months sustained",
+        "$30 million ARR at time of interview",
+        "$10 million EBITDA at time of interview",
+        "100 employees",
+        "Customers in more than 100 countries"
+      ]
+    },
+    {
+      "founder_name": "Henry and Dylan",
+      "product_name": "Clip.co",
+      "product_category": "Animation and video production agency / Content studio",
+      "revenue_stage": "$2 million ARR / $1.8 million year business",
+      "source_file": "They Built A $2M Business To Fund Their Dreams.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Squatter marketing / Free work blitzes",
+          "what_they_did": "Made multiple free videos for high-profile podcasts and creators (All-In Podcast, Will Smith, Ali Abdal, Naval) without being hired first. Made videos continuously for a year straight, unpaid, betting that the creators would share the content and that their networks would see the work and assume they were official partners.",
+          "actual_message_or_post": "We're just going to pretend like they hired us and be the crazy person that like makes videos for them for a year straight just not getting paid but because they share all our stuff everyone thinks we work with them",
+          "result": "Created perception of legitimacy. Got All-In Podcast as paid client. Jason Kalanick said after first video: 'I don't know what you want but like you're hired.' Generated client leads from these networks.",
+          "timeline": "Year-long unpaid blitz with month of free work budget"
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "14 podcast views after 3 months",
+        "1 billion combined YouTube views in one year",
+        "1 million YouTube subscribers",
+        "10,000 newsletter subscribers in first month",
+        "20,000 newsletter subscribers in 3 weeks",
+        "50 animators and editors on team",
+        "25-30k per month spent on personal content team",
+        "5k per month revenue from shorts",
+        "40,000 dollars in credit card debt for months",
+        "2 million dollars ARR"
+      ]
+    },
+    {
+      "founder_name": "Ramone",
+      "product_name": "Cast Magic",
+      "product_category": "AI Content Repurposing Tool",
+      "revenue_stage": "$120,000 MRR",
+      "source_file": "They Make $1.4M-Year With AI.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Creator Affiliates & Sponsorships",
+          "what_they_did": "Started incentivizing creators to create content on social platforms. Scraped Instagram and adjacent platforms to find relevant creators. Built volume of creators, then used that leverage to negotiate rates. Paid creators based on CPMs and tested viability. Eventually sponsored top performers.",
+          "actual_message_or_post": null,
+          "result": "Viable marketing channel that contributed to growth, identified best performing creators for sponsorship",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [],
+      "conversion_rate": null,
+      "other_metrics": [
+        "Built product in 2 weeks",
+        "Grew from $0 to $120,000 MRR in less than 10 months (9 months stated elsewhere)",
+        "10,000 paying users acquired through AppSumo",
+        "$350,000 revenue from AppSumo launch",
+        "20% month-over-month growth rate",
+        "Single digit net churn",
+        "Spending less than 20% of revenue on marketing"
+      ]
+    },
+    {
+      "founder_name": "Lucas Herman",
+      "product_name": "Stage Timer",
+      "product_category": "SaaS Timer App",
+      "revenue_stage": "$25,000 MRR",
+      "source_file": "This App Makes $25,000-Month.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Free Tier",
+          "what_they_did": "Offered free version of app with limitations. Freelancers used free version at events. When they hit limits, they purchased.",
+          "actual_message_or_post": null,
+          "result": "Free tier works incredibly well for capturing users and converting them to paying customers.",
+          "timeline": null
+        },
+        {
+          "channel": "Google Ads",
+          "what_they_did": "Ran paid ads campaign managed by his wife.",
+          "actual_message_or_post": null,
+          "result": "Spending $1,400 per month on ads",
+          "timeline": null
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "The people that do search for this, they want to have their question answered. They have a concrete problem.",
+          "context": "Explaining why niche YouTube keywords convert so well",
+          "useful_for": "Content strategy and customer acquisition"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "20,000 total users",
+        "4,400 paying or have paid customers",
+        "86,000 unique visitors per month",
+        "50% traffic from Google",
+        "33% traffic from word of mouth and referrals",
+        "MVP built in 3 days",
+        "224 days to first dollar",
+        "Reached $3,000 monthly revenue before quitting job",
+        "Reached $10,000 monthly revenue by September 2023",
+        "Current MRR: $25,000",
+        "Server and infrastructure cost: $280 per month",
+        "Tools and services cost: $250 per month",
+        "Paid ads spend: $1,400 per month",
+        "Profit margin: 80-90%"
+      ]
+    },
+    {
+      "founder_name": "Mickey",
+      "product_name": "Late",
+      "product_category": "Social Media API",
+      "revenue_stage": "$40,000 MRR",
+      "source_file": "Zero to $40K-Month With One Marketing Channel.txt",
+      "conversion_tactics": [
+        {
+          "channel": "Google Search Ads (Paid Search)",
+          "what_they_did": "1) Bid on same high-intent commercial keywords targeting organically. 2) Created custom landing page for each ad group tailored to keyword and intent (e.g., specific page for Instagram API). 3) Used automated bidding with target CPA of $120 (average customer threshold). 4) Focused ad copy on value propositions: 'Scale 30 days of social media in 1 hour' or 'Reach 100k followers fast with our API'. 5) Continuous A/B testing of headlines, descriptions, and landing pages tracked through PostHook. 6) Increased budget month-over-month as long as ROAS stayed positive.",
+          "actual_message_or_post": "Scale 30 days of social media in 1 hour. Reach 100k followers fast with our API.",
+          "result": "$15,000 MRR from paid search. $8,000/month ad spend. $2.50 revenue per $1 spent.",
+          "timeline": "7 months to reach $40K MRR total"
+        }
+      ],
+      "conversion_quotes": [
+        {
+          "quote": "Picking one growth channel, getting really good at it. In our case, paid search, was 100 times better than being mediocre at 10 channels.",
+          "context": "Final advice about growth strategy focus",
+          "useful_for": "Channel selection and prioritization strategy"
+        },
+        {
+          "quote": "Google search ads give us immediate results and feedback while SEO compounds over time.",
+          "context": "Explaining the combination of organic and paid search",
+          "useful_for": "Integration of multiple channels strategy"
+        }
+      ],
+      "conversion_rate": null,
+      "other_metrics": [
+        "50,000 total signups since launch",
+        "700+ paying users",
+        "Churn rate: less than 10%",
+        "$8,000/month ad spend on Google Ads",
+        "$2.50 revenue per $1 spent on paid ads",
+        "$120 target CPA",
+        "8,000 MRR from organic",
+        "15,000 MRR from paid search",
+        "Targeted keywords: 300-800 monthly searches"
+      ]
+    }
+  ]
+}

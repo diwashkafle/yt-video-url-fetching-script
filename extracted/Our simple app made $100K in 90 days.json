@@ -1,0 +1,104 @@
+{
+  "founder_name": "Nikita and Yini",
+  "product_name": "Natural Right",
+  "product_category": "AI writing tool / AI humanizer",
+  "revenue_stage": "$100K in 3 months (Month 1: $41K, Month 2: $32K, Month 3: $27K)",
+  "distribution_tactics": [
+    {
+      "channel": "TikTok",
+      "what_they_did": "Step 1: Do niche research on TikTok to find competitors with viral videos. Step 2: Create a TikTok account with VPN, iPhone, phone number from target location, new email, new Apple ID. Step 3: Warm up account by spending 30-50 minutes per day for 3-5 days engaging with content in niche (like videos, leave comments, follow creators, use search). Step 4: Recreate high-quality one-to-one copies of viral videos in niche with captions in TikTok editor. Step 5: Post one video per day at optimal time for target audience (usually second half of day). Step 6: Once videos go viral, begin experimenting with own ideas and formats. Step 7: Scale by creating more accounts and hiring creators.",
+      "actual_message_or_post": "First video example: 'you have an asset to submit in 5 minutes' - from popular American comedy with Jim Carrey showing the problem of having 1 minute to submit essay and the solution. Second video example: showing exact problem 'you have 100% generated text. You do this and you have like 100% human written text.'",
+      "result": "9 million total views across all accounts, 300K total visits, 250K signups, 100K revenue, 80% conversion rate from visit to signup. First viral video reached 4 million views. One copy video got 1.5 million views vs original 150K views.",
+      "timeline": "3 months from zero to $100K revenue. First sale came from first video. Just from first video got first sale, then things started to snowball."
+    },
+    {
+      "channel": "TikTok - Influencer approach (failed)",
+      "what_they_did": "Hired influencers and paid them to make videos promoting the product",
+      "actual_message_or_post": null,
+      "result": "Generated views but almost no conversions",
+      "timeline": "Attempted before switching to personal account approach"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Paying influencers to create promotional videos",
+      "how_long_wasted": null,
+      "why_it_failed": "Influencers generated views but almost no conversions",
+      "the_moment_they_knew": "They saw views coming in but conversions were not following"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "From first video - same day as launch",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "80% conversion rate from visit to signup",
+    "reply_rates": null,
+    "other_metrics": [
+      "9 million total TikTok views",
+      "300K total visits to website",
+      "250K total signups",
+      "$100K revenue in 3 months",
+      "$41K revenue month 1",
+      "$32K revenue month 2",
+      "$27K revenue month 3",
+      "4 million views on single viral video",
+      "1.5 million views on copied video",
+      "150K views on original video being copied"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Step one, do your niche research before you even start coding because you need to find proofs.",
+      "context": "Explaining the first step of their TikTok marketing strategy",
+      "useful_for": "Validation and research phase of growth playbook"
+    },
+    {
+      "quote": "Start by making one to one high quality copies of viral videos in your niche.",
+      "context": "Explaining their core content strategy that worked",
+      "useful_for": "Content creation and distribution tactics"
+    },
+    {
+      "quote": "Once it gets viral, we start getting a lot of sales immediately.",
+      "context": "Describing the direct connection between viral videos and revenue",
+      "useful_for": "Sales acceleration and virality section"
+    },
+    {
+      "quote": "I would say that you need to start your TikTok journey by yourself. Try find out what works and only then start thinking about delegate or hiring other people.",
+      "context": "Nikita's advice to others starting out",
+      "useful_for": "Scaling and team building decisions"
+    },
+    {
+      "quote": "Don't over complicate it. Skip inventing your own TikTok format and just replicate what's already going viral.",
+      "context": "Yini's key lesson about simplicity and replication",
+      "useful_for": "Strategy and execution mindset"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Students in schools and universities",
+    "exact_pain_being_solved": "Need to convert AI-generated text to human-written text that bypasses AI detectors for essay submission",
+    "trigger_event": "Students facing tight deadlines for essay submissions who used AI generation",
+    "what_they_were_using_before": "Likely writing essays themselves or using other humanizer tools they found elsewhere"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "First sale came from first video which validated the approach immediately",
+    "counterintuitive_insight": "They came to the idea randomly through research rather than solving their own problem. They found the idea by noticing many videos about humanizers on TikTok and realized it would be easier to promote on TikTok because it was a hot topic."
+  },
+  "_meta": {
+    "source_file": "Our simple app made $100K in 90 days.txt",
+    "extracted_at": "2026-04-04 22:55:36",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3610,
+    "output_tokens": 1555,
+    "estimated_cost_usd": 0.009108
+  }
+}

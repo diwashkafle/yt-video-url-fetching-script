@@ -1,0 +1,180 @@
+{
+  "founder_name": "Nick",
+  "product_name": "BlockToPin",
+  "product_category": "Pinterest automation tool / SaaS",
+  "revenue_stage": "$16,000+ MRR with 400+ active subscribers",
+  "distribution_tactics": [
+    {
+      "channel": "Word of mouth",
+      "what_they_did": "Took deep care of every customer by reviewing screen recordings when issues occurred, building requested features within hours or days, and understanding customer pain points. This made customers extremely happy to recommend to friends.",
+      "actual_message_or_post": null,
+      "result": "Became a snowball effect where customers started using the app and Nick had no idea who they were or how they found him",
+      "timeline": "Over 2 years, created a sustainable repeating channel"
+    },
+    {
+      "channel": "Affiliate marketing",
+      "what_they_did": "Set up affiliate program that incentivized users to refer others",
+      "actual_message_or_post": null,
+      "result": "Became one of three best marketing channels",
+      "timeline": null
+    },
+    {
+      "channel": "SEO and ChatGPT/LLM recommendations",
+      "what_they_did": "Created articles about Pinterest automation. Reached out to influencers. Posted on Reddit. Obtained backlinks through grinding in the beginning. Optimized so that AI chatbots and language models recommend BlockToPin.",
+      "actual_message_or_post": null,
+      "result": "At some point people kept coming to website and buying on autopilot. Became one of three best marketing channels.",
+      "timeline": "Significant grind in beginning, then compounded over time"
+    },
+    {
+      "channel": "Twitter/X outreach",
+      "what_they_did": "Had 1,000 followers on Twitter and attempted launch there. Later used outreach to find target customers on X.",
+      "actual_message_or_post": null,
+      "result": "Initial launch generated zero revenue. Later became part of multi-channel customer acquisition strategy.",
+      "timeline": "Initial launch unsuccessful, but outreach worked later"
+    },
+    {
+      "channel": "Reddit",
+      "what_they_did": "Posted on Reddit to reach target audience and find ICPs",
+      "actual_message_or_post": null,
+      "result": "Part of successful multi-channel approach",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube videos, TikToks, Reels",
+      "what_they_did": "Recorded content on these platforms to reach target audience",
+      "actual_message_or_post": null,
+      "result": "Part of comprehensive outreach strategy",
+      "timeline": null
+    },
+    {
+      "channel": "Email outreach",
+      "what_they_did": "Reached out to potential customers via email",
+      "actual_message_or_post": null,
+      "result": "Part of multi-channel customer acquisition",
+      "timeline": null
+    },
+    {
+      "channel": "Facebook groups",
+      "what_they_did": "Found and engaged with target customers in Facebook groups",
+      "actual_message_or_post": null,
+      "result": "Part of ICP discovery and acquisition strategy",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First few app ideas using AI",
+      "how_long_wasted": "Multiple attempts",
+      "why_it_failed": "Built products that didn't solve real customer problems people already had and paid for",
+      "the_moment_they_knew": "Made zero revenue on all of them"
+    },
+    {
+      "what_failed": "Launching with lifetime deal model",
+      "how_long_wasted": "Initial launch attempt",
+      "why_it_failed": "Nick didn't expect anyone to buy, but even with 1,000 Twitter followers, nothing happened",
+      "the_moment_they_knew": "Had to wait 10 days for first paying customers after launch"
+    },
+    {
+      "what_failed": "Initial version of BlockToPin built in 7 days",
+      "how_long_wasted": "7 days of work",
+      "why_it_failed": "It was too scrappy and couldn't be made into a real product. Required complete rewrite.",
+      "the_moment_they_knew": "Realized couldn't scale from scrappy version, needed to rewrite most of it"
+    },
+    {
+      "what_failed": "Different traffic acquisition methods for blog (Google, Instagram, Facebook)",
+      "how_long_wasted": null,
+      "why_it_failed": "Tried Google, Instagram, Facebook for blog growth but they didn't work as well as Pinterest",
+      "the_moment_they_knew": "Pinterest worked best for getting traffic to cocktail blog"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "10 days after initial launch",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "400+ active subscribers at time of interview",
+      "10% monthly churn rate",
+      "$39/month starter plan price",
+      "Built MVP in 2 months (nights and weekends with 9-5 job)",
+      "Scrappy version built in 7 days",
+      "5-10 minutes to manually design each Pinterest pin",
+      "5-10 pins per day needed to grow on Pinterest",
+      "500 million+ active Pinterest users",
+      "Started with 1,000 Twitter followers at launch",
+      "Traffic metrics: 300-500 monthly visitors, stable and compounding",
+      "Projection: Adding 1 paying customer per day with 10% churn = 200 paying customers by end of year at $50 = $10,000 MRR"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Your app should be the best one for one specific person.",
+      "context": "Explaining his niche strategy and why he focused on a painfully specific market segment",
+      "useful_for": "Niche selection and positioning strategy"
+    },
+    {
+      "quote": "I built something better, faster, and cheaper than the competition.",
+      "context": "Core value proposition of BlockToPin",
+      "useful_for": "Product-market fit and competitive differentiation"
+    },
+    {
+      "quote": "It will be absolute disaster for everyone else.",
+      "context": "Describing how hyper-specific the product optimization was for the target niche",
+      "useful_for": "Niche strategy and avoiding feature creep"
+    },
+    {
+      "quote": "There was a tedious process where people were doing it over and over again.",
+      "context": "Why he chose the Pinterest niche—identifying the core pain point",
+      "useful_for": "Problem discovery and validation"
+    },
+    {
+      "quote": "People really feel it when you care and they'd be extremely happy to share a word.",
+      "context": "Explaining why word of mouth became his best channel",
+      "useful_for": "Customer retention and referral strategy"
+    },
+    {
+      "quote": "You'd need to find a real human who'd benefit from what you created.",
+      "context": "Why hiding behind Product Hunt launches doesn't work",
+      "useful_for": "Customer acquisition and validation methodology"
+    },
+    {
+      "quote": "Try different things out and once you are ready, pick one niche, solve one specific pain point.",
+      "context": "Final advice to founders building micro SaaS",
+      "useful_for": "Strategic positioning and focus"
+    },
+    {
+      "quote": "An AI blog about my passion cocktails.",
+      "context": "How he discovered the Pinterest problem to solve",
+      "useful_for": "Problem discovery through personal projects"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Not specifically named, but came after switching from lifetime deal to subscription model and improving product",
+    "exact_pain_being_solved": "Designing Pinterest pins manually takes 5-10 minutes per pin, and growing on Pinterest requires 5-10 pins per day, which accumulates quickly into an unsustainable manual process",
+    "trigger_event": "Nick tried hiring someone to create Pinterest pins for his cocktail blog and realized he could automate the process",
+    "what_they_were_using_before": "Manually designing Pinterest pins one at a time, or hiring people to do it"
+  },
+  "pricing": {
+    "launch_price": "Lifetime deal model (amount not specified)",
+    "current_price": "$39/month starter plan, with agency plan and enterprise plan options for scaling",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Switched from lifetime deal model to regular subscription model after initial launch generated zero revenue",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Initial launch with lifetime deal generated zero dollars, had to wait 10 days for first paying customer",
+    "what_almost_made_them_quit": "Launching with no immediate revenue while seeing friends going viral with their launches",
+    "what_the_silence_felt_like": "Saw friends going viral with different launches and hoped it would happen but 'really nothing happened'",
+    "what_kept_them_going": "Found the indie hackers community and saw ChatGPT launch. Understood he could make good money and have good life building apps on his own. Decided to ride the AI wave.",
+    "counterintuitive_insight": "Building for one specific niche rather than trying to build for everyone. What felt like a tiny niche turned out to have hundreds of other people with the same pain point."
+  },
+  "_meta": {
+    "source_file": "I Make $16K-Month... Even In A \"Tiny\" Niche.txt",
+    "extracted_at": "2026-04-04 22:42:50",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5612,
+    "output_tokens": 2426,
+    "estimated_cost_usd": 0.014194
+  }
+}

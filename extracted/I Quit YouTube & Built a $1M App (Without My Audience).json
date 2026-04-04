@@ -1,0 +1,167 @@
+{
+  "founder_name": "Sebastian Georgu",
+  "product_name": null,
+  "product_category": "SaaS",
+  "revenue_stage": "250K MRR (as of June, approximately 9 months after launch)",
+  "distribution_tactics": [
+    {
+      "channel": "YouTube Videos",
+      "what_they_did": "Reached out to a couple people on YouTube to make videos about the product. Created a system where YouTube videos became the cornerstone of a content flywheel.",
+      "actual_message_or_post": null,
+      "result": "YouTube videos, short form content and paid ads make up 60-65% of total traffic",
+      "timeline": null
+    },
+    {
+      "channel": "Short Form Content",
+      "what_they_did": "Created short form content by repurposing YouTube videos. Initially weren't getting views, studied what others were doing, then created a system that would get a lot of views and go viral. Posted shorts across platforms.",
+      "actual_message_or_post": null,
+      "result": "Brought a lot of awareness to the brand; YouTube videos, short form content and paid ads make up 60-65% of total traffic",
+      "timeline": null
+    },
+    {
+      "channel": "Paid Ads",
+      "what_they_did": "Created ads using the video content. Used paid ads as part of a flywheel where YouTube videos were turned into ad content.",
+      "actual_message_or_post": null,
+      "result": "YouTube videos, short form content and paid ads make up 60-65% of total traffic",
+      "timeline": null
+    },
+    {
+      "channel": "Discord Communities",
+      "what_they_did": "Shared the product with people in Discord communities to help them out. Kept improving based on feedback.",
+      "actual_message_or_post": null,
+      "result": "Grew organically to 10K MRR fairly organically",
+      "timeline": null
+    },
+    {
+      "channel": "Affiliates",
+      "what_they_did": "Set up affiliate partnerships to drive traffic",
+      "actual_message_or_post": null,
+      "result": "Affiliates contribute to overall traffic mix",
+      "timeline": null
+    },
+    {
+      "channel": "ChatGPT",
+      "what_they_did": "Product gets discovered when users ask ChatGPT the right questions, which then recommends the product",
+      "actual_message_or_post": null,
+      "result": "Contributes to overall traffic",
+      "timeline": null
+    },
+    {
+      "channel": "SEO",
+      "what_they_did": "Optimized for search engine ranking naturally over time",
+      "actual_message_or_post": null,
+      "result": "Ranking quite high now; contributes to traffic",
+      "timeline": null
+    },
+    {
+      "channel": "App Store",
+      "what_they_did": "Listed product on app store where people search for tools",
+      "actual_message_or_post": null,
+      "result": "App store itself brings in traffic; people searching for the tools discover it",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Hiring many developers who weren't very good",
+      "how_long_wasted": null,
+      "why_it_failed": "They didn't know what they were doing when hiring and couldn't evaluate talent properly",
+      "the_moment_they_knew": "When every time they made a good hire, the boat lifted for everyone, they realized most hires had been poor"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "13-14K MRR at the time of co-founder buyout in January",
+      "250K MRR by June (approximately 9 months after starting)",
+      "YouTube/short form/paid ads = 60-65% of total traffic",
+      "1 million YouTube subscribers before pivoting",
+      "100 million impressions on viral Lamborghini tweet on Twitter alone",
+      "Team of 10+ people"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I didn't want to do it anymore. I basically just went ghost on the internet.",
+      "context": "Explaining why he stopped making YouTube content despite having nearly 1 million subscribers",
+      "useful_for": "Mindset section about leaving comfort to build something real"
+    },
+    {
+      "quote": "I really wanted to break that chain and build a real SAS company the hard way.",
+      "context": "Describing his motivation to build without using his personal brand",
+      "useful_for": "Strategic decision-making section about sustainable business models"
+    },
+    {
+      "quote": "Anything I did would make money but I didn't feel so aligned with my internet personality.",
+      "context": "Explaining the cons of being an influencer despite financial success",
+      "useful_for": "Mindset section about authenticity and misalignment"
+    },
+    {
+      "quote": "You could do it with an audience. You could do it without. But audience makes everything way easier.",
+      "context": "Answering whether audience matters for building software",
+      "useful_for": "Marketing strategy section acknowledging audience benefits while proving it's not essential"
+    },
+    {
+      "quote": "You're going from applause to straight performance. You have to be straight competent.",
+      "context": "Explaining the cons of building without a large audience",
+      "useful_for": "Challenges section for bootstrapped product builders"
+    },
+    {
+      "quote": "The pro is that it's way more fulfilling and you have genuine freedom.",
+      "context": "Contrasting benefits of product business versus audience-dependent business",
+      "useful_for": "Mindset section about long-term fulfillment"
+    },
+    {
+      "quote": "I bet everything on myself. Lock in and do it one thing at a time.",
+      "context": "Note he wrote on January 6th when buying out co-founder at 13-14K MRR",
+      "useful_for": "Decisive action and commitment section"
+    },
+    {
+      "quote": "Failure is normal. The most successful people are the most successful failures.",
+      "context": "Advice to young founders about perseverance",
+      "useful_for": "Resilience and failure section"
+    },
+    {
+      "quote": "Never compare yourself to others. Just compare yourself to yourself.",
+      "context": "Advice about avoiding comparison trap while building",
+      "useful_for": "Mindset and emotional section"
+    },
+    {
+      "quote": "How am I going to make money if I don't monetize attention? It was a burn the boats moment.",
+      "context": "Describing the fear and commitment required to abandon his YouTube income",
+      "useful_for": "Moment of doubt and risk section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": null,
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "January 6th when he bought out his co-founder for a lot of money at 13-14K MRR, described as 'extremely scary'",
+    "what_almost_made_them_quit": "The question 'How am I going to make money if I don't monetize attention?' when deciding to stop making YouTube content",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Bet everything on himself and wrote specific revenue targets; the compounding effect of his previous skills and network",
+    "counterintuitive_insight": "That having a million-subscriber audience actually made building an authentic product business harder because people expected him to leverage it; proving he could build a real business detached from his face was more fulfilling and valuable long-term than leveraging his existing audience"
+  },
+  "_meta": {
+    "source_file": "I Quit YouTube & Built a $1M App (Without My Audience).txt",
+    "extracted_at": "2026-04-04 22:47:00",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5309,
+    "output_tokens": 2085,
+    "estimated_cost_usd": 0.012587
+  }
+}

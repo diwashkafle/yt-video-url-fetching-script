@@ -1,0 +1,151 @@
+{
+  "founder_name": "Jack Sweeney and Nick Sweeney",
+  "product_name": "Coherence",
+  "product_category": "Mobile app for nervous system regulation and breathwork",
+  "revenue_stage": "$85,000 in 8 months, averaging $11,000/month, peak month $22,000",
+  "distribution_tactics": [
+    {
+      "channel": "X (Twitter)",
+      "what_they_did": "Posted threads on spiritual esoteric topics and breath work. Used X as an idea validation battleground to see which content would get traction before building the app.",
+      "actual_message_or_post": "Posted about vortex breath, framed with polarizing hook: 'Do you want to know something that they don't want you to know?'",
+      "result": "One viral vortex breath tweet sparked the app idea. The series created around it eventually got around 8 million views across all platforms",
+      "timeline": "Tweet posted, went viral next morning with a million views the next day"
+    },
+    {
+      "channel": "Instagram Reels",
+      "what_they_did": "Took X posts that performed well and created short-form video scripts based on them. Replicated successful X content as Instagram Reels.",
+      "actual_message_or_post": null,
+      "result": "Validated which content resonated with audience before building app",
+      "timeline": null
+    },
+    {
+      "channel": "TikTok",
+      "what_they_did": "Replicated Instagram Reels content to TikTok to further validate content performance across platforms.",
+      "actual_message_or_post": null,
+      "result": "Used to identify patterns in what content worked",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube",
+      "what_they_did": "Moved successful short-form content upstream to longer YouTube videos for more in-depth content distribution.",
+      "actual_message_or_post": null,
+      "result": "Extended reach with longer-form content",
+      "timeline": null
+    },
+    {
+      "channel": "Content batching and bulk filming",
+      "what_they_did": "Filmed 30-60 videos in bulk with efficient production: 'hook, film, done, another one film, done' to have two months worth of content ready.",
+      "actual_message_or_post": null,
+      "result": "Maintained consistent posting schedule without daily filming burden",
+      "timeline": "Two months worth of content produced at once"
+    },
+    {
+      "channel": "Paid social amplification",
+      "what_they_did": "Identified winning content pieces from organic posting and amplified them with paid advertising budget (Meta ads/Spark money).",
+      "actual_message_or_post": null,
+      "result": "Validated which content was worth paying to amplify",
+      "timeline": null
+    },
+    {
+      "channel": "Influencer partnerships",
+      "what_they_did": "Started partnerships with influencers to expand reach beyond organic channels.",
+      "actual_message_or_post": null,
+      "result": "Just beginning this channel, spending 1-2K monthly",
+      "timeline": "Recently started"
+    },
+    {
+      "channel": "Daily posting",
+      "what_they_did": "Jack posted 'like a madman every single day' as the face of the brand to maximize organic reach.",
+      "actual_message_or_post": null,
+      "result": "Maximized visibility and audience growth",
+      "timeline": "Ongoing daily cadence"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First couple of web apps built with no-code tools",
+      "how_long_wasted": null,
+      "why_it_failed": "Jack's background in content didn't translate to successful product validation; he wasn't validating demand first",
+      "the_moment_they_knew": "The apps 'totally flopped' but he kept iterating"
+    },
+    {
+      "what_failed": "Initial vortex breath video that Jack thought was bad",
+      "how_long_wasted": null,
+      "why_it_failed": "Jack's own judgment about content quality was wrong; he didn't trust the market",
+      "the_moment_they_knew": "Filmed it three times because he thought it was bad, but next day it had a million views"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "15,000 downloads",
+      "2,000+ paid users",
+      "$85,000 total revenue in 8 months",
+      "$11,000 average monthly revenue",
+      "$22,000 peak month revenue",
+      "8 million views on one viral content piece across all platforms",
+      "1 million views in single day for vortex breath tweet",
+      "Operating at 50% profit margin",
+      "Monthly operating costs: $5,000-$6,000"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Content before product. We started with the content first.",
+      "context": "Explaining their strategy of validating ideas through content before building the app",
+      "useful_for": "Validation and pre-launch strategy section"
+    },
+    {
+      "quote": "I didn't actually write a single line of code in this entire codebase.",
+      "context": "Jack explaining how they built the app using AI coding tools without technical knowledge",
+      "useful_for": "Building with AI tools and non-technical founder strategy"
+    },
+    {
+      "quote": "We use X as sort of this idea battleground.",
+      "context": "Describing how they used Twitter to test content before building features",
+      "useful_for": "Validation and market research tactics"
+    },
+    {
+      "quote": "With software, you have a lot of leverage. So find a technical co-founder, write the software, ship it.",
+      "context": "Advice for others trying to build similar businesses",
+      "useful_for": "Founder collaboration and execution playbook"
+    },
+    {
+      "quote": "Keep meditating. It's a very high leverage activity even though it doesn't look like it.",
+      "context": "Final advice about building sustainable habits while building a business",
+      "useful_for": "Founder mindset and sustainability"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "People wanting to regulate their nervous system, relax, focus, and sleep better through breathing techniques",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Monthly: $10/month. Yearly: $40/year. 3-day free trial on yearly plan.",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Offered 3-day free trial on yearly plan to reduce friction"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Nick's transformation from injury and being unable to walk to full recovery through breathwork kept him motivated to help others at scale",
+    "counterintuitive_insight": "Jack thought his vortex breath video was bad quality and filmed it three times because he doubted it, but it became their breakthrough viral moment with a million views next day"
+  },
+  "_meta": {
+    "source_file": "Our Mobile App Made $85K in 8 months.txt",
+    "extracted_at": "2026-04-04 22:55:20",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4180,
+    "output_tokens": 1929,
+    "estimated_cost_usd": 0.01106
+  }
+}

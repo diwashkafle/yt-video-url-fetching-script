@@ -1,0 +1,116 @@
+{
+  "founder_name": "Adrian",
+  "product_name": "Scraping API / Web Scraping API",
+  "product_category": "SaaS API / Developer Tools",
+  "revenue_stage": "$20,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Posted content about scraping and web scraping projects. When someone launched a video about scraping social media, commented with a free credits offer.",
+      "actual_message_or_post": "Hey, I'll give you 10K free credits if you'll try my API.",
+      "result": "Organic customer acquisition and brand visibility",
+      "timeline": null
+    },
+    {
+      "channel": "Twitter Direct Engagement",
+      "what_they_did": "A Twitter follower DM'd Adrian about a listing on Micro Acquire for a scraping API. Adrian had previously built a social media product, so the follower thought he'd be interested.",
+      "actual_message_or_post": null,
+      "result": "Led to the discovery and inspiration for building the current API",
+      "timeline": null
+    },
+    {
+      "channel": "Organic/Accidental First Customer",
+      "what_they_did": "Adrian scraped a company's site and posted about it on Twitter. The CTO of that company commented on the post.",
+      "actual_message_or_post": null,
+      "result": "First customer acquired completely by accident",
+      "timeline": "A few weeks after launch"
+    },
+    {
+      "channel": "Direct Twitter Presence",
+      "what_they_did": "Hung out on Twitter regularly where people saw content and built familiarity with Adrian and the product.",
+      "actual_message_or_post": null,
+      "result": "12 paying customers generating majority of MRR",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Previous business attempts and products before the scraping API",
+      "how_long_wasted": "Multiple years of freelancing and course building before finding traction",
+      "why_it_failed": "Adrian didn't stick with one thing and got distracted with other projects",
+      "the_moment_they_knew": "When he realized he needed to focus and stop bouncing around ideas"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "A few weeks after launch",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "600 total customers who have paid (not necessarily recurring)",
+      "20 million API requests per month",
+      "12 customers generating majority of $20K MRR",
+      "80% profit margin",
+      "$1,500/month spent on proxies",
+      "$500/month developer in Philippines for monitoring",
+      "$400/month server costs",
+      "Three payment plans: $10 for 5,000 credits, $50 for 25,000 credits, $500 for 500,000 credits"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If something is working, you have a moral obligation to copy it.",
+      "context": "Discussing his philosophy on finding business ideas by copying successful models",
+      "useful_for": "Idea validation and mindset section"
+    },
+    {
+      "quote": "I had been studying scraping for 3 years. So I had already kind of built those APIs that were hosted on this website.",
+      "context": "Explaining why he had confidence he could replicate the scraping API",
+      "useful_for": "Skill-market fit and founder expertise section"
+    },
+    {
+      "quote": "Stop bouncing around ideas and just pick one thing. Do it every single day.",
+      "context": "Final advice to viewers about startup success",
+      "useful_for": "Mindset and focus section"
+    },
+    {
+      "quote": "You don't have to have a lot of customers to have a decent MRR because of a scraping API.",
+      "context": "Discussing business model advantages",
+      "useful_for": "Business model and metrics section"
+    },
+    {
+      "quote": "We scrape so you don't have to. We handle all the infrastructure, proxy rotation, etc.",
+      "context": "Explaining the core value proposition",
+      "useful_for": "Value prop and messaging section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "The CTO of a company whose site Adrian had scraped. Adrian posted about the scrape on Twitter and the CTO commented.",
+    "exact_pain_being_solved": "Scraping social media is a pain. Developers need easy access to social media data without handling infrastructure, proxy rotation, and the complexity of building scrapers themselves.",
+    "trigger_event": "Adrian posted a demonstration of scraping a company's site on Twitter, which caught the CTO's attention",
+    "what_they_were_using_before": "Manual scraping or building their own scrapers; other scrapers that break frequently"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Credit-based model: $10 for 5,000 credits, $50 for 25,000 credits, $500 for 500,000 credits",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Free credits offered as a promotional tactic to get people to try the API (10K free credits offered to launch video creators)"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Knowing that the original business model was already validated and making $30K MRR gave Adrian confidence that execution was the main variable",
+    "counterintuitive_insight": "You don't need to come up with a genius original idea. You can copy a proven business model and succeed by executing better and focusing on customer acquisition methods that play to your strengths."
+  },
+  "_meta": {
+    "source_file": "I Found a Business for Sale and Rebuilt It Into $20K-Month.txt",
+    "extracted_at": "2026-04-04 22:38:12",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4406,
+    "output_tokens": 1538,
+    "estimated_cost_usd": 0.009677
+  }
+}

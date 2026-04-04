@@ -1,0 +1,139 @@
+{
+  "founder_name": "Jonathan Fishner",
+  "product_name": "ChartDB",
+  "product_category": "Database visualization tool for developers",
+  "revenue_stage": "$9,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Hacker News",
+      "what_they_did": "Developed ChartDB for three weeks, prepared a launch, chose a day to submit to Hacker News",
+      "actual_message_or_post": null,
+      "result": "Got to front page, thousands of engineers landed on product in one day",
+      "timeline": "3 weeks of development before launch"
+    },
+    {
+      "channel": "GitHub",
+      "what_they_did": "Released ChartDB as open source on GitHub, made it free to download and use locally",
+      "actual_message_or_post": null,
+      "result": "Reached 21,000 stars on GitHub, 250,000 developers using the product annually",
+      "timeline": "Launched 16 months before interview"
+    },
+    {
+      "channel": "Reddit",
+      "what_they_did": "Shared ChartDB in relevant subreddits like r/self-hosted where developers already hang out",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Internal team sharing",
+      "what_they_did": "Let developers share ChartDB within their internal teams organically",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial database client with AI integration idea",
+      "how_long_wasted": null,
+      "why_it_failed": "People did not adopt it because it required providing database credentials and installing software on their machine, creating trust and friction barriers",
+      "the_moment_they_knew": "When they realized engineers would not provide credentials and install software without credibility and trust from them"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "21,000 GitHub stars",
+      "250,000 developers using product annually",
+      "$9,000 MRR",
+      "$9,400 annual revenue mentioned",
+      "3 weeks development before Hacker News launch",
+      "16 months from launch to interview"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I built this app specifically for developers.",
+      "context": "Explaining how he focused on a specific persona instead of building for everyone",
+      "useful_for": "Target audience and niche selection strategy"
+    },
+    {
+      "quote": "Reducing that friction really helped to provide engagement from developers.",
+      "context": "Discussing why ChartDB worked when the previous AI idea failed",
+      "useful_for": "Product-market fit and friction reduction principles"
+    },
+    {
+      "quote": "Developers really appreciate open source because they can test it with no sign up.",
+      "context": "Explaining what worked about the Hacker News launch",
+      "useful_for": "Developer marketing and distribution strategy"
+    },
+    {
+      "quote": "If you provide something unique they never saw before, they will provide appreciation.",
+      "context": "Key to getting upvotes and reaching Hacker News homepage",
+      "useful_for": "Product differentiation and launch strategy"
+    },
+    {
+      "quote": "Be the user or ideally it's for yourself.",
+      "context": "First step in his five-step playbook for finding developer tool ideas",
+      "useful_for": "Idea validation and product-market fit"
+    },
+    {
+      "quote": "Design for constraint not for ideal every persona have their constraints.",
+      "context": "Step two of his developer tools playbook",
+      "useful_for": "Product design strategy for specific personas"
+    },
+    {
+      "quote": "Start with a wedge and not from the full vision.",
+      "context": "Step three of his playbook emphasizing iteration",
+      "useful_for": "MVP strategy and iterative product development"
+    },
+    {
+      "quote": "Monetization should not be a guess and should be response to behavior.",
+      "context": "Step four explaining how they discovered pricing",
+      "useful_for": "Monetization strategy and pricing evolution"
+    },
+    {
+      "quote": "Pick the persona and remove aggressively all the friction.",
+      "context": "His final takeaway on the core success strategy",
+      "useful_for": "Product strategy and user experience optimization"
+    },
+    {
+      "quote": "Double down on what you really feel it's working and ignore everything else.",
+      "context": "Advice to his younger self about focus",
+      "useful_for": "Focus and prioritization principles"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Developers wanted to visualize their database schema and relationships in a visual, interactive way",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with free open source product. When people wanted to work with their teams and needed real-time collaboration, they added a paid cloud version that's the hosted version where they monetize",
+    "free_tier_decision": "Yes. Released free open source self-hosted version. Developers find it on GitHub and use it free. When they need team features, they upgrade to paid cloud version"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": null,
+    "counterintuitive_insight": "A tiny, niche idea focused on one specific value (database visualization) can become a profitable $9K MRR business, contradicting the belief that you need a huge idea to make money"
+  },
+  "_meta": {
+    "source_file": "I Built a Niche App to $9K MRR.txt",
+    "extracted_at": "2026-04-04 22:37:21",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4854,
+    "output_tokens": 1585,
+    "estimated_cost_usd": 0.010223
+  }
+}

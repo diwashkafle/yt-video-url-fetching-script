@@ -1,0 +1,131 @@
+{
+  "founder_name": "Andy Cloak",
+  "product_name": "Data Fetcher",
+  "product_category": "Airtable Extension / SaaS",
+  "revenue_stage": "$23,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Airtable Marketplace",
+      "what_they_did": "Built product on Airtable's marketplace early when it was newly launched, leveraging the platform's built-in distribution to qualified users",
+      "actual_message_or_post": null,
+      "result": "First customer within a few days of launch; steady stream of qualified leads from marketplace",
+      "timeline": "First customer after a few days"
+    },
+    {
+      "channel": "Content Marketing - Blog Posts",
+      "what_they_did": "Identified recurring use cases and APIs that customers wanted to connect, then wrote blog posts targeting those specific integrations",
+      "actual_message_or_post": null,
+      "result": "Drove growth to 1K MRR after a few months",
+      "timeline": "A few months to reach 1K MRR"
+    },
+    {
+      "channel": "Content Marketing - YouTube Videos",
+      "what_they_did": "Created YouTube videos covering the most popular integrations and use cases",
+      "actual_message_or_post": null,
+      "result": "Contributed to driving growth alongside blog posts",
+      "timeline": "Ongoing throughout growth to 3K MRR within a year"
+    },
+    {
+      "channel": "Product-Led Growth - No Code Integrations",
+      "what_they_did": "Built no-code integrations to make Data Fetcher accessible to less technical users, lowering barrier to entry",
+      "actual_message_or_post": null,
+      "result": "Drove growth from 3K MRR to 10K MRR",
+      "timeline": "After first year, continued through second year"
+    },
+    {
+      "channel": "Customer Feedback Loop",
+      "what_they_did": "Continuously talked to customers, gathered feedback, and built requested features; then told people about improvements through content",
+      "actual_message_or_post": null,
+      "result": "Rinse and repeat cycle that drove from 10K to 20K MRR after 3 years total",
+      "timeline": "3 years to reach 20K MRR"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Multiple side business launches",
+      "how_long_wasted": "6 months total across several attempts",
+      "why_it_failed": "Growth had slowed on main product and he was getting bored and losing motivation, but he blamed platform risk or market saturation",
+      "the_moment_they_knew": "After analyzing pattern, realized the real issue was his own distraction when main product's growth plateaued"
+    },
+    {
+      "what_failed": "Skipping user testing early on",
+      "how_long_wasted": "Almost an entire year",
+      "why_it_failed": "Never spoke to people using the product to understand their actual experience",
+      "the_moment_they_knew": "One afternoon of proper user testing revealed UX issues that when solved increased revenue, usage, and everything almost overnight"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "A few days",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "600 paying customers at time of interview",
+      "$23,000 MRR",
+      "1K MRR after a few months",
+      "3K MRR after a year",
+      "10K MRR after first year",
+      "20K MRR after 3 years",
+      "85% profit margin",
+      "$2,500/month hosting costs",
+      "$1,000/month SaaS tool costs",
+      "$150/month coworking"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Being on the marketplace, especially early on a growing platform, you've got this steady stream of super qualified leads.",
+      "context": "Discussing benefits of building on platforms like Airtable",
+      "useful_for": "Distribution strategy section - marketplace advantage"
+    },
+    {
+      "quote": "It's in this perfect indie hacker opportunity space where it just sits in that sweet spot.",
+      "context": "Describing why building on Airtable vs building independently was ideal",
+      "useful_for": "Platform selection and strategy section"
+    },
+    {
+      "quote": "The biggest lesson has been the power of focus over chasing shiny objects.",
+      "context": "Reflecting on lessons learned after building successful business",
+      "useful_for": "Mindset and discipline section"
+    },
+    {
+      "quote": "Do proper user testing. Do it early and do it often.",
+      "context": "Advice to younger self about biggest mistake",
+      "useful_for": "Product development and customer insight section"
+    },
+    {
+      "quote": "You learn why they actually like your tool over other tools.",
+      "context": "Explaining value of user testing",
+      "useful_for": "Product positioning section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Users on Airtable platform discovering the extension through marketplace",
+    "exact_pain_being_solved": "Manually pulling data from other platforms into Airtable database; desire to automate and schedule this data connection",
+    "trigger_event": "Searching Airtable marketplace for extensions; seeing need expressed in Airtable forums",
+    "what_they_were_using_before": "Manual data pulling/copy-pasting into Airtable; using Airtable scripting or no-code imports separately"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Multiple times when growth slowed on the main product",
+    "what_almost_made_them_quit": "Growth plateau on Data Fetcher causing boredom and motivation loss, leading him to chase side projects",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Using Claude AI as a business coach for accountability when tempted to launch new projects; this artificial co-founder relationship kept him focused",
+    "counterintuitive_insight": "Realized he wasn't actually losing motivation due to platform risk or market saturation, but because growth had slowed and he was personally bored - the issue was his own discipline, not external factors"
+  },
+  "_meta": {
+    "source_file": "How I Built It: $23K-month micro-saas.txt",
+    "extracted_at": "2026-04-04 22:23:29",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4134,
+    "output_tokens": 1701,
+    "estimated_cost_usd": 0.010111
+  }
+}

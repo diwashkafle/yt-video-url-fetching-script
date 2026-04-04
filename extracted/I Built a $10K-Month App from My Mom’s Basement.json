@@ -1,0 +1,184 @@
+{
+  "founder_name": "Jack Ficks",
+  "product_name": "Curiosity Quench and PostBridge",
+  "product_category": "Mobile app (Curiosity Quench) and SaaS web application (PostBridge)",
+  "revenue_stage": "$10,000 MRR combined ($3,000 MRR from Curiosity Quench, $7,000 MRR from PostBridge)",
+  "distribution_tactics": [
+    {
+      "channel": "TikTok organic content",
+      "what_they_did": "Created a repeating 6-second 2x2 image template with caption. Posted the same template 300+ times across accounts with intentional mistakes in the pinned comment to drive engagement (e.g., mixing up astrology and astronomy). Used pinned comment as call to action: 'go download and try our app.'",
+      "actual_message_or_post": "Go download and try our app",
+      "result": "60,000-70,000 signups generated, hundreds of millions of views",
+      "timeline": "Ongoing over 1 year, 1 hour per day marketing"
+    },
+    {
+      "channel": "Instagram organic content",
+      "what_they_did": "Ran three separate Instagram accounts to spread videos 3-4 hours apart to avoid algorithm spam detection. Used different videos with different metadata on each account. Applied same 6-second 2x2 template format.",
+      "actual_message_or_post": null,
+      "result": "Contributed to overall user acquisition across platforms",
+      "timeline": "Ongoing, 1 hour per day"
+    },
+    {
+      "channel": "Twitter/X building in public",
+      "what_they_did": "Posted 300 videos sharing the actual things being built rather than aphorisms or quotes. Focused on tangible outputs and honest documentation of the journey.",
+      "actual_message_or_post": null,
+      "result": "Built personal brand and credibility",
+      "timeline": "300 posts over the year"
+    },
+    {
+      "channel": "Account warm-up strategy",
+      "what_they_did": "Before posting, scrolled TikTok and Instagram for 15 minutes per day for 2 days to warm up accounts so algorithms wouldn't flag as bot. Saved viral videos for reference. Commented and followed people in niche during this period.",
+      "actual_message_or_post": null,
+      "result": "Avoided algorithm suppression, enabled organic reach",
+      "timeline": "2 days at 15 minutes per day before launch"
+    },
+    {
+      "channel": "Content template creation and batching",
+      "what_they_did": "Used CapCut to create video templates. Initially copied and pasted templates manually, then built template creator directly into PostBridge SaaS to automate the process. Posted daily rather than batching weeks in advance to iterate faster and test new formats.",
+      "actual_message_or_post": null,
+      "result": "Faster iteration, quicker identification of winning formats",
+      "timeline": "1 hour per day ongoing"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Building products without solving a painful problem",
+      "how_long_wasted": null,
+      "why_it_failed": "Most people overcomplicate building profitable apps by not targeting a painful enough problem",
+      "the_moment_they_knew": "Realized through building Curiosity Quench and PostBridge that solving his own problems was the only successful approach"
+    },
+    {
+      "what_failed": "Initial attempts at building Curiosity Quench",
+      "how_long_wasted": "4 months",
+      "why_it_failed": "Was learning to code at the time; everything broke repeatedly",
+      "the_moment_they_knew": "Had to keep putting errors into ChatGPT and iterating until finding a working product"
+    },
+    {
+      "what_failed": "Various business ideas before landing on apps",
+      "how_long_wasted": "3 years of experiments",
+      "why_it_failed": "Making a book, selling t-shirts, crypto YouTube channel - none scaled to the target revenue",
+      "the_moment_they_knew": "Eventually landed on learning to code and building software as the winning path"
+    },
+    {
+      "what_failed": "Slow manual template creation in CapCut",
+      "how_long_wasted": null,
+      "why_it_failed": "Copying and pasting templates became too slow as volume increased",
+      "the_moment_they_knew": "Built template creator directly into PostBridge to automate the process"
+    },
+    {
+      "what_failed": "Batching content far in advance",
+      "how_long_wasted": null,
+      "why_it_failed": "Can't iterate fast enough; same stale content for whole month without knowing if it works",
+      "the_moment_they_knew": "Switched to posting daily to test and iterate new formats faster"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_100_customers": null,
+    "time_to_10_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Curiosity Quench: 100,000+ downloads",
+      "Curiosity Quench: $3,000 MRR",
+      "Curiosity Quench: $60,000 revenue in first year",
+      "PostBridge: $7,000 MRR after 4.5 months",
+      "PostBridge: $40,000 revenue in first 5 months",
+      "TikTok/Instagram templates: 300+ posts created",
+      "Template performance: 60,000-70,000 signups from templates",
+      "Template reach: hundreds of millions of views",
+      "15 initial comments on first Curiosity Quench TikTok saying 'I need this'",
+      "Validation: hundreds of people commenting wanting the product before building"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The biggest reason most people overcomplicate building profitable apps is they're not solving a painful enough problem.",
+      "context": "Explaining why most people fail at app development",
+      "useful_for": "Idea validation and problem selection framework"
+    },
+    {
+      "quote": "The best way to find any good idea is to solve your own problems.",
+      "context": "Explaining how he came up with both Curiosity Quench and PostBridge",
+      "useful_for": "Idea generation and validation section"
+    },
+    {
+      "quote": "I would rather be homeless than work a job.",
+      "context": "Explaining why he dropped out of college and quit McDonald's",
+      "useful_for": "Founder motivation and mindset section"
+    },
+    {
+      "quote": "If I would pay for it, I consider it a lot more valuable and a painful problem.",
+      "context": "His validation process for ideas",
+      "useful_for": "Idea validation methodology"
+    },
+    {
+      "quote": "Milk it till it's dry. That's great advice.",
+      "context": "About doubling down on winning content formats instead of constantly creating new ones",
+      "useful_for": "Content and marketing execution"
+    },
+    {
+      "quote": "The algorithm loves watch time and the easiest way to get 100% to 200% watch time is to make your video 6 seconds long.",
+      "context": "Explaining optimal video length for TikTok/Instagram algorithm",
+      "useful_for": "Content strategy and distribution tactics"
+    },
+    {
+      "quote": "If it's directly an ad, people are going to scroll. It's not going to work.",
+      "context": "Explaining why content must provide value, not be a direct advertisement",
+      "useful_for": "Content creation and marketing messaging"
+    },
+    {
+      "quote": "The easiest way to grow a personal brand is to not grow a personal brand at all.",
+      "context": "Explaining how to gain Twitter followers by building cool things instead of chasing followers",
+      "useful_for": "Personal branding and Twitter growth strategy"
+    },
+    {
+      "quote": "No one really cares. No one cares if you fail or win. They're just scrolling past your post.",
+      "context": "Overcoming fear of failure when building in public",
+      "useful_for": "Founder mindset and overcoming imposter syndrome"
+    },
+    {
+      "quote": "Before you show the paywall, tell them what the problem you're solving is and how you're going to solve it.",
+      "context": "Explaining mobile app onboarding strategy before monetization",
+      "useful_for": "Conversion and monetization strategy"
+    },
+    {
+      "quote": "The biggest thing for me was just making a product that is so useful they need it in their everyday life.",
+      "context": "Explaining retention strategy",
+      "useful_for": "Retention and product-market fit section"
+    },
+    {
+      "quote": "When you're focused you get a lot more done.",
+      "context": "Explaining his use of time-blocking and focus timers (1-2 hour focused work blocks)",
+      "useful_for": "Productivity and execution framework"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Jack's own problem - he was scrolling all day on his phone for a few hours when he woke up",
+    "exact_pain_being_solved": "Scrolling too much on phone without anything great to do instead; need for hobbies to replace phone scrolling",
+    "trigger_event": "Jack personally experienced excessive phone scrolling and couldn't find an app solving it from a different angle",
+    "what_they_were_using_before": "Other hobby/phone reduction apps existed but Jack thought they were not very great"
+  },
+  "pricing": {
+    "launch_price": "Curiosity Quench: $30 per year with 7-day free trial; PostBridge: $9 per month starting plan",
+    "current_price": "Curiosity Quench: $30 per year with 7-day free trial; PostBridge: $9 per month with additional pricing tiers introduced",
+    "pricing_mistakes": null,
+    "pricing_evolution": "PostBridge: experimented with yearly pricing but found 7-day free trial with credit card requirement worked better. Also tested 40% discounts on yearly pricing which drove revenue up.",
+    "free_tier_decision": "Used 7-day free trial (not freemium) for both products. No free version - requires credit card upfront with ability to cancel anytime. This proved more effective for conversion."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Multiple times in the journey wanted to give up or was doubtful of himself",
+    "what_almost_made_them_quit": "Hurdles and obstacles that emerged during building, but kept pushing through",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Realizing that a few months later he would figure out the hurdle if he just kept going",
+    "counterintuitive_insight": "That solving your own problems is the easiest way to make a successful business - both successful ventures were problems he personally had"
+  },
+  "_meta": {
+    "source_file": "I Built a $10K-Month App from My Mom’s Basement.txt",
+    "extracted_at": "2026-04-04 22:35:10",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5695,
+    "output_tokens": 2798,
+    "estimated_cost_usd": 0.015748
+  }
+}

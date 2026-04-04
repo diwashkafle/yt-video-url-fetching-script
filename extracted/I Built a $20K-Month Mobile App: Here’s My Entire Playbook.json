@@ -1,0 +1,175 @@
+{
+  "founder_name": "Mal Baron",
+  "product_name": "Prayer Lock",
+  "product_category": "Christian mobile app / Phone blocking app",
+  "revenue_stage": "$21,000 MRR (December), $15,000 MRR (previous month), $10,000 MRR (October)",
+  "distribution_tactics": [
+    {
+      "channel": "TikTok organic content",
+      "what_they_did": "Posted 40 times a day across 12 different accounts testing various formats. After 40 posts, found that GC girl reaction videos with app demo worked best. Started posting twice a day on wife's account with reactions to the app. Continued to spam this working format on both TikTok and Instagram.",
+      "actual_message_or_post": null,
+      "result": "10K views per day from wife's account alone, which converted to 200-300 downloads per day. Generated first $1K per month in revenue.",
+      "timeline": "40 posts before finding working hook, then continued posting twice daily"
+    },
+    {
+      "channel": "TikTok organic content - second creator",
+      "what_they_did": "Hired another UGC creator to replicate the successful reaction video format on TikTok and Instagram. Worked to get her account established and posting the same format.",
+      "actual_message_or_post": null,
+      "result": "Took 14 days to crack one video that organically got 20K views. Combined with wife's account, generated $1.5K in July and $2.4K in August.",
+      "timeline": "14 days to get first high-performing video"
+    },
+    {
+      "channel": "Influencer partnership",
+      "what_they_did": "Hired an influencer to promote Prayer Lock.",
+      "actual_message_or_post": null,
+      "result": "The campaign flopped and did not generate expected results.",
+      "timeline": null
+    },
+    {
+      "channel": "Meta (Facebook/Instagram) paid ads",
+      "what_they_did": "Started paid ads campaign on Meta. Initially optimized for downloads instead of trials with bad onboarding. Then upgraded onboarding from 5 minutes to 15 minutes. Started with $20 per day spend targeting US location.",
+      "actual_message_or_post": null,
+      "result": "Initial results were decent at $10 per trial started. After onboarding improvement, organic conversion rate more than 3x'd without paid ads.",
+      "timeline": null
+    },
+    {
+      "channel": "TikTok Spark Ads",
+      "what_they_did": "Created super broad campaign with no audience controls, only specified US location. Inserted top UGC girl reaction videos from organic content. Started with $20 per day. Later discovered a 15-year-old UGC creator (Matthew) whose videos performed exceptionally well. Applied Spark Ads to his videos which consistently got 10K+ views organically.",
+      "actual_message_or_post": null,
+      "result": "Initially got $4 per trial started (yearly subscription $49.99). With Matthew's videos, got $3 per trial started. Threw $4,000 into October ads reaching $10K revenue. Threw additional $6K in November reaching $15K. By December closed at $20K with plans for $40K in January.",
+      "timeline": "October to December progression"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Adult content AI app",
+      "how_long_wasted": null,
+      "why_it_failed": "Founder felt disgusted and disappointed with himself after completing it",
+      "the_moment_they_knew": "Upon finishing the app, realized it was not aligned with his values"
+    },
+    {
+      "what_failed": "Three months of various app ideas in Christian space",
+      "how_long_wasted": "3 months",
+      "why_it_failed": "Apps that nobody wanted",
+      "the_moment_they_knew": "After 3 months of building, realized he was building things with no market demand"
+    },
+    {
+      "what_failed": "First paid ads campaign on Meta",
+      "how_long_wasted": null,
+      "why_it_failed": "Optimized for downloads instead of trials and had bad onboarding (5 minutes was too short)",
+      "the_moment_they_knew": "Results were not respectable compared to what he'd later achieve"
+    },
+    {
+      "what_failed": "Influencer partnership",
+      "how_long_wasted": null,
+      "why_it_failed": "No specific explanation given",
+      "the_moment_they_knew": "Campaign flopped with no expected results"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "43% download to trial conversion rate. 10% download to trial conversion rate was minimum target for paid ads. Organic conversion rate more than 3x'd after onboarding improvement. 12% review rate (6.7K ratings from under 60K downloads).",
+    "reply_rates": null,
+    "other_metrics": [
+      "58,000 total downloads",
+      "6,700 ratings",
+      "4.9 star rating",
+      "200-300 downloads per day from wife's organic account",
+      "10K views per day organically from wife's account",
+      "20K views organically for second creator's top video",
+      "$23.60 proceeds per paying user",
+      "$41,000 total proceeds",
+      "Ranked #22 in reference category (November)",
+      "$4 per trial started with initial TikTok Spark Ads",
+      "$3 per trial started with Matthew's videos",
+      "10K+ views per video consistently with Matthew",
+      "$1.88 cost per trial in December",
+      "$360 per day ad spend in December",
+      "$9,000 spent in December to make $20,000 revenue",
+      "50% month-over-month growth rate",
+      "Projected $40K for January"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Do not design any mock-ups. Instead, study the best apps in your niche.",
+      "context": "Tips for building apps with AI in 2026",
+      "useful_for": "Product development and design strategy section"
+    },
+    {
+      "quote": "Do not try to oneshot your apps. AI isn't there yet where you can just say make me a mobile app.",
+      "context": "Advice on using AI tools effectively for app building",
+      "useful_for": "Technical execution and AI tool usage"
+    },
+    {
+      "quote": "Authentication honestly isn't even needed for modern apps. I don't have authentication or database and I'm printing money.",
+      "context": "Discussing technical decisions to reduce friction and costs",
+      "useful_for": "Product development and cost optimization"
+    },
+    {
+      "quote": "When you start seeing that a format starts to work, put all your energies into that.",
+      "context": "Marketing strategy after testing many formats",
+      "useful_for": "Growth and distribution strategy"
+    },
+    {
+      "quote": "I haven't touched my app in over 3 months now. Just copy the working formats in your niche.",
+      "context": "Emphasis on distribution over product iteration",
+      "useful_for": "Growth priorities and playbook section"
+    },
+    {
+      "quote": "Improve an already successful app. Add your personality. Copy others distribution strategies.",
+      "context": "Advice for founders starting their first app",
+      "useful_for": "Idea validation and getting started"
+    },
+    {
+      "quote": "The key is in simplicity and actually adding value to your users.",
+      "context": "Discussing why a simple app can make significant revenue",
+      "useful_for": "Product strategy and value proposition"
+    },
+    {
+      "quote": "I wasted years building stuff nobody wanted because I didn't have so much to learn.",
+      "context": "Reflective advice to younger self",
+      "useful_for": "Mindset and learning approach"
+    },
+    {
+      "quote": "Look for niches with apps doing over 50K a month. Find an app you like and improve it substantially.",
+      "context": "First steps of his ideal startup playbook",
+      "useful_for": "Idea selection and validation"
+    },
+    {
+      "quote": "Set that as your limit to code in less than 2 weeks because otherwise you'd want to improve the product.",
+      "context": "Advice on shipping quickly to avoid perfectionism",
+      "useful_for": "Execution and avoiding analysis paralysis"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Unknown - not specified in transcript",
+    "exact_pain_being_solved": "Users want to spend more time praying and less time distracted by their phones. The app blocks phone access until user completes a prayer.",
+    "trigger_event": "Desire to reconnect with faith and reduce phone addiction in the Christian community",
+    "what_they_were_using_before": "Praycreen (competitor app) that did the same thing but with worse design, features, and distribution execution"
+  },
+  "pricing": {
+    "launch_price": "$49.99 per year or $9.99 per week",
+    "current_price": "$49.99 per year or $9.99 per week",
+    "pricing_mistakes": null,
+    "pricing_evolution": "No changes mentioned - same pricing since launch",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "January 2025 when he completed an adult content AI app",
+    "what_almost_made_them_quit": "Feeling completely disgusted and disappointed with himself for building adult content app, prompting a pivot to Christian space",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Finding the Prayer Lock concept and realizing he could execute it better than competitors like Praycreen",
+    "counterintuitive_insight": "That simplicity combined with value creation can drive significant revenue. A super simple app with just phone blocking and AI-generated prayers makes $20K+ monthly. Also that distribution and user acquisition matter far more than product improvement - he hasn't touched the app in 3 months."
+  },
+  "_meta": {
+    "source_file": "I Built a $20K-Month Mobile App: Here’s My Entire Playbook.txt",
+    "extracted_at": "2026-04-04 22:37:07",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5832,
+    "output_tokens": 2580,
+    "estimated_cost_usd": 0.014986
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "founder_name": "Loick",
+  "product_name": "Infuspy, Mania, Drop Magic",
+  "product_category": "SaaS for e-commerce",
+  "revenue_stage": "Drop Magic: $45K MRR within 4 months; Mania: $750K MRR within 2 years; Infuspy: $20K MRR in 2 months",
+  "distribution_tactics": [
+    {
+      "channel": "YouTube creators as promoters and co-founders",
+      "what_they_did": "Step 1: Go on YouTube, type keywords related to product, analyze competitor videos to see which creators they work with and what topics they cover. Step 2: Evaluate creators based on engagement rate (should be over 10%) and minimum 100 comments per video. Check how long creator has worked with brands - look for creators who worked with brands at least 3 times (not one-off deals). Step 3: Run 7 email campaigns with different marketing angles, blast them on Instagram and Twitter. Step 4: Make deal with fixed fee plus commission, always lowball initial offer by 30%, offer two packages (one risky with more upfront cost/lower commission, one less risky with lower upfront/higher commission). Test with first video, then scale to 3-4 video packages if numbers are green.",
+      "actual_message_or_post": null,
+      "result": "More than 500 YouTube creators partnering with Mania and Drop Magic; over 60% of new customers come from YouTube",
+      "timeline": "Ongoing partnership model, test first video then commit to multi-video deals"
+    },
+    {
+      "channel": "YouTube co-founder partnerships with creators",
+      "what_they_did": "Recruit successful creators as co-founders with equity instead of cash payments. Creator becomes co-founder, guaranteed to push product through their audience and provide product/marketing insights.",
+      "actual_message_or_post": null,
+      "result": "Baptistan as co-founder of Drop Magic secured 10K MRR guarantee through his audience impact, enabling scaling with other creators and ads",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First SaaS app with no users or revenue",
+      "how_long_wasted": "5 years",
+      "why_it_failed": "Built in the dark without validating product-market fit, shipped tons of features but nobody used the product",
+      "the_moment_they_knew": "When an e-commerce owner came with a specific problem and revealed others had the same problem, realizing the app solved nothing for real customers"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "Over 60% of new customers come from YouTube",
+    "reply_rates": null,
+    "other_metrics": [
+      "Infuspy: $20K MRR in 2 months",
+      "Mania: $750K MRR within 2 years",
+      "Drop Magic: $45K MRR within 4 months",
+      "All three apps reached at least $35K MRR within first month of activity",
+      "Engagement rate threshold: over 10%",
+      "Minimum 100 comments per video for creator evaluation",
+      "Server/compute costs: $100/month",
+      "AI costs: $1.5K/month (offering 5 free AI images per user)",
+      "Margin on Mania: 80%",
+      "Target margin range: 70-80%"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I spent the first 5 years building an app nobody used. Zero users and zero revenue.",
+      "context": "Discussing his early failure before discovering his successful playbook",
+      "useful_for": "Failure and persistence section"
+    },
+    {
+      "quote": "More than 60% of our new customers come from YouTube.",
+      "context": "Explaining why YouTube creators are his primary distribution channel",
+      "useful_for": "Distribution tactics and channel selection"
+    },
+    {
+      "quote": "Just don't get emotionally attached to a project. Use simple deadlines and milestones as the only source of truth.",
+      "context": "Final advice for founders starting out",
+      "useful_for": "Mindset and decision-making framework"
+    },
+    {
+      "quote": "YouTube is just a machine for conversion whereas TikTok is really good for brand awareness but it doesn't convert.",
+      "context": "Comparing platform effectiveness for SaaS customer acquisition",
+      "useful_for": "Channel selection and comparison"
+    },
+    {
+      "quote": "Having a creator in your co-founding team secures 10K MRR because they had this impact.",
+      "context": "Explaining benefits of creator co-founders",
+      "useful_for": "Partnership and distribution tactics"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "An e-commerce owner who came to Loick with a problem",
+    "exact_pain_being_solved": "For Infuspy: finding the best influencers on Instagram and Snapchat to promote e-commerce products. For Mania: detecting product opportunities in the market for drop shippers and e-commerce businesses. For Drop Magic: creating online stores with AI for beginners.",
+    "trigger_event": "An e-commerce owner approached Loick with a specific problem, revealing that others had the same problem",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Drop Magic offers 5 free AI images per user, which generates $1.5K monthly in AI costs"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "5 years building first app with zero users and zero revenue",
+    "what_almost_made_them_quit": "Building in the dark with zero traction, emotional attachment to the product despite no market validation",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Validation from an e-commerce owner problem that resonated with multiple customers",
+    "counterintuitive_insight": "YouTube long-form video drives 60% of customers and converts better than short-form platforms like TikTok; long-form videos maintain conversion value for years and provide repurposing opportunities"
+  },
+  "_meta": {
+    "source_file": "My Apps Failed Until I Discovered This Playbook ($35K-month apps).txt",
+    "extracted_at": "2026-04-04 22:52:35",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4775,
+    "output_tokens": 1635,
+    "estimated_cost_usd": 0.01036
+  }
+}

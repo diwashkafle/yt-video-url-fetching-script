@@ -1,0 +1,117 @@
+{
+  "founder_name": "Pat",
+  "product_name": "Starter Story",
+  "product_category": "Educational/Community Platform",
+  "revenue_stage": "$1.8M annually",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Created a post on relevant subreddits, sorted by top posts to understand what resonates, looked for posts that were secretly showing off a startup, iterated multiple times",
+      "actual_message_or_post": null,
+      "result": "One Reddit post went viral with approximately 400 upvotes, leading to 1,000 email signups and first customers",
+      "timeline": "After a few months of trying to figure out customer acquisition"
+    },
+    {
+      "channel": "YouTube",
+      "what_they_did": "Created consistent video content, built a community around deep work and entrepreneurship, focused on real relationship building with viewers",
+      "actual_message_or_post": null,
+      "result": "100,000 YouTube subscribers, described as the most essential thing in Starter Story's business that changed the company",
+      "timeline": "Ongoing by 2024"
+    },
+    {
+      "channel": "Email Marketing (Clayvio)",
+      "what_they_did": "Built email list of 250,000-300,000 people, implemented welcome sequences with 5 different emails telling a story, set up abandoned checkout email flows with reminder emails and discount offers",
+      "actual_message_or_post": null,
+      "result": "Generates $80,000-$120,000 per month in revenue from email alone",
+      "timeline": null
+    },
+    {
+      "channel": "Loom Video (Product as Content)",
+      "what_they_did": "Recorded a 5-minute Loom video explaining email marketing flows and Clayvio workflows, shared with friend Peter Levels, created Stripe payment link and put video online",
+      "actual_message_or_post": null,
+      "result": "Made $220,000 in one day from pre-orders just from a single 5-minute Loom video",
+      "timeline": "Same day as creation"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial website launch with no customer acquisition strategy",
+      "how_long_wasted": "A few months",
+      "why_it_failed": "Built product first without distribution strategy, assumed it would be a mass success",
+      "the_moment_they_knew": "No one showed up to the website after a few months"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "250,000-300,000 email list subscribers",
+      "$4,000 per month email marketing cost",
+      "$80,000-$120,000 monthly revenue from email",
+      "100,000 YouTube subscribers",
+      "1,000 email signups from single Reddit post",
+      "400 upvotes on viral Reddit post",
+      "$220,000 in one day from Loom video",
+      "$1.8M annual revenue",
+      "Millions of emails sent monthly"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The hard part about Reddit is redditors they hate spam they can smell your solicitation from a mile away",
+      "context": "Discussing how to get first customers on Reddit",
+      "useful_for": "Distribution tactics on Reddit"
+    },
+    {
+      "quote": "Deep work is basically distraction free work",
+      "context": "Explaining how he built his business while working full-time",
+      "useful_for": "Productivity and mindset section"
+    },
+    {
+      "quote": "It doesn't matter what product you build it doesn't matter how good your product is it is about the distribution of your product",
+      "context": "Discussing YouTube's importance to Starter Story",
+      "useful_for": "Distribution strategy and product-market fit"
+    },
+    {
+      "quote": "You can build a billion dollar business from one laptop in one idea",
+      "context": "Discussing the MacBook Pro setup",
+      "useful_for": "Mindset and accessibility of entrepreneurship"
+    },
+    {
+      "quote": "The most important thing is that you do implement some sort of email marketing strategy into your business",
+      "context": "Discussing email marketing and Clayvio",
+      "useful_for": "Distribution and monetization tactics"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": null,
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When initial website launch resulted in no customers after a few months",
+    "what_almost_made_them_quit": "No one showed up to the website despite building the product",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Discovery of deep work methodology, which allowed him to build while working full-time by waking up early, going to Starbucks, blocking distractions, and focusing on hardest scariest tasks",
+    "counterintuitive_insight": "Distribution matters more than product quality. It doesn't matter how good the product is if people don't know about it."
+  },
+  "_meta": {
+    "source_file": "9 Things That Make Me $1.8M-Year.txt",
+    "extracted_at": "2026-04-04 22:16:11",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3673,
+    "output_tokens": 1438,
+    "estimated_cost_usd": 0.00869
+  }
+}

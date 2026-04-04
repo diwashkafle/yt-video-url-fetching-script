@@ -1,0 +1,151 @@
+{
+  "founder_name": "Adam Lidel",
+  "product_name": "Portfolio of mobile apps (50+ apps built)",
+  "product_category": "Mobile Applications / App Portfolio",
+  "revenue_stage": "$50,000-$60,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "YouTube",
+      "what_they_did": "Set up YouTube channel in July to test apps, showcase what works and doesn't work, provide feedback on the channel. Created new paywall and new onboarding flow based on learnings.",
+      "actual_message_or_post": null,
+      "result": "Revenue jumped from $10,000 per month to $50,000 per month. Consistent growth for last couple months at $50,000-$60,000 monthly.",
+      "timeline": "July channel launch to current (multiple months of growth)"
+    },
+    {
+      "channel": "App Store Optimization / Direct App Release",
+      "what_they_did": "Built and released apps directly to app stores. Initially tried building one app per month, then scaled to nine apps in one month with ChatGPT assistance. Portfolio-based approach where multiple apps generate recurring revenue.",
+      "actual_message_or_post": null,
+      "result": "Portfolio of 50+ apps generating combined $50,000-$60,000 MRR recurring revenue without needing to constantly sell individual apps.",
+      "timeline": "2 years of building and selling apps, then evolved to portfolio model"
+    },
+    {
+      "channel": "Direct Sales / App Acquisition",
+      "what_they_did": "One of first successful apps was approached by buyer who offered to purchase it. Sold app for two times annual revenue.",
+      "actual_message_or_post": null,
+      "result": "$224,000 from single app sale, which allowed him to pay back court debt and avoid bankruptcy",
+      "timeline": "During initial app building phase"
+    },
+    {
+      "channel": "Local Services / Lawn Mowing (via Airtasker)",
+      "what_they_did": "Posted lawn mowing services on Airtasker to regain confidence and rebuild after business failure. Mowed lawns 6am-6pm while building apps at night.",
+      "actual_message_or_post": null,
+      "result": "Built confidence back, identified customer pain point (scheduling efficiency) that led to lawn mowing app idea",
+      "timeline": "During recovery phase before app focus"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First lawn mowing app",
+      "how_long_wasted": "6 months to build",
+      "why_it_failed": "Unclear - he had clear use case and customer need but it 'didn't do all that well'",
+      "the_moment_they_knew": "Upon release, app performance was poor despite clear problem it solved"
+    },
+    {
+      "what_failed": "Web design agency business model",
+      "how_long_wasted": "Multiple years of operation until collapse",
+      "why_it_failed": "Competition from Wix and Squarespace eliminated ability to charge $10,000 for websites. Forced to lower prices while working more hours, leading to burnout.",
+      "the_moment_they_knew": "Business 'collapsed pretty much overnight' when platforms made website building commoditized at $10/month"
+    },
+    {
+      "what_failed": "App sale/rebuild business model (selling individual apps)",
+      "how_long_wasted": "2 years of constant building and selling cycle",
+      "why_it_failed": "Unsustainable - required selling app every few months to maintain runway. No recurring revenue base.",
+      "the_moment_they_knew": "Moment at restaurant when couldn't afford a Pepsi Max despite years of work made him realize model was flawed"
+    },
+    {
+      "what_failed": "Shareware business in high school",
+      "how_long_wasted": null,
+      "why_it_failed": "Piracy - people downloaded apps for free instead of paying",
+      "the_moment_they_knew": "Piracy caused revenue to stop flowing from paid software"
+    },
+    {
+      "what_failed": "Building 10 apps in one month with ChatGPT (9x developer challenge)",
+      "how_long_wasted": null,
+      "why_it_failed": "Overambitious goal - only managed 9 apps despite maximum effort",
+      "the_moment_they_knew": "Failed to hit 10 app target despite working 'as hard as I could'"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "First successful app revenue: $11,000/month",
+      "Single app acquisition price: $224,000 (2x annual revenue)",
+      "Web agency peak profit: $300,000/year",
+      "Debt accumulated: $200,000",
+      "Time to debt freedom: Multiple years from $200k debt to 100% debt free",
+      "Apps built: 50+",
+      "Apps sold: Multiple (exact number not specified)",
+      "Revenue jump from YouTube optimization: $10,000 to $50,000/month overnight",
+      "Current MRR: $50,000-$60,000"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I spent 6 months building this lawn mowing app I released it and it didn't actually do all that well",
+      "context": "First app failure despite clear use case",
+      "useful_for": "Failure/Validation section - even obvious problems don't guarantee success"
+    },
+    {
+      "quote": "the best way and the only way I know how to learn something new is simply just to throw myself into and just start building",
+      "context": "His approach to learning after app failure",
+      "useful_for": "Rapid experimentation/learning philosophy"
+    },
+    {
+      "quote": "if you don't have the passion you don't have the creativity and you don't have the drive behind you then it's going to be just as bad as being in debt",
+      "context": "Advice on choosing what to build",
+      "useful_for": "Founder motivation/choosing ideas section"
+    },
+    {
+      "quote": "the money and the revenue flow as a byproduct of that passion as a byproduct of building as a byproduct of creating",
+      "context": "Philosophy on how money follows passion",
+      "useful_for": "Mindset section - revenue is byproduct not primary goal"
+    },
+    {
+      "quote": "I created a new pay wall and I created a new onboarding flow and that turned my revenue from generating $10,000 a month to $50,000 per month pretty much overnight",
+      "context": "YouTube strategy optimization results",
+      "useful_for": "Conversion optimization/onboarding impact"
+    },
+    {
+      "quote": "I'd have to work out where people lived plot it on Google Maps work out the best way to get to all of the clients",
+      "context": "Customer problem that inspired app idea",
+      "useful_for": "Finding problems by living customer's life"
+    },
+    {
+      "quote": "I wanted to give back more to the world than I had taken previously and then learning as I'm doing it",
+      "context": "Motivation during late-night app building while mowing lawns",
+      "useful_for": "Purpose-driven building section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Lawn mowing service professionals who needed to efficiently route multiple jobs during the week",
+    "exact_pain_being_solved": "Scheduling and route optimization - lawn mowers had to write jobs on paper, flip it over for week two, manually determine best route to visit all clients in time-efficient way",
+    "trigger_event": "Adam encountered the problem himself while doing lawn mowing gigs and asking other lawn mowers how they solved it",
+    "what_they_were_using_before": "Paper and pen - writing jobs on one side of paper for week one, other side for week two"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Court date over client refund demand - thought bankruptcy would end his entrepreneurship career",
+    "what_almost_made_them_quit": "Legal judgment threat and inability to pay back client refund would have forced him into 9-to-5 job and ended app building dreams",
+    "what_the_silence_felt_like": "After business collapse: 'very very lonely I'd lost my community I'd lost my family I'd lost my business I'd lost my purpose in life I was at the absolute lowest that I could that that I've ever been'",
+    "what_kept_them_going": "First successful app ($11,000/month) gave him proof of concept. Then portfolio approach provided consistent revenue instead of feast-famine cycle. Passion for building and creating.",
+    "counterintuitive_insight": "The breakthrough wasn't finding one perfect app to sell - it was building a portfolio of multiple apps each generating small recurring revenue ($2-500/month) that together eliminated the need to constantly sell and provided runway for family stability"
+  },
+  "_meta": {
+    "source_file": "The Underdog: From $200K in Debt to $1M App Maker.txt",
+    "extracted_at": "2026-04-04 22:59:04",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4746,
+    "output_tokens": 2341,
+    "estimated_cost_usd": 0.013161
+  }
+}

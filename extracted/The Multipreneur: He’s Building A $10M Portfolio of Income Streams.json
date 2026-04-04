@@ -1,0 +1,106 @@
+{
+  "founder_name": "Alex Lieberman",
+  "product_name": "Story Arb",
+  "product_category": "Ghost writing agency for B2B executives",
+  "revenue_stage": "$84,000 MRR / ~$1,000,000 ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Posted a tweet asking executives if they believe in building audience but don't have time or skill, offering services for $5-10k per year and asking them to DM",
+      "actual_message_or_post": "If you're an executive who believes in the power of building audience but you don't have enough time or you don't have the skill to do it yourself and you're willing to spend $5 to $10,000 a year to have someone else help you build it DM me",
+      "result": "Got 25 DMs from interested prospects",
+      "timeline": null
+    },
+    {
+      "channel": "Direct outreach via Slack",
+      "what_they_did": "Connected initial clients with ghost writers, set up a Slack channel to facilitate communication and service delivery",
+      "actual_message_or_post": null,
+      "result": "Built legitimacy after 2-3 months to hire a CEO and scale",
+      "timeline": "2-3 months"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Personal identity and purpose after selling Morning Brew",
+      "how_long_wasted": "12 months",
+      "why_it_failed": "Spent time on 'every cliche thing that an entrepreneur does when they're looking for meaning' - reading about stoicism, taking long walks - without finding clarity",
+      "the_moment_they_knew": "After 12 months of searching, realized he needed to focus on what he actually loved: coaching founders, storytelling, selling, creating content, and early-stage business"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": "25 DMs from 1 tweet",
+    "other_metrics": [
+      "12 current clients",
+      "$7,000 per client per month",
+      "$84,000 top line revenue per month",
+      "~$1,000,000 annualized revenue",
+      "2 full-time employees (CEO and content strategist)",
+      "3 freelance ghost writers",
+      "12 pieces of content created per week per client",
+      "30-35% profit margin",
+      "Target: 110 clients for $10M business",
+      "Target profit margin: $3-3.5M annually",
+      "Average customer retention goal: 10 months",
+      "Industry average retention: 3-5 months"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Product doesn't exist yet you get a sense of demand then you build the product after",
+      "context": "Explaining his approach to validating Story Arb before building it",
+      "useful_for": "Product validation and testing methodology"
+    },
+    {
+      "quote": "Find the suck find great problems to solve don't just sit with friends on a weekend and brainstorm",
+      "context": "Advice for finding business ideas",
+      "useful_for": "Idea generation and problem discovery"
+    },
+    {
+      "quote": "Step Pebble to Pebble carefully across the river versus jumping over the river",
+      "context": "On testing ideas with low cost instead of taking a big leap of faith",
+      "useful_for": "Risk management and validation strategies"
+    },
+    {
+      "quote": "I always start with a tweet if there's interest I turn into a tweet thread if interest I turn into a newsletter",
+      "context": "His progressive testing framework for validating ideas",
+      "useful_for": "Idea validation funnel"
+    },
+    {
+      "quote": "The easiest part of this business is getting customers the hardest part is keeping customers",
+      "context": "On what defines product market fit for Story Arb",
+      "useful_for": "Customer retention and product market fit"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Top 1% of founders or executives who believe in building audience on Twitter and LinkedIn",
+    "exact_pain_being_solved": "Want to build their personal brand and audience on Twitter and LinkedIn but don't have enough time or skill to do it themselves",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "$5,000-$10,000 per year",
+    "current_price": "$7,000 per month ($84,000 per year)",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Increased from annual pricing ($5-10k/year) to monthly pricing ($7,000/month)",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After stepping down as CEO of Morning Brew, spent 12 months struggling with purpose and identity",
+    "what_almost_made_them_quit": "Lack of clarity on what to pursue next after selling Morning Brew",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "After his father's death at 46 from a stroke, Alex was guided by a perspective that every day could be the last and should align with his values - this drove him to persist through the Morning Brew journey and later through the identity crisis",
+    "counterintuitive_insight": "The personal holding company model allows founders to focus on what excites them most (early stage, coaching, storytelling) rather than being forced to grow one company forever; also that retention is harder than acquisition for service businesses"
+  },
+  "_meta": {
+    "source_file": "The Multipreneur: He’s Building A $10M Portfolio of Income Streams.txt",
+    "extracted_at": "2026-04-04 22:57:50",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5219,
+    "output_tokens": 1475,
+    "estimated_cost_usd": 0.010075
+  }
+}

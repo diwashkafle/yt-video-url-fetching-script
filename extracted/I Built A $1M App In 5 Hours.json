@@ -1,0 +1,132 @@
+{
+  "founder_name": "Dawson",
+  "product_name": "NFY",
+  "product_category": "Web3/Ethereum Airdrop Finder",
+  "revenue_stage": "$1M+ ARR at exit",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter - Viral Tweet",
+      "what_they_did": "Crafted an intentional tweet with a video demonstrating how the search worked for an address with many airdrops, teasing what was possible. Posted on public URL after shipping the website.",
+      "actual_message_or_post": null,
+      "result": "10,000 organic signups in 48 hours",
+      "timeline": "48 hours"
+    },
+    {
+      "channel": "Email - Anti-Email Strategy",
+      "what_they_did": "Only sent emails when users matched money they could claim. Made email walled behind paywall so users had to pay to see airdrop details after initial discovery.",
+      "actual_message_or_post": null,
+      "result": "Through-the-roof open rates, converted free users to paid",
+      "timeline": null
+    },
+    {
+      "channel": "Twitter - Twitter Campaigns",
+      "what_they_did": "Created campaigns like '25 Days of Christmas' where he publicly tagged people on Twitter daily, showing them their unclaimed airdrop amounts with screenshots.",
+      "actual_message_or_post": null,
+      "result": "Community pressure drove signups, other users saw examples and wanted to claim their own",
+      "timeline": "25 days"
+    },
+    {
+      "channel": "In-Person Conferences",
+      "what_they_did": "Attended conferences and showed up in person to tell people about what he was building",
+      "actual_message_or_post": null,
+      "result": "Led to even more signups",
+      "timeline": null
+    },
+    {
+      "channel": "Co-working Spaces & Meetups",
+      "what_they_did": "Spent time at co-working spaces and attended meetups to bounce ideas off other people and stay connected to community",
+      "actual_message_or_post": null,
+      "result": "Validated ideas, avoided echo chamber thinking",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial free user monetization attempt",
+      "how_long_wasted": null,
+      "why_it_failed": "Users weren't willing to pay; the initial strategy of having 10,000 free users didn't generate revenue",
+      "the_moment_they_knew": "When he realized all 10,000 users didn't pay a single dollar"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": "Email open rates were 'through the roof'",
+    "other_metrics": [
+      "Built in 4-5 hours total",
+      "10,000 organic signups in 48 hours",
+      "250,000+ free users at scale",
+      "5,000 paid users at scale",
+      "$1M+ ARR",
+      "Average user got $750 in unclaimed airdrops",
+      "Grew over 2 years before acquisition"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I basically went start to finish I think four or five hours total",
+      "context": "Describing how long it took to build the MVP in the hackathon",
+      "useful_for": "Speed of execution and MVP building"
+    },
+    {
+      "quote": "I waited till almost the last second so when I hit the computer I have tons of conviction",
+      "context": "His strategy for ideation during the hackathon",
+      "useful_for": "Ideation process and clarity before execution"
+    },
+    {
+      "quote": "I came up with this idea of an anti-email strategy because I hate getting spam emails",
+      "context": "Explaining his monetization breakthrough",
+      "useful_for": "Monetization strategy and user psychology"
+    },
+    {
+      "quote": "The thing that made NFY so different is just how obsessive I was about quality",
+      "context": "Explaining differentiation in crowded market",
+      "useful_for": "Differentiation and competitive advantage"
+    },
+    {
+      "quote": "If you just add a lot of value for people you can rise to the top that way",
+      "context": "Reflecting on viral growth without existing platform",
+      "useful_for": "Organic growth strategy"
+    },
+    {
+      "quote": "Trust is so big because of how much hacking and phishing there is within crypto",
+      "context": "Explaining why quality mattered more than feature breadth",
+      "useful_for": "Trust and quality in high-stakes markets"
+    },
+    {
+      "quote": "A lot of my meaning is through community, through social stuff, through spending time with people",
+      "context": "Reflecting after exit on what actually matters",
+      "useful_for": "Founder mindset and motivation"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Ethereum users who were active in the community, trading, swapping, and voting in governance",
+    "exact_pain_being_solved": "Finding and claiming airdrop money they didn't know they had",
+    "trigger_event": "Users were leaving money on the table without realizing airdrops existed",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with free model with email signup. Then switched to paywall model where users could see they had airdrops but had to pay to access details.",
+    "free_tier_decision": "Used free tier to get 10,000 signups, but realized free users wouldn't convert. Later paywalled individual airdrop details while keeping discovery free."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "I almost was losing faith before the viral tweet happened",
+    "what_almost_made_them_quit": "Shipping stuff but never having that many eyes on his content before",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Realizing that if you add a lot of value for people you can rise to the top without already being at the top",
+    "counterintuitive_insight": "I thought you had to be already at the top to get eyes on your content but I realized if you just add a lot of value for people that you can rise to the top that way"
+  },
+  "_meta": {
+    "source_file": "I Built A $1M App In 5 Hours.txt",
+    "extracted_at": "2026-04-04 22:34:01",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4571,
+    "output_tokens": 1687,
+    "estimated_cost_usd": 0.010405
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "founder_name": "Nevo",
+  "product_name": "Posties",
+  "product_category": "Social media scheduling tool",
+  "revenue_stage": "$17,000 MRR with 472 subscribers",
+  "distribution_tactics": [
+    {
+      "channel": "GitHub Repository",
+      "what_they_did": "Treated GitHub as a marketing landing page. Wrote clear README explaining what the product does. Created a list of open-source alternative comparisons. Added licensing information (MIT, Apache 2, or AGPL3). Created issues for developers to work on so they knew exactly what to contribute. Opened a Discord server for developer community.",
+      "actual_message_or_post": null,
+      "result": "Reached 5 million downloads, became trending on GitHub, attracted developer contributions and community engagement",
+      "timeline": null
+    },
+    {
+      "channel": "Dev.to",
+      "what_they_did": "Wrote articles about building the open source project and launching it. Also wrote listicles like 'top 10 open source projects you should check in 2026'. Invested heavily in title and cover picture optimization.",
+      "actual_message_or_post": null,
+      "result": "Got tons of traffic from Google Discover Feed which was the main traffic source for Dev.to articles",
+      "timeline": null
+    },
+    {
+      "channel": "Medium",
+      "what_they_did": "Published articles about the open source project launch and building process. Optimized titles and cover pictures for discovery.",
+      "actual_message_or_post": null,
+      "result": "Generated traffic from Google Discover Feed",
+      "timeline": null
+    },
+    {
+      "channel": "Hacker News",
+      "what_they_did": "Registered account 2 weeks before launch. Created a new post with 'Show HN:' prefix followed by project name. Linked directly to GitHub repository instead of main website.",
+      "actual_message_or_post": "Show HN: [project name]",
+      "result": "Appeared on main feed with very high chance due to open source popularity. Expected almost 10,000 views from a single successful post.",
+      "timeline": "2 weeks of account preparation before posting"
+    },
+    {
+      "channel": "Lemmy",
+      "what_they_did": "Posted open source project on Lemmy, which is a self-hosted Reddit alternative that caters specifically to open source projects and marketing.",
+      "actual_message_or_post": null,
+      "result": "Got at least 100 upvotes every time posting there",
+      "timeline": null
+    },
+    {
+      "channel": "Reddit /r/selfhosted",
+      "what_they_did": "Posted project to /r/selfhosted subreddit. Used humble, down-to-earth language with 'I' instead of 'we'. Asked for stars. Posted every month with new version releases and features.",
+      "actual_message_or_post": null,
+      "result": "People were actively waiting for open source posts in this community. Could re-post every time a new version launched.",
+      "timeline": "Monthly posting cadence"
+    },
+    {
+      "channel": "Reddit /r/webdev and /r/programming",
+      "what_they_did": "Cross-posted to these subreddits as additional channels beyond /r/selfhosted.",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "Reddit /r/LocalLLaMA, /r/AIAgents, /r/chainlit",
+      "what_they_did": "Posted to AI-specific subreddits when in AI space.",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    },
+    {
+      "channel": "HackerNews, X, LinkedIn, Newsletter",
+      "what_they_did": "Leveraged existing personal X, LinkedIn, and newsletter audiences to drive traffic to GitHub repository.",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": "Part of coordinated launch week"
+    },
+    {
+      "channel": "User Generated Content on Social Media",
+      "what_they_did": "Built community that organically created content about Posties without solicitation.",
+      "actual_message_or_post": null,
+      "result": "Every day saw posts on social media from developers trying to sell or promote Posties. Tons of user-generated content as a result of being open source.",
+      "timeline": null
+    },
+    {
+      "channel": "Word of Mouth through Developer Network",
+      "what_they_did": "Developers using Posties would tell colleagues and people they worked with about it, leading to enterprise interest.",
+      "actual_message_or_post": null,
+      "result": "Enterprise customers discovered the product through developers at their company who self-hosted and used it",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Fear of competitors copying the open source project",
+      "how_long_wasted": "One to two weeks of stress",
+      "why_it_failed": "Realized that brand matters more than code itself. Competitors were always one step behind.",
+      "the_moment_they_knew": "After checking on competitors copying the project one week to two weeks later, he saw they had all abandoned it"
+    },
+    {
+      "what_failed": "Prior startups and ventures",
+      "how_long_wasted": "Multiple years across many failures",
+      "why_it_failed": "Did not have foundational knowledge about marketing, traction, and business fundamentals before building. Made uninformed decisions.",
+      "the_moment_they_knew": "After multiple failed startups, decided to pause and learn from books about traction, marketing, and deal-making"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "Trial to conversion rate: 21%",
+    "reply_rates": null,
+    "other_metrics": [
+      "472 subscribers",
+      "19% churn rate",
+      "3,830 trials since August 2025",
+      "5 million downloads",
+      "32,000 GitHub stars achieved at previous open source job",
+      "25 social media platforms supported",
+      "80% profit margins",
+      "Approximately 10,000 views from a single successful Hacker News post"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Open source is a way to introduce your project to millions of developers.",
+      "context": "Explaining the fundamental value of open source as a distribution channel",
+      "useful_for": "Open source distribution strategy fundamentals"
+    },
+    {
+      "quote": "Developers will not pay you but here is what they will do for you. They will help to build your brand.",
+      "context": "Explaining why developers should not be relied on as direct paying customers but as brand advocates",
+      "useful_for": "Understanding the true value of open source beyond direct monetization"
+    },
+    {
+      "quote": "Today the only thing that is winning usually is brand. Anybody that will compete with you will always be one step behind.",
+      "context": "Responding to concern about competitors copying open source code",
+      "useful_for": "Competitive moat and brand building in open source"
+    },
+    {
+      "quote": "You need to find some differentiation with what you build. Open source is a great way to introduce your project.",
+      "context": "Explaining why open source is necessary in a flooded market",
+      "useful_for": "Market saturation and differentiation strategy"
+    },
+    {
+      "quote": "Make sure all these five steps are going on at the same week. That's very important to get into the main trending feed.",
+      "context": "Explaining the importance of coordinated, simultaneous execution across channels",
+      "useful_for": "Launch execution and timing strategy"
+    },
+    {
+      "quote": "I think you should learn a lot before you build. But you don't also want to get into analysis paralysis.",
+      "context": "Giving advice about the balance between learning and building",
+      "useful_for": "Founder mindset and learning strategy"
+    },
+    {
+      "quote": "Half of the time learning, half of the time creating something. Learning is the biggest power.",
+      "context": "Recommending time allocation between learning and building",
+      "useful_for": "Time management and strategic approach"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Need to schedule posts across multiple social media platforms (25 different platforms) without having to manually post to each one, with AI assistance for content creation and media generation",
+    "trigger_event": null,
+    "what_they_were_using_before": "Thousands of existing social media scheduling tools and competitors; manual posting to each platform individually; self-hosted solutions before using Posties SaaS"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Three tiers: Standard, Team, Pro, and Ultimate. Different tiers provide different numbers of channels and features.",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Strategy shifted from pricing purely on number of channels to pricing on features as well to encourage upsell",
+    "free_tier_decision": "Open source self-hosted version serves as free tier. Users can self-host on their own machine but must handle provider approval and all infrastructure work themselves. This acts as a user acquisition channel with no usage costs."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When competitors started copying the Posties open source project",
+    "what_almost_made_them_quit": "Fear that someone else would take the code and compete directly with the project",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "The realization that brand matters infinitely more than code itself, and seeing competitors abandon their copying efforts within weeks",
+    "counterintuitive_insight": "Open source is not a risk to your business but rather the strongest distribution and branding channel available. In a world where AI can write any code, the value is entirely in brand, not the code itself."
+  },
+  "_meta": {
+    "source_file": "How I Built It: $17K-Month Open Source SaaS.txt",
+    "extracted_at": "2026-04-04 22:22:39",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 6874,
+    "output_tokens": 2554,
+    "estimated_cost_usd": 0.015715
+  }
+}

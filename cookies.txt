@@ -1,0 +1,16 @@
+# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+www.fakemayo.com	FALSE	/	FALSE	1776781534	language	en
+www.fakemayo.com	FALSE	/	FALSE	1808743369	beehiiv_honey	%7B%22marketing%22%3Atrue%2C%22dataProcessing%22%3Atrue%7D
+www.fakemayo.com	FALSE	/	FALSE	1774191201	visit_token	b3fd258d-ff21-480e-aea1-273e89f51f88
+.fakemayo.com	TRUE	/	FALSE	1808749535	_ga	GA1.1.1987269827.1774188305
+www.fakemayo.com	FALSE	/	FALSE	1774190134	page_view	be92f24a-432d-4280-974b-53e9c5e6c01b
+www.fakemayo.com	FALSE	/	FALSE	1774275934	last_resource_guid	Post%3Abe92f24a-432d-4280-974b-53e9c5e6c01b
+.fakemayo.com	TRUE	/	FALSE	1808749537	_ga_ZYJWN8Y12T	GS2.1.s1774188305$o1$g1$t1774189537$j57$l0$h0
+.www.fakemayo.com	TRUE	/	TRUE	1774191880	__cf_bm	UaVgr9iLiH9Tld2d.uYDcvMOtNSZetzkdJKNRGA.vVI-1774190079.6484134-1.0.1.1-mptbtMq.DusyHhdmFdoq_k8YTqyHlMt2BKBHzY83FInOWO0Tw.yj2v63L7MX5YClMzrah5xM.AkCi5_3LbmqS3MHskMhIaoxoCfgY444q3REZY5_RcaOSpMXJpNIB.IT
+.fakemayo.com	TRUE	/	TRUE	1805718157	_pxvid	cfb98a7d-25e9-11f1-9420-0fc6621c0533
+.fakemayo.com	TRUE	/	TRUE	0	pxcts	cfb991cf-25e9-11f1-9424-335c25a9353f
+.fakemayo.com	TRUE	/	TRUE	1805725124	cf_clearance	IxD_GUMbpkaoZ4UkwNdlgDMy8WbZ0eWmLyUBSE8TrTc-1774189123-1.2.1.1-2eQeR2tDLCVsuh9WlV7W6Pagcs1dtFFfFNUv4SVmJvc1FqtE289cqPVER3qW_ebpLamheYFinzBivPmpWXWZYEzLtjjCkTEVMDF05r03JwTq1YhUbG.dSZGAirUXbkYsPYuffZdCoLZPxjTnUIDvI6U6Xkd7Q.BAqp4zOoZ4jX3Zav7B3s0ncadEe2GpbdhGwlmH8lZm_gEuyFGDtCCV5SYvtdIfcF3dVnyIggrg88XU3p95GrvaYIkCE5_a1JAg
+.fakemayo.com	TRUE	/	TRUE	1774190320	_px3	77898228f9966fcaf9bcbdb6ec327cd181ebb0e31b2e8feb332eec7ed0c8bfe5:sWVm+aHD1S+hqguPH8f/UwZMC2b2LqabKDfkl8S1RXNTI5iAuLJ7a0RmmUS3bj5Ahaakm9T5TUR/2EvKckm4mA==:1000:fFAbSiEsD5a2VusLjhI8a5NRp7CzaGt5kIS+qbCGYaf/yZCAmjT7I8ZLObIddmcNlCZhCflcwoLnmwSxqZvEC+CGdCztKF77spS7Ctg4m/yIKqL0zuPoB8jgWpC7x4oJjFcTpVAcEdyA4sL+FdcF12Pv7TGN3ZMATVH89mKAiRgEOkuAtAE/wRUke7RLL3fvyWtYExudkLq+L+yQH9Djj/z9+xe1jc/PL85DF4fvmtQYzdPmpieLuJhXX5JgdaWiL59sikWpbQS3rIxM5O8m263vCUCYc9ZWlP4V32ZxxHKWlLdAmaRbBEh4lGY5gTX65nT6NVcfZqyDbji/YR/3zuws5GSQFca4ddiOyz9vr+ue1ru66GQyiURwQmUTSFR0qjju6M7U8Qvwa0U72MmNqPWMr+74mlDccgfYbRVF0u/lqu3bwi3xbS85ka2G6u1Vh3IjSn/FllmZ05QeYI++xiQZH0Nw6CmSlep1PSBClorOd64d0yHbMP6JKtPV2FwmQP2nM8xWddKWr03Nok/lmb3DNbsc6WZllcySiw7MoFM=

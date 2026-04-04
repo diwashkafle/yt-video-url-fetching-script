@@ -1,0 +1,144 @@
+{
+  "founder_name": "Oliver Brocato",
+  "product_name": "Tabs Chocolate",
+  "product_category": "Edible supplements for sexual performance",
+  "revenue_stage": "$11M ARR",
+  "distribution_tactics": [
+    {
+      "channel": "TikTok organic content",
+      "what_they_did": "Created a network of 60+ content creators making videos daily that appear native to the platform. Videos were designed to match trending sounds, movements, and moments rather than appearing like advertisements. Posted hundreds of videos daily across short-form platforms to reach millions of people.",
+      "actual_message_or_post": null,
+      "result": "Hundreds of thousands of dollars in sales per day. Videos accumulated hundreds of millions of views. Responsible for $11M+ annual revenue.",
+      "timeline": "Continuous daily operation"
+    },
+    {
+      "channel": "Instagram organic content",
+      "what_they_did": "Posted content through the same network of creators and reposters across Instagram's short-form video features using trending sounds and movements.",
+      "actual_message_or_post": null,
+      "result": "Part of the millions of people reached daily generating sales",
+      "timeline": "Continuous daily operation"
+    },
+    {
+      "channel": "YouTube short-form content",
+      "what_they_did": "Posted native-looking short-form videos on YouTube using the same content machine with trending sounds and movements.",
+      "actual_message_or_post": null,
+      "result": "Part of the overall reach and sales generation",
+      "timeline": "Continuous daily operation"
+    },
+    {
+      "channel": "Paid reposting on meme pages",
+      "what_they_did": "Took validated organic creatives that performed well and paid meme pages with tens of millions of followers to repost the content.",
+      "actual_message_or_post": null,
+      "result": "Amplified reach of top-performing content across established audiences",
+      "timeline": null
+    },
+    {
+      "channel": "Google Ads",
+      "what_they_did": "Ran Google Ads as part of the marketing mix, described as a smaller component of overall strategy.",
+      "actual_message_or_post": null,
+      "result": "Additional traffic and sales",
+      "timeline": null
+    },
+    {
+      "channel": "Email marketing",
+      "what_they_did": "Built email list and sent marketing messages described as bottom-of-funnel strategy targeting existing customers.",
+      "actual_message_or_post": null,
+      "result": "Repeat purchases and customer retention",
+      "timeline": null
+    },
+    {
+      "channel": "SMS marketing",
+      "what_they_did": "Sent SMS messages to customers as bottom-of-funnel marketing tactic.",
+      "actual_message_or_post": null,
+      "result": "Customer engagement and repeat sales",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Inventory management via boat shipping",
+      "how_long_wasted": null,
+      "why_it_failed": "Ordered 60,000-70,000 boxes shipped by boat to save money, but boat took 4 times longer than air freight. Container got delayed.",
+      "the_moment_they_knew": "When the container was delayed and they had to pause all sales, shift to pre-orders, and watched sales decline to near zero."
+    },
+    {
+      "what_failed": "Demand forecasting",
+      "how_long_wasted": null,
+      "why_it_failed": "Could not properly forecast demand, leading to stockouts and overstock situations. In first year, were out of stock for more months than in stock.",
+      "the_moment_they_knew": "Multiple instances of running out of chocolate or not being able to fulfill orders."
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "First three weeks after launch, sold out all inventory",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "First month revenue: $280,000",
+      "First month net margins: 50%",
+      "First year revenue: $4M despite being out of stock more months than in stock",
+      "Total annual revenue: $11M+",
+      "Content creators on payroll: 60+",
+      "Total people posting content across web of accounts: thousands",
+      "Hundreds of videos posted daily reaching millions of people",
+      "Original TikTok video that inspired the idea: 8 million views, 2 million likes",
+      "Startup cost: $30,000"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I pretty much drained my entire bank account to go all in on this business",
+      "context": "Discussing initial investment and commitment to starting Tabs",
+      "useful_for": "Mindset and emotional section on founder commitment"
+    },
+    {
+      "quote": "I've created my own content machine where every day hundreds of videos are going out and reaching millions of people",
+      "context": "Explaining how the marketing system works at scale",
+      "useful_for": "Distribution tactics for viral growth strategy"
+    },
+    {
+      "quote": "The power of the brand is dropping a product on your website and in 30 seconds it's sold out",
+      "context": "Contrasting brand building with dropshipping",
+      "useful_for": "Brand building and differentiation strategy"
+    },
+    {
+      "quote": "Consumers are smart if they think it's an ad they're not going to watch it",
+      "context": "Explaining how to create effective native content",
+      "useful_for": "Content creation and authenticity strategy"
+    },
+    {
+      "quote": "Every day you're compounding compounding compounding and then one day you wake up worth millions",
+      "context": "Final advice to aspiring entrepreneurs",
+      "useful_for": "Mindset section on long-term thinking and compound growth"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Thousands of TikTok users who saw viral content from the content creator network and purchased through the website",
+    "exact_pain_being_solved": "People seeking to enhance sexual performance and stamina using natural supplements in a luxury, convenient format rather than pills or powders",
+    "trigger_event": "Saw a viral TikTok video from a teenage girl reviewing sex chocolate with 8 million views and 2 million likes, which created awareness of the product category",
+    "what_they_were_using_before": "Traditional supplement formats like pills and powders for sexual enhancement"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When the boat-shipped container was delayed and inventory management failed, sales declined to near zero after moving to pre-orders",
+    "what_almost_made_them_quit": "Multiple instances of inventory shortages, being out of stock for more months than in stock during first year, and delayed shipments disrupting sales",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Knowing that they had validated the concept, had the expertise to execute, and experienced rapid initial success ($280K in first month) which proved the business model worked",
+    "counterintuitive_insight": "They could generate $4M in revenue in the first year while being out of stock for more months than they had stock available, showing that demand vastly exceeded supply"
+  },
+  "_meta": {
+    "source_file": "I Make $11M-Year Selling One Product.txt",
+    "extracted_at": "2026-04-04 22:41:27",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4279,
+    "output_tokens": 1914,
+    "estimated_cost_usd": 0.011079
+  }
+}

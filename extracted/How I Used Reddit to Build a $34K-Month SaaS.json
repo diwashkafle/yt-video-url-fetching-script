@@ -1,0 +1,113 @@
+{
+  "founder_name": "Roman",
+  "product_name": "Goji Berry AI",
+  "product_category": "Intent-based outreach tool / LinkedIn lead generation SaaS",
+  "revenue_stage": "$30K MRR at time of interview (4 months after launch)",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Created multiple Reddit posts sharing business stories and personal experiences. Used a 7-step account warming process: 1) Create fresh account with profile picture and SaaS link in bio, hide feed. 2) Spend 7-14 days only commenting and upvoting to build karma. 3) Start posting after karma is established. 4) Get at least 10 upvotes in first 10 minutes by coordinating with a group of 15 marketers who upvote each other's posts. 5) Reply to every single comment to drive engagement. 6) Change the angle with each post - redirect to YouTube, Twitter, or other platforms. 7) Use ChatGPT voice-to-text to write posts (Roman is not a native English speaker), then have ChatGPT translate and correct. Include proof in every post.",
+      "actual_message_or_post": "Post 1: 'I paid five inferences on LinkedIn to promote my SAS. Here's what $1,250 got me.' Post 2: 'We got rejected from the Y Combinator interview' (turned into a story post)",
+      "result": "11 million impressions on Reddit. 40,000+ visitors to website. Post 1 got 160K views, 543 upvotes, 2,000 visitors, 10-15 customers. Post 2 got 179,000 views, 15 customers. Described as 'insane' and noted that if paid for that reach it would cost hundreds of thousands of dollars.",
+      "timeline": "Generated over 11 million impressions in 'just a few months'"
+    },
+    {
+      "channel": "LinkedIn outreach (previous product Coco AI)",
+      "what_they_did": "Used outreach as primary customer acquisition method for previous SaaS product Coco AI",
+      "actual_message_or_post": null,
+      "result": "Scaled previous product Coco AI to 50K MRR, which led to acquisition by US venture",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Negative Reddit comments and account bans",
+      "how_long_wasted": null,
+      "why_it_failed": "Reddit users were skeptical of promotional content and marketing on the platform",
+      "the_moment_they_knew": "When posting received 15 bad comments saying 'you will never make it, what you are doing is wrong'"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "Generated first 100 customers primarily through Reddit distribution",
+    "conversion_rates": "Out of 2,000 visitors from single post, got 10-15 customers (0.5-0.75% conversion rate)",
+    "reply_rates": "Goji Berry AI acceptance rate and reply rate described as 'way above industry' due to high intent leads and tailored messaging",
+    "other_metrics": [
+      "11 million impressions on Reddit",
+      "40,000+ website visitors from Reddit",
+      "160K views on single post",
+      "543 upvotes on single post",
+      "179,000 views on Y Combinator rejection post",
+      "2,000 visitors from single $1,250 LinkedIn test post",
+      "15 clients from Y Combinator post",
+      "24K MRR shown on dashboard (approaching 30K)",
+      "Zero revenue 4 months before interview"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "This is by far the best channel to get users on your products.",
+      "context": "Roman describing Reddit as a growth channel",
+      "useful_for": "Channel selection and early-stage growth strategy"
+    },
+    {
+      "quote": "We've generated over 11 million views in just a few months.",
+      "context": "Describing Reddit impact on business",
+      "useful_for": "Reddit growth metrics and results"
+    },
+    {
+      "quote": "If we would have paid for that, that would have cost us hundreds of thousands of dollars.",
+      "context": "Valuing the 11 million impressions from organic Reddit reach",
+      "useful_for": "ROI of Reddit vs paid advertising"
+    },
+    {
+      "quote": "Never putting your SAS directly in the post. You can trigger curiosity by highlighting it.",
+      "context": "Strategy for Reddit posts to avoid appearing too promotional",
+      "useful_for": "Reddit content strategy and messaging"
+    },
+    {
+      "quote": "The more your leads see you, the more you are likely to close them during a call.",
+      "context": "Explaining why Reddit visibility matters beyond direct conversions",
+      "useful_for": "Brand awareness and sales psychology"
+    },
+    {
+      "quote": "You can turn any event happening in your life into a Reddit post.",
+      "context": "Advice for founders without existing success stories",
+      "useful_for": "Content ideation for early-stage founders"
+    },
+    {
+      "quote": "Advertise the way you would love to be advertised to.",
+      "context": "Final advice on approach to marketing and customer acquisition",
+      "useful_for": "Marketing philosophy and approach"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Finding high intent leads on LinkedIn - users get better results than using regular outreach tools through connection of high-intent signal leads with AI personalized messaging",
+    "trigger_event": null,
+    "what_they_were_using_before": "Regular outreach tools (competitor alternative not named)"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "$99/month is the most popular plan for unlimited high intent leads with direct platform connection",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Three subscription tiers mentioned, with $99 being most popular",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When posting on Reddit initially received 15 bad comments saying 'you will never make it, what you are doing is wrong'",
+    "what_almost_made_them_quit": "Negative Reddit feedback and fear of account being banned",
+    "what_the_silence_felt_like": "Described as 'really frightening at the beginning'",
+    "what_kept_them_going": "Belief in what he was doing - 'you really have to stick with it and believe in what you are doing'",
+    "counterintuitive_insight": "Turning rejection (Y Combinator interview failure) into a viral post was counterintuitive - Roman said 'why not make it a post?' and it got 179,000 views and 15 customers"
+  },
+  "_meta": {
+    "source_file": "How I Used Reddit to Build a $34K-Month SaaS.txt",
+    "extracted_at": "2026-04-04 22:28:05",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5459,
+    "output_tokens": 1770,
+    "estimated_cost_usd": 0.011447
+  }
+}

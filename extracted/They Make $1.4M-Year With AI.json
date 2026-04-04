@@ -1,0 +1,133 @@
+{
+  "founder_name": "Ramone",
+  "product_name": "Cast Magic",
+  "product_category": "AI Content Repurposing Tool",
+  "revenue_stage": "$120,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "AppSumo",
+      "what_they_did": "Partnered with AppSumo team who approached them with a launch opportunity 2 weeks away. Accepted the opportunity despite short timeline and launched through their platform.",
+      "actual_message_or_post": null,
+      "result": "$350,000 in revenue generated, approximately 10,000 users acquired, described as one of the most successful launches ever on AppSumo",
+      "timeline": "2 weeks to launch, acquired 10,000 users"
+    },
+    {
+      "channel": "Creator Affiliates & Sponsorships",
+      "what_they_did": "Started incentivizing creators to create content on social platforms. Scraped Instagram and adjacent platforms to find relevant creators. Built volume of creators, then used that leverage to negotiate rates. Paid creators based on CPMs and tested viability. Eventually sponsored top performers.",
+      "actual_message_or_post": null,
+      "result": "Viable marketing channel that contributed to growth, identified best performing creators for sponsorship",
+      "timeline": null
+    },
+    {
+      "channel": "Lifetime Deals",
+      "what_they_did": "Offered lifetime deal through AppSumo where customers get permanent access to the service for a one-time payment rather than recurring subscription.",
+      "actual_message_or_post": null,
+      "result": "Built brand foundation and customer base, generated feedback, 10,000 users from this offer",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Manual content ideation with creators",
+      "how_long_wasted": null,
+      "why_it_failed": "Ramone was going back and forth with creators on content concepts individually, which wouldn't scale",
+      "the_moment_they_knew": "Realized while in the process of repeatedly ideating content that this approach was not scalable"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Built product in 2 weeks",
+      "Grew from $0 to $120,000 MRR in less than 10 months (9 months stated elsewhere)",
+      "10,000 paying users acquired through AppSumo",
+      "$350,000 revenue from AppSumo launch",
+      "20% month-over-month growth rate",
+      "Single digit net churn",
+      "Spending less than 20% of revenue on marketing"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If you can embed yourself into an existing workflow and radically remove friction, those are the tools taking off.",
+      "context": "Discussing what makes successful AI apps",
+      "useful_for": "Product-market fit strategy"
+    },
+    {
+      "quote": "Just by doing something and putting yourself in a situation where you're constantly doing, you're going to unearth problems worth solving.",
+      "context": "How Blaine discovered the problem by hosting the DTC pod with Ramone",
+      "useful_for": "Ideation and validation"
+    },
+    {
+      "quote": "Distribution for an early stage startup is something that's super super critical.",
+      "context": "Discussing growth strategy",
+      "useful_for": "Distribution and growth"
+    },
+    {
+      "quote": "Build something for yourself and then very quickly get as close to the customer as you can.",
+      "context": "Core distribution and product strategy",
+      "useful_for": "Customer-first product development"
+    },
+    {
+      "quote": "We needed to build a brand, we needed to build a foundation, we needed the feedback.",
+      "context": "Why they offered lifetime deals despite recurring revenue being better",
+      "useful_for": "Pricing strategy and early stage tradeoffs"
+    },
+    {
+      "quote": "I created a whole notion document of content concepts now I don't have to get on calls.",
+      "context": "How Ramone scaled his one-person marketing team",
+      "useful_for": "Operations and systems building"
+    },
+    {
+      "quote": "You have to accept building an imperfect product.",
+      "context": "Technical development strategy",
+      "useful_for": "MVP and speed to market"
+    },
+    {
+      "quote": "ChatGPT has a future not a product. They solve one small pain point not an entire workflow.",
+      "context": "Discussing competitive differentiation against ChatGPT",
+      "useful_for": "Positioning and differentiation"
+    },
+    {
+      "quote": "Don't seek validation elsewhere, build something customers want and that solves a problem for you.",
+      "context": "Advice on VC vs. bootstrapping",
+      "useful_for": "Mindset and validation strategy"
+    },
+    {
+      "quote": "The biggest thing is alignment. Find people with skills that complement each other.",
+      "context": "Why the team works well together",
+      "useful_for": "Co-founder selection and team dynamics"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Blaine's own podcast audience - he and Ramone host a DTC podcast together",
+    "exact_pain_being_solved": "How to write show notes from your podcast when you can't just assign it to a random VA who doesn't understand the context of the person you talked to",
+    "trigger_event": "Blaine noticed the problem while hosting the DTC podcast with Ramone and saw AI as a potential solution",
+    "what_they_were_using_before": "Manual VA assignment or likely no show notes being created"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Subscription model with monthly billing and usage caps",
+    "pricing_mistakes": null,
+    "pricing_evolution": "They threw out numbers they wanted to test and found pricing that worked. Continuously analyze LLM and transcription costs to maintain margins",
+    "free_tier_decision": "No free tier mentioned. Instead offered lifetime deals through AppSumo for one-time payment"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Being a team of friends who've been through the journey, knowing it's a long one, not getting stuck in small details, and knowing when to have fun",
+    "counterintuitive_insight": "The quality of AI outputs matters more than how the platform works - customers become invested when they see you're not taking shortcuts and genuinely improving output quality"
+  },
+  "_meta": {
+    "source_file": "They Make $1.4M-Year With AI.txt",
+    "extracted_at": "2026-04-04 23:01:44",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4172,
+    "output_tokens": 1744,
+    "estimated_cost_usd": 0.010314
+  }
+}

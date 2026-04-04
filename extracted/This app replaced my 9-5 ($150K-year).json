@@ -1,0 +1,148 @@
+{
+  "founder_name": "Chris",
+  "product_name": "Wish List",
+  "product_category": "Productivity / Lifestyle App",
+  "revenue_stage": "$150,000 ARR ($6,000 MRR average low season, $30,000 MRR during high season)",
+  "distribution_tactics": [
+    {
+      "channel": "App Store Reviews",
+      "what_they_did": "Strategically requested in-app reviews at moments when users felt accomplished, such as after adding a wish or fulfilling a wish. Showed review prompts at appropriate timing when user sentiment was most positive.",
+      "actual_message_or_post": null,
+      "result": "Reviews became crucial for app ranking at the top of the app store",
+      "timeline": "Integrated from very early on and maintained throughout 6-year development"
+    },
+    {
+      "channel": "Word of Mouth / Friends and Family",
+      "what_they_did": "Asked everyone they knew for reviews. Created a personal support system where they would text individual users when features they requested were implemented or bugs were fixed, framing it as a personal interaction.",
+      "actual_message_or_post": "Hi John, I just fixed your issue or Hi John I just implemented the feature you requested could you let me know how you feel about it do you like it or not",
+      "result": "Users would respond positively, and only then would he ask for app reviews. Reached 1.1 million registered users and 110k monthly active users",
+      "timeline": "Sustained throughout entire 6-year journey"
+    },
+    {
+      "channel": "User-Centric Product Design",
+      "what_they_did": "Built features specifically for users to encourage sharing. Focused on making the app enjoyable and shareable so users would naturally recommend it to others.",
+      "actual_message_or_post": null,
+      "result": "Users shared the app voluntarily and left good reviews",
+      "timeline": "Core strategy from launch through current state"
+    },
+    {
+      "channel": "Support Email Integration",
+      "what_they_did": "Integrated an easy support system from very early on. Saved all support emails and feature requests. When shipping features or fixing bugs for specific users, would personally notify them and ask for feedback before requesting reviews.",
+      "actual_message_or_post": null,
+      "result": "High engagement from users, positive responses that led to app reviews",
+      "timeline": "From very beginning of project"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial app code base became unmaintainable",
+      "how_long_wasted": "3 years of initial development (2019-2023)",
+      "why_it_failed": "Original code base was disorganized, making it difficult to ship updates",
+      "the_moment_they_knew": "When they finished university in 2023 and realized they needed to relaunch the app completely"
+    },
+    {
+      "what_failed": "Summer motivation for development",
+      "how_long_wasted": "Multiple summers during the 2.5 year full-time job period",
+      "why_it_failed": "Could not motivate themselves to code after a full day of development work when weather was nice",
+      "the_moment_they_knew": "Realized seasonal pattern where development progress stalled in summer months compared to winter"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "1.1 million total registered users",
+      "110,000 monthly active users (low season)",
+      "4,000+ paying customers",
+      "6 years total development time (3 years in university, 2.5 years with full-time job)",
+      "$6,000 average monthly revenue (low season)",
+      "$30,000 monthly revenue (high season, 5x multiplier)",
+      "$150,000 annual revenue",
+      "100,000 registered users by October 2023 at Wish List 2.0 launch",
+      "99% profit margin (only costs are server costs)"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Start small. I start with an actual problem either you or someone else experienced.",
+      "context": "Advice on how to find the right side project idea",
+      "useful_for": "Idea validation and initial problem identification"
+    },
+    {
+      "quote": "If you have this problem there's at least one more person on this earth with the same problem.",
+      "context": "Validation strategy for whether an idea is worth pursuing",
+      "useful_for": "Market validation section"
+    },
+    {
+      "quote": "Monetization should be not your priority. Users first monetization later.",
+      "context": "Growth strategy and business model sequencing",
+      "useful_for": "Monetization timing and approach"
+    },
+    {
+      "quote": "It's a side project. So worst case it fails. You still have your full-time job.",
+      "context": "Emotional mindset about taking on side projects",
+      "useful_for": "Risk mitigation and psychological approach"
+    },
+    {
+      "quote": "Don't over complicate things. You don't have to build the next Facebook.",
+      "context": "Final advice to aspiring side project builders",
+      "useful_for": "Scope management and simplicity"
+    },
+    {
+      "quote": "Reviews are super important for an app on the app store to get ranked at the top.",
+      "context": "Distribution and growth strategy specific to app stores",
+      "useful_for": "App store optimization tactics"
+    },
+    {
+      "quote": "I always build for users cuz if they like it, they will share it.",
+      "context": "Product philosophy and organic growth strategy",
+      "useful_for": "Product-market fit and viral loops"
+    },
+    {
+      "quote": "Use the winter time wisely. No one's going to say how nice the weather is.",
+      "context": "Time management and seasonal productivity patterns",
+      "useful_for": "Schedule optimization for side projects"
+    },
+    {
+      "quote": "Never forget your friends, family, your girlfriend. They are key to everything.",
+      "context": "Sustainability and work-life balance while building side projects",
+      "useful_for": "Founder wellbeing and relationship maintenance"
+    },
+    {
+      "quote": "I didn't do any marketing the standard way.",
+      "context": "Growth approach without traditional marketing budget",
+      "useful_for": "Organic growth and bootstrap marketing tactics"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Chris himself - he was using an Excel sheet for his own wish list before building the app",
+    "exact_pain_being_solved": "No nice and pretty wish list app existed. Users needed a better way to store and share their wishes for holidays like Christmas instead of using Excel sheets or notes apps.",
+    "trigger_event": "Chris's personal frustration with using an Excel sheet to manage his own wish list, which made him realize there was no good solution on the market",
+    "what_they_were_using_before": "Excel sheets, notes apps"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Premium membership with custom wish list images and other features",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Transitioned from relying on in-app purchases to a dual monetization model combining premium membership with affiliate commissions",
+    "free_tier_decision": "Core features remain free. Monetization through in-app purchases for premium features (custom wish list images) and affiliate links from Amazon and other retailers when users import wishes from those platforms."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Initial rejection from the bike brand job application motivated him due to their comment about his enthusiasm. Seeing users download his app kept him motivated throughout the 6-year journey.",
+    "counterintuitive_insight": "A simple, less ambitious idea (prettier version of existing solution) can become more successful than trying to build something revolutionary. The willingness to solve a simple, niche problem better than alternatives proved more viable than building the next Facebook."
+  },
+  "_meta": {
+    "source_file": "This app replaced my 9-5 ($150K-year).txt",
+    "extracted_at": "2026-04-04 23:02:45",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4393,
+    "output_tokens": 2084,
+    "estimated_cost_usd": 0.01185
+  }
+}

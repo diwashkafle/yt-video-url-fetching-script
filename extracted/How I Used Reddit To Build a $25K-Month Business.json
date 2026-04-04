@@ -1,0 +1,161 @@
+{
+  "founder_name": "Anish",
+  "product_name": "Save Wise",
+  "product_category": "Credit card rewards and cashback optimization platform",
+  "revenue_stage": "$25,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Product Hunt",
+      "what_they_did": "Posted Save Wise on Product Hunt to gain initial traction and feedback",
+      "actual_message_or_post": null,
+      "result": "Got tons of traffic but 95-96% bounce rate with no meaningful feedback",
+      "timeline": null
+    },
+    {
+      "channel": "Hacker News",
+      "what_they_did": "Posted Save Wise on Hacker News seeking initial users and feedback",
+      "actual_message_or_post": null,
+      "result": "Got tons of traffic but 95-96% bounce rate with no meaningful feedback",
+      "timeline": null
+    },
+    {
+      "channel": "Indie Hackers",
+      "what_they_did": "Posted Save Wise on Indie Hackers to reach builder community",
+      "actual_message_or_post": null,
+      "result": "Got tons of traffic but 95-96% bounce rate with no meaningful feedback",
+      "timeline": null
+    },
+    {
+      "channel": "Influencer outreach via email",
+      "what_they_did": "Sent 300-400 different emails and messages to influencers and creators with large audiences asking them to promote the product",
+      "actual_message_or_post": null,
+      "result": "Got a single email back out of 300-400 sent. Realized people with audiences don't care about unfinished products",
+      "timeline": null
+    },
+    {
+      "channel": "Facebook Groups - Rakuten Stacks group",
+      "what_they_did": "Searched Facebook groups for keyword 'Rakuten', found 'Rakuten Stacks: How to double dip with Rakuten' group with thousands of members. Created a SQL query that compiled a list of stores with Rakuten offers and American Express offers into a spreadsheet. Posted link to the spreadsheet in the group with the list of stores, Rakuten offers, and American Express offers. Included link to the website where all data was sourced from.",
+      "actual_message_or_post": "Posted a spreadsheet with a list of stores, Rakuten offers, and American Express offers with a link to the website",
+      "result": "Over 1,500 people visited the website from this single Facebook group post",
+      "timeline": null
+    },
+    {
+      "channel": "Reddit - Weekly Q&A threads",
+      "what_they_did": "Joined a relevant subreddit, monitored it for a few weeks to understand community behavior and etiquette, then started posting in the weekly Q&A comment threads asking for feedback on the product. Posted the website link and asked for feedback every week or so in the comments.",
+      "actual_message_or_post": "Posted website link and asked for feedback in weekly comment threads",
+      "result": "Built out all core functionality based on direct community feedback over 3.5 months. After 3.5 months, reached out to moderator asking permission for a top-level post. Post blew up and drove significant users.",
+      "timeline": "3.5 months of comment engagement before top-level post"
+    },
+    {
+      "channel": "Reddit - Top-level post after moderator approval",
+      "what_they_did": "After 3.5 months of engaging in comments and building features based on community feedback, messaged the subreddit moderator asking if he could do a top-level post. Received approval and posted.",
+      "actual_message_or_post": null,
+      "result": "The post blew up and drove significant number of users to the platform",
+      "timeline": "After 3.5 months of comment engagement"
+    },
+    {
+      "channel": "F5bot keyword alerts for Reddit and Facebook",
+      "what_they_did": "Set up keyword alerts on F5bot tool for keywords similar to target interest groups and communities identified early on. Received real-time email alerts anytime someone on Reddit or Facebook mentioned those keywords. Read the entire post and evaluated if there was an opportunity to provide feedback or learn about customer needs.",
+      "actual_message_or_post": null,
+      "result": "Provided real-time opportunities to engage with customers, provide helpful advice, and mention product organically",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Product Hunt launch strategy",
+      "how_long_wasted": null,
+      "why_it_failed": "Targeting builders and makers instead of actual end users. Wrong audience for the product.",
+      "the_moment_they_knew": "95-96% bounce rate and no meaningful feedback from users"
+    },
+    {
+      "what_failed": "Hacker News strategy",
+      "how_long_wasted": null,
+      "why_it_failed": "Targeting builders and makers instead of actual end users. Wrong audience for the product.",
+      "the_moment_they_knew": "95-96% bounce rate and no meaningful feedback from users"
+    },
+    {
+      "what_failed": "Indie Hackers strategy",
+      "how_long_wasted": null,
+      "why_it_failed": "Targeting builders and makers instead of actual end users. Wrong audience for the product.",
+      "the_moment_they_knew": "95-96% bounce rate and no meaningful feedback from users"
+    },
+    {
+      "what_failed": "Influencer and creator outreach via email",
+      "how_long_wasted": null,
+      "why_it_failed": "People with audiences do not care about products that are not ready and still looking for feedback. Product was too early stage.",
+      "the_moment_they_knew": "Only received 1 email response out of 300-400 sent"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": "1 reply out of 300-400 influencer emails (0.3%)",
+    "other_metrics": [
+      "1,500 website visitors from single Facebook Rakuten Stacks post",
+      "95-96% bounce rate from Product Hunt, Hacker News, Indie Hackers combined",
+      "3.5 months of engagement before top Reddit post",
+      "$25,000 MRR at time of interview",
+      "Tens of thousands of users",
+      "1,500 paying customers",
+      "97% of revenue from lifetime plans vs monthly/yearly subscriptions"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Understanding your target customer is way more impactful for marketing than for features",
+      "context": "Advice to young founders about what he learned",
+      "useful_for": "Customer discovery and go-to-market strategy section"
+    },
+    {
+      "quote": "Do not initially post in those groups. Pay attention to what people are talking about and how they talk about it",
+      "context": "Step 2 of his five-step Reddit and Facebook group strategy",
+      "useful_for": "Community engagement and observation tactics"
+    },
+    {
+      "quote": "Starting in the comments is a very low-risk way of figuring out if what you're saying is resonating",
+      "context": "Explaining step 3 of his playbook",
+      "useful_for": "Risk mitigation in community engagement"
+    },
+    {
+      "quote": "I learned consumers hate subscriptions. 97% chose lifetime plans over monthly or yearly",
+      "context": "Discussing pricing evolution and customer preferences",
+      "useful_for": "Pricing strategy section"
+    },
+    {
+      "quote": "This spreadsheet had the exact list that people in the group were manually looking for",
+      "context": "Describing the Facebook Rakuten Stacks post that drove 1,500 visitors",
+      "useful_for": "Content strategy and delivering customer value"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "People in the Rakuten Stacks Facebook group who were manually searching for credit card offers and stacking opportunities. Users in Reddit credit card and travel rewards communities.",
+    "exact_pain_being_solved": "The manual process of finding and stacking credit card offers, Rakuten cashback offers, and promo codes is incredibly time-consuming and tedious",
+    "trigger_event": "Members asking questions and seeking recommendations in Reddit Q&A threads and Facebook groups about finding the best deals and credit card offers",
+    "what_they_were_using_before": "Manual processes of searching for credit card offers, Rakuten deals, and promo codes. Spreadsheets. Asking in community groups."
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": "Initially launched as a subscription product (monthly/yearly plans)",
+    "pricing_evolution": "Switched from subscription model to lifetime membership option after realizing consumers preferred paying upfront for lifetime access rather than ongoing subscriptions",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After posting on Product Hunt, Hacker News, and Indie Hackers and getting high bounce rates with no meaningful feedback",
+    "what_almost_made_them_quit": "Getting tons of traffic but 95-96% bounce rates and zero feedback from initial launch platforms. Only 1 response to 300-400 influencer outreach emails.",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Having a personal problem he was solving. Building something he himself wanted to use. Pivoting to target the right audience (actual users, not builders) rather than giving up.",
+    "counterintuitive_insight": "Understanding your target customer is more valuable for go-to-market strategy and finding where customers hang out than for deciding what features to build"
+  },
+  "_meta": {
+    "source_file": "How I Used Reddit To Build a $25K-Month Business.txt",
+    "extracted_at": "2026-04-04 22:27:47",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4544,
+    "output_tokens": 2476,
+    "estimated_cost_usd": 0.013539
+  }
+}

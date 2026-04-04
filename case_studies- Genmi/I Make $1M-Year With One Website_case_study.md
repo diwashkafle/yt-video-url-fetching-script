@@ -1,0 +1,103 @@
+## Basic Info
+- **Founder name:** Alex
+- **Product name:** Finn versus.com (later expanded to a portfolio of ~six niche affiliate marketing websites)
+- **Niche / category:** Affiliate marketing, product review sites, specifically focusing on health and wellness (initially tele-health and tele-medicine platforms) and later expanding to more narrow health and wellness niches.
+- **Price point (monthly or one-time):** Not mentioned in transcript. (Business model is commission-based from referred sales, not direct product pricing.)
+- **Current MRR or ARR (if mentioned):** Over a million dollars a year (stated as 7-figure revenue).
+
+## The Zero Stage
+- **What was their situation at zero customers?**
+    Alex's website made $0 for months. He was working a full-time job, initially as a marketer at early-stage companies, and then intentionally moved to a larger fintech company. His dream was always to be an entrepreneur, having grown up with entrepreneurial parents. He found that working at early-stage companies required a "Founder mentality" that didn't allow him time to pursue his own ventures. He needed a "true 9 to 5" where he could "close my work laptop at 5 so that I can side hustle."
+- **What problem were they solving and for who exactly?**
+    The business solved the problem of helping online shoppers compare different health and wellness options, particularly in the emerging tele-health and tele-medicine sectors. For consumers, it addressed the difficulty of making "a pretty considered purchase" of a medical product or service, guiding them on "how do I know which one to go trust." Alex described it as "scratching our own itch" in terms of what content to write.
+- **What did they try first that didn't work?**
+    The very first iteration of the product review site was "fintech fin versus Fin," intended to compare fintech companies. However, this idea was quickly abandoned when Alex observed significant venture funding going into tele-medicine companies with a lack of existing online content. While the initial *idea* for fintech didn't work, his initial approach of solely driving traffic through organic SEO and "anticipating the series of products or queries that Shoppers might be making online" also made $0 for months until a breakthrough in niche and keyword strategy.
+
+## The Breakthrough Tactic
+- **What was the ONE specific thing that got them their first customers?**
+    Identifying and targeting an uncrowded niche, specifically "health and wellness" (tele-health and tele-medicine platforms), where they could be "amongst the first in the world to review" these products. This strategy allowed them to "win queries that nobody has ever written something for" by focusing on low-competition, longtail keywords.
+- **How exactly did they do it? (step by step if possible)**
+    1.  **Niche Identification:** Alex observed a "wide range of tele medicine companies" receiving "$100 million series A's Venture funding" but noted "there's no content online about that." He looked for product categories that were "new," had "high margin," and showed "a lot of activity or momentum."
+    2.  **Keyword Research:** Focused on "low competition longtail keywords." He suggested these might be "super intuitive" if one is in the audience, or recognizable through "query patterns" like "best this for that" that indicate high user intent.
+    3.  **Content Creation:** Alex "wrote the first 60 articles myself" while learning WordPress. The goal was to "be there first, write the first thing online about it and write the best thing." This involved deeply understanding "the true intent behind the query" and creating content that best met that intent, sometimes by being more in-depth, other times more concise.
+    4.  **Direct Partnership Outreach:** After about six months of accumulating "significant amount of organic traffic," Alex felt confident enough to directly reach out to the brands he was already sending traffic to.
+    5.  **Pitching Brands:** His pitch was: "I'm pretty sure we're driving you sales I don't see those numbers on my end but there could be more if we work together." This compelling proposition allowed brands to "name their price in terms of the customers that you're willing to drive" for commission.
+- **What channel did they use?**
+    The primary channel was organic SEO (Search Engine Optimization). Later, they diversified into paid advertising as well.
+- **What did the actual message/post/outreach look like?**
+    For outreach to brands: "I'm pretty sure we're driving you sales I don't see those numbers on my end but there could be more um if if we work together it's a pretty compelling pitch and they name their price in terms of the customers that you're willing to drive."
+
+## The Numbers
+- **How long did it take to get first 10 customers?**
+    Not mentioned in transcript. It took "months" for the website to make $0. It took "about 6 months before we saw a significant amount of organic traffic where I felt comfortable starting to reach out to the brands" to form partnerships. Therefore, the first commissions (customers) would have started accumulating sometime after this 6-month mark.
+- **How long to get to 100?**
+    Not mentioned in transcript.
+- **What was their conversion rate if mentioned?**
+    Not mentioned in transcript.
+- **Any specific numbers — impressions, reply rates, close rates:**
+    - "Alex's website made $0 for months."
+    - "It took us about 6 months before we saw a significant amount of organic traffic."
+    - "At some point... maybe a full year in I felt like my income was being replaced."
+    - Alex was "making 150k in salary" when he felt comfortable switching to full-time.
+    - He went full-time at the business after "about 2 years."
+    - "Over a million dollars a year with a business model."
+    - "We have about six sites in the portfolio total."
+    - Mentions "a test spend of a few a few thousand dollars" for paid advertising.
+
+## The Insight
+- **What did they learn that changed everything?**
+    1.  **Work-life Balance for Entrepreneurship:** His "big aha moment" for side-hustling was realizing he needed a "true 9 to 5" at a larger company, allowing him to "close my work laptop at 5 so that I can side hustle," rather than being consumed by the "Founder mentality" at early-stage companies.
+    2.  **Uncrowded Niche Strategy:** The "secret sauce" for the business was "figuring out a niche that is not super Crow cred." This meant being "amongst the first in the world to review some of these tele health and tele medicine platforms" and winning "queries that nobody has ever written something for."
+    3.  **Direct Brand Partnerships:** The "smart kind of innovative moment" was "the idea of just partnering with Brands directly" once organic traffic was established, allowing for negotiation of commission rates and potentially higher revenue than standard affiliate networks.
+- **What would they do differently?**
+    1.  **Choosing a Business Partner:** "I still very much value the contributions of a partner but I think I also would be just more choosy and and um more long-term oriented when I think about the skills that we each bring to the table." He emphasizes finding someone who "matches your intensity and shares your vision and hopefully also has some skills that are not just pure overlap with yours." He would test working together on "small projects" first.
+    2.  **Starting Solo:** "On the second run I think I'll have more confidence to do it myself" (referring to potentially starting a business without a partner again, though still valuing partnership).
+- **What advice did they give directly?**
+    1.  "If you're building a business that relies on SEO you want to go after low competition longtail keywords."
+    2.  When hunting for niches: "it has to be new and there has to be sort of high margin in that product category and there has to be kind of a lot of activity or momentum that will keep it going." Also, "you can't win in a crowded space when you're young and new and your site isn't authoritative on any level but you can win queries that nobody has ever written something for."
+    3.  For content: "be there first, write the first thing online about it and write the best thing" by meeting user intent.
+    4.  "The expectation that you're going to be able to stay at top of Google forever I think is is wildly not true."
+    5.  "Stale content at the end of the day will will not win on Google so it needs to be fresh and it needs to be within your area of expertise that from Google's perspective not going too far outside of your lane topical Authority or kind of Niche."
+    6.  "Diversify the the traffic is definitely something that every online entrepreneur should be thinking about."
+    7.  "My key piece of advice to anyone who wants to own a business one day and start it and be the entrepreneur is to just get started — because where you start is not going to be where you end by by any means."
+    8.  "Just pick a broad-based audience and start trying to figure out what their problems are and how you can help them but it doesn't need to be more engineered than that."
+    9.  "It's important just to get started and figure out the pieces once you have a bit of momentum."
+    10. Regarding exit strategy: "it's important to understand your purpose for the business is it just about the lifestyle and you actually don't care about how much money you make is it something that I see myself working in or yourself working in for the remainder of your life or is it something that you know has a short period of time that you want to be running it but you ultimately want to have an exit so thinking through those and and then um which corporate structure which functions you take on yourself and what you Outsource I think is are key considerations."
+
+## Direct Quotes
+- "this is Alex and he makes over a million dollars a year with a business model that nobody's talking about anymore a affiliate marketing"
+- "the aha moment for me in terms of unlocking my side hustling and and my ability to build a business was"
+- "Alex's website made $0 for months until one day he covered something about the Google algorithm that changed everything"
+- "if you're building a business that relies on SEO you want to go after"
+- "the smart kind of innovative moment for us was the idea of just directly"
+- "I'm Alex I am the founder of fin versus.com it's a popular product review site that helps visitors on the web compare different health and wellness options it's now a seven fig Revenue business started the business as a side hustle in 2018 and and never looked back"
+- "we drive Shoppers to Brands I make Partnerships with those Brands and every time somebody buys something referred from our site on one of those partner sites we make a a commission of some kind"
+- "so you're essentially a middleman between Shoppers and these Brands that's right y totally"
+- "a big aha moment for me was this idea that hey I I need a true 9 to5 I need to be able to close my work laptop at 5 so that I can side hustle and and and you know find a path for my own entrepreneurship really the key to that was working at a larger company"
+- "the first iteration of a of a product review product comparison site was just that stupid like fintech fin versus Fin and so we were going to compare fintech companies quickly saw $100 million series A's Venture funding going to a wide range of tele medicine companies and thinking huh there's there's no content online about that and that's a pretty considered purchase you know if you're going to buy a medical product how are you going to make that decision by yourself how do I know which one to go trust so it's sort of like scratching our own itch there in terms of what kind of content to write but yeah I wrote the first 60 articles myself I didn't hire anyone learning WordPress at the same time that's where the the site is was built typically in the beginning we would drive traffic through organic SEO kind of anticipating the series of products or queries that Shoppers might be making online you know what are Shoppers searching for essentially is the first question and you can meet that Demand with content"
+- "I'd say it took us about 6 months before we saw a significant amount of organic traffic where I felt comfortable starting to reach out to the brands that we were driving traffic to and had enough confidence to say I'm pretty sure we're driving you sales I don't see those numbers on my end but there could be more um if if we work together it's a pretty compelling pitch and they name their price in terms of the customers that you're willing to drive"
+- "when you when you first have that aha moment like this this could be a business and um imagine what could happen when you step on the gas"
+- "I guess I didn't feel comfortable making that switch until my income was replaced so I was making 150k in salary so that's kind of my own personal earnings from the site when I felt comfortable making the switch"
+- "My favorite part about Alex's story is that he didn't quit his full-time job until he was making $150,000 with this new side project"
+- "we identified the opportunity for health and wellness and that was like a a bullseye right we were amongst the first in the world to to review some of these tele health and tele medicine platforms which are now public and household names and and super common so I feel like you know in some sense that is the secret sauce figuring out a niche that is not super Crow cred you can't win in a crowded space when you're when you're young and and new and your site isn't authoritative on any level but you can win queries that nobody has ever written something for so generally if you're huning for ideas that meet that criteria I would say it has to be new and there has to be sort of high margin in that product category and there has to be kind of a lot of activity or momentum that will keep it going a space where no one has talked about those things but it has a lot of potential because it's tried and true at the end of the day it's not going to just be here and an end"
+- "in the early days if you're going to if you're building an SEO a business that relies on SEO you want to go after low competition longtail keywords"
+- "strive to write the very best thing online about that brand sometimes that means going more in depth than the article that's number one on Google sometimes it means being more concise and and more to the point it's just what is the true intent behind the query that somebody typed in and how well does that piece of content that you're creating meet that intent that's how you wi be there first write the first thing online about it and write the best thing"
+- "I decide to go full-time at the business after about 2 years my business partner who I started the business with didn't want to forego his career and sort of always wanted this to be a side hustle which at the time I very much respected it's where we started it was our agreement the solution to that really was me buying him out now on the second run I think I'll have more confidence to do it myself but I still very much value the contributions of a partner but I think I also would be just more choosy and and um more long-term oriented when I think about the skills that we each bring to the table"
+- "you just want somebody who who who matches your intensity and shares your vision and hopefully also has some skills that are uh not just pure overlap with yours"
+- "we have about six sites in the portfolio total and they tend to focus on more Niche or more narrow Focus than just general health and wellness and all things tele medicine the reason I did that is because you have economies of scale when it comes to your partnerships if you have one partner you can put them on five sites that was the idea there in terms of adding sites to the portfolio"
+- "the expectation that you're going to be able to stay at top of Google forever I think is is wildly not true"
+- "stale content at the end of the day will will not win on Google so it needs to be fresh and it needs to be within your area of expertise that from Google's perspective not going too far outside of your lane topical Authority or kind of Niche"
+- "diversify the the traffic is definitely something that every online entrepreneur should be thinking about realizing that you could go to your partners and say hey I know you want more growth I have an idea for more growth it's outside of the realm of what we normally do and it will cost you know a test spend of a few a few thousand do something like that and it very well may fail and fall on its face but we will be stronger and we'll have learn something for it and the upside is is that if it works it's extremely scalable it's actually scalable to the moon and [Music] pushed out further cuzz no one else is going to do that work"
+- "the first thing that we outsourced was writing after that was hiring a virtual assistant to sort of um take on a lot of the publishing tasks from there one of the biggest decisions was hiring an editor full-time taking the editing off my plate and then additionally we've added a designer to the team and a web developer that gives me enough space to just really focus on the partnerships which is where I feel my interest is as well as the ability to have the most leverage from from a revenue perspective"
+- "I typically stop working around 4 which is when our our the help for my son leaves and I don't do a lot of of work on the weekends anymore but I do have a nice window after sort of evening family time when I after I put my son to sleep where I I can have a few interrupted hours to respond to emails and make sure that folks on my team who are distributed across the world have their next steps for the next day essentially"
+- "I'm actually uh working on selling the business and finding it a new home"
+- "it's important to understand your purpose for the business is it just about the lifestyle and you actually don't care about how much money you make is it something that I see myself working in or yourself working in for the remainder of your life or is it something that you know has a short period of time that you want to be running it but you ultimately want to have an exit so thinking through those and and then um which corporate structure which functions you take on yourself and what you Outsource I think is are key considerations"
+- "one of the key things that I've learned in this process is you can try and engineer the outcome as much as possible from the gecko but the reality of the situation is that you can't see around very many corners and you're going to have to pivot a bunch so my key piece of advice to anyone who wants to own a business one day and start it and be the entrepreneur is to just get started um because where you start is not going to be where you end by by any means just pick a broad-based audience and start trying to figure out what their problems are and how you can help them but it doesn't need to be more engineered than that you don't need to be thinking about this being um a business that's going to be multi-generational or IPO or it doesn't even have to be business necessarily that you're hoping to sell one day it's important just to get started and figure out the pieces once you have a bit of momentum"
+
+---
+
+## One Extra Question
+
+What is the single most surprising or counterintuitive thing this founder did that most people wouldn't expect?
+
+The single most surprising or counterintuitive thing Alex did was intentionally seeking a "true 9 to 5" at a **larger company** specifically to create the necessary time and work-life balance for his side hustle. Most aspiring entrepreneurs are advised to either quit their jobs to focus entirely on their venture, or to work at fast-paced startups to gain relevant experience, often embracing a demanding, always-on "founder mentality." Alex explicitly states that his previous experience as a marketer at early-stage companies, with its inherent "Founder mentality," was actually a barrier to his own entrepreneurial pursuits because it left no time or energy for a side hustle. His strategic choice to find a more structured, less demanding corporate job to free up mental and physical space for his own business runs counter to much of the conventional wisdom for budding entrepreneurs.

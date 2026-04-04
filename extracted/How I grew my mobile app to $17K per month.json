@@ -1,0 +1,149 @@
+{
+  "founder_name": "George Lampropolis",
+  "product_name": "Wrestle AI",
+  "product_category": "Mobile App - AI Wrestling Coach",
+  "revenue_stage": "$17,000 MRR (Monthly Recurring Revenue at time of interview)",
+  "distribution_tactics": [
+    {
+      "channel": "Co-founder Influencer Launch",
+      "what_they_did": "Leveraged co-founder Kaden, one of the biggest wrestling influencers, to launch the app and establish credibility in the wrestling niche. Used his influence to reach his audience on day one.",
+      "actual_message_or_post": null,
+      "result": "Ranked #18 on App Store on launch day solely from his influence",
+      "timeline": "Day of launch"
+    },
+    {
+      "channel": "Influencer Marketing - Direct DM Outreach",
+      "what_they_did": "Step 1: DM 100 people per day. Step 2: Start DM with 'paid promo' as first two words. Step 3: Bot personal Instagram with followers and pay to verify for credibility. Step 4: Once they respond, immediately text them phone number and say 'Hey, let's hop on a call soon' instead of negotiating via DM. Step 5: Close deals for 20-50% upfront for 4-5 videos with view guarantee based on $2-5 CPM. When scaling, hire VA to handle mass DMs.",
+      "actual_message_or_post": "Hey, let's hop on a call soon",
+      "result": "Generated 13K in revenue in month 2 from $500 initial ad spend. Over 2 million impressions on social media. 17,000 downloads.",
+      "timeline": "Month 2 onwards after saturating co-founder's audience"
+    },
+    {
+      "channel": "Influencer Deal Structure",
+      "what_they_did": "Negotiate 20-50% upfront payment for 4-5 videos. Calculate offer based on influencer's average views per video multiplied by $2-5 CPM. For example: 25,000 average views per video = $225 offer for multiple videos. Require minimum view guarantee (e.g., 100K views). If guarantee not hit, influencer keeps posting until reached, then receive remainder payment of $50-100 each.",
+      "actual_message_or_post": null,
+      "result": "Profitable influencer deals that scaled revenue to 13K+ per month",
+      "timeline": "Ongoing"
+    },
+    {
+      "channel": "Personal Instagram Account Outreach (Current Process)",
+      "what_they_did": "Now that brand is established, George personally DMs 20 minutes per day from business account. Scrolls wrestling niche for you pages, messages as many influencers as possible in 20 minutes. Next day, hops on phone calls with all responders to close deals.",
+      "actual_message_or_post": null,
+      "result": "High response rate due to established brand recognition",
+      "timeline": "20 minutes daily"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First social self-improvement app with friend at age 15",
+      "how_long_wasted": "1.5 years",
+      "why_it_failed": "Hired three development agencies but none delivered correctly. By the time app finally released after year and a half, the hype had died completely. Lost all the money invested.",
+      "the_moment_they_knew": "When the app finally launched after 1.5 years and nobody cared anymore because the viral momentum had dissipated"
+    },
+    {
+      "what_failed": "Second app launch with million-follower influencer (called 'Green')",
+      "how_long_wasted": null,
+      "why_it_failed": "App was not a novel idea - similar to existing apps like RGBT and Plug AI. Didn't follow purple cow philosophy. Wasn't abstract or eye-catching enough. Distribution was strong (1.8 million impressions) but idea wasn't unique.",
+      "the_moment_they_knew": "Got 100 downloads from 1.8 million impressions vs Wrestle AI getting strong conversions from 1-2 million impressions"
+    },
+    {
+      "what_failed": "API breakdown 30 minutes before Wrestle AI launch",
+      "how_long_wasted": "5 hours (11:30 PM to 5:00 AM)",
+      "why_it_failed": "The AI video analysis API that the entire app relied on went completely down",
+      "the_moment_they_knew": "At 11:30 PM, right before scheduled midnight launch, the API was completely down and all 3,000-4,000 pre-order customers would launch to a broken app"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Day 1 of launch - made over $1,000 on launch day",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "Green app: 100 downloads from 1.8 million impressions (~0.006%). Wrestle AI: Strong conversions from 1-2 million impressions (exact percentage not stated but described as 'getting conversions')",
+    "reply_rates": null,
+    "other_metrics": [
+      "2+ million impressions on social media",
+      "17,000 downloads",
+      "$9.99/month and $59.99/year pricing",
+      "$8,000 MRR from monthly subscriptions",
+      "Remaining revenue from yearly subscriptions (total $17,000 MRR)",
+      "Ranked #18 on App Store on launch day",
+      "Ranked #19 on App Store when he woke up after launch night",
+      "$13,000 revenue in month 2 from $500 initial ad spend",
+      "3,000-4,000 pre-orders at launch",
+      "Spent $250 on Fiverr for payment/authentication integration",
+      "Initial ROR subscription: $25/month",
+      "Superbase backend: ~$30/month",
+      "OpenAI inference costs: $40-60/month",
+      "ChatGPT Premium: $20/month"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I truly believe that anyone can build a mobile app these days.",
+      "context": "Speaking about how AI and no-code tools democratize app development",
+      "useful_for": "Mindset and democratization of building"
+    },
+    {
+      "quote": "There are three pillars for a good idea. Uniqueness, helpfulness, and the gotcha moment.",
+      "context": "Explaining what makes a viral app idea work",
+      "useful_for": "Product ideation framework"
+    },
+    {
+      "quote": "If you don't have a viral idea in nature, distribution doesn't matter.",
+      "context": "Pushing back against idea that distribution is everything",
+      "useful_for": "Product strategy and ideation priority"
+    },
+    {
+      "quote": "They're going to want your money. You're paying them. It's not the other way around.",
+      "context": "Negotiating with influencers and not being afraid to hold firm",
+      "useful_for": "Influencer outreach tactics and negotiation"
+    },
+    {
+      "quote": "Don't complain about having too much on your plate when you prayed to eat.",
+      "context": "His advice to young builders when facing obstacles",
+      "useful_for": "Mindset and resilience"
+    },
+    {
+      "quote": "Existence is a pleasure and the hard part is the fun part.",
+      "context": "Reflecting on pushing through the all-night coding session before launch",
+      "useful_for": "Entrepreneurial mindset"
+    },
+    {
+      "quote": "Any answer you need you can get from AI and you can build stuff with AI.",
+      "context": "Why vibe coding with AI works for non-technical founders",
+      "useful_for": "Building without technical background"
+    },
+    {
+      "quote": "Anytime there was an issue with Expo, I would just copy the logs, throw the logs into ChatGPT.",
+      "context": "Using ChatGPT as an advisor throughout the build process",
+      "useful_for": "Technical building tactics with AI"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Wrestlers in his niche using the wrestling influencer's audience - likely high school and college wrestlers",
+    "exact_pain_being_solved": "Wrestlers need to analyze their match videos to understand what they did right and wrong, get specific drills to improve, and track their nutrition and training progress",
+    "trigger_event": "Seeing the app in their favorite wrestling influencer's (Kaden's) promotion and recognizing the gotcha moment of AI-powered video analysis",
+    "what_they_were_using_before": "My Fitness Pal for nutrition tracking, manual video review without AI insights, coaching without video analysis"
+  },
+  "pricing": {
+    "launch_price": "$9.99/month or $59.99/year",
+    "current_price": "$9.99/month or $59.99/year",
+    "pricing_mistakes": null,
+    "pricing_evolution": "No pricing changes mentioned - launched with current pricing and maintained it",
+    "free_tier_decision": "Offers free trial attached to yearly subscription option to increase conversion. Users go through onboarding, see gotcha moment, then hit paywall before seeing results"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "11:30 PM night before launch when the AI video analysis API went completely down with 3,000-4,000 pre-orders waiting",
+    "what_almost_made_them_quit": "The entire app relied on this API. It was broken. Everyone would subscribe, refund immediately. He felt 'so defeated' - 'probably one of the most defeated I've ever felt'",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "He stayed up the entire night working to find a solution. The API got fixed at 5 AM. He clicked launch and went to sleep. When he woke up at 1 PM, they were #19 on App Store and had made over $1,000 with flooded Instagram comments saying the app was cool",
+    "counterintuitive_insight": "That the failure of his first app (1.5 years with development agencies, lost money) became the catalyst for obsession with startups. It gave him a chip on his shoulder and taught him to be relentless. He had to work at TJ Maxx to recover, which hardened his determination to eventually build something that works"
+  },
+  "_meta": {
+    "source_file": "How I grew my mobile app to $17K per month.txt",
+    "extracted_at": "2026-04-04 22:30:00",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 7195,
+    "output_tokens": 2655,
+    "estimated_cost_usd": 0.016376
+  }
+}

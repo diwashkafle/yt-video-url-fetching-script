@@ -1,0 +1,114 @@
+{
+  "founder_name": "S",
+  "product_name": "Superpower ChatGPT",
+  "product_category": "Browser Extension / AI Tool",
+  "revenue_stage": "$20,000-$30,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Posted the extension to a subreddit on the day of launch",
+      "actual_message_or_post": null,
+      "result": "Post went to the top of the subreddit that day",
+      "timeline": "Day 1-3 after ChatGPT launch"
+    },
+    {
+      "channel": "Social Media Reviews",
+      "what_they_did": "Did not actively create reviews, but people on social media started writing articles about top 10 ChatGPT extensions which featured the product",
+      "actual_message_or_post": null,
+      "result": "Organic word-of-mouth growth as users shared with their audiences",
+      "timeline": null
+    },
+    {
+      "channel": "Community Research",
+      "what_they_did": "Joined multiple communities where potential users hung out: subreddits, Discord channels, Slack groups, Facebook groups. Listened to what features people wanted, built those features, then returned to tell users about them",
+      "actual_message_or_post": null,
+      "result": "Identified features users wanted and implemented them; users then became advocates",
+      "timeline": "Ongoing from launch"
+    },
+    {
+      "channel": "Newsletter",
+      "what_they_did": "Started writing a newsletter for the user base 3-4 months after launching the extension. Posted the newsletter on websites where newsletters can get sponsors",
+      "actual_message_or_post": null,
+      "result": "Within 1-2 weeks had first sponsor paying a few hundred dollars to post an ad",
+      "timeline": "Started 3-4 months after extension launch"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "No specific failures mentioned in monetization approach",
+      "how_long_wasted": null,
+      "why_it_failed": null,
+      "the_moment_they_knew": null
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Built and launched first extension within 2-3 days",
+      "Close to 260,000-270,000 total downloads",
+      "150,000 weekly active users",
+      "Free for first 9-10 months before monetization",
+      "Newsletter: initially took 6-7 hours per day to write, now takes 2 hours per day",
+      "First sponsor came within 1-2 weeks of posting newsletter on sponsorship websites"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Either building for an existing really big platform like Gmail, or going after platforms with existing Marketplace but smaller user base like Zoom or Salesforce",
+      "context": "Best strategy for building browser extensions",
+      "useful_for": "Platform selection and market entry strategy"
+    },
+    {
+      "quote": "Competing with like everyone on the Internet is a lot harder than competing with like a limited number of players in a smaller Marketplace",
+      "context": "Why marketplace-based products are better than standalone SaaS",
+      "useful_for": "Competitive advantage and market selection"
+    },
+    {
+      "quote": "I just like join all these groups and I started listening to people and trying to figure out what features other people want",
+      "context": "How they came up with product ideas",
+      "useful_for": "Customer research and idea validation"
+    },
+    {
+      "quote": "I learned how to build an extension and launched my first extension within like two or three days",
+      "context": "Speed of development and launch",
+      "useful_for": "Building quickly and validating fast"
+    },
+    {
+      "quote": "Try to validate the project as fast as you can just build the very first version and launch it and see if you get some users from it",
+      "context": "Advice for starting a software business",
+      "useful_for": "MVP strategy and validation approach"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "ChatGPT users who wanted additional features; specifically lawyers and doctors using ChatGPT to make their jobs easier",
+    "exact_pain_being_solved": "ChatGPT was missing extra features that would make the platform more useful for work tasks like saving conversations, better organization, and enhanced functionality",
+    "trigger_event": "ChatGPT launch created immediate demand for extensions that added missing features",
+    "what_they_were_using_before": "Base ChatGPT interface without extensions"
+  },
+  "pricing": {
+    "launch_price": "Free for first 9-10 months",
+    "current_price": "Paid tier for premium features (exact price not stated but tested different price points)",
+    "pricing_mistakes": "Should have monetized earlier than 9-10 months after launch",
+    "pricing_evolution": "Started free to capture audience, then introduced paid premium features after building user base. Experimented with higher and lower prices to find optimal middle ground",
+    "free_tier_decision": "Kept extension completely free for first 9-10 months. Did not charge for any existing features. Premium pricing only applied to new features added later. Founder believes free tier helped grow user base significantly"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Concerns about OpenAI killing the product",
+    "what_almost_made_them_quit": "The risk that OpenAI could shut down the product at any time",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Eventually became numb to the risk and accepted it as part of the business model",
+    "counterintuitive_insight": "Timing was critical - being early to ChatGPT ecosystem was more important than having a unique idea. Building in smaller, less-saturated marketplaces (like Zoom or Salesforce extensions) is less competitive and more viable than building standalone products"
+  },
+  "_meta": {
+    "source_file": "How I Built It: $20K-Month Chrome Extension.txt",
+    "extracted_at": "2026-04-04 22:23:13",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3576,
+    "output_tokens": 1566,
+    "estimated_cost_usd": 0.009125
+  }
+}
