@@ -1,0 +1,113 @@
+{
+  "founder_name": "Sean",
+  "product_name": "Alia",
+  "product_category": "E-commerce pop-up software",
+  "revenue_stage": "$4M ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Sales calls",
+      "what_they_did": "Changed the pitch on sales calls to focus exclusively on pop-ups. Started calls by saying 'Hey, I'm Sean. We do pop-ups.' and measured close rates and call quality.",
+      "actual_message_or_post": "Hey, I'm Sean. I'm the CEO. We do pop-ups.",
+      "result": "Calls became shorter, more succinct, and closed more often",
+      "timeline": "Tested before making other positioning changes"
+    },
+    {
+      "channel": "Content marketing / Social media",
+      "what_they_did": "Created content about pop-ups specifically. Pinned a bookmark post about pop-ups to profile that read '3.5 million ARR pop-ups. That's all we do. Pop-ups equals Alia. Alia equals pop-ups.'",
+      "actual_message_or_post": "3.5 million ARR pop-ups. That's all we do. Pop-ups equals Alia. Alia equals pop-ups.",
+      "result": "Content performed better than previous content; created inbound demand and brand association",
+      "timeline": "Implemented after seeing sales call success"
+    },
+    {
+      "channel": "Website",
+      "what_they_did": "Changed website copy and tagline to focus on pop-ups. Changed website tagline to 'the next generation of pop-ups' and product section header to 'pop-up features' instead of 'product features'.",
+      "actual_message_or_post": "the next generation of pop-ups",
+      "result": "Clarified positioning and helped prospects understand the product immediately",
+      "timeline": "Implemented as part of overall repositioning after validating on sales calls"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial product positioning as a loyalty program and education tool",
+      "how_long_wasted": "About 6 months to get from 2 to 20 customers",
+      "why_it_failed": "Customers perceived them differently than what they were selling. Customers actually saw them as a pop-up tool, not an education or loyalty tool.",
+      "the_moment_they_knew": "Read 'Obviously Awesome' book which guided them to ask customers how they actually perceived the product. Realized best customers thought of them as a pop-up tool."
+    },
+    {
+      "what_failed": "Inability to clearly articulate what the product was",
+      "how_long_wasted": "In early days with 2 customers",
+      "why_it_failed": "Poor positioning made it difficult to explain the product. People asked 'where does it fit in my tech stack? What do I replace with it? And who are you?'",
+      "the_moment_they_knew": "Feedback from prospects questioning where product fit in their stack"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "About 6 months to get from 2 to 20 customers before repositioning; then rapid growth after",
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "2 customers at start",
+      "20 customers before repositioning",
+      "1500 brands using pop-up tool at time of interview",
+      "$0 to $4M ARR in approximately one year after repositioning",
+      "Team of 12 people",
+      "3 co-founders"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Do one thing and do that one thing phenomenally.",
+      "context": "Advice for founders about positioning and focus",
+      "useful_for": "Product strategy and positioning"
+    },
+    {
+      "quote": "The one currency you have that the incumbents don't have is speed and urgency.",
+      "context": "Advice about competitive advantage as a young founder",
+      "useful_for": "Founder mindset and competitive strategy"
+    },
+    {
+      "quote": "Alia will be successful even if it means we're selling hot dogs on the side of the road.",
+      "context": "Team mantra about commitment and flexibility",
+      "useful_for": "Team culture and founder mindset"
+    },
+    {
+      "quote": "They thought of us as a pop-up tool. If our best customers think of us as a pop-up tool and they pay us, you can extrapolate and say that a bunch of other customers might pay us some money.",
+      "context": "Explanation of how they identified their positioning",
+      "useful_for": "Positioning strategy"
+    },
+    {
+      "quote": "It's your job to get to a third, to get to a fourth, to get to a fifth, and understand how you got to those five.",
+      "context": "Goal-setting advice for early-stage founders",
+      "useful_for": "Founder mindset and goal setting"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Co-founder's cousin",
+    "exact_pain_being_solved": "Creating pop-ups on e-commerce websites to capture customer emails in exchange for discounts",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Early stage when they had 2 customers and no clear product direction",
+    "what_almost_made_them_quit": "Seeing other companies online with hundreds or thousands of customers while they only had 2",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Knowing that successful founders once had two customers too and figuring it out. Setting small incremental goals rather than looking at the full mountain.",
+    "counterintuitive_insight": "Reading one specific book about positioning could completely change the trajectory of their business from stalled to $4M ARR in one year"
+  },
+  "_meta": {
+    "source_file": "How I Built a $4M Business (Simple Strategy).txt",
+    "extracted_at": "2026-04-04 22:26:27",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4395,
+    "output_tokens": 1593,
+    "estimated_cost_usd": 0.009888
+  }
+}

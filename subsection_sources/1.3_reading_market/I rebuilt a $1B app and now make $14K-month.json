@@ -1,0 +1,134 @@
+{
+  "founder_name": "Dennis",
+  "product_name": "Yaphone",
+  "product_category": "VoIP/International Calling SaaS",
+  "revenue_stage": "$14,000 MRR after 7 months",
+  "distribution_tactics": [
+    {
+      "channel": "Reddit",
+      "what_they_did": "Posted screenshots of core functionality with a couple sentences about the product to subreddits for travelers. Then posted regularly to entrepreneur subreddits where products can be promoted without getting blocked.",
+      "actual_message_or_post": null,
+      "result": "Got blocked from traveler subreddits but got first sales in minutes before being blocked. In the first week across entrepreneur subreddits, got 150 users.",
+      "timeline": "First week after launch"
+    },
+    {
+      "channel": "X (Twitter)",
+      "what_they_did": "Launched product on X after initial Reddit launch.",
+      "actual_message_or_post": null,
+      "result": "Got initial users but less effective than Reddit",
+      "timeline": "Launch week"
+    },
+    {
+      "channel": "Blog post outreach and SEO targeting",
+      "what_they_did": "Identified keywords he wanted to rank for like 'Skype alternative', found blog posts ranking for those keywords, identified the authors via X, LinkedIn, or email, and directly asked authors if they could mention Yaphone or replace Skype mentions with Yaphone.",
+      "actual_message_or_post": null,
+      "result": "Authors agreed to add Yaphone to existing blog posts or replace Skype entirely, which drew significant traffic to website",
+      "timeline": "Ongoing after launch"
+    },
+    {
+      "channel": "Direct customer outreach via text",
+      "what_they_did": "Texted every single paying customer for 6 months with: 'Hey, I'm Dennis, the founder of Yadafone. I would be thrilled to know what you think about the app and how your experience was so far.'",
+      "actual_message_or_post": "Hey, I'm Dennis, the founder of Yadafone. I would be thrilled to know what you think about the app and how your experience was so far.",
+      "result": "Identified user segments, figured out which customer groups the app served best, and caught bad reviews early before they appeared publicly",
+      "timeline": "6 months of ongoing outreach"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Previous projects before Yaphone",
+      "how_long_wasted": "Multiple projects over time",
+      "why_it_failed": "No validation from market, no real pain point being solved, ideas were not in proven markets",
+      "the_moment_they_knew": "Projects had no users, but lessons from each failure built skills for eventual success"
+    },
+    {
+      "what_failed": "Initial Reddit launch to traveler subreddits",
+      "how_long_wasted": null,
+      "why_it_failed": "Platform rules against self-promotion in those communities",
+      "the_moment_they_knew": "Got blocked quickly from traveler subreddits"
+    },
+    {
+      "what_failed": "SEO ranking for target keywords",
+      "how_long_wasted": "Weeks before discovering the issue",
+      "why_it_failed": "Sitemap didn't have www prefix, so Google ignored all pages he wanted to rank",
+      "the_moment_they_knew": "Noticed competitors were ranking better despite being first to market, investigated with ChatGPT and found the sitemap issue"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Minutes after first Reddit post",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Month 1: $4,000 MRR",
+      "Months 2-3: $10,800 MRR",
+      "Month 6: $13,300 MRR",
+      "7 months: 10,000 registered users total",
+      "7 months: 4,500 paying individual customers",
+      "7 months: 20 enterprise clients",
+      "September: 27,000 calls made by Yaphone users",
+      "First week on Reddit: 150 users",
+      "60 followers on Twitter before launch"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "When I saw the tweet, I thought, why not me?",
+      "context": "Reaction to Peter Levels' tweet about needing a Skype alternative",
+      "useful_for": "Mindset - how to spot opportunities in market gaps"
+    },
+    {
+      "quote": "The most crazy thing is that I got the first sales minutes after my first Reddit post.",
+      "context": "About immediate validation from market",
+      "useful_for": "Distribution - power of Reddit for B2C launches"
+    },
+    {
+      "quote": "It's not an idea at all. It's a validated market.",
+      "context": "Explaining why Yaphone succeeded vs previous projects",
+      "useful_for": "Ideation - importance of building in proven markets"
+    },
+    {
+      "quote": "My story was of a lone engineer standing up to take the place of a giant company.",
+      "context": "Why his Reddit posts were compelling",
+      "useful_for": "Distribution - narrative and storytelling"
+    },
+    {
+      "quote": "I built my enterprise plan in panic mode through the night because the next morning I had to live demo it.",
+      "context": "How B2B segment accidentally started",
+      "useful_for": "Product strategy - discovering new markets through customer requests"
+    },
+    {
+      "quote": "You have to be very attentive to details with SEO.",
+      "context": "About the www prefix sitemap issue that killed his rankings",
+      "useful_for": "Technical - importance of SEO fundamentals"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Unknown, but early customers were likely travelers and expats needing to make international calls, plus one enterprise customer who texted at night asking about enterprise plan",
+    "exact_pain_being_solved": "Making international calls is very expensive (10-minute call could cost $50-$100). Customers needed a cheap alternative to make calls to government offices, banks, businesses, migration authorities abroad.",
+    "trigger_event": "Microsoft announced closing Skype in March 2025. People who relied on Skype for international calling suddenly needed an alternative.",
+    "what_they_were_using_before": "Skype for international calling. Competitors offering expensive subscription models ($30+ per month per user or per seat)."
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Pay-as-you-go model (credits system). Enterprise customers pay around $1,000 per month. No subscription required.",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with individual pay-as-you-go model. Accidentally added B2B enterprise plan when customer requested it; now offer credit-based model for businesses vs subscriptions.",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When he got blocked from traveler subreddits after initial launch",
+    "what_almost_made_them_quit": "Getting blocked quickly from the first subreddit was demotivating",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "He got his first sales in minutes before being blocked, which was validation that the idea worked",
+    "counterintuitive_insight": "An enterprise customer came from a random text in the middle of the night asking about an enterprise plan he hadn't built yet. Forced him to build it quickly, and that customer still pays $1,000/month. B2B was accidental but became critical."
+  },
+  "_meta": {
+    "source_file": "I rebuilt a $1B app and now make $14K-month.txt",
+    "extracted_at": "2026-04-04 22:50:36",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4821,
+    "output_tokens": 1996,
+    "estimated_cost_usd": 0.011841
+  }
+}

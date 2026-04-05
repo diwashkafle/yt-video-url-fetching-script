@@ -1,0 +1,138 @@
+{
+  "founder_name": "Gil",
+  "product_name": "Subscribr",
+  "product_category": "AI script writing tool for YouTube creators",
+  "revenue_stage": "$30,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "X (Twitter)",
+      "what_they_did": "Created a brand new account with zero followers, started following everyone in the YouTube space, created pieces of content of value for that space using software engineering skills, put content out using viral giveaways on X",
+      "actual_message_or_post": null,
+      "result": "Built an email list of over 1,000 people",
+      "timeline": null
+    },
+    {
+      "channel": "Email list",
+      "what_they_did": "Hit the email list with new findings weekly, reached out to each person individually to talk about the app idea being built, got feedback on the idea",
+      "actual_message_or_post": null,
+      "result": "Built trust and engagement with audience, received validation feedback on product idea",
+      "timeline": "Weekly cadence"
+    },
+    {
+      "channel": "Pre-sale/Direct sales",
+      "what_they_did": "Set up email sequence for seven days teasing benefits of the product, focused on emotional impact and benefits rather than just features, sent multiple emails on launch day with exact timing of when pre-sale goes live, sent reminders when pre-sale was about to end, fired on all cylinders across all social media channels during launch",
+      "actual_message_or_post": null,
+      "result": "Sold 50 lifetime subscription licenses within 2-3 days, made $20,000 before product was built",
+      "timeline": "2-3 days to sell out"
+    },
+    {
+      "channel": "Programmatic SEO",
+      "what_they_did": "Ran programmatic SEO campaigns to bring in organic traffic from Google",
+      "actual_message_or_post": null,
+      "result": "Over 30,000 views per month from Google",
+      "timeline": null
+    },
+    {
+      "channel": "Word of mouth and social media",
+      "what_they_did": "Acquired customers through word of mouth and social media posts",
+      "actual_message_or_post": null,
+      "result": "Over 4,000 customers accumulated",
+      "timeline": "18 months"
+    },
+    {
+      "channel": "Paid ads",
+      "what_they_did": "Ran paid advertising campaigns",
+      "actual_message_or_post": null,
+      "result": null,
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Using ChatGPT for YouTube script writing",
+      "how_long_wasted": null,
+      "why_it_failed": "ChatGPT was nowhere near good enough to write the kind of script that Gil wanted to see",
+      "the_moment_they_knew": "When he tried using ChatGPT and realized it produced poor quality scripts"
+    },
+    {
+      "what_failed": "Traditional validation approach of asking friends for feedback",
+      "how_long_wasted": null,
+      "why_it_failed": "It gives false validation and causes entrepreneurs to spend 3 months building before learning nobody actually wants to pay for it",
+      "the_moment_they_knew": "Through repeated experience seeing friends say they would pay once they got a different paycheck or had different circumstances"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Pre-launch, during pre-sale phase",
+    "time_to_10_customers": "Within 2-3 days of pre-sale launch",
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "4,000+ total customers after 18 months",
+      "$30,000 monthly recurring revenue",
+      "$700,000+ total sales in past year",
+      "Over 30,000 monthly views from SEO",
+      "1,000+ person email list built before pre-sale",
+      "50 licenses sold in pre-sale within 2-3 days",
+      "$20,000 revenue from pre-sale before product was built",
+      "$3,500/month AI compute costs",
+      "$2,000/month ad spend",
+      "$1,500/month other costs (web scraping, hosting, emails)"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The only way to really get validation is to collect money from people.",
+      "context": "Discussing why monetary validation from pre-sales is better than asking friends for feedback",
+      "useful_for": "Validation and pre-sale strategy section"
+    },
+    {
+      "quote": "People buy because they trust you. And especially today when it's so easy to create products.",
+      "context": "Explaining why building an audience comes first before selling",
+      "useful_for": "Distribution and audience building strategy"
+    },
+    {
+      "quote": "The curse of being a software developer is that it's so easy to fall in love with an idea.",
+      "context": "Explaining why developers need to validate before building",
+      "useful_for": "Mindset and validation strategy"
+    },
+    {
+      "quote": "As a bootstrapper, the number one thing you've got to strive for is profit.",
+      "context": "Final advice to young bootstrappers",
+      "useful_for": "Bootstrap business strategy and mindset"
+    },
+    {
+      "quote": "You have to set up an email list and start communicating with people at least once a week.",
+      "context": "Step two of his playbook for building an audience",
+      "useful_for": "Email marketing and audience building strategy"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "YouTube creators working with faceless YouTube channels who needed scripts written",
+    "exact_pain_being_solved": "Script writing is a huge bottleneck; it's hard to find good script writers even though we know what a good YouTube script looks like",
+    "trigger_event": "Gil was building faceless YouTube channels and realized script writing was the main problem limiting the business",
+    "what_they_were_using_before": "Trying to use ChatGPT directly (which produced poor quality), or hiring script writers manually"
+  },
+  "pricing": {
+    "launch_price": "Tiered pre-sale pricing: first 10 licenses at absurdly low price, then every 10 licenses increased price, lifetime subscription model",
+    "current_price": "Plans range from $49 to $300 per month subscription",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with extremely low pre-sale pricing to get first customers and validation, evolved to $49-$300 monthly subscription tiers",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When he had collected $20,000 from 50 customers but hadn't built the product yet, with 60 days to deliver or lose all the money",
+    "what_almost_made_them_quit": "The pressure of having to refund customers if he didn't deliver a working product within 60 days",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "He had put his head down for 60 days knowing that if he didn't build it right, all the money would be lost",
+    "counterintuitive_insight": "You don't need to build the product first before validating demand; you can presell a product that doesn't exist yet if you have enough audience trust and offer a strong enough guarantee"
+  },
+  "_meta": {
+    "source_file": "How I Built It: $30K-month Micro-SaaS (Subscribr Breakdown).txt",
+    "extracted_at": "2026-04-04 22:23:47",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5120,
+    "output_tokens": 1903,
+    "estimated_cost_usd": 0.011708
+  }
+}

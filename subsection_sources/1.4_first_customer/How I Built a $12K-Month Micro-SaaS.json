@@ -1,0 +1,143 @@
+{
+  "founder_name": "Vikash",
+  "product_name": "Bulk Mockup",
+  "product_category": "Photoshop Plugin",
+  "revenue_stage": "$12,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "YouTube",
+      "what_they_did": "Created YouTube videos targeting longtail customer problems with SEO optimization. Videos optimized for both YouTube search and Google search by including keywords in title, description, and first 30 seconds of transcript.",
+      "actual_message_or_post": null,
+      "result": "One video with 370 views generated 3 customers earning $345 MRR. Another video with 12,000 views generated $213 in 6 months. 22% of YouTube channel views come from Google search.",
+      "timeline": "Videos sit as assets and continue generating customers monthly"
+    },
+    {
+      "channel": "Online Communities",
+      "what_they_did": "Silently lurked in communities where customers hang out, read conversations, made a list of repeated pain points. If pain wasn't clear, started conversations to get more context. Never sold in communities, only listened.",
+      "actual_message_or_post": null,
+      "result": "Identified customer pain patterns that became content ideas",
+      "timeline": null
+    },
+    {
+      "channel": "Onboarding Emails",
+      "what_they_did": "Sent email to new customers asking 'Do you want any custom tutorial just meant for you?' Collected tutorial ideas and confusion points directly from customers.",
+      "actual_message_or_post": "Do you want any custom tutorial just meant for you",
+      "result": "Received longtail problem submissions from customers that became content",
+      "timeline": null
+    },
+    {
+      "channel": "Customer Support",
+      "what_they_did": "Treated customer support as an education channel. When customers reached out with problems, asked them to send files, recorded custom tutorial or Loom videos, sometimes got on calls to walk through their workflow. Recorded all conversations.",
+      "actual_message_or_post": null,
+      "result": "Accumulated 1,500+ recorded videos over 3 years. Website has 100+ five-star reviews mentioning customer support. Videos revealed real problems and edge cases never appearing in search keywords.",
+      "timeline": "3 years of recording customer support calls"
+    },
+    {
+      "channel": "YouTube Comments",
+      "what_they_did": "Found videos in niche with high comments but low views (high comments signal unresolved customer pain). Made list of all customer objections in comments. Created better content answering all those objections.",
+      "actual_message_or_post": null,
+      "result": "Identified content gaps and customer concerns",
+      "timeline": null
+    },
+    {
+      "channel": "Upwork",
+      "what_they_did": "Started as freelancer taking Photoshop jobs on Upwork. One client wanted to automate Photoshop work. Learned JavaScript in one day on Stack Overflow, built a script solving the client's problem.",
+      "actual_message_or_post": null,
+      "result": "Built initial tool that became internal process for faster completion. One project asking for 1,800 mockups expected 3-4 days, completed in 30 minutes. Customer paid $300 for the script without explanation needed.",
+      "timeline": "Learned JavaScript in one day"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Sold as one-time fee initially",
+      "how_long_wasted": "A couple of years",
+      "why_it_failed": "Not defensible business model. Customer could keep using script forever without recurring revenue.",
+      "the_moment_they_knew": "Realized lifetime deals were not sustainable for recurring business"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "3 customers from 370 views on one video. 22% of YouTube views come from Google search.",
+    "reply_rates": null,
+    "other_metrics": [
+      "Monthly recurring revenue: $12,000-$13,000 consistently",
+      "One video: 370 views over 4 months, 3 customers, $345 MRR generated",
+      "Second video: 12,000 views over 6 months, $213 revenue",
+      "1,500+ recorded support videos over 3 years",
+      "100+ five-star reviews on website",
+      "Product saves 30-40 minutes on 50 mockups, completes in 1 minute"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I create content for one specific problem for one specific customer.",
+      "context": "Describing his content strategy approach",
+      "useful_for": "Marketing and Content Strategy section"
+    },
+    {
+      "quote": "These don't get a lot of views, but they convert and bring us customers every day.",
+      "context": "Talking about his YouTube videos and their effectiveness despite low view counts",
+      "useful_for": "Distribution and Growth Metrics section"
+    },
+    {
+      "quote": "I turn customer pain into contents.",
+      "context": "Core business strategy statement at beginning",
+      "useful_for": "Core Strategy and Customer Discovery"
+    },
+    {
+      "quote": "You do not need to get a viral video to be successful at marketing a product.",
+      "context": "Explaining why targeting specific problems matters more than viral reach",
+      "useful_for": "Marketing Philosophy and Growth Tactics"
+    },
+    {
+      "quote": "I do not brainstorm content ideas. I harvest customer pain.",
+      "context": "Explaining step one of his three-step content flywheel process",
+      "useful_for": "Content Strategy and Ideation"
+    },
+    {
+      "quote": "Be obsessed about your customer's problem. Listen to them.",
+      "context": "Final advice to entrepreneurs wanting to replicate his success",
+      "useful_for": "Mindset and Customer-Centric Philosophy"
+    },
+    {
+      "quote": "Every video is an asset for me. It goes there, sits on YouTube, on Google and brings me customer every month.",
+      "context": "Explaining long-term value of SEO-optimized YouTube content",
+      "useful_for": "Content Distribution and Compounding Growth"
+    },
+    {
+      "quote": "We treat customer support as an education channel.",
+      "context": "Explaining how support became content source and revenue driver",
+      "useful_for": "Customer Service as Growth Channel"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "A print-on-demand store owner who needed 1,800 mockups created and hired him for the job",
+    "exact_pain_being_solved": "Manual mockup creation in Photoshop taking 30-40 minutes for 50 mockups, reduced to 1-2 minutes with plugin",
+    "trigger_event": "Customer posted job on Upwork asking for 1,800 mockups to be created, expected 3-4 days of work",
+    "what_they_were_using_before": "Manual Photoshop process or hiring virtual assistants to create mockups one by one"
+  },
+  "pricing": {
+    "launch_price": "One-time fee (lifetime deal)",
+    "current_price": "$15 per month (subscription based on examples given)",
+    "pricing_mistakes": "Sold as one-time lifetime fee initially because founder didn't know how to do license validation or user management",
+    "pricing_evolution": "Started as lifetime one-time fee for a couple of years, then switched to monthly subscription model after hiring developer to implement proper license validation and user management",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Seeing the immediate value when first customer paid $300 without hesitation and asked how he did it so fast, signaling strong product-market fit",
+    "counterintuitive_insight": "Low-view YouTube videos convert better than high-view viral videos. A 370-view video converted at 0.81% rate (3 customers) while a 12,000-view video only generated $213, showing that specificity and problem-solving matter more than reach."
+  },
+  "_meta": {
+    "source_file": "How I Built a $12K-Month Micro-SaaS.txt",
+    "extracted_at": "2026-04-04 22:25:46",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5902,
+    "output_tokens": 2110,
+    "estimated_cost_usd": 0.013162
+  }
+}

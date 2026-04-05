@@ -1,0 +1,137 @@
+{
+  "founder_name": "Ian Meyers",
+  "product_name": "Oceans",
+  "product_category": "Offshore Talent / Virtual Assistant Services",
+  "revenue_stage": "$15 million ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Word of Mouth / Referrals",
+      "what_they_did": "Built exceptional service quality so customers would naturally recommend to their network. Positioned customers to be heroes to their friends by recommending the service. Focused on solving the core problem so well that referrals became organic.",
+      "actual_message_or_post": null,
+      "result": "Business grew from initial customer base through referrals without paid marketing. By year two, generating significant revenue through word of mouth.",
+      "timeline": "Ongoing from first customers through $15M ARR"
+    },
+    {
+      "channel": "Personal Network Cold Outreach",
+      "what_they_did": "Gave pitch to friends offering reduced pricing to test the product. Did not make money on first three customers but wanted to get the product in someone's hands to see what happens. Tapped personal network for initial validation.",
+      "actual_message_or_post": null,
+      "result": "Signed first three customers at reduced pricing to test market fit",
+      "timeline": "Early days before February 2022 signing"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Venture-backed app company model",
+      "how_long_wasted": "Multiple years in VC/Finance roles before starting, then the app company duration",
+      "why_it_failed": "After raising money, board was telling him what metrics to hit. Got on a treadmill of raising the next round. Realized he was not really working for himself despite starting the company.",
+      "the_moment_they_knew": "Realized if you go the venture route you're not working for yourself, board is telling you what to do, and you're stuck on a treadmill of raising capital"
+    },
+    {
+      "what_failed": "Scaling from 5-8 person team to larger organization",
+      "how_long_wasted": null,
+      "why_it_failed": "Getting knowledge out of people's heads and into processes was extremely difficult. When it was just a few people, one person could know everything and do the process themselves. As they hired more people, everything broke because processes were not documented.",
+      "the_moment_they_knew": "Realized there's a real gap when you go from first five to eight people doing everything to now being an organization where you have to share knowledge and document processes"
+    },
+    {
+      "what_failed": "Network-only customer acquisition",
+      "how_long_wasted": null,
+      "why_it_failed": "After tapping out personal network, there was anxiety about whether this was just a business where people who know Ian would buy from him, and then it would stop.",
+      "the_moment_they_knew": "There was a moment of real anxiety about whether he had a real business or was just selling friends something they could maybe use enough to pay for"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Less than 3 months from late 2021 idea to February 2022 first contract",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Year 1 revenue (2022): $650,000",
+      "Year 2 revenue (2023): $15 million",
+      "Current hiring rate: 30-40 people per month",
+      "Client pricing: $3,000-$4,000 per month per offshore headcount",
+      "First three customers: reduced pricing to test",
+      "Hiring growth from 3 initial trainees to team of hundreds"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "from the beginning knew that referrals were going to be the secret to our growth",
+      "context": "Discussing marketing strategy for the business",
+      "useful_for": "Distribution strategy and growth marketing section"
+    },
+    {
+      "quote": "make sure you have a great service nobody's going to recommend a service or a product that sucks",
+      "context": "First step before building referral engine",
+      "useful_for": "Product quality and customer satisfaction fundamentals"
+    },
+    {
+      "quote": "put your customers in the position to be a hero to their friends by recommending your service",
+      "context": "How to make referrals happen naturally",
+      "useful_for": "Referral marketing and customer advocacy section"
+    },
+    {
+      "quote": "I just want a good place in my life where I can live and do the things I want to do",
+      "context": "Decision to leave VC world and build profitable business",
+      "useful_for": "Founder mindset and business philosophy"
+    },
+    {
+      "quote": "go find something that people already want and do it differently or better",
+      "context": "The light bulb moment for Oceans opportunity",
+      "useful_for": "Business strategy and market selection"
+    },
+    {
+      "quote": "I like to hire from non-traditional places there is a wealth of incredible talent outside New York City Silicon Valley",
+      "context": "Hiring philosophy for US team members",
+      "useful_for": "Hiring and talent acquisition strategies"
+    },
+    {
+      "quote": "don't go into business being like I'm going to buy Facebook ads and sell it to some stranger",
+      "context": "Early customer acquisition advice",
+      "useful_for": "Initial customer acquisition playbook"
+    },
+    {
+      "quote": "getting the knowledge out of people's heads and into processes was one of the biggest challenges",
+      "context": "Scaling from small team to larger organization",
+      "useful_for": "Scaling and operations section"
+    },
+    {
+      "quote": "I've built a business that can run on 10 hours of my work because I've got a great team",
+      "context": "Life balance and building systems",
+      "useful_for": "Founder lifestyle and delegation section"
+    },
+    {
+      "quote": "don't approach decision making from fear of choosing the wrong thing just take on new opportunities",
+      "context": "Advice to younger founders about career decisions",
+      "useful_for": "Mindset and emotional resilience section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Friends from Ian's personal network who were business owners and entrepreneurs",
+    "exact_pain_being_solved": "Need for skilled operational support (Executive Assistants, financial controllers, etc.) at an affordable price point that big companies had through offshore hiring but small businesses couldn't access",
+    "trigger_event": "COVID-19 forced everyone to go remote, making it socially acceptable and logistically possible to hire offshore talent. Business owners realized their whole teams were remote and could incorporate global talent.",
+    "what_they_were_using_before": "Hiring locally at higher cost or trying to do operational work themselves. Large companies had been using offshore talent for decades but small businesses had not considered it."
+  },
+  "pricing": {
+    "launch_price": "Reduced pricing on first three customers (exact amount not specified)",
+    "current_price": "$3,000-$4,000 per month per offshore headcount (Executive Assistant at lower end, Financial Controller at higher end)",
+    "pricing_mistakes": null,
+    "pricing_evolution": "Started with reduced pricing to test market, then moved to standard pricing of $3,000-$4,000 per month per person",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After tapping out his personal network with the first few customers, there was anxiety about whether the business could survive beyond his direct connections",
+    "what_almost_made_them_quit": "Tapping out personal network and wondering if the business would stop growing once he ran out of friends to call. Questions about whether he had a real business or just something friends would buy to help him out.",
+    "what_the_silence_felt_like": "There was a moment of real anxiety about like do I have a real business or am I just selling my friend something that they can probably maybe use enough to pay me",
+    "what_kept_them_going": "Customers started giving referrals organically, which validated that he had built something real that people actually valued enough to recommend",
+    "counterintuitive_insight": "Realized that scaling from 5-8 people to a larger organization requires completely changing how you operate - getting knowledge out of heads and into processes, and that building a business that gives you freedom to live how you want is better than chasing billionaire status or VC metrics"
+  },
+  "_meta": {
+    "source_file": "I Quit My Job & Accidentally Built A $10M Business.txt",
+    "extracted_at": "2026-04-04 22:46:41",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5907,
+    "output_tokens": 2142,
+    "estimated_cost_usd": 0.013294
+  }
+}

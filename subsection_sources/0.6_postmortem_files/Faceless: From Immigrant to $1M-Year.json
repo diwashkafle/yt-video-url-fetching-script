@@ -1,0 +1,146 @@
+{
+  "founder_name": "Nick Buzz",
+  "product_name": "Baked",
+  "product_category": "Design subscription agency / Design services",
+  "revenue_stage": "$1.2 million per year / $160,000 monthly recurring revenue at peak",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter/X",
+      "what_they_did": "Posted about design work, quoted other designers' landing page posts, added roasts and improvements to their designs, shared content consistently to build audience and credibility",
+      "actual_message_or_post": "Quote tweeted someone's landing page post saying 'roasted' and then added things he thought he improved",
+      "result": "Built an audience where people could see his design capabilities. No direct money initially but established authority in design space",
+      "timeline": null
+    },
+    {
+      "channel": "Tiny UI post on Twitter",
+      "what_they_did": "Launched and shared a product called Tiny UI on Twitter",
+      "actual_message_or_post": null,
+      "result": "One client saw the Tiny UI post and booked a call, becoming their first Baked client at $4,317 per month",
+      "timeline": null
+    },
+    {
+      "channel": "Design kits / Landing page templates",
+      "what_they_did": "Created and launched a design kit with around 50 landing pages and sold it for $9",
+      "actual_message_or_post": null,
+      "result": "People bought it, giving him assurance that he could make money from digital products",
+      "timeline": null
+    },
+    {
+      "channel": "Roasting / Design critiques",
+      "what_they_did": "Posted roasts of landing pages and design work, providing critiques and improvements",
+      "actual_message_or_post": null,
+      "result": "Generated engagement and demonstrated design expertise to the audience",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Logo design contests in India",
+      "how_long_wasted": "6 months",
+      "why_it_failed": "He wasn't making money despite entering around 200 competitions",
+      "the_moment_they_knew": "His friend asked what was happening after 6 months and suggested he give up because it was taking too long"
+    },
+    {
+      "what_failed": "Freelancing as primary income in Canada as a teenager",
+      "how_long_wasted": null,
+      "why_it_failed": "He was 17, had no experience, didn't actively design, and people didn't respond to his outreach",
+      "the_moment_they_knew": "He couldn't even afford a $150 haircut and had to call his dad for money in the middle of the night"
+    },
+    {
+      "what_failed": "Premium-priced design subscription (Baked initial launch)",
+      "how_long_wasted": null,
+      "why_it_failed": "No one wanted to pay $5,000-$6,000 or even $2,000 for the subscription service",
+      "the_moment_they_knew": "People liked the website but no one paid for it"
+    },
+    {
+      "what_failed": "Running 18-20 different projects simultaneously",
+      "how_long_wasted": null,
+      "why_it_failed": "He became burnt out working 16-18 hours, sometimes 20 hours a day. Focus was scattered and he didn't like the direction he was going",
+      "the_moment_they_knew": "He realized he was doing too many things at once and his focus was all over the place"
+    },
+    {
+      "what_failed": "Sending resumes and contacting people for design jobs in Canada at 17",
+      "how_long_wasted": null,
+      "why_it_failed": "He had no experience and was still a teenager, so no one replied or cared",
+      "the_moment_they_knew": "No one reached out to him and he wasn't actively designing or making money"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "6 months from starting logo design contests (won a contest for $200), then years later first Baked client came from Tiny UI post",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": "When he was 17 in Canada sending resumes: no one replied back",
+    "other_metrics": [
+      "Made $200 (10,000 rupees) from first logo design contest win",
+      "Made $80,000-$90,000 per year from 3.5 year long freelance client relationship",
+      "Made $3,200 from 2-day project with client found on Dribbble (first day of university)",
+      "Made $6,000-$7,000 in one month at peak from landing page products",
+      "First Baked client paid $4,317 per month",
+      "July: First money from Baked (end of month)",
+      "August: $24,000 MRR",
+      "September: $48,000 MRR",
+      "October: $94,000 MRR",
+      "November: $110,000 MRR",
+      "December: $120,000 MRR",
+      "January: $160,000 MRR",
+      "Then flatlined at $120,000-$100,000 MRR",
+      "Participated in around 200 logo design competitions"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Just trust the process. Believe in what you're doing. Don't just waver into 100 other things.",
+      "context": "Advice to entrepreneurs on maintaining focus and conviction",
+      "useful_for": "Mindset section on staying focused and not pursuing shiny objects"
+    },
+    {
+      "quote": "Being anonymous gives me some peace. I didn't want any attention on who I am.",
+      "context": "Why he chose to build his business anonymously on Twitter",
+      "useful_for": "Distribution tactics section on personal branding alternatives and authenticity"
+    },
+    {
+      "quote": "You constantly have to market yourself. You have to be out there. You have to be aggressive.",
+      "context": "Reflecting on what made Baked successful after marketing efforts",
+      "useful_for": "Distribution tactics section on consistency and visibility required for growth"
+    },
+    {
+      "quote": "I couldn't even spend money because I didn't have any money. If I had to do something, it has to be now.",
+      "context": "Decision to leave Meta and start Baked with only 2 months of savings",
+      "useful_for": "Mindset section on desperation as a motivator and backing yourself into a corner"
+    },
+    {
+      "quote": "I have to prove him and myself that I can make a living out of design.",
+      "context": "His motivation after his father said design paintings won't make money",
+      "useful_for": "Mindset section on using doubt and skepticism as fuel"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Someone who saw the Tiny UI post on Twitter and booked a call to discuss design work",
+    "exact_pain_being_solved": "Need for high-quality design services for their business / website",
+    "trigger_event": "Saw Nick's Tiny UI post on Twitter demonstrating his design capabilities",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "$9 for design kit with 50 landing pages",
+    "current_price": "Started at $4,317 per month for Baked design subscription service",
+    "pricing_mistakes": "Initial Baked launch was too expensive at $5,000-$6,000 or even $2,000, and no one wanted to pay those prices",
+    "pricing_evolution": "Started with $9 design kit → raised to $50 for landing pages → then charged $100, $150, $200, $250, $300 at different points → first client paid $4,317/month",
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When he left Meta at the end of 2022 with only 2 months of savings and a baby on the way, not knowing if he could make money as an entrepreneur",
+    "what_almost_made_them_quit": "Not making any money for 6 months doing logo design contests. A friend explicitly told him to give up",
+    "what_the_silence_felt_like": "As a 17-year-old in Canada: sending resumes and contacting people with no one replying back, having no experience, not making money, and eventually needing to ask his dad for a $150 haircut",
+    "what_kept_them_going": "His wife's belief in him. When he expressed fear about leaving Meta, she said 'you should do business, try to see if you can make money. If you don't make, you can always go back.' His determination to prove his father and himself wrong. His passion for design that made him wake up excited again",
+    "counterintuitive_insight": "Being anonymous on social media gave him freedom and peace. He could post whatever he wanted without fear of judgment from family or people's preconceived notions about him leaving Meta"
+  },
+  "_meta": {
+    "source_file": "Faceless: From Immigrant to $1M-Year.txt",
+    "extracted_at": "2026-04-04 22:17:41",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5450,
+    "output_tokens": 2329,
+    "estimated_cost_usd": 0.013676
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "founder_name": "Sam",
+  "product_name": "Algrow",
+  "product_category": "AI-powered content research and creation tool for creators",
+  "revenue_stage": "$14,000 MRR / $168,000 ARR",
+  "distribution_tactics": [
+    {
+      "channel": "Discord communities (via discboard.org)",
+      "what_they_did": "1) Used discboard.org to find Discord communities in target niche. 2) Searched for recurring pain points in server chat ('how do I find a niche'). 3) Joined Discord voice chats and screen-shared product without speaking. 4) Responded to questions about the tool when asked. 5) Built rapport by using tool to help community members find channels they were looking for. 6) Created a waitlist and posted it in Discord server chat. 7) Made own private Discord server to funnel ideal customers.",
+      "actual_message_or_post": "If you want to try the tool just sign up here and once it's released we'll get an email something like that",
+      "result": "Got first 400 users. Grew to 10,000+ users in 6 months. Discord server owner created unpaid YouTube promotional video. 480 new customers in most recent month.",
+      "timeline": "Week of screen-sharing in Discord, then weeks of sitting in server before launching waitlist"
+    },
+    {
+      "channel": "Word of mouth via early users",
+      "what_they_did": "Gave early access users free access to product so they could demonstrate it to friends who were skeptical. Friends would see it in action from trusted peer and convert to paid.",
+      "actual_message_or_post": null,
+      "result": "Viral growth through friend referrals. Founder asked new users 'Where did you come from?' and got responses like 'Oh, my friend told me.' This became major growth driver.",
+      "timeline": "From initial Discord users through full growth trajectory"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Affiliate marketing business model with company called Resap",
+      "how_long_wasted": null,
+      "why_it_failed": "Not sustainable",
+      "the_moment_they_knew": "Made $10,000 but realized model couldn't scale"
+    },
+    {
+      "what_failed": "Typical SaaS self-promotion approach in Discord",
+      "how_long_wasted": null,
+      "why_it_failed": "Direct selling looks like spam and violates server rules",
+      "the_moment_they_knew": "Observed that most people who self-promoted directly got banned or ignored"
+    },
+    {
+      "what_failed": "Initial MVP hosting on Heroku with bugs",
+      "how_long_wasted": null,
+      "why_it_failed": "First user got application error",
+      "the_moment_they_knew": "First person given access encountered error but could still use core features"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "10,000+ users in 6 months",
+      "400 first users came from Discord",
+      "$40,000 in revenue last month mentioned at start",
+      "$14,000 MRR at time of interview",
+      "480 new customers in most recent month",
+      "Three pricing tiers: $25/month, $45/month, $80/month"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "Yes, there were bugs. Yes, there were issues but the main idea of the app was working.",
+      "context": "Discussing shipping broken MVP on Heroku that had application error",
+      "useful_for": "MVP validation and shipping imperfect products"
+    },
+    {
+      "quote": "You just look like spam. You look like an annoying person.",
+      "context": "Explaining why direct self-promotion in Discord fails",
+      "useful_for": "Discord community engagement tactics"
+    },
+    {
+      "quote": "Word of mouth was so big for me at the beginning. Just because it solves a pain point that is so big, people will end up telling other people.",
+      "context": "Explaining how product grew through referrals in Discord",
+      "useful_for": "Product-market fit and viral growth mechanics"
+    },
+    {
+      "quote": "Discord is 10 times better in terms of building a relationship with your users.",
+      "context": "Comparing Discord to email for user relationships",
+      "useful_for": "Platform choice and community building"
+    },
+    {
+      "quote": "I think young people will go on Discord more than they check their emails.",
+      "context": "Explaining why Discord works better for younger creators",
+      "useful_for": "Distribution channel selection by audience demographics"
+    },
+    {
+      "quote": "Build your tool to accommodate for scale. Think that I'm going to have 100,000 users.",
+      "context": "Final advice on building architecture and mindset",
+      "useful_for": "Technical planning and scalability"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Members of MoneyMind Discord server who were searching for how to find or replicate niches for YouTube automation channels",
+    "exact_pain_being_solved": "How do I find a niche or how can I replicate this niche - recurring question in Discord communities",
+    "trigger_event": "Creators wanting to build multiple YouTube automation channels and needed way to identify which content niches were trending and replicable",
+    "what_they_were_using_before": "Manually researching channels, no systematic way to find trending formats"
+  },
+  "pricing": {
+    "launch_price": "$25/month, $45/month, $80/month",
+    "current_price": "$25/month, $45/month, $80/month",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "No free tier. Instead used free early access for initial users to create advocates who would demo to friends. First user got free access, friend had to pay but could see it working from trusted peer."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Seeing recurring pain point about finding niches in Discord community provided validation that demand existed",
+    "counterintuitive_insight": "Broken MVP with bugs was still useful - as long as core feature worked, shipping imperfect product mattered more than polish. Also, giving free access to early users turned them into advocates that sold better than direct self-promotion."
+  },
+  "_meta": {
+    "source_file": "I built a $14K-month SaaS using Discord.txt",
+    "extracted_at": "2026-04-04 22:48:32",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5185,
+    "output_tokens": 1707,
+    "estimated_cost_usd": 0.010976
+  }
+}

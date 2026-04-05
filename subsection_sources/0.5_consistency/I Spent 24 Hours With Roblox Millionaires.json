@@ -1,0 +1,117 @@
+{
+  "founder_name": "Cole",
+  "product_name": "Hide or Die",
+  "product_category": "Roblox game",
+  "revenue_stage": "$70,000 MRR (on track for the month, split with business partner)",
+  "distribution_tactics": [
+    {
+      "channel": "Organic Roblox platform discovery",
+      "what_they_did": "Built a game with strong clickability, social features, and replayability mechanics that naturally appear in Roblox recommendations without paid advertising",
+      "actual_message_or_post": null,
+      "result": "1 million daily active users across all games, Hide or Die reached top 100 games on Roblox with 13,000 concurrent players",
+      "timeline": "6 months from launch to current state"
+    },
+    {
+      "channel": "In-game monetization through virtual currency purchases",
+      "what_they_did": "Created in-game items and power-ups that players can purchase with Robux currency, converted Robux to real money at 1 million Robux = $3,500",
+      "actual_message_or_post": null,
+      "result": "Hide or Die alone generates $45,000 per month",
+      "timeline": null
+    },
+    {
+      "channel": "Revenue from helping other developers",
+      "what_they_did": "Offered to help other Roblox developers with their games and took profit splits from those projects",
+      "actual_message_or_post": null,
+      "result": "Additional $25,000 per month from developer consulting splits (combined $70,000 total this month)",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First major Roblox game project combining best games into one grand creation",
+      "how_long_wasted": "3 years and $300,000 spent",
+      "why_it_failed": "Spent too much time building comprehensively before testing if players actually wanted it; followed build-then-test approach instead of test-first approach",
+      "the_moment_they_knew": "Game failed to gain traction despite massive investment and time, watched twin brother Ian's Bake the Baby blow up quickly with less effort"
+    },
+    {
+      "what_failed": "Company offering YouTube content creator hiring service for game promotion",
+      "how_long_wasted": "3 years spent on these projects combined",
+      "why_it_failed": "Spent all money on projects that didn't work out, became burnt out",
+      "the_moment_they_knew": "Realized the approach wasn't working and wanted to pivot to making a game quickly instead"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "1 million daily active users across all games",
+      "13,000 concurrent players in Hide or Die at time of interview",
+      "Top 100 game on Roblox",
+      "$45,000 monthly revenue from Hide or Die alone",
+      "$70,000 monthly revenue total (split with business partner)",
+      "$6 million Robux current holdings (approximately $21,000 value)",
+      "$5,000 per month spent on contract work for modelers and graphics",
+      "6 months from Hide or Die launch to current success",
+      "$300,000 spent on failed game project",
+      "$500,000 total spent across failed projects"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If it's not clickable, no one's going to play it. Hide or Die, that's pretty dramatic.",
+      "context": "Explaining the framework for successful Roblox games",
+      "useful_for": "Product design and game mechanics section"
+    },
+    {
+      "quote": "Test first and then build. Don't build then test. You can waste years and it ends up being worth nothing.",
+      "context": "Reflecting on why his first game failed after 3 years of development",
+      "useful_for": "MVP and validation strategy section"
+    },
+    {
+      "quote": "I need to be clickable, social, and replayable. That's the formula.",
+      "context": "Describing the three key elements of successful Roblox games",
+      "useful_for": "Product framework and design principles"
+    },
+    {
+      "quote": "Make a game in 2 weeks. And I think it taught me a valuable lesson about test first and then build.",
+      "context": "Explaining how pivoting to quick development led to Hide or Die's success",
+      "useful_for": "Rapid iteration and MVP development section"
+    },
+    {
+      "quote": "If you play it for 10 minutes and know everything, you'll leave. But if you need to reach level 100, you'll play again.",
+      "context": "Explaining the replayability mechanic that keeps players engaged",
+      "useful_for": "User retention and engagement strategies"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Roblox platform users, primarily kids aged under 16 in the US and Canada",
+    "exact_pain_being_solved": "Need for engaging, social multiplayer games that can be played repeatedly with friends",
+    "trigger_event": "Kids discovering the game through Roblox platform recommendations and seeing friends playing",
+    "what_they_were_using_before": "Other Roblox games or gameplay on different platforms like TikTok"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "In-game items and power-ups sold for Robux; average revenue per paying user is approximately $1.50 (mentioned by Ian for his game with similar monetization model)",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Game is free to play; monetization through optional in-game purchases of skins, power-ups, and abilities; 150,000 daily active users with in-game shop sales generating revenue"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After spending 3 years and $300,000 on a game that failed, became super burnt out",
+    "what_almost_made_them_quit": "Watched his twin brother Ian succeed quickly with Bake the Baby while Cole's massive investment failed",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Decided to make a game quickly with low expectations, which paradoxically led to Hide or Die becoming a massive success",
+    "counterintuitive_insight": "Spending less time and money upfront with rapid testing beats spending years perfecting a game nobody wants; the quick 2-week game outperformed the 3-year $300,000 project"
+  },
+  "_meta": {
+    "source_file": "I Spent 24 Hours With Roblox Millionaires.txt",
+    "extracted_at": "2026-04-04 22:47:17",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 7023,
+    "output_tokens": 1718,
+    "estimated_cost_usd": 0.01249
+  }
+}

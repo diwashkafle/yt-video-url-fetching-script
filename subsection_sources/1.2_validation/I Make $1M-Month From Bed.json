@@ -1,0 +1,166 @@
+{
+  "founder_name": "Colin",
+  "product_name": "Sheets and Giggles",
+  "product_category": "Direct-to-consumer bedding and home goods",
+  "revenue_stage": "$1.2 million in monthly sales (November 2020)",
+  "distribution_tactics": [
+    {
+      "channel": "Email list",
+      "what_they_did": "Built email list before launch with early access offer. Sold sheets at $69 on day one to email subscribers (vs $100 regular price). Calculated need for 10,000 emails at 3% conversion to hit $30,000 day one goal for $100k campaign. Sent highly personalized, different-style emails vs industry standard.",
+      "actual_message_or_post": "Sign up now and on May 1st when we launch you'll get the best price that you'll ever lock into for the best set of sheets you'll ever have",
+      "result": "11,000 emails captured (46% email capture rate). Email converted at 45% (vs expected 3%), got 450 customers at $100 AOV, $45,000 on day one, snowballed into $284,000 campaign in first 30 days",
+      "timeline": "Pre-launch email building phase, then day one of launch"
+    },
+    {
+      "channel": "Podcast sponsorships",
+      "what_they_did": "Sponsored podcasts that Colin personally loved and listened to. Created landing pages and copy in the voice/brand of each podcast.",
+      "actual_message_or_post": null,
+      "result": "Insane conversion rates compared to other pages on website. Podcasts channels worked as a surprising marketing channel.",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube channel sponsorships",
+      "what_they_did": "Sponsored YouTube channels Colin actually watched. Created custom landing pages and copy aligned to each channel's voice.",
+      "actual_message_or_post": null,
+      "result": "High conversion rates. Viewers of channels Colin liked resonated with brand that was like them.",
+      "timeline": null
+    },
+    {
+      "channel": "Facebook and Instagram ads",
+      "what_they_did": "Ran standard Facebook and Instagram advertising campaigns.",
+      "actual_message_or_post": null,
+      "result": "Continued to work but not as surprising as podcast/YouTube channels",
+      "timeline": null
+    },
+    {
+      "channel": "Google and Amazon ads",
+      "what_they_did": "Ran Google Ads and Amazon advertising campaigns.",
+      "actual_message_or_post": null,
+      "result": "Standard channel that has worked for years",
+      "timeline": null
+    },
+    {
+      "channel": "Social media engagement (organic)",
+      "what_they_did": "Answered every single social media comment himself. Responded personally to all customer care emails. Personal, granular one-on-one connection with thousands of people.",
+      "actual_message_or_post": null,
+      "result": "Built emotional investment in brand. People felt like they were building product with him. Not buying led to sharing with others.",
+      "timeline": "Years of personal engagement"
+    },
+    {
+      "channel": "User-generated content (brand models)",
+      "what_they_did": "Used friends as models in marketing content instead of professional models. Chose friends specifically to show genuine friendship and chemistry on camera.",
+      "actual_message_or_post": null,
+      "result": "Content that felt authentic, like you're in the room with them. Differentiated in crowded bedding space.",
+      "timeline": null
+    },
+    {
+      "channel": "Pre-launch validation survey",
+      "what_they_did": "Sent surveys to email list asking what colors they want and how much they would pay. Got people involved in product development.",
+      "actual_message_or_post": null,
+      "result": "People felt emotionally invested in product before it existed. Ultimate validation.",
+      "timeline": "Pre-launch phase"
+    }
+  ],
+  "failure_data": [],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "Email list converted at 45% (vs expected 2-4%). Landing pages from podcast/YouTube sponsorships had higher conversion than standard website pages.",
+    "reply_rates": null,
+    "other_metrics": [
+      "11,000 emails captured (46% email capture rate)",
+      "450 customers on day one of launch",
+      "$100 average order value on day one",
+      "$45,000 revenue on day one",
+      "$284,000 in first 30-day campaign",
+      "1.5 units per order average",
+      "$69 launch price for email subscribers",
+      "$100 regular price",
+      "About 25 months from incorporation (October 2017) to first $1 million month (November 2020)",
+      "First box shipped October 2018",
+      "Shipping 100 plus mattresses every day",
+      "Started with 5 colors and 5 sizes, expanded to 7 sizes and 17 colors",
+      "Hundreds of SKUs",
+      "About 40 people touch business daily",
+      "90/10 or 80/20 Shopify to Amazon split in sales",
+      "Site GPT chatbot cut customer care tickets by 30%",
+      "AI discount code (code AI for 10% off) is one of best-performing discount codes"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If you have a problem other people have that problem too. The question is whether they're willing to pay.",
+      "context": "Discussing how to validate a business idea and find product-market fit",
+      "useful_for": "Validation and customer discovery section"
+    },
+    {
+      "quote": "Business model first product second or at least tweak your product to fit really well into the business model.",
+      "context": "Explaining approach to starting sheets and giggles",
+      "useful_for": "Business model and product development strategy"
+    },
+    {
+      "quote": "Find what I call founder market fit which is the business that fits best within your existing skill sets.",
+      "context": "How to choose what business to build",
+      "useful_for": "Idea validation and founder-market fit"
+    },
+    {
+      "quote": "I can't recommend enough that founders take time to engage with people extremely personally on a granular level.",
+      "context": "Explaining why personal engagement with customers and community mattered",
+      "useful_for": "Customer acquisition and community building"
+    },
+    {
+      "quote": "You can't be everything for everyone so make sure you're at least something for someone.",
+      "context": "Discussing brand differentiation in crowded bedding market",
+      "useful_for": "Positioning and differentiation"
+    },
+    {
+      "quote": "If you're not pissing off at least 20% of people off you're probably not doing it right.",
+      "context": "Explaining strong brand positioning and differentiation",
+      "useful_for": "Brand differentiation section"
+    },
+    {
+      "quote": "I don't think you can fake friendship and chemistry so I always try to get stuff that bleeds off the screen.",
+      "context": "Explaining choice to use friends as models instead of professional models",
+      "useful_for": "Content creation and brand authenticity"
+    },
+    {
+      "quote": "The longest short of it is if it's been done before I don't want it.",
+      "context": "Discussing brand rules, specifically about never ironing sheets",
+      "useful_for": "Product differentiation and brand identity"
+    },
+    {
+      "quote": "Kindness plus hard work plus intelligence leads to good things.",
+      "context": "Advice he would give to himself when laid off from jobs",
+      "useful_for": "Mindset and perseverance section"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": null,
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "$69 for email subscribers on day one (regular price $100)",
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": "Being fired twice and laid off once in previous jobs. Loss of paychecks, having to buy back laptops, losing health care.",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Mentorship from three people he bought lunch for every week and asked as many questions as possible. Friend's phone call asking for help with Kickstarter wearable tech launch party changed his life.",
+    "counterintuitive_insight": "Podcast and YouTube sponsorships of channels he personally loved and watched converted better than standard channels like Facebook and Google ads. The audience of content he watched resonated with a brand like him."
+  },
+  "_meta": {
+    "source_file": "I Make $1M-Month From Bed.txt",
+    "extracted_at": "2026-04-04 22:43:12",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4783,
+    "output_tokens": 2271,
+    "estimated_cost_usd": 0.01291
+  }
+}

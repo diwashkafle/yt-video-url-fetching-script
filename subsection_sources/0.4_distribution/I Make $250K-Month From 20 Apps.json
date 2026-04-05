@@ -1,0 +1,145 @@
+{
+  "founder_name": "John Rush",
+  "product_name": "Unicorn Platform",
+  "product_category": "Website builder and directory builder for founders",
+  "revenue_stage": "3 million ARR across 26 products; Unicorn Platform has 600,000 users",
+  "distribution_tactics": [
+    {
+      "channel": "SEO",
+      "what_they_did": "Implemented SEO strategy before product was great to bring first users, then used those users to improve product and make it great",
+      "actual_message_or_post": null,
+      "result": "First strategy used before product maturity",
+      "timeline": null
+    },
+    {
+      "channel": "Social media marketing",
+      "what_they_did": "Run social media marketing on X, LinkedIn, Substack, and Facebook. Repurpose the same content on all platforms and do that every day. Share at least 30 tweets a month and sometimes more",
+      "actual_message_or_post": null,
+      "result": "Second most popular marketing method",
+      "timeline": "Daily posting, at least 30 tweets per month"
+    },
+    {
+      "channel": "Directory listings",
+      "what_they_did": "Listed products on directories. Products are connected to AI and packaged in a way that people want to click them when they see them on directories",
+      "actual_message_or_post": null,
+      "result": "Very good way to grow product if product is hot and interesting",
+      "timeline": null
+    },
+    {
+      "channel": "Cross-promotion",
+      "what_they_did": "Linked tools with each other and integrated tools with each other. For example, in SEO bot, added a button called 'boost my domain rating' that brings users to listing bot. Users natively float from product to product and end up using entire ecosystem",
+      "actual_message_or_post": null,
+      "result": "Every user that tries one product ends up trying at least one more product. Often users try all products",
+      "timeline": null
+    },
+    {
+      "channel": "Building in public",
+      "what_they_did": "Share progress and development of products publicly to build direct channel with audience and users",
+      "actual_message_or_post": null,
+      "result": "Failure rate flipped from 90% failing to 90% not failing because adjusted before shipping based on public feedback",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "90% of products failed before building in public",
+      "how_long_wasted": null,
+      "why_it_failed": "Did not have direct feedback from audience before shipping; adjusted products after launch instead of before",
+      "the_moment_they_knew": "Realized when started building in public that failure rate decreased significantly"
+    },
+    {
+      "what_failed": "Complicated project management tools",
+      "how_long_wasted": null,
+      "why_it_failed": "Tools were too complicated for needs",
+      "the_moment_they_knew": "Tried everything complicated and went back to Apple notes"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "100 signups needed from waitlist before offering pre-sale",
+    "conversion_rates": "5 sales out of 100 signups needed to build first MVP (5%)",
+    "reply_rates": null,
+    "other_metrics": [
+      "26 startups running simultaneously",
+      "1 million combined B2B users",
+      "3 million annual recurring revenue across all products",
+      "7 products bring most revenue, other products channel audience to paid products",
+      "Unicorn Platform: 600,000 users",
+      "SEO bot: 100K MRR, grown in less than 12 months",
+      "SEO bot margins: 70% (100K revenue, 30K spent on APIs)",
+      "Non-AI tools margins: 90%",
+      "Sleep: 6 hours per day"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "The secret is that 20 tools are premium and some just bring traffic and channel to premium tools.",
+      "context": "Explaining the portfolio strategy across 26 products",
+      "useful_for": "Distribution and product portfolio strategy"
+    },
+    {
+      "quote": "I found the one tool that I like the most called Unicorn Platform. I reached out to the founder and said do you want to sell this product to me.",
+      "context": "Describing how he acquired his first major product when transitioning from VC to bootstrap",
+      "useful_for": "Founder transition strategy and acquisition"
+    },
+    {
+      "quote": "I paid almost a million dollars for that startup and then he guided me and he was my mentor for a year.",
+      "context": "Explaining his transition from VC founder to bootstrap founder",
+      "useful_for": "Learning and mentorship strategy"
+    },
+    {
+      "quote": "The ideal marketing is where the product just drives the sales and drives the word of mouth.",
+      "context": "Discussing core marketing philosophy",
+      "useful_for": "Product-led growth strategy"
+    },
+    {
+      "quote": "I use AI in coding, design, research, marketing, and operations. AI is perfect for JavaScript and Tailwind.",
+      "context": "Describing AI usage across business operations",
+      "useful_for": "AI integration and efficiency"
+    },
+    {
+      "quote": "I keep humans for support because AI doesn't have the soul. People don't want to chat with AI.",
+      "context": "Explaining why customer support remains human-operated",
+      "useful_for": "Customer support strategy and human touch"
+    },
+    {
+      "quote": "When I start building in public, it flipped. 90% of my products fail to only 10% fail.",
+      "context": "Describing the impact of building in public on product success rate",
+      "useful_for": "Go-to-market and validation strategy"
+    },
+    {
+      "quote": "People should build for their own work. They should solve their own problems.",
+      "context": "Giving advice to new founders about idea selection",
+      "useful_for": "Idea validation and founder-market fit"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Busy founders looking to build landing pages, wait lists, and directories",
+    "exact_pain_being_solved": "Founders needed a way to build landing pages, wait lists, and directories without technical skills",
+    "trigger_event": null,
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "Offered 90% discount on pre-sale before building product",
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "After 10 years in VC world, felt the work was against his nature",
+    "what_almost_made_them_quit": "Felt obsessed with users and product love in VC world, but VC obsession was different from his values",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Found mentor who had built the tool he loved most (Unicorn Platform) and paid for both acquisition and year-long mentorship",
+    "counterintuitive_insight": "Building in public is not just free marketing but builds direct channel with audience that helps build great products before shipping"
+  },
+  "_meta": {
+    "source_file": "I Make $250K-Month From 20 Apps.txt",
+    "extracted_at": "2026-04-04 22:44:48",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5288,
+    "output_tokens": 1896,
+    "estimated_cost_usd": 0.011814
+  }
+}

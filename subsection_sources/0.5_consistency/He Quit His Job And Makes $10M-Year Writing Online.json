@@ -1,0 +1,146 @@
+{
+  "founder_name": "Dicky Bush",
+  "product_name": "Ship 30 for 30",
+  "product_category": "Online Writing Education / Community",
+  "revenue_stage": "$10M ARR across portfolio (Ship 30 for 30: $3M, Premium Ghost Writing Academy: $5M, Write with AI: $500K, Typeshare: remainder)",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Committed to a 30-day personal writing challenge where he wrote and published something every day for 30 days. On day 27, he published a post that initially got zero engagement, but overnight it was retweeted by Naval Ravikant and other high-profile people, gaining 4,000-5,000 likes. He included his newsletter link in the post.",
+      "actual_message_or_post": null,
+      "result": "Grew newsletter from 250 subscribers to 1,000 subscribers from that single viral post",
+      "timeline": "30 days to viral moment"
+    },
+    {
+      "channel": "Twitter",
+      "what_they_did": "After initial viral success, tweeted about completing the 30-day writing challenge and asked followers if they'd be willing to do it with him. Offered accountability in a Slack channel for $50 with money-back guarantee if completed.",
+      "actual_message_or_post": "I just completed a 30-day writing challenge it changed my life would anyone be willing to do this with me",
+      "result": "So many responses that he couldn't keep it free, charged $50, and it made $30,000 in December",
+      "timeline": null
+    },
+    {
+      "channel": "Direct outreach from viral content",
+      "what_they_did": "The viral breakdown thread led to people reaching out asking him to write similar threads for them. One person approached and asked if he would write a thread. He didn't charge upfront but asked the client to pay based on perceived value after completion.",
+      "actual_message_or_post": null,
+      "result": "Spent 15 hours on the project over a weekend and received $5,000 payment from the first client",
+      "timeline": "Few weeks after initial viral post"
+    },
+    {
+      "channel": "Email partnerships / Referrals",
+      "what_they_did": "The first ghost writing client referred him to others, saying they would be happy to help coordinate additional projects and would introduce him to their assistant for payment coordination.",
+      "actual_message_or_post": null,
+      "result": "Generated leads for additional ghost writing work at 5-10K per month pace",
+      "timeline": "Week or two after first $5K project"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial newsletter approach with internal BlackRock audience",
+      "how_long_wasted": "3-4 months",
+      "why_it_failed": "He was capping himself by only reaching people within the company instead of using social media to access millions of new eyeballs",
+      "the_moment_they_knew": "After 3-4 months of internal newsletter, he realized he should expand beyond the company's walls"
+    },
+    {
+      "what_failed": "Initial ghost writing side hustle scaling",
+      "how_long_wasted": null,
+      "why_it_failed": "Scaling a ghost writing side hustle beyond 5-10K per month as a side project was very difficult because it was time-intensive",
+      "the_moment_they_knew": "After making his first $5,000 and getting a couple more opportunities, he realized he needed a more scalable model"
+    },
+    {
+      "what_failed": "Early writing attempts before viral success",
+      "how_long_wasted": "27 days into the 30-day challenge",
+      "why_it_failed": "He was following conventional writing advice and didn't have a large audience, so posts weren't getting engagement",
+      "the_moment_they_knew": "On day 27, he published and got zero likes, zero comments, zero retweets and went to bed thinking it was almost over"
+    },
+    {
+      "what_failed": "Productive procrastination trap",
+      "how_long_wasted": null,
+      "why_it_failed": "Reading business books, writing books, and leadership books without having a specific project to apply them to didn't actually help him accomplish anything",
+      "the_moment_they_knew": "He realized he was learning 'just in case' instead of learning 'just in time' with specific projects"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "27 days (after 30-day writing challenge viral moment led to first ghost writing inquiry)",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Newsletter grew from 250 to 1,000 subscribers from single viral post",
+      "First ghost writing project: $5,000",
+      "Ghost writing follow-up pace: $5-10K per month",
+      "$50 Slack accountability channel: made $30,000 in December 2020",
+      "$99 digital course (Ship 30 for 30): 90% margin",
+      "Ship 30 for 30 did $1 million in 2021",
+      "Ship 30 for 30 current: $3 million per year",
+      "Premium Ghost Writing Academy: $5 million per year",
+      "Write with AI: $500K on pace for year",
+      "Total portfolio: $10 million annual run rate in 2024"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "You never know what's going to go viral. You just have to keep showing up.",
+      "context": "Reflecting on his day 27 post that got zero engagement but then went viral overnight",
+      "useful_for": "Persistence and consistency tactics in distribution"
+    },
+    {
+      "quote": "The reader does not care about any of that. They care about what the writing can do for them.",
+      "context": "Advice on how to become a good writer, focusing on reader perspective",
+      "useful_for": "Content creation and messaging strategy"
+    },
+    {
+      "quote": "The fastest way to monetize is build the skill yourself and then borrow someone else's audience.",
+      "context": "Explaining how writers should make money quickly without building audience first",
+      "useful_for": "Monetization tactics for beginners"
+    },
+    {
+      "quote": "If the current vehicle is not leading to more income or more skill, if you doubled your effort, find something else.",
+      "context": "Advice to his younger self about recognizing when to pivot",
+      "useful_for": "Recognizing when to quit vs. persist"
+    },
+    {
+      "quote": "There's never a perfect time to start anything. That's a big fallacy.",
+      "context": "Final advice about overcoming perfectionism and excuses",
+      "useful_for": "Overcoming objections and getting started"
+    },
+    {
+      "quote": "If you can't get started on something today thinking there'll be a better time in the future, that's never going to come.",
+      "context": "Emphasis on taking action immediately rather than waiting",
+      "useful_for": "Urgency and action-oriented messaging"
+    },
+    {
+      "quote": "Those people are far too busy thinking about themselves to pay any attention to you.",
+      "context": "Addressing fear of judgment from high school friends when starting on internet",
+      "useful_for": "Mindset and overcoming fear of judgment"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "An individual who reached out directly after seeing Dicky's viral breakdown thread on Twitter, asking him to write a similar thread for them",
+    "exact_pain_being_solved": "Need for worldview creation threads and compelling content to share with audiences",
+    "trigger_event": "The client saw Dicky's viral breakdown thread and reached out wanting similar work done for them",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "$50 for 30-day Slack accountability channel with money-back guarantee",
+    "current_price": null,
+    "pricing_mistakes": "Initially didn't want to quote a price to the first ghost writing client ($5,000). He was afraid to ask for money because he'd been doing it for free and worried the client would say no.",
+    "pricing_evolution": "$50 Slack channel → $99 digital course (Ship 30 for 30) → $5-10K per ghost writing project → Current portfolio pricing not specified in detail",
+    "free_tier_decision": "Initial newsletter was free. He built internal audience at BlackRock first before realizing he needed to expand to social media for real reach."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Day 27 of 30-day writing challenge when he published and got zero likes, zero comments, zero retweets",
+    "what_almost_made_them_quit": "After posting on day 27 with no engagement, he thought the challenge was almost over and he'd have to find something else to do. He went to bed thinking it wasn't working.",
+    "what_the_silence_felt_like": "Zero likes, zero comments, zero retweets. He described going to bed thinking 'okay cool this is almost over like what am I going to do'",
+    "what_kept_them_going": "Waking up to find the post had been retweeted by Naval Ravikant and high-profile people overnight. This moment showed him that effort and intensity led to results, breaking his brain from his Wall Street experience.",
+    "counterintuitive_insight": "The opposite of his fear came true. He worried the world would laugh at him for being on Twitter, but the real problem was that no one cared what he had to say. The solution wasn't viral success — it was learning to create things people actually want to engage with."
+  },
+  "_meta": {
+    "source_file": "He Quit His Job And Makes $10M-Year Writing Online.txt",
+    "extracted_at": "2026-04-04 22:20:01",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5658,
+    "output_tokens": 2474,
+    "estimated_cost_usd": 0.014422
+  }
+}

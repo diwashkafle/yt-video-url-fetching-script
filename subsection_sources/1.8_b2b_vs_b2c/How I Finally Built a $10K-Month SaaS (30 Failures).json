@@ -1,0 +1,158 @@
+{
+  "founder_name": "Thomas",
+  "product_name": "Unid",
+  "product_category": "Launch platform / Product directory",
+  "revenue_stage": "$10,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Twitter",
+      "what_they_did": "Built in public by posting about the product on social media consistently to create and maintain momentum",
+      "actual_message_or_post": null,
+      "result": "Built distribution channel and audience recognition that allowed product to scale",
+      "timeline": "Ongoing, with breaks causing momentum loss"
+    },
+    {
+      "channel": "Social media drama/timing",
+      "what_they_did": "Took advantage of complaints from indie hackers on social media about Product Hunt not featuring smaller products, launched Unid as an alternative at the right moment",
+      "actual_message_or_post": null,
+      "result": "Successful pivot that led to $10,000 MRR growth",
+      "timeline": "Timed pivot months after initial directory launch"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Gum Affiliates - marketplace connecting Gumroad sellers with affiliates",
+      "how_long_wasted": "2 years",
+      "why_it_failed": "Did not know how to sell the idea - didn't know Gumroad market, didn't know affiliation business, no sales plan",
+      "the_moment_they_knew": "Made only $500 in revenue over 2 years before giving up"
+    },
+    {
+      "what_failed": "Frisbee - platform to exchange feedback about products",
+      "how_long_wasted": null,
+      "why_it_failed": "Built with girlfriend but never published it",
+      "the_moment_they_knew": null
+    },
+    {
+      "what_failed": "Gidley - simple website builder",
+      "how_long_wasted": null,
+      "why_it_failed": null,
+      "the_moment_they_knew": "Repository abandoned on GitHub"
+    },
+    {
+      "what_failed": "Simple Twitter feed project",
+      "how_long_wasted": null,
+      "why_it_failed": null,
+      "the_moment_they_knew": "Repository abandoned on GitHub"
+    },
+    {
+      "what_failed": "Cidi - web app to manage plans",
+      "how_long_wasted": null,
+      "why_it_failed": null,
+      "the_moment_they_knew": "Used for 1-2 years personally but never commercialized"
+    },
+    {
+      "what_failed": "Bookmark manager",
+      "how_long_wasted": null,
+      "why_it_failed": null,
+      "the_moment_they_knew": "Repository abandoned on GitHub"
+    },
+    {
+      "what_failed": "Unid as simple directory for front-end tools",
+      "how_long_wasted": null,
+      "why_it_failed": "Not a successful product even with traffic - only reached $200 per month at best",
+      "the_moment_they_knew": "Revenue stalled at $200/month despite efforts"
+    },
+    {
+      "what_failed": "General pattern across 30+ projects",
+      "how_long_wasted": null,
+      "why_it_failed": "Five core reasons: giving up too early, unclear purpose, loss of momentum, belief that 'build it and they will come', and poor timing",
+      "the_moment_they_knew": null
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_100_customers": null,
+    "time_to_10_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "40,000 total users on platform",
+      "2,000 paying customers (people who paid to skip the line or advertise)",
+      "30,000 unique visitors per month",
+      "10,000 clicks redirected to listed websites per month",
+      "$200 per month at best for directory version",
+      "$8,000-$10,000 per month current revenue (oscillating)",
+      "30+ failed projects before success"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I don't think a product will ever work overnight. We have to iterate and iterate again.",
+      "context": "Discussing why people give up too early on projects",
+      "useful_for": "Failure reasons and persistence"
+    },
+    {
+      "quote": "If people don't understand your headline, it's a lose and lose situation. Nobody's going to scroll down.",
+      "context": "Explaining importance of clear product messaging",
+      "useful_for": "Messaging and value proposition"
+    },
+    {
+      "quote": "If you stop talking about your project for a few weeks or a month, you have to start again.",
+      "context": "Discussing momentum loss as reason for failure",
+      "useful_for": "Consistency and marketing importance"
+    },
+    {
+      "quote": "People won't come to see your product because it has amazing features. No matter what, if you don't do marketing, no one will come.",
+      "context": "Rejecting 'build it and they will come' philosophy",
+      "useful_for": "Marketing and distribution tactics"
+    },
+    {
+      "quote": "You don't have to lock down in your bedroom and code for months. You need to find a way to make it sustainable.",
+      "context": "Final advice about sustainable building",
+      "useful_for": "Mindset and sustainability"
+    },
+    {
+      "quote": "You're in this game for the long run. You have as much chance of becoming rich in a month as winning the lottery.",
+      "context": "Perspective on realistic timelines",
+      "useful_for": "Mindset and expectation setting"
+    },
+    {
+      "quote": "Not having competitors means there's no market. You're not Steve Jobs. Creating a new market is nearly impossible.",
+      "context": "Explaining why having competitors is actually good",
+      "useful_for": "Idea validation and market selection"
+    },
+    {
+      "quote": "The better thing that makes an idea good is knowing how to sell it. If you don't know how to sell your idea, it's a bad one.",
+      "context": "What distinguishes good ideas from bad ones",
+      "useful_for": "Idea evaluation framework"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Indie hackers and product makers frustrated with Product Hunt's limitations",
+    "exact_pain_being_solved": "Indie hackers and small product creators couldn't get featured on Product Hunt because they lacked large audiences or the platform only promoted big products",
+    "trigger_event": "Complaints on social media from indie hackers about Product Hunt only featuring big products and limiting exposure for small creators",
+    "what_they_were_using_before": "Product Hunt as the primary launch platform"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": "Pay to skip the line or advertise products (specific amount not mentioned)",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "Free tier exists with option to pay to skip line or advertise"
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When pivoting from directory to launch platform, revenue went down significantly",
+    "what_almost_made_them_quit": "Revenue drop after pivot caused fear about whether the pivot would work",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Belief that the idea was good and willingness to iterate through the pivot period",
+    "counterintuitive_insight": "Timing is critical - pivoting Unid a year earlier would have been a huge failure; the pivot worked because of social media complaints at exactly the right moment"
+  },
+  "_meta": {
+    "source_file": "How I Finally Built a $10K-Month SaaS (30 Failures).txt",
+    "extracted_at": "2026-04-04 22:26:45",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3896,
+    "output_tokens": 1988,
+    "estimated_cost_usd": 0.011069
+  }
+}

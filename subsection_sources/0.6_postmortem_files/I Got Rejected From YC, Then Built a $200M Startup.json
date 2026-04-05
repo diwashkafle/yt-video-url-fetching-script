@@ -1,0 +1,114 @@
+{
+  "founder_name": "Saba Khalili",
+  "product_name": "V.io",
+  "product_category": "Video editing software",
+  "revenue_stage": "$40 million ARR",
+  "distribution_tactics": [
+    {
+      "channel": "SEO / Content Marketing",
+      "what_they_did": "Identified 500 search terms people use like 'trim video' and 'crop video'. Built a landing page for every single search term. Recorded YouTube videos for every landing page.",
+      "actual_message_or_post": null,
+      "result": "Growth accelerated significantly after implementing SEO strategy. Went from 0 to 1 million in first year, then 1 to 2 million in 4 months, 2 to 3 million in 2 months, 3 to 6 million in 6 months.",
+      "timeline": "After YC rejection, focused entirely on growth. Results showed within months."
+    },
+    {
+      "channel": "Product-Market Fit Testing",
+      "what_they_did": "After YC rejection feedback about not charging users, implemented paid pricing over the weekend and went back to YC on Monday with evidence of 20 paid users.",
+      "actual_message_or_post": "Hey guys, thank you so much for your feedback. We implemented it. We got 20 paid users. Would you reconsider?",
+      "result": "Got rejected again by YC, but the act of implementing feedback and getting paid users validated the product direction.",
+      "timeline": "One weekend to implement, Monday morning follow-up"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Two years of early product development with no validation",
+      "how_long_wasted": "Two years",
+      "why_it_failed": "Were building without user feedback or market validation. Made no progress on the initial vision.",
+      "the_moment_they_knew": "After two years of work, still had zero users and zero revenue despite both founders being full-time."
+    },
+    {
+      "what_failed": "YC application and reconsideration attempt",
+      "how_long_wasted": null,
+      "why_it_failed": "YC rejected them twice - once in the initial batch, and again when they reapplied on Monday with 20 paid users.",
+      "the_moment_they_knew": "Received rejection email instead of phone call. Second rejection came despite implementing their feedback."
+    },
+    {
+      "what_failed": "Office space and team stability",
+      "how_long_wasted": null,
+      "why_it_failed": "Couldn't afford office space. VCs kicked them out. Interns both quit on the same day.",
+      "the_moment_they_knew": "When both interns quit simultaneously and they lost access to the VC office space."
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "30,000 monthly users after 2 years of unpaid work",
+      "20 paid users after implementing pricing over one weekend",
+      "0 to 1 million in revenue in first year",
+      "1 to 2 million in 4 months",
+      "2 to 3 million in 2 months",
+      "3 to 6 million in 6 months",
+      "Eventual $40 million ARR",
+      "500 search terms identified for SEO targeting"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If other people have done it, why are they so special? Why can't we do it?",
+      "context": "Initial idea validation when thinking about building video editing tools",
+      "useful_for": "Founder mindset - overcoming imposter syndrome and building despite lack of experience"
+    },
+    {
+      "quote": "The only thing I had to do was make traffic higher than the day or week before and revenue higher.",
+      "context": "Post-YC rejection strategy and focus",
+      "useful_for": "Growth strategy - singular focus and metric obsession"
+    },
+    {
+      "quote": "It was just brute force, like absolutely brute force.",
+      "context": "Describing SEO and content marketing approach of writing 500 landing pages despite dyslexia",
+      "useful_for": "Execution mindset - persistence over perfection"
+    },
+    {
+      "quote": "I'd normally wake up at 6:00 in the morning, get on my bike, head to the office at 6:30.",
+      "context": "Describing daily routine during the struggle phase",
+      "useful_for": "Founder work ethic and sacrifice"
+    },
+    {
+      "quote": "The company could have failed at so many points. But every single time we kept going.",
+      "context": "Reflecting on critical moments when they could have quit",
+      "useful_for": "Resilience and persistence through adversity"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": null,
+    "exact_pain_being_solved": "Video editing is difficult and complicated; people want simple tools to trim, crop, and edit videos quickly in the browser.",
+    "trigger_event": null,
+    "what_they_were_using_before": "Professional video editing software or other complex tools. The inspiration came from GIF editors like Giphy's GIF editor."
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": "Initially launched without charging users. YC feedback criticized them for not monetizing despite having 30,000 monthly users.",
+    "pricing_evolution": "Implemented paid pricing over one weekend after YC rejection feedback. Went from zero revenue to 20 paid users quickly.",
+    "free_tier_decision": "Started with completely free product with 30,000 monthly users before implementing paid tier."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When interns quit on the same day, kicked out of office, and running out of money with no revenue.",
+    "what_almost_made_them_quit": "Two years with no progress, interns quitting simultaneously, being kicked out of office space, having to sell cryptocurrency to keep company alive, unable to afford train fare to see friends, emptying bank accounts.",
+    "what_the_silence_felt_like": "Couldn't go out with friends on Friday nights, couldn't afford dinner or drinks, living on pre-made lunch every day, commuting everywhere on bike, watching peers progress in careers and buy houses while they had emptied their bank accounts.",
+    "what_kept_them_going": "Belief that if others had done it, why couldn't they. Having a co-founder to share the struggle with. Seeing early signs of video becoming interesting space. Eventually getting some users and traction at 30,000 monthly users.",
+    "counterintuitive_insight": "Getting rejected from YC twice, even after implementing their feedback, ultimately proved to be more motivating than getting accepted. The rejection fueled them to build a $40M revenue company."
+  },
+  "_meta": {
+    "source_file": "I Got Rejected From YC, Then Built a $200M Startup.txt",
+    "extracted_at": "2026-04-04 22:38:30",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4699,
+    "output_tokens": 1776,
+    "estimated_cost_usd": 0.010863
+  }
+}

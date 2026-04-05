@@ -1,0 +1,152 @@
+{
+  "founder_name": "Louis",
+  "product_name": "Glow Up",
+  "product_category": "Mobile app - AI makeup virtual try-on",
+  "revenue_stage": "$15,000 MRR ($180,000 ARR) at time of interview; $800,000 total revenue in first 12 months",
+  "distribution_tactics": [
+    {
+      "channel": "TikTok content creation",
+      "what_they_did": "Studied TikTok makeup videos and comments to identify problems people were asking about. Created content around the idea of getting makeup looks and products needed. Posted faceless videos replicating viral trends. Started with one post per day, scaled to 4-6 posts per day once traction appeared. At peak, ran 7 accounts posting 8-12 times per day.",
+      "actual_message_or_post": null,
+      "result": "One viral video generated 48 million views, 2 million likes, 60,000 downloads, and $12,500 in sales in one day. Grew to 100,000 users in 3 days. Reached #1 in Lifestyle category and #4 in free mobile apps category on app store.",
+      "timeline": "Launched app one year ago. Peak content production sustained over multiple months."
+    },
+    {
+      "channel": "TikTok account warming and algorithm setup",
+      "what_they_did": "Bought USA SIM card (or used VPN if outside US), created new iPhone account, downloaded TikTok. Watched videos in niche, scrolled, liked videos, and commented for 15-30 minutes per day for around 3 days to set up algorithm and appear as normal user not bot.",
+      "actual_message_or_post": null,
+      "result": "Established account credibility to enable viral content distribution",
+      "timeline": "3 days of warm-up before posting"
+    },
+    {
+      "channel": "TikTok anchor links",
+      "what_they_did": "Once videos reached a few thousand to 100K views, added anchor link (download button) directly on video. Users could click without visiting bio or going to app store separately.",
+      "actual_message_or_post": null,
+      "result": "Most app downloads came from anchor links. Made downloading extremely easy in the moment of engagement.",
+      "timeline": "Added after videos showed traction, typically at 500K+ views"
+    },
+    {
+      "channel": "In-app referral mechanics",
+      "what_they_did": "Built referral code system into app. Users received free makeup look if they invited 3 friends. Users would watch TikTok video, download app, see referral offer, return to video, and share code in comments.",
+      "actual_message_or_post": null,
+      "result": "Exploded engagement in comments. Created loop of video views → download → app usage → code sharing → comment engagement → algorithm boost",
+      "timeline": "Implemented as core onboarding feature"
+    },
+    {
+      "channel": "TikTok niche research via hashtags",
+      "what_they_did": "Identified niche by researching biggest hashtags on TikTok. Analyzed how many videos were posted, how many views they received to determine if niche was open for new creators.",
+      "actual_message_or_post": null,
+      "result": "Selected makeup as niche - one of biggest on TikTok with high volume and engagement",
+      "timeline": "Research phase before account creation"
+    },
+    {
+      "channel": "Multiple TikTok accounts",
+      "what_they_did": "Created 2-3 accounts on same phone initially. Later purchased additional phones to run 7 total accounts simultaneously, each posting 8-12 times per day.",
+      "actual_message_or_post": null,
+      "result": "Multiplied content output exponentially. More videos = more money directly",
+      "timeline": "Scaled gradually from 1 to 7 accounts over the year"
+    },
+    {
+      "channel": "UGC and influencer (mentioned as alternative)",
+      "what_they_did": "Identified UGC and influencer marketing as alternatives but noted they cost money. Recommended for bootstrappers who have budget.",
+      "actual_message_or_post": null,
+      "result": "Not primary strategy used - content-first approach was zero-cost",
+      "timeline": null
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "First 10 mobile apps built",
+      "how_long_wasted": "Multiple years of app building",
+      "why_it_failed": "Built apps for himself without validating if people wanted them. Would build completely, then start marketing - getting no views or users. Would abandon and move to next idea in cycle.",
+      "the_moment_they_knew": "When finished building and launched with zero user acquisition, immediately knew to move to next idea"
+    },
+    {
+      "what_failed": "Building without showing to users first",
+      "how_long_wasted": "Entire development cycle on 10+ apps",
+      "why_it_failed": "Apps were built in isolation without market validation. No content created to test if market wanted the solution.",
+      "the_moment_they_knew": "After 10 failed apps, realized pattern was building in vacuum then trying to market finished product"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": "100,000 users in 3 days",
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "2 million total users",
+      "70,000 paying customers",
+      "$15,000 MRR",
+      "$800,000 total revenue in 12 months",
+      "One video: 48 million views, 2 million likes, 60,000 downloads, $12,500 sales in one day",
+      "Ranked #1 in Lifestyle category on app store",
+      "Ranked #4 in free mobile apps category overall",
+      "7 TikTok accounts at peak posting 8-12 times per day",
+      "Subscription: $9.99 per week or $39.99 per year",
+      "90% profit margin",
+      "Backend costs: $1,000 per month",
+      "AI costs: $500 per month"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "By looking at comment section, you really just feel what people are wanting and you just try to come in and solve whatever they're asking for",
+      "context": "Explaining how they found the idea for Glow Up by studying TikTok comments",
+      "useful_for": "Idea validation and customer discovery playbook"
+    },
+    {
+      "quote": "We did content first because for most of my other apps before we were just building and building without showing to user what we had and it always failed",
+      "context": "Contrasting what was different about Glow Up vs previous 10 failed apps",
+      "useful_for": "Why content-first approach works better than product-first"
+    },
+    {
+      "quote": "Move first and adjust later. Never wait for the perfect time because there's no perfect time",
+      "context": "Final advice to entrepreneurs wanting to build successful apps",
+      "useful_for": "Mindset and execution playbook"
+    },
+    {
+      "quote": "Most of our downloads came from our anchor link, and it's really useful. But mostly when the video is going viral, if you put it under a 1,000 views, it will just kill the video",
+      "context": "Explaining the timing and mechanics of TikTok anchor links",
+      "useful_for": "TikTok distribution tactics and optimization"
+    },
+    {
+      "quote": "The more video you post, the more money will come in",
+      "context": "Explaining the strategy of multiple TikTok accounts posting frequently",
+      "useful_for": "Content volume and scaling tactics"
+    },
+    {
+      "quote": "Makeup is like not my passion. I don't know anything about it, but it's my capitalistic endeavor and it's lovely to make money out of it",
+      "context": "Addressing that you don't need to be an expert or love the niche to succeed",
+      "useful_for": "Mindset - separating passion from profitable business"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Women looking to try makeup looks before purchasing",
+    "exact_pain_being_solved": "Women cannot find the best makeup look for them without having to go and buy makeup and try it on themselves",
+    "trigger_event": "Saw TikTok videos about makeup and realized thousands of people were asking about makeup looks and products in comments",
+    "what_they_were_using_before": "Going to stores and buying makeup to test it, or visiting makeup counters"
+  },
+  "pricing": {
+    "launch_price": "$9.99 per week (implied at launch based on current pricing being same)",
+    "current_price": "$9.99 per week or $39.99 per year subscription",
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "No free tier mentioned. Subscription-only model. Long onboarding asks questions about skin type, makeup preferences, skin tone to personalize results before first free experience."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": null,
+    "what_almost_made_them_quit": null,
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Previous experience building 10 apps and learning from repeated failure cycles kept pushing forward to try different approach",
+    "counterintuitive_insight": "You don't need to be an expert in or passionate about the niche to build a profitable business in it. Makeup was not Louis's passion or area of expertise, yet it became his $800K revenue business."
+  },
+  "_meta": {
+    "source_file": "My mobile app made $800K in 365 days.txt",
+    "extracted_at": "2026-04-04 22:54:29",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4654,
+    "output_tokens": 2468,
+    "estimated_cost_usd": 0.013595
+  }
+}

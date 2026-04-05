@@ -1,0 +1,156 @@
+{
+  "founder_name": "Aaron Spivak",
+  "product_name": "Hush (weighted blankets, cooling blankets, pillows, sheets, mattress)",
+  "product_category": "Sleep/wellness products",
+  "revenue_stage": "$48 million in 4 years (sold in October 2021)",
+  "distribution_tactics": [
+    {
+      "channel": "Google Ads",
+      "what_they_did": "Created a pre-order site with basic images and one sample, then bought ads on Google for the most expensive keyword 'weighted blankets'",
+      "actual_message_or_post": null,
+      "result": "First sale made $20, next day made 3 sales. Grew to 30k/month, 60k/month, 90k/month",
+      "timeline": "Launched January, reached 90k/month within first months"
+    },
+    {
+      "channel": "Customer interviews via Calendly",
+      "what_they_did": "Sent an email to all customers with a Calendly link in August 2018 to conduct one-on-one calls asking why they stopped buying. Goal was to talk to every single customer",
+      "actual_message_or_post": null,
+      "result": "Discovered every customer said blanket was too hot in summer, leading to breakthrough idea for cooling weighted blanket",
+      "timeline": "August 2018, during crisis period"
+    },
+    {
+      "channel": "Kickstarter",
+      "what_they_did": "Launched Kickstarter campaign for Hush Ice (cooling weighted blanket) with a goal of $25,000. They had collected feedback from 3,000 customers via phone calls who said they would buy it",
+      "actual_message_or_post": null,
+      "result": "Raised over $1 million in first 30 days. Became top 10 Canadian Kickstarter of all time",
+      "timeline": "2019"
+    },
+    {
+      "channel": "TV appearance - Dragon's Den",
+      "what_they_did": "Pitched the business on Canadian TV show Dragon's Den, telling their story and discussing the product evaluation",
+      "actual_message_or_post": null,
+      "result": "First time in 14 seasons anyone increased their valuation on live TV through debate. Went viral on Netflix",
+      "timeline": "2020"
+    },
+    {
+      "channel": "Email list + customer calls",
+      "what_they_did": "Called thousands of customers to get feedback on what would make the perfect pillow. Then launched product to email list",
+      "actual_message_or_post": null,
+      "result": "Sold 3,000 pillows in 72 hours",
+      "timeline": "2020"
+    },
+    {
+      "channel": "LinkedIn",
+      "what_they_did": "Posted about the 3,000 pillow sale in 72 hours on LinkedIn",
+      "actual_message_or_post": "we just sold out 3000 pills in 72 hours",
+      "result": "Post generated engagement with people asking about marketing tactics, revealing the actual strategy was customer calls not marketing hacks",
+      "timeline": "2020"
+    },
+    {
+      "channel": "Pop-up retail store",
+      "what_they_did": "Opened first pop-up store in the highest grossing mall in the country (fourth in all of North America), at same time Alloe opened",
+      "actual_message_or_post": null,
+      "result": "Had 1,500 people come through opening day vs Alloe's 700. Customers brought items to have founder sign (like getting blankets signed). Created strong community feeling",
+      "timeline": "2021"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Seasonal inventory planning - did not forecast for summer months",
+      "how_long_wasted": "First summer (July) of operations",
+      "why_it_failed": "Launched in January, saw 30k-90k/month growth. In July (hottest month in Toronto at 30 degrees), weighted blankets became unwanted because customers got too hot sleeping with them",
+      "the_moment_they_knew": "Went from 20 sales a day to zero sales most days, maybe 1-2 sales on best days. Sat on hundreds of unsellable inventory while running out of cash"
+    },
+    {
+      "what_failed": "Original product-market fit assumption",
+      "how_long_wasted": "First year of operations until August 2018",
+      "why_it_failed": "They built a weighted blanket but didn't ask customers why they stopped buying during summer. Fast initial success (30k-90k/month) made them think they had product-market fit, but it was actually seasonal",
+      "the_moment_they_knew": "Co-founder Lior called suggesting they shut down the business because it was seasonal. Called every customer via Calendly and discovered they all said the exact same thing: blanket was too hot"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Same day of launching ads",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "First sale: $20",
+      "Second day: 3 sales",
+      "Month 1-3: 30k/month, 60k/month, 90k/month",
+      "Summer collapse: 0-2 sales per day",
+      "Kickstarter: $1M+ in 30 days",
+      "Pillow launch: 3,000 units in 72 hours",
+      "Mattress launch: $1.5M",
+      "2020 annual sales: $20M",
+      "2021 goal: $40M",
+      "Total exit: $48M in 48 months",
+      "Pop-up store opening day: 1,500 customers vs competitor's 700"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "we bootstrapped this thing from day one and we need it to be profitable we didn't have any money to put in we couldn't afford to lose",
+      "context": "Explaining their constraint of needing profitability from the start with no external funding",
+      "useful_for": "Bootstrapping mindset and profitability focus"
+    },
+    {
+      "quote": "our first summer we went to zero my co-founder Leo called me he's like hey we gotta we gotta shut this business down",
+      "context": "The moment of crisis when facing seasonal collapse",
+      "useful_for": "Crisis management and moment of doubt"
+    },
+    {
+      "quote": "we needed to prove that there was something here that someone wanted to buy this product",
+      "context": "Reframing their mission after initial success collapsed",
+      "useful_for": "Product validation approach"
+    },
+    {
+      "quote": "why don't we just call everyone because clearly they were buying it they're not buying it now why are they not buying well just ask",
+      "context": "The breakthrough moment of customer research methodology",
+      "useful_for": "Customer research and problem discovery"
+    },
+    {
+      "quote": "I had 3000 people that literally told me on the phone that they would buy it if I made it",
+      "context": "Explaining their Kickstarter success without marketing hacks",
+      "useful_for": "Pre-launch validation and customer feedback loop"
+    },
+    {
+      "quote": "storytelling is the most important thing you can have when you're marketing a brand",
+      "context": "Reflecting on what made their brand stand out from competitors",
+      "useful_for": "Brand building and community creation"
+    },
+    {
+      "quote": "customers care more about the people behind a brand than they do about the product itself",
+      "context": "Insight from watching customer sign blankets at pop-up store",
+      "useful_for": "Brand positioning and founder-led growth"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Unknown - transcription mentions first sale came in for $20 but does not describe who the customer was",
+    "exact_pain_being_solved": "Customers were sweating excessively while using weighted blankets in warm weather, causing them to abandon the product seasonally",
+    "trigger_event": "Google search for 'weighted blankets' - 300,000 people searching for weighted blankets in coming months when founders researched the market",
+    "what_they_were_using_before": "Regular blankets (implied) or nothing - customers wanted weighted blankets but existing products didn't solve the cooling problem"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": null
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "Summer of first year (July) when sales dropped from 90k/month to 0-2 sales per day. Co-founder Lior called saying they should shut down the business",
+    "what_almost_made_them_quit": "Running out of cash, hundreds of unsellable inventory, questioning whether their early success was real or just luck, sitting on expensive inventory they couldn't move",
+    "what_the_silence_felt_like": "Went from 20 sales a day to zero sales most days. As Aaron said: looking yourself in the mirror like 'am I actually the real deal do I actually know what the hell I'm doing like do people actually like my like was this all an accident'",
+    "what_kept_them_going": "Determination to prove something was there. Aaron said: 'do you give up or do you jump even further into the abyss and go to the ends of the Earth just to find a way to make it work.' Made the decision to call every customer instead of giving up",
+    "counterintuitive_insight": "The key to building a $48M business wasn't marketing hacks, viral videos, or paid ads - it was literally calling customers and asking what they wanted. They realized early success was beginners luck, but real growth came from customer conversations and building community around the founders' story"
+  },
+  "_meta": {
+    "source_file": "The Underdog: He Turned His Last $4,000 Into $48M.txt",
+    "extracted_at": "2026-04-04 23:01:02",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 4088,
+    "output_tokens": 2524,
+    "estimated_cost_usd": 0.013366
+  }
+}

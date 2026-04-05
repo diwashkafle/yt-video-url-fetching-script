@@ -1,0 +1,116 @@
+{
+  "founder_name": "Aayall and Yali",
+  "product_name": "PropGBT",
+  "product_category": "Sports betting analytics platform",
+  "revenue_stage": "$30,000 MRR",
+  "distribution_tactics": [
+    {
+      "channel": "Influencer marketing",
+      "what_they_did": "Spent a few thousand dollars on influencer marketing to test conversion rates. Used influencers to promote the app to their engaged followers.",
+      "actual_message_or_post": null,
+      "result": "Averaged 20 downloads a day initially. One video (their 70th) hit 600,000 views and raised ARR from 8K to 38K in about 3 days.",
+      "timeline": "Initial phase: 20 downloads/day. After rebuild and going all-in on marketing for NBA playoffs: 2,000 downloads in a single day 2.5 months later."
+    },
+    {
+      "channel": "Organic social media",
+      "what_they_did": "Created social media content that went viral. One specific video accumulated 600,000 views.",
+      "actual_message_or_post": null,
+      "result": "Raised ARR from around 8K to 38K in about 3 days from a single viral video",
+      "timeline": "This was their 70th video posted"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Initial product design and user experience",
+      "how_long_wasted": "5 months building first version, then stuck at $1-2K MRR for several months before rebuilding",
+      "why_it_failed": "Users converted to trial at high rates (45%) but almost nobody stayed after trial ended (only 13% conversion from trial to paid). The app required users to manually input their bets and check them against sportsbooks, when users actually wanted pre-analyzed picks given to them directly.",
+      "the_moment_they_knew": "Analyzing their data showed 45% conversion to trial but only 13% trial-to-paid conversion. This pattern indicated users thought the concept was valuable but the actual product experience was not meeting their expectations."
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": null,
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": "48% conversion to trial rate. Initial: 45% conversion to trial, 13% trial to paid. After rebuild: over 50% conversion rate to paid.",
+    "reply_rates": null,
+    "other_metrics": [
+      "20 downloads per day initially",
+      "5-10 users per day converting from downloads",
+      "40,000+ total downloads",
+      "3,000+ paying customers",
+      "$3.30 earned per user download",
+      "$1,700 MRR when launched rebuilt version on April 15th",
+      "15 downloads per day after 4 months of no marketing (before rebuild relaunched)",
+      "2,000 downloads in a single day at peak",
+      "Peak of $40K MRR",
+      "2.5 months to go from $1,700 MRR to $40K MRR after rebuild",
+      "One viral video: 600,000 views, raised ARR from 8K to 38K in 3 days",
+      "50% profit margins"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "If your product is [ __ ] nobody's going to buy it.",
+      "context": "Discussing why their initial app wasn't converting despite good distribution",
+      "useful_for": "Product quality section — emphasizing that distribution means nothing without a good product"
+    },
+    {
+      "quote": "We realized that what our customers actually wanted was just to be given the right answers to the test.",
+      "context": "Explaining the key insight that led to their rebuild",
+      "useful_for": "Customer insight section — understanding actual customer needs vs assumed needs"
+    },
+    {
+      "quote": "The most important thing is to have an extremely humble attitude about your product.",
+      "context": "Advice on building great products",
+      "useful_for": "Mindset section — importance of humility in product development"
+    },
+    {
+      "quote": "We became obsessed with the numbers.",
+      "context": "Describing their approach to identifying what was wrong",
+      "useful_for": "Analytics obsession — data-driven decision making"
+    },
+    {
+      "quote": "Their followers engage deeply and convert faster when they see someone that they admire using your product.",
+      "context": "Explaining why influencer marketing works best",
+      "useful_for": "Distribution tactics section — why influencer marketing is effective"
+    },
+    {
+      "quote": "Have a co-founder who you will be able to lean on when things get hard.",
+      "context": "Final advice to aspiring founders",
+      "useful_for": "Mindset section — importance of co-founder support"
+    },
+    {
+      "quote": "Be honest with yourself and scientific about whether what you're working on has enough demand.",
+      "context": "Advice on validation and proof of concept",
+      "useful_for": "Validation section — scientific approach to determining product-market fit"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "Sports bettors interested in analytics and data-driven picks",
+    "exact_pain_being_solved": "Users wanted to receive pre-analyzed sports betting picks directly instead of having to input their own bets and manually check them against sportsbooks",
+    "trigger_event": "During NFL season launch when users were most engaged with sports betting",
+    "what_they_were_using_before": "Manually inputting bets into the app and checking them against sportsbooks themselves, or likely using other sports betting services without analytics"
+  },
+  "pricing": {
+    "launch_price": null,
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": null,
+    "free_tier_decision": "They used a free trial model with Superwall for paywalling. Users could try the app for free and convert to paid. Trial conversion was initially 13%, then improved to over 50% after the rebuild."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "When they realized they had distribution figured out but were stuck at $1-2K MRR despite 20 downloads per day",
+    "what_almost_made_them_quit": "Hitting a wall where they couldn't push past $1-2K MRR despite successful user acquisition through influencer marketing",
+    "what_the_silence_felt_like": null,
+    "what_kept_them_going": "Recognizing they had distribution figured out and using that as foundation to rebuild the product. The insight that the problem was solvable kept them motivated to spend 4 months rebuilding.",
+    "counterintuitive_insight": "Having distribution figured out is not enough — you must have product-market fit. Distribution without a good product is worthless. One viral video can change your entire business trajectory in days."
+  },
+  "_meta": {
+    "source_file": "How We Built It: $30K-month Mobile App.txt",
+    "extracted_at": "2026-04-04 22:31:23",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 3890,
+    "output_tokens": 1754,
+    "estimated_cost_usd": 0.010128
+  }
+}

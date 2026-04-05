@@ -1,0 +1,205 @@
+{
+  "founder_name": "Mark Lou",
+  "product_name": "ShipFast",
+  "product_category": "Developer Tools / SaaS Boilerplate",
+  "revenue_stage": "$80,000 MRR at time of interview",
+  "distribution_tactics": [
+    {
+      "channel": "Cold Email",
+      "what_they_did": "Sent cold emails to escape room businesses to validate product idea before building it. Had a call with a business owner in Australia after sending cold email.",
+      "actual_message_or_post": null,
+      "result": "First customer agreed to pay after 42 minute call. Customer confirmed purchase by saying 'yes send me the invoice I'll pay'",
+      "timeline": "First attempt at cold email outreach"
+    },
+    {
+      "channel": "Podcast Appearances",
+      "what_they_did": "Created skits where he would appear on podcasts like Joe Rogan or in movies with Leonardo DiCaprio to go viral and promote products",
+      "actual_message_or_post": null,
+      "result": "Revenue went from around $1,000 per month to $4,000 in mid-2023. People felt he was having fun.",
+      "timeline": "Mid-2023"
+    },
+    {
+      "channel": "Free Tools Marketing",
+      "what_they_did": "Built free tools like a logo generator with a banner on the right side promoting ShipFast with text 'are you building a startups ship it fast with ship fast'",
+      "actual_message_or_post": "are you building a startups ship it fast with ship fast",
+      "result": "Added lots of revenue to ShipFast product",
+      "timeline": null
+    },
+    {
+      "channel": "YouTube",
+      "what_they_did": "Created a YouTube episode about ShipFast that came later after initial launch",
+      "actual_message_or_post": null,
+      "result": "Added lots of revenue to the product. Revenue went from $50,000 to $85,000 first month, then $135,000 second and third month, then slowed to $80,000 per month",
+      "timeline": "After initial $50,000 MRR launch"
+    },
+    {
+      "channel": "Product Launch / Direct Sales",
+      "what_they_did": "Shipped ShipFast with low expectations. Built a codebase that could be reused for every new project and put a price tag on it for other developers. Removed expectations before launch.",
+      "actual_message_or_post": null,
+      "result": "Made $500 in 2 hours of going skating (equivalent to a week of previous entrepreneurship income). Next day made $3,000-$4,000. First month made around $40,000.",
+      "timeline": "First month after launch"
+    },
+    {
+      "channel": "Social Media / Twitter",
+      "what_they_did": "Shared ideas publicly on Twitter so people could see his progress. If app went wrong, he would at least have a following for next project.",
+      "actual_message_or_post": null,
+      "result": "Created a following that could be leveraged for future projects instead of starting from zero",
+      "timeline": "Throughout product launches"
+    },
+    {
+      "channel": "Black Friday",
+      "what_they_did": "Ran Black Friday promotion for ShipFast",
+      "actual_message_or_post": null,
+      "result": "Made $8,000 in a single day on Black Friday",
+      "timeline": "November (Black Friday)"
+    }
+  ],
+  "failure_data": [
+    {
+      "what_failed": "Tinder for sports lovers app",
+      "how_long_wasted": "1 year (365 days)",
+      "why_it_failed": "Did not have the capacity to build it. No business plan, no monetization idea, just wanted to build the app.",
+      "the_moment_they_knew": "After 365 days realized the app would never exist and would never make money. Threw away all code in 24 hours."
+    },
+    {
+      "what_failed": "AI startup with friend and VC funding",
+      "how_long_wasted": "6 months to make app, plus 1 year total",
+      "why_it_failed": "Neither founder was good at marketing, product, or business. Built product but got zero customers.",
+      "the_moment_they_knew": "After 6 months of building, had no customers. After spending year on it, nothing happened."
+    },
+    {
+      "what_failed": "Selling gloves online",
+      "how_long_wasted": null,
+      "why_it_failed": "Was terrible at Facebook ads and could not sell online. Made zero revenue online.",
+      "the_moment_they_knew": "Could not get sales online even though the product worked (sold 30 gloves in person)"
+    },
+    {
+      "what_failed": "Escape room business customer acquisition tool",
+      "how_long_wasted": null,
+      "why_it_failed": "Had to pivot - realized the idea worked but had limited market size (only escape room businesses)",
+      "the_moment_they_knew": "First customer worked but decided to focus on solving universal problem instead"
+    },
+    {
+      "what_failed": "Physical businesses focus (first $4,000/month business)",
+      "how_long_wasted": "2 years of building",
+      "why_it_failed": "COVID-19 lockdown shut down all physical businesses. Revenue went from $4,000/month to zero in 24 hours.",
+      "the_moment_they_knew": "When COVID hit and everything closed down, 'everything that I built for the last 2 years just suddenly disappeared wipe out'"
+    },
+    {
+      "what_failed": "Free apps (Mood to Movie, Habits Garden, productivity tips tool, landing page generator, link in bio tool)",
+      "how_long_wasted": "6 products in 7 months",
+      "why_it_failed": "Apps were free or had no paywall. While Habits Garden got 10,000 users, they were 'vitamins' not 'painkillers' - solving wants not needs",
+      "the_moment_they_knew": "Realized he was only making $1,000/month despite shipping 6 products. Pivoted to painkiller apps with paywalls."
+    },
+    {
+      "what_failed": "30 failed startups before first success",
+      "how_long_wasted": "5 years",
+      "why_it_failed": "Various reasons - wrong approach, no validation, wasting time on ideas that didn't work",
+      "the_moment_they_knew": "At age 28, after crying unexpectedly and punching wall, realized he had achieved nothing and no savings after 5 years"
+    }
+  ],
+  "numbers": {
+    "time_to_first_customer": "Approximately 1 year of failed attempts, then after changing approach: sent cold emails and got first customer immediately from one outreach attempt",
+    "time_to_10_customers": null,
+    "time_to_100_customers": null,
+    "conversion_rates": null,
+    "reply_rates": null,
+    "other_metrics": [
+      "Habits Garden: 10,000 users",
+      "First escape room business: 42 minute call led to sale",
+      "Pre-ShipFast: $1,000/month revenue",
+      "Post viral tactics: $4,000/month revenue",
+      "ShipFast first 2 hours: $500",
+      "ShipFast day 2: $3,000-$4,000",
+      "ShipFast first month: $40,000",
+      "ShipFast November (Black Friday): $8,000 in one day",
+      "ShipFast month 2: $50,000",
+      "ShipFast month 3: $85,000",
+      "ShipFast month 4: $135,000",
+      "ShipFast month 5: $135,000",
+      "ShipFast current (at interview): $80,000/month",
+      "Old business peak: $4,000/month before COVID",
+      "Job salary offer: $9,000/month"
+    ]
+  },
+  "verbatim_quotes": [
+    {
+      "quote": "I was telling people I'm going to make it I'm the next Mark Zuckerberg",
+      "context": "When he was working as a waiter for $10/hour and building his first app",
+      "useful_for": "Mindset - overconfidence without execution"
+    },
+    {
+      "quote": "after 365 days that this app would never exist because I didn't have the capacity to build it",
+      "context": "Realizing his first startup idea was impossible for him",
+      "useful_for": "Failure patterns - recognizing when idea is not executable"
+    },
+    {
+      "quote": "I start to cry for no reason like I usually control my emotions I start to cry but have no idea what's going on",
+      "context": "At age 28, after 5 years of entrepreneurial failures with no income",
+      "useful_for": "Mindset - hitting rock bottom moment"
+    },
+    {
+      "quote": "when you have a job your boss is telling you today I want you to do that so at the end of the day once you've done that you've created the value for the person and it makes you feel like you're worthy",
+      "context": "After taking a $9,000/month software engineering job and feeling useful again",
+      "useful_for": "Mindset - importance of feeling worthiness and validation"
+    },
+    {
+      "quote": "I'm going to be an entrepreneur again but these times I'll do things differently I will never spend month on a product I will never raise money I never have employees",
+      "context": "After getting fired from job and returning to entrepreneurship with new approach",
+      "useful_for": "Strategy - changed approach to entrepreneurship"
+    },
+    {
+      "quote": "I start to make painkiller apps where it's actually solving a problems like I try to focus on that and I also try to focus on apps that that are not free that like users at some point have a pay wall",
+      "context": "Shifting from free vitamin apps to paid painkiller apps",
+      "useful_for": "Product strategy - focusing on problems with paywall"
+    },
+    {
+      "quote": "I made 500 bucks which is what I would make in like a week an entrepreneurship before in 2 hours",
+      "context": "First 2 hours after launching ShipFast",
+      "useful_for": "Numbers - product market fit signals"
+    },
+    {
+      "quote": "I would receive messages from people that say like hey I cannot pay using your credit cards you except crypto like you would have people like ask me like to give me money",
+      "context": "ShipFast early success with customer demand",
+      "useful_for": "Customer insight - strong product market fit signal"
+    },
+    {
+      "quote": "start anything start make the smallest version of your app as fast as you can",
+      "context": "His main advice for new entrepreneurs",
+      "useful_for": "Execution - MVP mindset"
+    },
+    {
+      "quote": "I failed 30 startups around that but if you don't quit then at some point you'll win",
+      "context": "Summarizing his journey and main lesson learned",
+      "useful_for": "Mindset - persistence is key"
+    }
+  ],
+  "customer_insight": {
+    "who_was_first_customer": "An escape room business owner in Australia who Mark connected with via cold email",
+    "exact_pain_being_solved": "Getting more customers for their business",
+    "trigger_event": "Cold email from Mark offering to help them get more customers",
+    "what_they_were_using_before": null
+  },
+  "pricing": {
+    "launch_price": "ShipFast pricing not explicitly stated in transcript",
+    "current_price": null,
+    "pricing_mistakes": null,
+    "pricing_evolution": "Moved from free apps to apps with paywalls. Realized vitamin apps (free) didn't convert, pivoted to painkiller apps with paywall",
+    "free_tier_decision": "Built free tools (logo generator, etc) as marketing to drive ShipFast sales. Free tier was strategic marketing, not the main product. Avoided free versions of main products."
+  },
+  "mindset_and_emotional": {
+    "moment_of_doubt": "At age 28, after 5 years of entrepreneurship with 30 failed startups, no savings, newly married, locked down at parents' house",
+    "what_almost_made_them_quit": "Revenue went from $4,000/month to zero in 24 hours when COVID hit. Had failed 30 startups with nothing to show for it. No salary, no savings, lived in 12 square meter apartment with cockroaches.",
+    "what_the_silence_felt_like": "In entrepreneurship with failed products: 'when nothing is actually working you're basically creating void and nobody cares about what you do nobody needs anything that you're doing so it feels like you're just useless'",
+    "what_kept_them_going": "After taking job and getting fired: realized he craved the freedom of entrepreneurship again. Saw other solopreneur engineers having success. Decided to try different approach. Belief that 'each failure is not a failure if you don't give up each failure is a learning or a frustration for a future success'",
+    "counterintuitive_insight": "Having 100% freedom with zero worthiness (entrepreneurship) was worse than having restricted freedom with high worthiness (job). The job made him feel useful and worthy, which he had been missing. But eventually the lack of freedom made him want entrepreneurship again with the right approach."
+  },
+  "_meta": {
+    "source_file": "The Underdog: From $10-hr to $1.5M-Year.txt",
+    "extracted_at": "2026-04-04 22:58:40",
+    "model_used": "claude-haiku-4-5-20251001",
+    "input_tokens": 5590,
+    "output_tokens": 3389,
+    "estimated_cost_usd": 0.018028
+  }
+}
