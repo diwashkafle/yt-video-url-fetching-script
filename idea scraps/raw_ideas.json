@@ -1,0 +1,1200 @@
+[
+  {
+    "subreddit": "microsaas",
+    "title": "How to actually \"build something people want\"",
+    "url": "https://reddit.com/r/microsaas/comments/1r3gqg1/how_to_actually_build_something_people_want/",
+    "upvotes": 248,
+    "comments_count": 43,
+    "date": "2026-02-13",
+    "post_body": "&amp;#x200B;\n\nYC says it, everyone repeats it, but nobody tells you HOW.\n\nhere's the exact playbook:\n\n1/ for B2B startup ideas → G2 and Capterra reviews\n\ngo to any popular B2B tool's review page.\n\nfilter by 1-2 star reviews.\n\nctrl+f for: \"doesn't have\", \"wish it could\", \"missing\", \"can't\"\n\nexample patterns i've found:\n\n\\- \"great tool but doesn't integrate with X\" → build the integration layer\n\n\\- \"too complex for small teams\" → build the simple version\n\n\\- \"costs $500/month for one feature we need\" → unbundle that feature\n\na find from yesterday:\n\n37 reviews complaining that a major CRM doesn't have WhatsApp integration.\n\nthat's a $10k/month opportunity right there.\n\n2/ for B2C services → Reddit complaints\n\nsearch reddit for: \"\\[topic\\] + frustrating\", \"hate when\", \"wish someone would\"\n\ngoldmines:\n\n\\- r/mildlyinfuriating (daily pain points)\n\n\\- r/entrepreneur (business problems)\n\n\\- niche hobby subreddits (passionate users = paying users)\n\nactual examples that became businesses:\n\n\\- \"ha",
+    "top_comments": [
+      "What the fk this is better than 90% of insights/advice online.",
+      "You think of something that people might not need but would make life so much easier if they had it",
+      "it really doesnt work like that!"
+    ],
+    "idea_score": 22,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "I launched a SaaS and learned more in 90 days than in 4 years of reading startup books. Here's everything I wish I knew before I started.",
+    "url": "https://reddit.com/r/SaaS/comments/1saa0zx/i_launched_a_saas_and_learned_more_in_90_days/",
+    "upvotes": 196,
+    "comments_count": 150,
+    "date": "2026-04-02",
+    "post_body": "Three months ago I was convinced I knew what I was doing.\n\nI had read all the books. Followed all the right people on Twitter. Consumed every startup podcast on my morning commute like it was medicine.\n\nI thought I was prepared.\n\nI was not even close.\n\nWhat followed was 90 days of getting things wrong in ways I never expected and right in ways I never planned. I'm writing this because I spent a long time looking for an honest account of what early stage SaaS actually feels like and I never found one.\n\nSo here's mine.\n\n\n\nThe landing page trap\n\nI spent three weeks on my landing page before I had a single user.\n\nThree weeks. Obsessing over fonts. Hero section copy. Whether the CTA button should say \"Get Started\" or \"Start Free.\" I convinced myself this was important work because it felt productive.\n\nThe first person who actually visited my page spent eleven seconds on it and left.\n\nI know because I was watching the analytics in real time like a lunatic.\n\nHere's what I learned the hard way",
+    "top_comments": [
+      "90 days in and you didn't end this with a \"DM me for my free guide\" link that makes it more credible than 95% of launch posts.\n\nThe landing page thing is the most important part of what you wrote and I think you almost buried it. Switching from your words to their words sounds so obvious when you say it out loud, but almost nobody does it because it means admitting you don't actually understand ho",
+      "This is such an honest, insightful account of the startup journey. The biggest takeaway for me is how emphasizing customer language and understanding what truly matters to users shifts the whole approach. The marketing channels might not work until you know who you're speaking to, and learning from churn and feedback is priceless. Also, the silence it’s not a sign of failure, just a part of the pr",
+      "Dude, if you're going to make ai write this slop at least make it concise. This is a fucking novel pretending to be a thought piece."
+    ],
+    "idea_score": 18,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "Entrepreneur",
+    "title": "This guy does $10m+ with 6 employees by hauling gravel for the gov't",
+    "url": "https://reddit.com/r/Entrepreneur/comments/15284g4/this_guy_does_10m_with_6_employees_by_hauling/",
+    "upvotes": 1645,
+    "comments_count": 247,
+    "date": "2023-07-17",
+    "post_body": "**EDIT:** **Wow, overwhelmed by the feedback here. Thanks for all the kinds words everyone! I'm actually in touch with Dan (He made a reddit account and is answering some of the comments down below.) Might be able to get him in for an AMA if that's ever interesting (just let me know).**\n\n&amp;#x200B;\n\nPeople on Twitter seemed to like [this story](https://twitter.com/HamptonFounders/status/1649065207073849347), so I wanted to share it here too.\n\nI'm modifying so it fits this medium, but basically, there's a guy name Dan Crowley who saw the movie War Dogs and was inspired to become a government supply contractor.\n\nTechnically, he makes millions from dump trucks, even though he's only ever driven one once.\n\nOver the last few years, he's grown to six employees, and $10-$15 million per year revenue. (Fun fact, that's more revenue per employee than Apple, haha). Great example of how there really are good opportunities out there in the world of sweaty startups.\n\nHe also runs two other compani",
+    "top_comments": [
+      "Finally a post where someone isn't shilling their get rich quick scheme",
+      "Government contracts are as lucrative as they are rare and hard to win. The trick is to learn how to do things by their rules. Everything has to be by the books with no shortcuts."
+    ],
+    "idea_score": 18,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "My SaaS hit 140 paid users in 8 months 🎉 Here's what actually worked vs what was a waste of time",
+    "url": "https://reddit.com/r/microsaas/comments/1mr44g1/my_saas_hit_140_paid_users_in_8_months_heres_what/",
+    "upvotes": 552,
+    "comments_count": 115,
+    "date": "2025-08-15",
+    "post_body": "8 months since launching my problem validation platform and I just crossed 140 paying customers. Went through plenty of failed marketing strategies after listening to random posts on Reddit to figure out what actually drives growth versus what just makes you \"feel\" busy (warning, there are a lot of b.s. strats out there).\n\nFor context, my SaaS helps entrepreneurs discover validated startup problems from real user complaints across review platforms.\n\n**What actually finally worked:**\n\n**Reddit.** Started by genuinely helping people in r/entrepreneur, r/SaaS, and r/sideproject. Would answer validation questions, share problem finding techniques, and occasionally mention my solution when it genuinely fit. The key was being helpful first, never sold anything. This approach landed my first 20 customers and continues bringing 3-5 signups weekly.\n\n**Discord and Slack communities (SUPER UNDERRATED).** Joined 8-10 founder communities and became known for sharing validation insights. This is a s",
+    "top_comments": [
+      "&gt;Reddit. Started by genuinely helping people in [r/entrepreneur](https://www.reddit.com/r/entrepreneur/), [r/SaaS](https://www.reddit.com/r/SaaS/), and [r/sideproject](https://www.reddit.com/r/sideproject/). Would answer validation questions, share problem finding techniques, and occasionally mention my solution when it genuinely fit. The key was being helpful first, never sold anything. This a",
+      "A very interesting post, congratulations on your success in your business!!\n\nI am developing a cybersecurity saas and I am considering creating an X channel to start with “build in public”. The problem I see, my saas is B2B and I think this strategy is more optimal for B2C businesses, what do you think? Do you think this is really so?\n\nFor example, I think that in my case, the strategies that have"
+    ],
+    "idea_score": 16,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "startups",
+    "title": "This is Exactly How I Killed My Startup",
+    "url": "https://reddit.com/r/startups/comments/278vu4/this_is_exactly_how_i_killed_my_startup/",
+    "upvotes": 146,
+    "comments_count": 67,
+    "date": "2014-06-04",
+    "post_body": "Everyone I talk to these days has a similar story in how they got started in technology. My case is not very different. At the age of 4, instead of playing with toys for kids, I played with a computer that was bigger than I was.\n\nI truly had an accelerated path towards finding my calling in life. By the time I had turned 15, I was fully certified as an MCSE, CCNA, and held a number of certifications (that I'm extremely grateful for).\n\nBut it wasn't until the early 2000's, when I was working as an IT Manager, that I started my first real business.\n\nFast forward to 2010, two years after having started Webbynode, having worked for multiple fortune 500 companies, having built up companies well in the 7 figures. My business partner and I, supposedly seasoned hi-tech entrepreneurs - decided to tackle a new challenge. It was supposed to be as big as Github. We called it StackFu.\n\n[http://www.launchsolid.com/wp-content/uploads/2014/06/stackfu.jpg]\n\nI won't get into much detail about it, but we",
+    "top_comments": [
+      "&gt; We worked on getting the product ready for about 4-5 months. \n\n&gt;But when we launched it, no one even cared to sign up to be a beta tester.\n\nWhen I read these 2 sentences I immediately thought of Lean Startup (Eric Ries) as he told his story of his team spending 6 months developing and no one pressed the download button on the website when they launched. \n\nThen he had his revelation that in",
+      "Relevant quote:\n\n&gt;A year of software development can save you 10 hours of market research"
+    ],
+    "idea_score": 15,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "I've launched a SaaS 4 months ago with 0 social following and little marketing experience, now it's making ~$400/mo and growing. Here's a quick recap of what worked.",
+    "url": "https://reddit.com/r/SaaS/comments/1h6ifkm/ive_launched_a_saas_4_months_ago_with_0_social/",
+    "upvotes": 242,
+    "comments_count": 144,
+    "date": "2024-12-04",
+    "post_body": "For context: the tool is [seline.com](http://seline.com/) \\- a simple &amp; joyful analytics platform.  \nWe're 4 months old, sitting at \\~$400 MRR, and we started with zero social following or connections.  \nI had a very *rough* idea of how I'll grow the tool going into this, which included building in public on socials and working on SEO. And here's how it actually went.\n\n**First, it's important to mention what i was looking for when deciding on what to build.**\n\n\\- Not a revolutionary product, there should be plenty of validated competitors **-** meaning there's a market for it already and you just need to take your cut.  \n\\- People search for it naturally (google, socials, etc.) **-** meaning there's an opportunity to grow organically. no enterprise deals, cold emails, etc.  \n\\- Something that I myself would USE **-** meaning I need to live and breathe the product = want to improve it for myself too  \n\\- B2B **-** meaning creating tiktoks is not mandatory\n\nSeline ticked all the boxe",
+    "top_comments": [
+      "Great insights . I will also launching a product very soon. Wish me luck and I am from Marketing  ![gif](emote|free_emotes_pack|cry)",
+      "Very inspirational case!! Can you share the initial investment and why taking the decision of launching this?\n\nThanks ![gif](emote|free_emotes_pack|grin)"
+    ],
+    "idea_score": 14,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "My journey to finding micro SaaS ideas",
+    "url": "https://reddit.com/r/microsaas/comments/1dpi9lk/my_journey_to_finding_micro_saas_ideas/",
+    "upvotes": 49,
+    "comments_count": 10,
+    "date": "2024-06-27",
+    "post_body": "Hey folks,\n\nAfter months of struggling to find a viable micro SaaS idea, I've developed a process that's yielding promising results. Here's what's working for me:\n\n1. **Follow the money**: I spend 30 minutes daily on Upwork, not for gigs, but to study what problems people are actively paying to solve. This reveals real market needs.\n2. **Listen to complaints**: I've been researching phrases like \"I wish there was a tool for\" and \"does anyone know a software that can\". You'd be surprised how often people articulate exact problems needing solutions.\n3. **Dive into niche communities**: I actively participate in subreddits and forums related to my areas of expertise. The goal is to spot recurring pain points that aren't adequately addressed by existing solutions.\n\nThis approach has led me to several promising opportunities that I'm currently validating through conversations with potential users.\n\nTo streamline this process, I built a tool called IdeaWIP. It automates much of this research,",
+    "top_comments": [
+      "I like the three points you introduce. Great ideas.\n\nWorth exploring:\n* keyword research, what are people searching for?\n* competitor analysis, what saas already exist in your niche?\n\nI’m gonna have a look at Upwork like you suggested. Any further tips?",
+      "Upwork is a really good source of ideas",
+      "I have just started looking for ideas for a saas, micro saas seems appealing. Like you, I am looking at Upwork for inspiration. I like the idea that you actually built a tool to automate. Hope it works for you."
+    ],
+    "idea_score": 14,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "i keep a spreadsheet of every \"why doesn't this exist\" post i find online. here are the patterns after 6 months",
+    "url": "https://reddit.com/r/SideProject/comments/1ri2qwr/i_keep_a_spreadsheet_of_every_why_doesnt_this/",
+    "upvotes": 351,
+    "comments_count": 55,
+    "date": "2026-03-01",
+    "post_body": "started doing this as a personal exercise and got kind of obsessed. every time i find someone online describing a problem and asking why nobody's built a solution, i log it. the source, upvotes, industry, existing alternatives, and what's missing.\n\n6 months and hundreds of entries later, clear patterns emerged that i didn't expect.\n\n**pattern 1: the word \"overkill\" is the strongest buying signal on the internet**\n\nwhen someone describes a tool as \"overkill\" they're telling you three things. the problem is real. they're currently paying for a solution. and they'd switch to something simpler in a heartbeat.\n\ni started specifically searching for \"overkill\" across reddit and review sites. the hit rate for finding buildable opportunities is insane compared to searching \"i wish there was.\"\n\n**pattern 2: the highest pain industries aren't tech**\n\ntrades, healthcare admin, property management, and local services show up constantly. these people have budget, they're underserved by software, and",
+    "top_comments": [
+      "the \"overkill\" signal is legit gold. we found the same pattern when doing customer research for our B2B product -- people describing their current tool as \"too much\" or \"way more than I need\" are basically telling you the market positioning for your MVP.\n\none thing I'd add: cross-reference the pain with willingness to pay. trades and healthcare admin have real pain but the buying process can be br",
+      "Só Will you share the spreadsheet :) ?"
+    ],
+    "idea_score": 14,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "How I Grew to $55K MRR in One Year with Meta Ads.",
+    "url": "https://reddit.com/r/SaaS/comments/1hkf65f/how_i_grew_to_55k_mrr_in_one_year_with_meta_ads/",
+    "upvotes": 103,
+    "comments_count": 62,
+    "date": "2024-12-23",
+    "post_body": "Starting a company as a solo founder is no small challenge, especially as a female founder from Japan. I’m Mako, and I’d like to share the story of how I built Robopost, a social media post automation and scheduler SaaS, from scratch, taking it to $55K MRR in just one year.\n\n**Building the MVP in 2 Months**\n\nThe journey started with a tight two-month timeline to get the Minimum Viable Product (MVP) up and running. Using FastAPI for the backend and ReactJS for the frontend, I focused on building something simple but effective—just enough to solve the problem I saw so many business owners struggling with: managing social media posts consistently. It wasn’t perfect, but it worked, and that’s all I needed to start getting real feedback.\n\n**The Early Days: Getting My First Customers**\n\nIn the beginning, I relied on people I already knew—small business owners who trusted me enough to pay for Robopost even in its early stages. These initial customers were critical. They gave me the motivation",
+    "top_comments": [
+      "This whole post sounds like it was written by chatgpt.",
+      "The headlines are 101% AI generated here lol",
+      "Hey Mako ! Congratulations on your achievement!! thats inspiring. I have few questions maybe if you can help me with those -\n\n1. There are already widely used social medial cross platform scheduling and automation tools like buffer, hootsuite. How did you position Robopost in such market?\n\n2. Are you getting clients internationally and how are you managing customer support?"
+    ],
+    "idea_score": 13,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "I've Shipped 5 SaaS in 2 Years: A Journey of Dreams and Determination",
+    "url": "https://reddit.com/r/indiehackers/comments/1haybf0/ive_shipped_5_saas_in_2_years_a_journey_of_dreams/",
+    "upvotes": 29,
+    "comments_count": 12,
+    "date": "2024-12-10",
+    "post_body": "# The Midnight Developer's Diary\n\nThere's something both exhilarating and terrifying about building products in the shadows of your full-time job. Every evening, after closing my work laptop for my big tech company job, I open another—the one holding my real passion. The clock often strikes midnight, and I'm still coding, designing, dreaming.\n\n# The Backstory: Why I Started\n\nI wasn't just building products. I was building an escape route. An alternative to the comfortable but constraining world of corporate software engineering. Each line of code was a step towards personal freedom, towards proving to myself that I could create something truly mine.\n\n# The Products: More Than Just Code\n\n# Releasy (Summer 2023) - When Frustration Becomes Innovation\n\n**Tech Stack**: GO API, React, Next.js, Strapi CMS, MongoDB, PostgreSQL, Redis\n\nAfter years of watching QA teams struggle with complex, unintuitive tools, I knew there had to be a better way. Releasy wasn't just a product—it was my rebellion",
+    "top_comments": [
+      "I feel your pain. I've been doing similar things for many years - building, shipping... but only recently I realized that marketing is the king. Without it your only hope is luck. No matter how good your product is, being able to communicate it to people who need it is a separate, super-difficult task. But at the same time the truth is: There is a buyer for every product. Stay strong and Good luck",
+      "Great. Can you share how you marketed each of em . How many users have you managed to bring in on each product till now. \n\nYour insights could be invaluable"
+    ],
+    "idea_score": 13,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "I sold my first SaaS for $50,000",
+    "url": "https://reddit.com/r/SaaS/comments/1iwx9hm/i_sold_my_first_saas_for_50000/",
+    "upvotes": 408,
+    "comments_count": 117,
+    "date": "2025-02-24",
+    "post_body": "Hello 👋\n\nI recently sold my first SaaS [iCodeThis](https://iCodeThis.com) for **$50,000** and wanted to share the entire story with you. Hope you'll enjoy reading it and learn something from my experience! ☺️\n\nIn this post, I’m going to share:\n\n* How I went from idea to building the platform\n* How I grew it to **56k members**\n* How much money it generated\n* The entire acquisition process\n* What’s next for me\n\n# How It Started\n\nBack in **December 2022**, I wanted to build a daily coding challenge platform for front-end developers. The goal was to create **real-world challenges** that would help devs improve their skills by building something, not just watching endless tutorials.\n\nI validated the idea by **sharing posts of UI designs on Twitter** and asking people to convert them into code. Once I saw the engagement was growing I knew that the idea was validated so I built a **basic app** that allowed users to **log in and post their code** to the site. This way I could get the members c",
+    "top_comments": [
+      "67k rev.. over two years, or last 12 months? What were your (non personal labor) costs?  50k seems like it could be pretty low if your margins were as high as it seems like they would have been.",
+      "First of all, congratulations! That’s a great accomplishment.\n\nIf you don’t mind me asking, what are you planning to change or do differently to 20x your next startup/SaaS?"
+    ],
+    "idea_score": 12,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "⁠⁠Build a SaaS like Fireflies.ai ($10M ARR) &amp; Scribenote ($8M seed) with this open source code",
+    "url": "https://reddit.com/r/microsaas/comments/1hmmddj/build_a_saas_like_firefliesai_10m_arr_scribenote/",
+    "upvotes": 160,
+    "comments_count": 28,
+    "date": "2024-12-26",
+    "post_body": "Merry Christmas y'all! This is a sequel to my [last post](https://www.reddit.com/r/microsaas/comments/1hckxwo/chatpdf_and_pdfai_are_making_millions_using_open/) where I discussed the tech behind PDF.ai and ChatPDF. \n\n**Why \"copy\"?** The best SaaS products weren’t the first of their kind - Slack, Shopify, Zoom, Dropbox, and HubSpot didn’t invent team communication, e-commerce, video conferencing, cloud storage, or marketing tools; they just made them better.\n\n# What are AI scribes and note takers?\n\nThey’re AI-powered assistants that record, transcribe, and analyze conversations in real time. These tools will identify the speakers, summarize key points, extract insights, and trigger actions on your behalf. AI scribes and note takers eliminate the need for note-taking and processing, and enable you to focus fully on discussions - whether in meetings, lectures, interviews, or consultations!\n\n# Let's look at the market!\n\nBuilt with a mix of speech recognition, speaker diarization, and (of c",
+    "top_comments": [
+      "Thanks for this post. Super informative.",
+      "Subbed to your newsletter since the PDF post - started building my own since then. I’ve wanted to look into building my own meeting note taker for a while now so this is good validation for that! Specifically some kind of HIPPA complaint meeting note taker",
+      "Thank you for the post. Though just an overview of the process but it's good to know of how it works.\n\nMaybe you could continue the series in a \"How It Works\" a la discovery channels How It's Made style.\n\nPS: subscribed to your newsletters."
+    ],
+    "idea_score": 12,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "I just crossed $11k in revenue. Here’s how I’d do it again from $0",
+    "url": "https://reddit.com/r/microsaas/comments/1rgsiqb/i_just_crossed_11k_in_revenue_heres_how_id_do_it/",
+    "upvotes": 30,
+    "comments_count": 40,
+    "date": "2026-02-28",
+    "post_body": "So 7 months ago, I was honestly pretty tired of seeing everyone else's success stories while I was still figuring things out. Then I built my own SaaS: [Tydal](https://www.tydal.co), it’s a marketing tool that helps founders get customers from Reddit.\n\nIt's literally just enter your product description -&gt; wait 30 seconds -&gt; dozens of potential customers. It's now pulling in $2.1k monthly and growing steadily.\n\nSo now I want to share how I'd start over if I had to go back to zero. Here's exactly what I'd do:\n\n1. Hunt where the money bleeds\n\nI'd dig into [r/entrepreneur](/r/entrepreneur/), [r/marketing](/r/marketing/), and agency Facebook groups, but here's the twist - I'd sort by controversial not just top. That's where the real pain lives. People arguing about problems means there's emotion, and emotion means willingness to pay.\n\nFor my SaaS, I saw founders constantly complaining about how hard marketing was. One thread had 200+ comments of people talking about horror stories of ",
+    "top_comments": [
+      "You guys realize he has made posts like this about his product multiple times before… he’s not here to help you, you’re his customer base. This is an ad.",
+      "And this post was also created by the agent?"
+    ],
+    "idea_score": 12,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "I reached $14k/mo in 11 months thanks to this playbook",
+    "url": "https://reddit.com/r/microsaas/comments/1n5k8mv/i_reached_14kmo_in_11_months_thanks_to_this/",
+    "upvotes": 354,
+    "comments_count": 69,
+    "date": "2025-09-01",
+    "post_body": "I’ve been asked how we were able to grow our [SaaS](https://buildpad.io) so quickly so here’s everything we did (that worked) to take us from $0/mo to $14k/mo in 11 months.\n\n# Validating before building\n\nBy now you have probably heard this but it was a key factor for us.\n\nWe started by defining a clear solution to the problem we were solving. The first idea was a platform where founders could build their products with the help of AI.\n\nSo we created a survey with 6-8 questions about the problem (building failed products) and shared it in communities with founders (r/SaaS, r/indiehackers).\n\nWe found out that if we managed to create a good solution, people were willing to pay a monthly subscription. Great. Now we can build it.\n\n# Talking to users\n\nSee the theme here? It’s always about understanding what your customers want. A product that no one wants is a dead product.\n\nSo we always made a point of talking to users. My brother and co-founder still has regular calls with our users where h",
+    "top_comments": [
+      "I was looking for a good examples of AI-first products and this is clearly one of them.",
+      "I swear I've seen this post like 8 times now.",
+      "Congrats. This is really helpful. Thank you for taking the time to detail it all out. How do you find people to risk their time and have the first go? I can’t even get contractors to play…I’m asking the wrong demographic? My product market for is still a mystery, what problem do I actually solve? Nightmare rubix cube this stuff but I love it 😍"
+    ],
+    "idea_score": 12,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "Just Crossed $900K ARR - Here’s the Messy Truth Behind Billing, Scaling, and Staying Sane",
+    "url": "https://reddit.com/r/indiehackers/comments/1oyj010/just_crossed_900k_arr_heres_the_messy_truth/",
+    "upvotes": 16,
+    "comments_count": 8,
+    "date": "2025-11-16",
+    "post_body": "Never thought I’d write this, but we just hit $900K ARR with our SaaS. It feels… honestly surreal. For most of this journey, I was never sure we’d make it this far. Maybe some folks see clean dashboards and tidy charts. Me? I just see a trail of solved (and unsolved) problems, spreadsheet scars, late-night builds, and the wild ride of making SaaS billing actually work for real businesses.\n\nIf you’re building anything in SaaS, especially if it touches payments or pricing, here’s some of the raw truth I wish I’d seen earlier:\n\n**Billing Is Never “Solved” - Embrace the Chaos**  \nWe started with basic models, then users wanted usage-based pricing, milestones, complex discounts, credits, custom quotes, and “can you automate this?” Every new request felt like it might break everything. Instead of fighting it, we leaned into the mess-designed systems that could flex and adapt, automated all the boring stuff, and made sure our API could handle whatever curveball the next customer threw our way",
+    "top_comments": [
+      "Wow congratulations 🎈🎉🎊🍾",
+      "You mind dropping your saas? im interested to know"
+    ],
+    "idea_score": 12,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "I did it! My open-source company now makes $14.2k monthly as a single developer",
+    "url": "https://reddit.com/r/indiehackers/comments/1p2x3gf/i_did_it_my_opensource_company_now_makes_142k/",
+    "upvotes": 556,
+    "comments_count": 168,
+    "date": "2025-11-21",
+    "post_body": "In September 2024, I started [Postiz](https://postiz.com)\n\nA social media scheduling tool built in open-source. It's funny that a market that has existed for 20 years doesn't have a good open-source solution.\n\nI had a few principles in mind as a non-funded company that doesn't need money (or to maximize revenue at all costs)\n\n* Everything (but I mean everything) must be open-sourced.\n* Charge only for cloud costs, never force developers to pay.\n\nToday, Postiz earns $14,000 per month from subscriptions, and I aim to reach $20,000 in two months.\n\nHere are the step-by-step instructions I took to get to where I am today.\n\n# 1. List it everywhere\n\nOpen source has special powers, there are tons of GitHub repositories and websites where you can list your solution ([Awesome OSS alternatives](https://github.com/RunaCapital/awesome-oss-alternatives), [Awesome Self-hosted](https://github.com/awesome-selfhosted/awesome-selfhosted), etc.) And also websites like [Open Alternative](https://openaltern",
+    "top_comments": [
+      "Huge win - proving an open-source tool can hit $14k MRR solo is massive.",
+      "i like it when \"real developers\" make money from their apps. congrats!",
+      "Very cool post, thanks for sharing!  \nCongrats on the new baby and sorry to hear about your burnout. I went through that 5 years ago. If you wanna have a chat -&gt; DM me. It sometimes helps to exchange stories a bit.\n\nAbout postiz and open sourcing: Do I get it right that basically you monetize it like you would any other (closed source) saas, but open sourcing it gave you the benefit of having a"
+    ],
+    "idea_score": 12,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "My SaaS hit 140 paid users in 8 months 🎉 Here's what actually worked vs what was a waste of time",
+    "url": "https://reddit.com/r/indiehackers/comments/1mrbv2h/my_saas_hit_140_paid_users_in_8_months_heres_what/",
+    "upvotes": 54,
+    "comments_count": 25,
+    "date": "2025-08-16",
+    "post_body": "8 months since launching my problem validation platform and I just crossed 140 paying customers. Went through plenty of failed marketing strategies after listening to random posts on Reddit to figure out what actually drives growth versus what just makes you \"feel\" busy (warning, there are a lot of b.s. strats out there)\n\n**What actually finally worked:**\n\n**Discord and Slack communities (SUPER UNDERRATED).** Joined 8-10 founder communities and became known for sharing validation insights. This is a super underrated method in my opinion that many sleep on. The heated conversations in the threads on the channels revealed exactly what entrepreneurs struggle with most. When someone posted about needing startup ideas, I'd DM directly offering to help (that's the best part of these communities). Much more personal than public posts and converted way better.\n\n**Twitter build-in-public content (posted about my progress).** Shared actual user problems I found, demos of new features, and lesson",
+    "top_comments": [
+      "What were the communities?",
+      "How to find slack communities?",
+      "This is gold. I’m still experimenting with cold emails and DMs, but results haven’t been great so far. You were spot on about affiliates, though."
+    ],
+    "idea_score": 12,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "Entrepreneur",
+    "title": "Made $200k last year while still in college",
+    "url": "https://reddit.com/r/Entrepreneur/comments/10mxbuk/made_200k_last_year_while_still_in_college/",
+    "upvotes": 2583,
+    "comments_count": 417,
+    "date": "2023-01-28",
+    "post_body": "I've had this in my draft post for weeks and idk if it's of any value to anyone at this point but here goes:\n\nGot the final numbers this week and to my disbelief, I 8x’d my income between 2021 ($25k) and 2022, while still in college.\n\nRealizing I made this money last year hasn't made me any happier than when I worked at a restaurant for $2k/mo, but I did learn more last year than any other year, about business and life. Hopefully there's something in here that helps someone out there.\n\nMy business is an ecommerce business, I buy containers of product that I've white-labelled from a manufacturer in China and sell it online. I don't work from a beach in Bali or drive a nice car, most of my year was sitting behind a computer at my desk, answering calls, visiting the warehouse, etc. My day-to-day resembles most 9-5 jobs. But, I'm making enough money to support myself and building equity, and that's been the #1 goal since I got started.\n\nSome background, my first experience in business was ",
+    "top_comments": [
+      "This is a really top quality post. Thanks for sharing your story.\n\nIt's cliche but if you could do one thing over besides the obvious, what would it be?",
+      "I love this post I have been undecided about trying to start anything and putting money into it but this story has changed my mind on delaying all of the things I don't want to do. I know I won't meet the same success as fast or maybe even as well as you but getting started has been the biggest part of why I feel like such a failure I have not started anything and I feel like I'm doing nothing wit"
+    ],
+    "idea_score": 12,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "I've made over $1.2 million from my iOS app side projects, ask me anything!",
+    "url": "https://reddit.com/r/SideProject/comments/1dtfhdz/ive_made_over_12_million_from_my_ios_app_side/",
+    "upvotes": 708,
+    "comments_count": 440,
+    "date": "2024-07-02",
+    "post_body": "I've shared more details [here](https://www.revenuecat.com/blog/growth/building-mobile-apps-as-side-projects/). But thought it might be interesting to some people here as well, so I've reposted in part below.\n\nFeel free to ask any questions, I'll try and answer them all if I can.\n\n--\n\n  \nI’ve long been a big believer in side projects both back when I was an employee through to now as a [founder](https://appbot.co). They can be a lot of fun — you can learn a lot to help you in your day job and maybe even make a bit of money on the side.\n\n  \nI’ve managed to get millions of downloads and over a million USD of revenue from my side projects.\n\nhttps://preview.redd.it/fu4dqnwjy1ad1.jpg?width=1999&amp;format=pjpg&amp;auto=webp&amp;s=391f5d06674ee978dabb45b8dd1edf573393af47\n\n# Why start a side project?\n\nThere’s so many reasons why you might want to start a side project, including:\n\n* You want to try out a new technology \n* There’s an idea you just can’t let go of\n* You want to make a bit of mon",
+    "top_comments": [
+      "You have two successful projects that you currently maintain. How many projects did not succeed and were sent to the graveyard or life support?"
+    ],
+    "idea_score": 12,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "How I got the First 100 paying Customers &amp; $7k in Revenue with my side project",
+    "url": "https://reddit.com/r/SideProject/comments/1lxl8an/how_i_got_the_first_100_paying_customers_7k_in/",
+    "upvotes": 180,
+    "comments_count": 26,
+    "date": "2025-07-12",
+    "post_body": "I see tons of posts about building, but not enough about the grind for those first users. So I wanted to share my playbook. I just crossed **100 customers and \\~$7k in revenue** for my SaaS, and I did it with no paid ads and basically zero coding skills.\n\n**The Idea: Stop Guessing What Sells**\n\nLike many of you, I wanted to build an online business but was terrified of building something nobody would pay for. I got interested in Skool, a platform for creators and coaches that's blowing up right now.\n\nA lot of their community data is public (member counts, price, etc.). I realized if I could analyze this data, I could spot trends and find profitable niches before building anything.\n\nSo, I built a tool to do it. It scrapes data from 12,000+ Skool communities and makes it searchable. You can instantly see what's already making money, what people are paying for, how big the demand is and where your future paying customers are asking for help.\n\nIt's called [The Niche Base](https://thenicheb",
+    "top_comments": [],
+    "idea_score": 12,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "I hit $1000/mo. Here's the playbook I used.",
+    "url": "https://reddit.com/r/SideProject/comments/1fva6q7/i_hit_1000mo_heres_the_playbook_i_used/",
+    "upvotes": 158,
+    "comments_count": 76,
+    "date": "2024-10-03",
+    "post_body": "Thousands of new SaaS apps get built every day. It can feel like all ideas are taken.   \n  \nBut listen, you don't have to come up with the next Google or Apple.  \n  \nYou just need to build something that solves a problem that people will pay $50+/mo for.  \n  \n**How I'd start:**  \n  \nTalk to 5-10 founders on calls, ask what software they use and love. Ask what could be improved about them.  \n  \nNote down all options along with:  \n- how big the market is  \n- how hard it would be to build  \n- how much you could charge per month  \n- how you can make it better than existing solution  \n  \nFrom there, pick whatever one you think you can sell and build easiest given your skills, weighing how big the market is and how much you can charge.  \n  \ne.g. if market is 100 people and you can only charge $20, don't build it! assume in a good case you capture 1% of market  \n  \nNow you need to sell your solution to that initial founder with the idea. They'll probably be supportive and willing to try your ",
+    "top_comments": [],
+    "idea_score": 12,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "From 0 to €10K MRR with my SaaS (twice), what actually worked",
+    "url": "https://reddit.com/r/SaaS/comments/1o25sdr/from_0_to_10k_mrr_with_my_saas_twice_what/",
+    "upvotes": 88,
+    "comments_count": 57,
+    "date": "2025-10-09",
+    "post_body": "Hey everyone 👋  \nI’m a two-time SaaS founder.  \nI scaled my first company around €500K ARR before selling it.  \nNow I’m building a second SAAS and we just passed €10K MRR a few months ago,\n\nAfter doing it twice, I wanted to share what really helped me reach this milestone, the exact process I used, from idea validation to first clients and scaling.\n\n# Why €10K MRR is the real milestone :\n\nAt €10K MRR, everything starts to make sense.  \nYou know people want your product.  \nYou have predictable revenue.  \nAnd you can finally focus on systems instead of survival.\n\nY Combinator says it best: €10K MRR and 100 customers usually means real product–market fit.\n\nHere is how you can do it :\n\n# 1. Validate fast, pivot faster\n\nWhen I started my second SaaS, I had two ideas.  \nThe first was an AI note-taker. People signed up but never paid.  \nThe second was a GTM and outreach platform. People paid immediately.\n\nWe built landing pages for both, collected feedback, and pivoted before writing a single",
+    "top_comments": [
+      "What are these SaaS products? Can we see the links to these products? \n\nWhat industry? what problem did you solve?"
+    ],
+    "idea_score": 11,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "The MVP myth is destroying good products",
+    "url": "https://reddit.com/r/SaaS/comments/1llo6tw/the_mvp_myth_is_destroying_good_products/",
+    "upvotes": 442,
+    "comments_count": 158,
+    "date": "2025-06-27",
+    "post_body": "After building dozens of SaaS MVPs for clients over the past few years, I've reached a controversial conclusion: the whole \"ship an MVP and iterate\" mentality is actually ruining more products than it's helping.\n\nI know this goes against everything you hear in startup circles, but hear me out.\n\nEvery client comes to me with the same request: \"We need an MVP, something basic we can launch in 6-8 weeks, then we'll add features based on user feedback.\" Sounds reasonable, right? Wrong.\n\nHere's what actually happens 90% of the time:\n\nThe client launches their bare-bones MVP. Users try it once, maybe twice, then bounce because it doesn't actually solve their problem completely. The client panics, thinking they need more users or better marketing. They never get the chance to iterate because nobody sticks around long enough to give meaningful feedback.\n\nMeanwhile, their competitors who took 6 months to build something that actually works are eating their lunch.\n\nThe real problem? Most people ",
+    "top_comments": [
+      "Sounds pretty legit. Too mutch fast shippers with crappy products recently.",
+      "I agree and tell the same to my team - we launch a product and it should work, because user will not give us second chance."
+    ],
+    "idea_score": 11,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "My rollercoaster journey from $0 to $1k/mo, all the way to $30k/mo, and then failure (back to $0/mo)",
+    "url": "https://reddit.com/r/SaaS/comments/16vx5xg/my_rollercoaster_journey_from_0_to_1kmo_all_the/",
+    "upvotes": 341,
+    "comments_count": 141,
+    "date": "2023-09-30",
+    "post_body": "In 2020, I was laid off from my bartender job during the Covid lockdown.\n\nSuddenly I had a lot of time on my hands, and so I decided to code up a SaaS.\n\nMy product was [Zlappo](https://zlappo.com), a Twitter growth tool offering a suite of tools for power users, including advanced analytics, viral tweet repository, thread previews, auto-retweets, auto-plugs, etc.\n\nI didn't have an email list or a Twitter following when I launched, so I had to get creative with how I got the initial word out and signed up my first 10 users.\n\nIt was a grind starting from absolute scratch.\n\n# What worked for me ($0-$1k/mo a.k.a. initial traction)\n\n**A. TWITTER GUERRILLA MARKETING**\n\nSince my product was a Twitter-specific tool, it was only natural that I started marketing on Twitter.\n\nI employed 3 successful tactics that worked to get my first 10 paying customers:\n\n1. **Sending DMs** \\- I searched creator/marketing Lists and just directly sent DMs to users, telling them about how my product can help them ",
+    "top_comments": [
+      "Hey u/AtRiskMedia, not sure why it wouldn't let me comment, but here's the reply I typed:\n\nThere were plenty of mistakes that I made, but here were the main ones:\n\n# 1. The lack of product-led growth/baked-in virality made my marketing efforts more difficult that it had to be.\n\nI underestimated how apps don't just market themselves, even with solid word-of-mouth marketing from happy users. This li",
+      "Hang in there! Best of everything for your next build.\n\nHey, apart from the platform risk, what lesson's learned and take-aways can you apply to the Zylvie? Bet there's more than one.",
+      "Thanks for this post. I also got the expensive lesson of platform risk. Never will get caught again.\n\nDiversification and owning the audience is something that should be tell to everyone starting the journey."
+    ],
+    "idea_score": 11,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "Here's how to waste 250K in building an healthcare app",
+    "url": "https://reddit.com/r/SaaS/comments/1oifxh3/heres_how_to_waste_250k_in_building_an_healthcare/",
+    "upvotes": 543,
+    "comments_count": 133,
+    "date": "2025-10-28",
+    "post_body": "1. App requires 5 clicks to do the thing\n\nSpend the first 6 months perfecting the user flow. It's beautiful. It's intuitive. It adds 3 clicks to something doctors do 40 times a day. One cardiologist pulls out a spreadsheet proving the app will cost him $47k annually in lost patient time.\n\n2. Treat HIPAA like just another checkbox\n\nClick \"yes\" on a compliance form and genuinely believed that made the app secure and complaint. Learn about what it actually means in compliance review.\n\n3. Someone named O'Connor tried to log in\n\nEntire app crashes because some one forgot apostrophes exist in human names. The devs spend the next week learning about characters like Renée, Smith-Jones, and people whose entire legal name is just \"Cher.\"\n\n4. Show it to one doctor, product market fit confirmed.\n\n5. Epic wanted $25k just to have a conversation\n\nAssumed integration would be easy, Googled \"Epic integration\" and laughed at the $25k price tag, thinking it was a typo. It wasn't. Eight months later you ",
+    "top_comments": [
+      "O’Connor broke the app?  This is bad.\n\nIt has nothing to do with what characters are common in names. This means the developers lacked even basic skill in app/ web development and security 101 (input sanitization).  At a minimum it indicates a high probability of SQL or js injection vulnerabilities throughout your system, and a lack of multiple layers of development processes that all should have ",
+      "&gt; Someone named O'Connor tried to log in. Entire app crashes because some one forgot apostrophes exist in human names. The devs spend the next week learning about characters like Renée, Smith-Jones, and people whose entire legal name is just \"Cher.\"\n\n\nThis is a good sign that there are probably a TON of security issues and bugs all over your app. SQL injection is like the first thing you learn "
+    ],
+    "idea_score": 11,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "I've built MVPs for 25+ startups and honestly most founders waste their money on the wrong things",
+    "url": "https://reddit.com/r/SaaS/comments/1opumqy/ive_built_mvps_for_25_startups_and_honestly_most/",
+    "upvotes": 420,
+    "comments_count": 101,
+    "date": "2025-11-06",
+    "post_body": "So I run a dev shop and we mostly work with early stage founders. After 3 years of this, I keep seeing the same mistakes over and over. Writing this because I'm tired of having the same conversation.\n\n# The stuff that kills projects:\n\n**1. Feature bloat from day one**\n\nHad a founder last month come in with a 47-page PRD. Wanted user profiles, notifications, admin dashboard, analytics, social sharing, the whole nine yards. Budget was $40k.\n\nI asked \"what's the ONE thing this app needs to do?\" and he couldn't answer. Just kept saying \"but users will expect these features.\"\n\nConvinced him to cut it down to just the core workflow. Launched in 7 weeks instead of 6 months. Got 200 signups first week. Guess what? Nobody even clicked on half the features we almost built.\n\n**2. \"We need to handle a million users\"**\n\nNo you don't. You'll be lucky to get 50 users in month 1.\n\nI had a client insist on microservices, Kubernetes, the whole enterprise stack. Spent $120k and 5 months building. Launche",
+    "top_comments": [
+      "To be honest I knew all this before I started my first project.\n\nBut I've still got myself into the same hole.\n\nSeems like some things you just have to go through yourself to REALLY understand and do differently.",
+      "“Guess what? Nobody even clicked on half the features we almost built.” How can they click on it if you didn’t build it?",
+      "I agree with everything except the tech stack.\n\nI wouldn't touch Next with a ten-foot pole. There have been some extremely amateurish security issues in the past. Just make an SPA or use Astro.\n\nFirebase sucks so much. It will contaminate your whole app and the moment you need to grow or implement certain features you will need to re-write your whole app. In fact I've had to do this a couple of ti"
+    ],
+    "idea_score": 11,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "Boring Business Ideas That Actually Make Money (and How to Find Them)",
+    "url": "https://reddit.com/r/microsaas/comments/1m4606d/boring_business_ideas_that_actually_make_money/",
+    "upvotes": 9,
+    "comments_count": 14,
+    "date": "2025-07-20",
+    "post_body": "Hey everyone,\n\nFeel like every business idea needs to be super cool, techy, or exciting? Like apps, AI, or fancy gadgets? Yeah, me too. But guess what? The real money-making magic often hides in super boring or totally unknown little corners (niches).\n\nSeriously! Stuff nobody talks about much can be your ticket to starting something.\n\nBut yes, It is hard to stay focused on a boring project, and i think that is why no one bothers to find them out.\n\nWhy boring/unknown niches are secretly awesome:\n\nLess Crowded: Hardly anyone else is doing it! You're not fighting 1000 other businesses.\n\nEasier Start: Usually needs less crazy tech or huge money upfront.\n\nPeople NEED Solutions: Even for boring problems, people get frustrated and WILL pay for help.\n\nYou Can Be the Expert FAST: Become the go-to person for that one weird thing quickly.\n\nLoyal Customers: If you solve their specific annoying problem, they'll love you.\n\nOkay, but HOW do you find these hidden gems?\n\nDon't overthink it. Start simpl",
+    "top_comments": [
+      "Totally get it. The duller the problem, often the higher the willingness to pay. Less competition too. Good reminder."
+    ],
+    "idea_score": 11,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "Boring Business Ideas That Actually Make Money (and How to Find Them)",
+    "url": "https://reddit.com/r/indiehackers/comments/1m45yoc/boring_business_ideas_that_actually_make_money/",
+    "upvotes": 6,
+    "comments_count": 1,
+    "date": "2025-07-20",
+    "post_body": "Hey everyone,\n\nFeel like every business idea needs to be super cool, techy, or exciting? Like apps, AI, or fancy gadgets? Yeah, me too. But guess what? The real money-making magic often hides in super boring or totally unknown little corners (niches).\n\nSeriously! Stuff nobody talks about much can be your ticket to starting something.\n\nBut yes, It is hard to stay focused on a boring project, and i think that is why no one bothers to find them out.\n\nWhy boring/unknown niches are secretly awesome:\n\nLess Crowded: Hardly anyone else is doing it! You're not fighting 1000 other businesses.\n\nEasier Start: Usually needs less crazy tech or huge money upfront.\n\nPeople NEED Solutions: Even for boring problems, people get frustrated and WILL pay for help.\n\nYou Can Be the Expert FAST: Become the go-to person for that one weird thing quickly.\n\nLoyal Customers: If you solve their specific annoying problem, they'll love you.\n\nOkay, but HOW do you find these hidden gems?\n\nDon't overthink it. Start simpl",
+    "top_comments": [
+      "Love this post. Too many people overlook \"boring\" problems just because they're not flashy or hyped.  \nI’ve seen niche tools quietly make thousands solving stuff like “organizing sticker collections” or “finding missing screws for old machines.”\n\nBookmarking this as a reminder that low-competition + specific pain = real business opportunity. Thanks for sharing!"
+    ],
+    "idea_score": 11,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "9 months of \"vibe coding\" a SaaS and here's what nobody tells you",
+    "url": "https://reddit.com/r/indiehackers/comments/1mou1ln/9_months_of_vibe_coding_a_saas_and_heres_what/",
+    "upvotes": 783,
+    "comments_count": 223,
+    "date": "2025-08-13",
+    "post_body": "Been building my [platform ](https://autoviralapp.com/)with AI and basically zero technical background. Everyone talks about how easy it is now with ChatGPT and Claude, but they leave out the part where you get completely fucked by production issues that AI can't solve.\n\nPure AI coding gets you maybe 60% there. You can build nice landing pages, set up login systems, even get a decent dashboard running. But then real subscribers start using your product and everything breaks in ways the AI never warned you about.\n\nStripe integration that worked perfectly in test mode but randomly failed with real customers. I thought I was making money while actual payments were bouncing. AI couldn't explain webhook validation or why certain cards were getting declined without proper error handling.\n\nDatabase performance that was fine with 10 users but completely shit with 1,000+. Every query started timing out. AI kept suggesting caching fixes instead of telling me I was running garbage queries on unin",
+    "top_comments": [
+      "I don’t think you can tell. If you’ve got something making money, invest in an extremely technical developer. Then join the ranks complaining how hard it is to find quality, and find that highly skilled people demand a big fee.\n\nWhy don’t people understand this is exactly the same as hiring a team of 100 offshore developers. It’ll mostly work, the model is proven, but if you want quality, get your",
+      "AI hallucination is true \n1. It will build things that you dont ask\n2. It will over complicate the fixes\n3. It will miss out on simple details like variable declared twice, or variable names not consistent \n\nYou have to be the boss, that asks right questions and bring focus while building and fixing code.\n\nAll the best!"
+    ],
+    "idea_score": 11,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "Entrepreneur",
+    "title": "I (23 y/o) make $740,000 a Year with Mobile Apps - AMA",
+    "url": "https://reddit.com/r/Entrepreneur/comments/16jg6k3/i_23_yo_make_740000_a_year_with_mobile_apps_ama/",
+    "upvotes": 1878,
+    "comments_count": 690,
+    "date": "2023-09-15",
+    "post_body": "Just to clear it out the way: this is a throwaway account so I don't care about useless karma, and I’m not selling crappy courses or promoting any products. I'm just a dreamer going with the flow in this world 🌱\n\nRead the tl;dr at the end need be.\n\n## Growing Up\n\nI was, admittedly, a computer addict growing up, and I absolutely loved video games! Somewhere along the line, I found out about and grew an interest for finding cheats and hacks for video games.\n\nTowards the end of 2013, a series of exploits for the game ‘Roblox’ came out which allowed you to run scripts within game servers/instances. This is when I first started to learn how to program. I became obsessed with creating my own scripts, and I was eventually able to write ones wayyy more powerful than anything publicly available at the time. I grew my skills a ton during this period - this was probably my most eye-changing learning experience in tech so far in life if I'm being honest 👩‍💻\n\nI was programming on and off for a few ",
+    "top_comments": [
+      "I, 23 years old, got a $0.10 dividend from ford. AMA",
+      "Congrats. You've won. Sell that shit to private equity and spend your life reading the humanities and playing music."
+    ],
+    "idea_score": 11,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "my app went viral last week - here's what happened",
+    "url": "https://reddit.com/r/SideProject/comments/1j2t1kh/my_app_went_viral_last_week_heres_what_happened/",
+    "upvotes": 891,
+    "comments_count": 78,
+    "date": "2025-03-04",
+    "post_body": "**TLDR: it ended up on national radio - stats at the bottom**\n\n# Monday:\n\nI posted the app on HackerNews at about 11AM, checked the website analytics before I went for lunch noticed maybe 6 people on the site - nothing huge. Went for lunch with my laptop screen still on the realtime analytics screen, I came back and saw 1500 people on the site. I couldn’t help but let out an audible “what”. I checked the hackernews post and it was top of the site and the comment section was overwhelmingly positive. My fiancée then calls me to tell me that someone that she works with mentioned touch grass.\n\nThis freaked me out and it was hard to focus on anything in fact I even missed my train whilst standing on the platform. It was the first time this week that I legitimately could have gone bankrupt…\n\nNaively, I didn’t optimise my site so I was serving a 12MB video on every site load and this was eating away at my bandwidth limit from my hosting provider - I had to upgrade to mitigate and by that even",
+    "top_comments": [
+      "Epic stuff\n\nThanks for sharing the details on cost reduction.\n\nEveryone says don't worry about costs because you're not going viral\n\nWell someone did :)",
+      "The inspiration for r/SideProjectWins, congrats man!",
+      "March 14 is going to be huge congrats man."
+    ],
+    "idea_score": 11,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "I spent 6 months building an app that made exactly $0 in revenue 💸",
+    "url": "https://reddit.com/r/SaaS/comments/1krurou/i_spent_6_months_building_an_app_that_made/",
+    "upvotes": 557,
+    "comments_count": 192,
+    "date": "2025-05-21",
+    "post_body": "Just spent half a year coding. Launched my \"masterpiece.\"\n\nResult? Zero dollars.\n\nHere's what I wish I'd known before wasting 6 months of my life.\n\n# The mistakes that cost me thousands:\n\n* **No validation** \\- Built what I thought was cool, not what users needed\n* **Feature creep** \\- \"Just one more feature\" syndrome for 5 months straight\n* **Perfect code obsession** \\- Rewrote functions that users never even saw\n* **Zero marketing** \\- Thought \"if you build it, they will come\"\n* **Ignored competition** \\- Discovered 3 similar apps after launch\n\n# The brutal reality:\n\n* Spent 180+ days building\n* $0 in revenue after launch\n* few downloads total\n* 0 paying customers\n\nEven my mom uninstalled it after a week.\n\n# What actually works (from my second app):\n\n1. **Validate first** \\- Talk to 20 potential users before writing a line of code\n2. **Build MVP in 30 days** \\- Core features only, nothing else\n3. **Start marketing day 1** \\- Build audience while building app\n4. **Set hard deadline** ",
+    "top_comments": [
+      "why do people post AI slop?",
+      "You can begin a new phase asking your mother why se uninstalled. I’m not joking, but telling you that now you need any kind of feedback.",
+      "But how, for how long, and where have you promoted and marketed the first app?\n\n0 in sales in one week, if you just posted once on your X, is not a signal of failure. 0 sales in one week after $500 spent in paid ads, maybe a signal."
+    ],
+    "idea_score": 10,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "I am making $700 monthly with my open-source scheduling tool",
+    "url": "https://reddit.com/r/SaaS/comments/1h0ha1s/i_am_making_700_monthly_with_my_opensource/",
+    "upvotes": 408,
+    "comments_count": 130,
+    "date": "2024-11-26",
+    "post_body": "I am a big advocate of open-source startups. Over the next year, you will see many more of them. You take an existing product and open-source it.\n\nI built a social media scheduling tool (many exist in the market) and created an open-source version.\n\nThis is [Postiz](https://postiz.com), an open-source social media scheduling tool.\n\nAnd of course, if you could help me with a star, it would be amazing.\n\n# The thing about the source\n\nIt's open-source, and everybody can come and take your code, so what's the catch?\n\nOpen source is a community; when you start to push your product, thousands of developers will fork and clone it and help you on your journey.\n\nIt will bring massive exposure to your product.\n\nSo far, the Postiz docker has been downloaded 26k times.\n\nOn the other hand, everybody can be a competitor and use your open-source solution instead of paying you, and you have to live with this.\n\n**Some licenses can save you, such as apache-2 or Agpl-3** It means that people can't compete",
+    "top_comments": [
+      "This is something I was looking to do, and funnily enough, one of my ideas was for a social media scheduling tool, I read about one that's making something like 55k a month after a year, closed source though. I want to make open source products because I agree with it philosophically and also because of the benefits you wrote about.\n\nWhat kinds of marketing are you doing? Are other devs really hel"
+    ],
+    "idea_score": 10,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "From 0 to €10K MRR with my SaaS (twice), what actually worked",
+    "url": "https://reddit.com/r/microsaas/comments/1o25vpu/from_0_to_10k_mrr_with_my_saas_twice_what/",
+    "upvotes": 32,
+    "comments_count": 6,
+    "date": "2025-10-09",
+    "post_body": "Hey everyone 👋  \nI’m a two-time SaaS founder.  \nI scaled my first company around €500K ARR before selling it.  \nNow I’m building a second SAAS and we just passed €10K MRR a few months ago,\n\nAfter doing it twice, I wanted to share what really helped me reach this milestone, the exact process I used, from idea validation to first clients and scaling.\n\n# Why €10K MRR is the real milestone :\n\nAt €10K MRR, everything starts to make sense.  \nYou know people want your product.  \nYou have predictable revenue.  \nAnd you can finally focus on systems instead of survival.\n\nY Combinator says it best: €10K MRR and 100 customers usually means real product–market fit.\n\nHere is how you can do it :\n\n# 1. Validate fast, pivot faster\n\nWhen I started my second SaaS, I had two ideas.  \nThe first was an AI note-taker. People signed up but never paid.  \nThe second was a GTM and outreach platform. People paid immediately.\n\nWe built landing pages for both, collected feedback, and pivoted before writing a single",
+    "top_comments": [
+      "I've almost finished my first SaaS.\n\nI went through a lot of hardship, did a lot of research, and put in a lot of study and coding.\n\nYour writing was a huge help. Thank you so much.",
+      "Thanks for sharing your story! Really inspiring.",
+      "Wow amazing and helpful"
+    ],
+    "idea_score": 10,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "How we managed a 10k product waitlist at Rows",
+    "url": "https://reddit.com/r/indiehackers/comments/xx4mya/how_we_managed_a_10k_product_waitlist_at_rows/",
+    "upvotes": 5,
+    "comments_count": 0,
+    "date": "2022-10-06",
+    "post_body": "(long post, but I hope it helps anyone running or planning to run a product waitlist)\n\n&amp;#x200B;\n\nAt [Rows.com](http://rows.com/) we ran a product waitlist from 2018 to 2021, gathered \\~10k people, and converted many thousands to the product. In the process, we made our fair share of mistakes.\n\nIn this posts I'm sharing what we learned from the building and managing a 10k waitlist while answering some of the most important questions for those of you who have, or are thinking about having, a product waitlist.\n\nWhy have a product waitlist\n\n1. Validate initial product hypothesis  \nYou have an initial version of the product ready but want to gather feedback from real users to validate early your market hypotheses. Better than conducting research interviews, putting a waitlist up will gauge interest in the product, and give you access to people willing to sit down with you for an onboarding call and give your exposure to people using your product.\n2. People cannot successfully onboard th",
+    "top_comments": [],
+    "idea_score": 10,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "How I got the First 100 paying Customers &amp; $7k in Revenue (with a \"Vibe-Coded\" SaaS)",
+    "url": "https://reddit.com/r/indiehackers/comments/1lxdibv/how_i_got_the_first_100_paying_customers_7k_in/",
+    "upvotes": 97,
+    "comments_count": 29,
+    "date": "2025-07-11",
+    "post_body": "I see tons of posts about building, but not enough about the grind for those first users. So I wanted to share my playbook. I just crossed **100 customers and \\~$7k in revenue** for my SaaS, and I did it with no paid ads and basically zero coding skills.\n\n**The Idea: Stop Guessing What Sells**\n\nLike many of you, I wanted to build an online business but was terrified of building something nobody would pay for. I got interested in Skool, a platform for creators and coaches that's blowing up right now.\n\nA lot of their community data is public (member counts, price, etc.). I realized if I could analyze this data, I could spot trends and find profitable niches before building anything.\n\nSo, I built a tool to do it. It scrapes data from 12,000+ Skool communities and makes it searchable. You can instantly see what's already making money, what people are paying for, how big the demand is and where your future paying customers are asking for help.\n\nIt's called [The Niche Base](https://thenicheb",
+    "top_comments": [
+      "I also started a service where I will optimize Google insights page speed of wordpress but I am not getting clients I want to show my work and get reviews as much as I want but unable to find that one client to start"
+    ],
+    "idea_score": 10,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "startups",
+    "title": "A rant about why we're failing",
+    "url": "https://reddit.com/r/startups/comments/afto1c/a_rant_about_why_were_failing/",
+    "upvotes": 234,
+    "comments_count": 90,
+    "date": "2019-01-14",
+    "post_body": "I know what the problem is. I know why we’re not successful.  \n\nWe really should be calling hundreds of people a day. We should be trying all of our wild ideas. We should be gathering information as fast as possible and iterating. I should be doing this. I should be doing all of this at top speed. I have the tools and it doesn’t cost anything. The founders trust me. They’ve given me as much freedom as someone can ask for.  \n\nBut I’m scared shitless of all of it. If I were doing this, we’d be successful. Imagine that, I know what it takes to get there. We might not be PayPal ultimately. We might still fail, but at least we’d have a shot. And we’d get something. Instead we have me, aiming for the low hanging fruit, avoiding anxiety at all costs, with just enough hints of success that I can get away with not doing more.  \n  \nAnd the problem is this. My life doesn’t depend on it. If I had a kid on the way, no time to find a new job, with a husband who couldn’t work, and one way or another ",
+    "top_comments": [
+      "The solution is quite obvious to me...it's time to hire an assistant to do the cold calling for you. You can get a quality assistant from the philippines or south america pretty easily that speaks great english that has experience in sales for around 1k a month. Then just direct them to do the leads and manage them. 10x easier than doing it yourself.",
+      "This. This is the most real thing that I’ve ever read on the internet. I feel every word op wrote &amp; my mind reels while reading them. Op did not just strike a vein, op pushed an 8” needle into an artery. \n\nThank you op for posting. You will never know the impact you have made."
+    ],
+    "idea_score": 10,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "startups",
+    "title": "I found 18 growth hacking examples to inspire you for your next campaign. (Not only popular ones like Airbnb and Dropbox, even one from Tiger King).",
+    "url": "https://reddit.com/r/startups/comments/fxq6tr/i_found_18_growth_hacking_examples_to_inspire_you/",
+    "upvotes": 416,
+    "comments_count": 49,
+    "date": "2020-04-09",
+    "post_body": "Hey guys,\n\nI was looking for an inspiration for myself and compiled this list. I was coming across to popular examples like Uber and Airbnb, so I dived deeper into the growth hacking ocean to put something different on the table.\n\nI included both popular and unpopular hacks to the list to inspire you, so here I go.\n\n**1. Puma**\n\nPuma asked Pele to tie his shoes before the kickoff and Pele did it. As expected, the cameras focused on Pele and his Puma's and made people realize the world's best footballer wore a Puma.\n\n[https://www.youtube.com/results?search\\_query=pele+tie+shoes](https://www.youtube.com/results?search_query=pele+tie+shoes)\n\nAccording to the book “Three Stripes Versus Puma”, Pele was paid $120,000 to crouch and lace his shoes. This might be the best case of influencer marketing until this day.\n\n**Takeaway:** Ask yourself who, when, where.\n\nWho can introduce your product to your target audience best? When is the right time and which online or offline platform can you use t",
+    "top_comments": [
+      "The puma example is super interesting. I wonder if Pele realized at the time he agreed to the clause what they were up to.",
+      "Is it just me or does this post smell like it has paid shills? Every time I see a post with \"high fives\" in the comments which have no substance it usually indicates that there are paid shills in the comments. Moreover, the amounts of \"high fives\" in the post is far much higher than the regular posts in this sub.\n\n\nPS, isn't adding a link to your website self promotion?"
+    ],
+    "idea_score": 10,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "startups",
+    "title": "Paul Graham's \"Startups in 13 sentences\" summary",
+    "url": "https://reddit.com/r/startups/comments/lufvfm/paul_grahams_startups_in_13_sentences_summary/",
+    "upvotes": 370,
+    "comments_count": 29,
+    "date": "2021-02-28",
+    "post_body": "Paul Graham wrote an essay in 2009, \"Startups in 13 sentences\"\n\nIts filled with nuggets of startup wisdom like:\n\n\"It's better to make a few people really happy than to make a lot of people semi-happy.\"\n\nA summary of an already short-essay:\n\n## 1. Pick good cofounders.\n\nCofounders are for a startup what location is for real estate.\n\nYou can change anything about a house except where it is.\n\nIn a startup you can change your idea easily, but changing your cofounders is hard.\n\n\n## 2. Launch fast.\n\nThe reason to launch fast is not so much that it's critical to get your product to market early, but that you haven't really started working on it till you've launched.\n\nLaunching teaches you what you should have been building.\n\n\n## 3. Let your idea evolve.\n\nThis is the second half of launching fast. Launch fast and iterate.\n\nIt's a big mistake to treat a startup as if it were merely a matter of implementing some brilliant initial idea.\n\nAs in an essay, most of the ideas appear in the implementin",
+    "top_comments": [
+      "\" Avoid a day job\"... sure when you have money to survive. But c'mon who are we kidding. Unless your startup is paying you money right now, it is literally a glorified side hustle/passion project. Giving in to this idea that one should go all in has caused so much pain to so many founders. A slow simmer is better than burning out after a quick flame. It's fine, if your startup takes time and if yo"
+    ],
+    "idea_score": 10,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "startups",
+    "title": "I run a fully-remote startup with ~25 people. This is how we communicate across ~8 time zones.",
+    "url": "https://reddit.com/r/startups/comments/ttqrpb/i_run_a_fullyremote_startup_with_25_people_this/",
+    "upvotes": 782,
+    "comments_count": 107,
+    "date": "2022-04-01",
+    "post_body": "For the last 2-ish years, I've been running a fully-remote, global startup.  We don't have offices. We don't use time tracking apps. We hardly have Zoom calls. And... We're spead out over roughly a dozen countries (the digital nomads on the team make this a hard number to count).\n\nWhich brings me to this post: Communication. Most remote teams try to import the office OS into their remote working environment––which means lots of synchronous communication, like meetings. But, this really doesn't work. Below, I'll share what I've learned about communication at my startup. I hope you'll find it interesting.\n\n**The one-sentence summary:** Good remote startups (and teams, in general) default to asynchronous communication.\n\n* **Async communication =** Communication that doesn’t happen in real-time (for example, emails are a classic example of asynchronous communication. Slack messages, when not carried out as a full, real-time conversation, are also asynchronous.)\n\nAsync is the bedrock of a g",
+    "top_comments": [
+      "I think most of why your workflow works is because of the second to last paragraph. If I know I have a whole day of uninterrupted time, I can choose when my deep think time is and when I want to reply to those asynchronous convos. \n\nCool write up!",
+      "Great post!\n\nWe have a couple “digital nomads” in our company and we noticed their productivity is higher when they are in a completely different time zone than the rest of the company with very little overlapping hours.\n\nIt forced our communication to be a lot more effective.\n\nAlso, we got into a habit of really trying to keep meetings (zoom) to only the people who needs to be there, and a habit ",
+      "I think a lot of people whose work is interrupt driven don't understand the massive impact a meeting has on those who need focus to get work done. Manager work is interrupt driven, so they are always at odds with most of their employees. As you said, two meetings can destroy any chance of getting into a flow or even attempting to.\n\nAnother option, if you are struggling with eliminating meetings, s"
+    ],
+    "idea_score": 10,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "Entrepreneur",
+    "title": "The Corona Virus is Saving my Startup",
+    "url": "https://reddit.com/r/Entrepreneur/comments/fhgeja/the_corona_virus_is_saving_my_startup/",
+    "upvotes": 1768,
+    "comments_count": 116,
+    "date": "2020-03-12",
+    "post_body": "Hi everyone, so while most people are panicking about the effects of the Corona virus, I'm in a position to take full advantage of it.\n\nI'm based in Boston working in education technology, specifically the cultural heritage sector called GLAM (galleries, libraries, archives and museums).  The industry has basically been ignored as far as emerging technology goes, and I wanted to find a way to make historical research in archives more efficient.  Only about 5% of historical documents are available online, mostly due to financial limitations but also copyright restrictions (remember how Google Books failed?).  As a result, most historians are required to travel for 1-2 weeks to whatever archive holds the most primary sources they want to reference.  Researching the French revolution? Pack your bags, you're flying to France.  That's just how research is done.\n\nMy startup, ArcLive, is a video conferencing tool where you can hire a surrogate to go into the archive for you and provide live a",
+    "top_comments": [
+      "All the best! Great idea."
+    ],
+    "idea_score": 10,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "I launched my first monetized iOS app 3 months ago. Here's every mistake I made (and the numbers).",
+    "url": "https://reddit.com/r/SideProject/comments/1qyl08n/i_launched_my_first_monetized_ios_app_3_months/",
+    "upvotes": 97,
+    "comments_count": 96,
+    "date": "2026-02-07",
+    "post_body": "Hey everyone,\n\nwanted to quickly share of what the last 3 months looked like after launching my first \"proper\" iOS app [DayZen](https://apps.apple.com/us/app/dayzen-visual-time-planner/id6754326173) (a visual time-blocking tool). I built one app before purely as a learning exercise and never tried to earn from it. This time I went all in on actually monetizing. Here's what happened.\n\n**The numbers (3 months in):**\n\n3,500 downloads\n\n$1,500 revenue\n\n1 pride-crushing Reddit roasting\n\nNot life-changing money, but considering I work a 9-5 in B2B, and this is a nights-and-weekends project.. I'll happily take it.\n\n**Lesson 1: People HATE subscriptions for utility apps (and they will tell you)**\n\nI launched with a subscription model because that's what every \"how to monetize your app\" blog tells you to do. Recurring revenue, LTV and all those nice things. What all the indiehacker blogs don't tell you is that regular people  (not SaaS buyers) genuinely *HATE* subscriptions for simple tools.\n\nI ",
+    "top_comments": [
+      "Lesson 1 is so real. I launched my own iOS app with a subscription and got the exact same reaction. People will literally give you a 1 star review just to protest the pricing model even if they never tried the app. Switched to a one-time purchase and the tone of feedback completely changed overnight.\n\n  \nYour point about privacy-first being a tradeoff is the most underrated insight here. I went th",
+      "UI design.. Looks great",
+      "Cool idea, I built something recently for myself"
+    ],
+    "idea_score": 10,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "# How I finally figured out how to make money with apps",
+    "url": "https://reddit.com/r/SideProject/comments/1ko4wqt/how_i_finally_figured_out_how_to_make_money_with/",
+    "upvotes": 480,
+    "comments_count": 64,
+    "date": "2025-05-16",
+    "post_body": "Hi Reddit, I wanted to share something that completely changed how I approach app development, in case it helps anyone else who's building and feeling stuck.\n\nFor a long time, I thought the way to succeed with side projects was to just keep building. My process looked something like this:\n\n1. Get excited about an idea\n2. Design the whole thing in Photoshop (at the time)\n3. Build the MVP\n4. Launch quietly\n5. Tweak the landing page\n6. Wonder why no one’s signing up\n7. Add more features\n8. Repeat step 7\n\nIt felt productive. I was always working on something. But nothing ever really got traction — and definitely didn’t make money. It drove me crazy.\n\nWhat finally changed my mindset was reading The Goal by Eliyahu Goldratt. It’s a book about bottlenecks in manufacturing, but it applies perfectly to building products:\n\n&gt; If you improve anything that isn’t the constraint, you’re just adding complexity.\n&gt; \n\nOnce I started thinking in terms of *constraints*, everything shifted.\n\nInstead o",
+    "top_comments": [
+      "“What’s actually stopping someone from paying me?” That's a great frame of mind. Thanks for sharing.",
+      "Good insights, thanks for sharing.\n\nI assumed I was clicking into another generic *u mUst vALiDAte ur idEa* reddit AI comment scraper but am pleasantly surprised to see that there’s still some genuine good knowledge being shared in this sub.",
+      "OP, if you liked The Goal, check out It's Not Luck. It's a direct sequel, and expands the ideas from manufacturing into marketing and strategy. One of my favorites. \n\n\nThanks for the post!"
+    ],
+    "idea_score": 10,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "I've been fixing vibe-coded SaaS products for 6 months. Same 4 things are broken every single time",
+    "url": "https://reddit.com/r/SaaS/comments/1satv9o/ive_been_fixing_vibecoded_saas_products_for_6/",
+    "upvotes": 695,
+    "comments_count": 238,
+    "date": "2026-04-03",
+    "post_body": "Not hating on vibe coding. It got you to launch and that matters more than most people on this sub will admit. But I keep getting the same call from founders who built their product in a weekend with Cursor, got a few hundred users, maybe some early revenue, and now they're stuck.\n\nThey can't close enterprise deals. They can't pass a security review. They can't onboard a second dev without them quitting in a week. Their Stripe integration works until it doesn't and nobody knows why.\n\nHere's what I keep finding under the hood.\n\n**1. Auth is held together with tape.**\n\nNine times out of ten it's a NextAuth setup where every user is either \"admin\" or \"user.\" No role-based access. No row-level permissions. No audit log. Session tokens sitting in local storage like it's 2019.\n\nDoesn't matter when you have 50 users who trust you. Kills you when an enterprise prospect's security team runs a review. I had a founder lose a $40k annual contract because the prospect's IT flagged their auth in the",
+    "top_comments": [
+      "Vibe coding gets you to MVP, but this is exactly where it starts breaking once real money is involved  \ni had a small project where payments  worked  until i noticed a few users just never got access  no alerts, nothing. built most of it with Cursor , Claude and tried Runable too they are amazing for speed, but yeah you kinda skip the boring but important stuff",
+      "I use ai for all my projects now and they have none of these problems. But maybe it’s because I’ve been programming for 20 years lol"
+    ],
+    "idea_score": 9,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "my saas hit $9k/month in 12 months. here's what worked and what was a complete waste of time",
+    "url": "https://reddit.com/r/microsaas/comments/1s79dxf/my_saas_hit_9kmonth_in_12_months_heres_what/",
+    "upvotes": 38,
+    "comments_count": 19,
+    "date": "2026-03-30",
+    "post_body": "12 months after launching my saas it crossed $9k/month and about 700 paying users. third project i've built. first two made exactly $0. so i have a pretty clear picture of what actually moves the needle versus what just keeps you busy.\n\nfor context, my saas helps founders find validated startup ideas by scraping real complaints from g2, app stores, reddit, upwork, and capterra, then turning those into buildable opportunities.\n\nwhat worked:\n\n1. reddit over everything else. i got my first 30+ customers from reddit alone. not by spamming links but by genuinely participating in subs where founders hang out. when someone posted about struggling to find a good idea, i'd share what i learned from analyzing thousands of negative reviews. some of those people asked what tool i used, i'd send them a link. organic, zero ad spend.\n\n2. building something i desperately needed myself. i spent weeks scrolling reddit and reading g2 reviews manually trying to find problems worth solving. that pain made ",
+    "top_comments": [
+      "the reddit channel insight is real - but only for validation. we saw the same thing early on. the issue is it doesnt scale for revenue beyond a point. what does your current acquisition look like at 9k mrr - still reddit or did you have to layer other channels on top?",
+      "Happy to hear some real advice. I have built multiple going nowhere tools, finally found some traction with my latest one",
+      "Thanks for sharing! the giving actual value thing is something I've found for myself as well"
+    ],
+    "idea_score": 9,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "Made $37,000 with my SaaS in 9 months. Here’s what worked and what didn't",
+    "url": "https://reddit.com/r/microsaas/comments/1lif6av/made_37000_with_my_saas_in_9_months_heres_what/",
+    "upvotes": 247,
+    "comments_count": 82,
+    "date": "2025-06-23",
+    "post_body": "It’s been 9 months since launching my SaaS [Buildpad](https://buildpad.io/) and I just crossed $37k in revenue.\n\nIt took me months to learn some important lessons and I want to give you a chance to learn faster from what worked for me.\n\nFor context, my SaaS is focused on product planning and development.\n\n**What worked:**\n\n1. **Building in public to get initial traction:** I got my first users by posting on X (build in public and startup communities). I would post my wins, updates, lessons learned, and the occasional meme. In the beginning you only need a few users and every post/reply gives you a chance to reach someone.\n2. **Reaching out to influencers with organic traffic and sponsoring them:** I knew good content leads to people trying my app but I didn’t have time to write content all the time so the next natural step was to pay people to post content for me. I just doubled down on what already worked.\n3. **Word of mouth:** I always spend most of my time improving the product. My ",
+    "top_comments": [
+      "This is such a major milestone. Congrats 👏 👏 👏.  Thanks for sharing your lessons"
+    ],
+    "idea_score": 9,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "I hit $1000 in MRR. Here's my playbook.",
+    "url": "https://reddit.com/r/indiehackers/comments/1fva65x/i_hit_1000_in_mrr_heres_my_playbook/",
+    "upvotes": 31,
+    "comments_count": 15,
+    "date": "2024-10-03",
+    "post_body": "Thousands of new SaaS apps get built every day. It can feel like all ideas are taken.   \n  \nBut listen, you don't have to come up with the next Google or Apple.  \n  \nYou just need to build something that solves a problem that people will pay $50+/mo for.  \n  \n**How I'd start:**  \n  \nTalk to 5-10 founders on calls, ask what software they use and love. Ask what could be improved about them.  \n  \nNote down all options along with:  \n- how big the market is  \n- how hard it would be to build  \n- how much you could charge per month  \n- how you can make it better than existing solution  \n  \nFrom there, pick whatever one you think you can sell and build easiest given your skills, weighing how big the market is and how much you can charge.  \n  \ne.g. if market is 100 people and you can only charge $20, don't build it! assume in a good case you capture 1% of market  \n  \nNow you need to sell your solution to that initial founder with the idea. They'll probably be supportive and willing to try your ",
+    "top_comments": [
+      "Great post, thanks for this! \nCurrently I’m working on my first SaaS and I’m trying to validate it (using mostly the same process as you described). \nI created a landing page, setup Stripe to offer a lifetime access for those who join early and now I’m active in the target audience communities to get some feedback.",
+      "Can I ask what questions you ask founders to get to the real gold of good answers that can help with you identifying opportunities?\nAlso great post 👊"
+    ],
+    "idea_score": 9,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "Made $42,000 with my SaaS in 9 months. Here’s what worked and what didn't",
+    "url": "https://reddit.com/r/indiehackers/comments/1lyuh6c/made_42000_with_my_saas_in_9_months_heres_what/",
+    "upvotes": 165,
+    "comments_count": 67,
+    "date": "2025-07-13",
+    "post_body": "It’s been 9 months since launching my SaaS [Buildpad](https://buildpad.io) and I just crossed $42k in revenue.\n\nIt took me months to learn some important lessons and I want to give you a chance to learn faster from what worked for me.\n\nFor context, my SaaS is focused on product planning and development.\n\n**What worked:**\n\n1. **Building in public to get initial traction:** I got my first users by posting on X (build in public and startup communities). I would post my wins, updates, lessons learned, and the occasional meme. In the beginning you only need a few users and every post/reply gives you a chance to reach someone.\n2. **Reaching out to influencers with organic traffic and sponsoring them:** I knew good content leads to people trying my app but I didn’t have time to write content all the time so the next natural step was to pay people to post content for me. I just doubled down on what already worked.\n3. **Word of mouth:** I always spend most of my time improving the product. My g",
+    "top_comments": [
+      "What's your customer retention plan? \n\nCongratulations on the success, that's a milestone a lot of folks are still working towards. I just want to know more about your strategy moving forward, since it's where a lot of folks here struggle after their initial success.",
+      "Thanks for sharing, quite insightful"
+    ],
+    "idea_score": 9,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "You Built It. Nobody Came. Now What?",
+    "url": "https://reddit.com/r/indiehackers/comments/1l4q8tc/you_built_it_nobody_came_now_what/",
+    "upvotes": 90,
+    "comments_count": 52,
+    "date": "2025-06-06",
+    "post_body": "I have built mutiple saas and most of them failed like seriously they failed... you poured your fuking soul into this thing.\n\nMonths, maybe year ignored your dog's walk me eyes, survived on shity cold pizza and caffeine.\n\nYou built it. Polished every damn pixel. Tested it till you wanted to scream. Launched with sweaty palms and a heart full of hope...\n\n...And then? Crickets.\n\nMaybe a few pity clicks from your mom. Maybe your cofounder shared it. But the grand, worldchanging tidal wave of users you envisioned? Nah. Just a sad little puddle. Radio silence. That gut punch when you refresh the analytics dashboard for the 500th time and see... basically nothing. Yeah. That. It sucks. It feels like showing up to your own surprise party and finding an empty room with a single, slightly deflated balloon.\n\nBuilding it is the EASY part. Seriously. The code, the design, the logistics  that's just mechanics. It's hard work, but it's predictable. You solve problem A, then B, then C. Building is li",
+    "top_comments": [
+      "\"If you build it, they will come\" was never a thing\n\n\n\n\"Solve pain, reduce cost and time spent\" was always the thing.",
+      "Don’t apologize for the tone, this is exactly the kind of gut punch pep talk that hits different when you're sitting in front of a dead dashboard wondering what the hell went wrong.\n\nYou're not just venting, you’re outlining the exact emotional and strategic arc every builder has to crawl through. The hardest truth: shipping doesn’t mean sh\\*t if nobody sees it. And yet, we all learn it the same w",
+      "Yeah this is too real. What actually helped: I started DMing people who had the problem I was solving. Not a spammy pitch, just “hey saw you mentioned [thing], I built something for it, mind a quick look?” A bunch ignored me, a few replied and that was enough to get real feedback\n\nI realized my landing page sucked. I was listing features when I should’ve been talking about the actual pain it solve"
+    ],
+    "idea_score": 9,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "startups",
+    "title": "Startup failed, feeling terrible, not sure what to do next.",
+    "url": "https://reddit.com/r/startups/comments/kdwpws/startup_failed_feeling_terrible_not_sure_what_to/",
+    "upvotes": 280,
+    "comments_count": 142,
+    "date": "2020-12-16",
+    "post_body": "Background:\n\nI launched my startup in August 2019, officially shut down October, 2020.\n\n* 9,700 MRR when we shut down but we had a ton of churn that we couldn't solve, COVID set us back months but it is what it is and not a unique situation for us.\n*  Bootstrapped\n\nOne Co-Founder basically quit on us because she didn't believe in the product and she was the glue that held the product together. She is an exceptional talent and hard to replace in the short term. This left myself and another Co-Founder in a tough position. Third co-founder got cold feet and took a high paying job, understandably so. We were unable to sell because our product was hacked together, it was an overly complicated product, and not something anyone could just take over. Plus a ton of churn and a well known company recently entered our space. \n\nThe failure is less important (I did learn a lot) but now I'm not sure what to do.\n\nI've only worked at startups for the past 15+ years and had a mild success early on. I'm",
+    "top_comments": [
+      "How much did you have to spend in marketing/sales to achieve $9700 MRR?  The answer to this question will reveal whether you built something of value.  If the answer is, say, less than $100K, I would say first off congrats, that is super impressive.  If it's less than say $500K, you did reasonably well and learned a lot and have semblance of fit.  If the answer is $1M, well, you lit some money on ",
+      "As someone who is struggling to attract his first customer, I’m pretty surprised you guys shut down with 9700 MRR. What’s the business/niche?"
+    ],
+    "idea_score": 9,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "My tool made $250, now it’s not making anything",
+    "url": "https://reddit.com/r/microsaas/comments/1hbyic7/my_tool_made_250_now_its_not_making_anything/",
+    "upvotes": 12,
+    "comments_count": 8,
+    "date": "2024-12-11",
+    "post_body": "https://preview.redd.it/y1pci1st596e1.png?width=417&amp;format=png&amp;auto=webp&amp;s=41e76f9544b44966fa08dc1a66f234f9d9a38945\n\nHey so i built [painpoint.pro](https://painpoint.pro/), a unique tool (no competitors as far as i’m aware) which scans comments from entire Youtube niches (up to 20 videos) to find common consumer pain points and product ideas to solve them. It also highlight's the \"I wish there was\" comments and allows full searchability of up to 20 videos.\n\nWhen I released it did quite well making a few sales, now the traction has gone.\n\nI’m quite clueless on what to do next - Product managers and marketers thought it was a good idea and useful for them although i’m not sure how to get it in front of the big market. Other people suggested this could be valuable for youtubers for sentiment analysis etc etc.\n\nI've tried replying to people on X/Bsky providing value and then supplementing my tool - I get \"cool tool\" Reponses etc but not translatable into sales.\n\nReally want to ",
+    "top_comments": [
+      "Hello, I tried the product, and I really liked it. Congratulations, first of all.  \nI recommend sharing it on some subreddits like you're doing now. There are subreddits like Business Ideas.  \nI believe your product needs to reach more people. Once enough people see it, these views will likely convert into sales.  \nIf you haven’t launched on Product Hunt yet, I highly recommend it. TikTok videos s",
+      "Also, the product is such that a person has to change their habit to start using it.   \n1) It is not a daily use product  \n2) When they use it, they will have to remember your product.\n\nHence, the road to adoption might be long and hard"
+    ],
+    "idea_score": 8,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "My free AI transcription tool just went viral",
+    "url": "https://reddit.com/r/microsaas/comments/1jj85p9/my_free_ai_transcription_tool_just_went_viral/",
+    "upvotes": 183,
+    "comments_count": 43,
+    "date": "2025-03-25",
+    "post_body": "[Snapshot of when it got viral](https://preview.redd.it/rz71svfwmqqe1.jpg?width=1600&amp;format=pjpg&amp;auto=webp&amp;s=0cf50e450ef0eda86a49b267f433a33dd95fe7d5)\n\nI've been building microSaaSes for over a year. I've built 5 so far.\n\nI always struggled with getting traffic. As always, I posted on [hackernews.com](http://hackernews.com) and [producthunt.com](http://producthunt.com) as soon as I had launched. In the initial 3 or 4 days I get some free traffic (around 100 per day). Then it dies out.\n\nI'd then advertise it on reddit and google ads. I even hired a friend to do the google ads thing for me.\n\nFrom those, I got 100 per day in traffic. On good days I'd get 200 and I'd be so happy. \n\nStill no MRR yet.\n\n\\---\n\nMy SaaS tools [https://backsy.ai](https://backsy.ai) and [https://relateable.ai](https://relateable.ai) use a voice transcription tool to collect feedback and let users add descriptions respectively.\n\nSince this transcription tool used OpenAI's Whisper and it worked so flawle",
+    "top_comments": [
+      "I know that feeling when you lose hope of your project and suddenly see a hike in users/revenue. Something similar happened to me few days ago when I saw that a game I had abandoned months ago had received 5 in-app purchases.",
+      "Congratulations 🎉. This is an inspiring post bc I’m building microsaas and am always too worried about launching thinking that nobody will use it."
+    ],
+    "idea_score": 8,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "7 days. 57 sales. $5 app. This is how underpricing helped me validate — and what’s next.",
+    "url": "https://reddit.com/r/microsaas/comments/1hg6gla/7_days_57_sales_5_app_this_is_how_underpricing/",
+    "upvotes": 32,
+    "comments_count": 30,
+    "date": "2024-12-17",
+    "post_body": "Last week, I launched a lightweight personal finance app called Fyenance.\n\nBorn out of a personal need, loved using it over the next couple of days and quickly it spiraled into a full-blown product I was ready to get early feedback on.\n\n**3 days to build.**  \n**$5 lifetime license.**\n\nNo email list. No ads. Just Reddit posts, texts to friends, and word-of-mouth.\n\nPeople told me:\n\n1. \"$5 is unsustainable.\"\n2. \"You’re underpricing yourself.\"\n3. \"You can’t build a business on that.\"\n\nThey were right.\n\nBut here’s what $5 did:\n\n**50+ sales in the first 7 days.**\n\nIt’s not life-changing money. But it’s validation.  \nAnd validation is the *only* thing that matters when you’re starting.\n\n***Lesson 1: $5 buys you validation.***\n\nHere’s why $5 worked:\n\n1. **It removes friction.** No one debates over a $5 decision. It’s an impulse buy.\n2. **It proves the idea.** 50 people didn’t just visit the landing page — they *bought the product.*\n3. **It gave me momentum.** Momentum isn’t just revenue. It’s:",
+    "top_comments": [
+      "Great post and I am ready to buy, but I suspect it's not multi-currency?",
+      "I don’t know if I agree with this. Is it really validation your idea can turn into a business if you don’t know you can charge sustainable rates?\n\nHow many of your customers are sticking around once you raise prices to the actual level?"
+    ],
+    "idea_score": 8,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "I challenge you to ship something in 2 weeks (that's not an AI wrapper)",
+    "url": "https://reddit.com/r/microsaas/comments/1hgwa00/i_challenge_you_to_ship_something_in_2_weeks/",
+    "upvotes": 78,
+    "comments_count": 69,
+    "date": "2024-12-18",
+    "post_body": "No cooking recipe generation apps. No roast my X apps. No create my AI selfie apps. No overthinking either. Just ship something you would use yourself.\n\nLast week, I launched Fyenance, a lightweight personal finance desktop app.\n\nI had an idea, and I ran with it.\n\n**3 days to build. $5 lifetime license.**\n\nNo email list. No big ad campaigns. Just a couple of Reddit posts, texts to friends, and word-of-mouth.\n\nIn just 7 days, I was already well on my way to 100 users.\n\nI imagined my big dream project that I'd been tinkering with for the prior few months taking me 3 months to hit that mark.\n\nIt’s not life-changing money. But it’s proof. Proof that people care enough to pay for what I built. And that validation gave me the momentum to keep going.\n\n# Here’s why I’m sharing this:\n\nMost first-time founders get stuck chasing the perfect idea or building something for months before they know if anyone will buy it. You don’t need a perfect product. You don’t even need a business plan. You just ",
+    "top_comments": [
+      "I’m afraid of others opinions for some reason. \n\nI’ve developed and built products for others, but when it comes to releasing my own, I get cold feet. I have a couple microsaas that are fully functional but I’m too nervous to launch.. \n\nI have been realizing I am a perfectionist, and it sucks. \n\n:(",
+      "Ok I am joining, I think I am gonna need tome until 6th of Jan to ship, but it’s still less than a month :)",
+      "I'm game. \n2 weeks. \nOne Product. \nWith 1 paying customer!\n\nI'll start on 20th December."
+    ],
+    "idea_score": 8,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "I made my first $$$, then I finally gave up",
+    "url": "https://reddit.com/r/indiehackers/comments/1kmh8gp/i_made_my_first_then_i_finally_gave_up/",
+    "upvotes": 29,
+    "comments_count": 39,
+    "date": "2025-05-14",
+    "post_body": "**Hey redditors,**\n\nI just wanted to share a bit of my journey with you, because I feel like I’m far from being the only one in this situation.  \n\nI’ve always loved building stuff on the side, dabbling in a bit of entrepreneurship here and there. It’s been 2 years now since I’ve been an indie hacker alongside my 9–5 job.  \n\nMy first \"real\" project was Mailhub, an API for sending transactional emails, compatible with Tailwind and i18n, with all the necessary tracking tools, etc. Basically, the tool I always wished I had while working with clients, so... I built it.  \n\nThe start was pretty encouraging:    \n\\- Decent launch on Hacker News → 1.5k visitors, sign-ups, things seemed promising.    \n\\- Launched on Uneed &amp; Microlaunch → top 3 each time, good vibes.    \n\\- Got 2 paying customers in under a month ($20 MRR, but hey, it was something).  \n\nThen I hyped myself up for a Product Hunt launch... and boom, total flop.  \n\nNothing. Crickets.  \n\nTo be fair, it’s a super saturated market. ",
+    "top_comments": [
+      "Finding generic wrapper around chatgpt number 29298982 isn't going to make you much money.",
+      "The hardest thing is definitely marketing your own built projects, without exposing your product to the large public you will never know if your product had a potential or not",
+      "Man! Don't give up. Try a new pricing plan. But don't give up; all of us are facing the same thing, not only you. Put in more effort; you did a great job!"
+    ],
+    "idea_score": 8,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "I Sold 2 Side Projects While Working Full-Time - Here’s What I’m Doing Next",
+    "url": "https://reddit.com/r/indiehackers/comments/1ly429e/i_sold_2_side_projects_while_working_fulltime/",
+    "upvotes": 37,
+    "comments_count": 29,
+    "date": "2025-07-12",
+    "post_body": "I thought I’d share a bit about my small side project journey so far, what I’ve built, how it’s gone (good and bad), and what I’m doing next.\n\nI work full-time as a developer at a small startup, so all of these were built in my spare time, nights, weekends, random pockets of time. Some grew, some sold, some I’m still working on.\n\nHere’s the quick rundown:\n\nLectureKit\n\n* Time to build: \\~1 year total (spread out, \\~120 hours)\n* Result: 190 users, 0 paying customers\n* I left it alone for about a year, then got a few acquisition offers and sold it for $6,750\n\nNextUpKit\n\n* Time to build: \\~1 week (but spread over 6 months lol)\n* Very simple Next.js starter kit\n* Made \\~$300 total (I don't market it, but I randomly get a sale here and there)\n\nWaitListKit\n\n* Discontinued (did get 1 pre sale payment though, I refunded cause I didn't want to work on it)\n\nCaptureKit\n\n* Time to build MVP: \\~3 weeks\n* In \\~2 months: 300+ users, 7 paying customers, $127 MRR (not $127K, just $127 😅)\n* Sold it for $",
+    "top_comments": [
+      "Love how methodical you are about integrating lessons from past launches into SocialKit. Most folks wait too long to test traffic or ignore SEO early on - your “build while marketing” approach flips that. Curious what you’re seeing work best for early traction: the blog posts, free tools, or listing sites?",
+      "How did you find the buyers?"
+    ],
+    "idea_score": 8,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "3 Lessons I Learned After Launching 6 Products as a Solo Founder",
+    "url": "https://reddit.com/r/indiehackers/comments/1mk2cpm/3_lessons_i_learned_after_launching_6_products_as/",
+    "upvotes": 29,
+    "comments_count": 10,
+    "date": "2025-08-07",
+    "post_body": "Hey everyone, been building stuff online for about 3 years now. Launched 6 different products (5 completely failed, 1 actually made me little money). Thought I'd share what actually mattered vs what I thought would matter when I started.\n\n1. Early Focus is everything (and I mean EVERYTHING)\n\nWhen I launched my first product, it was supposed to be a \"Language learning app\". Yeah... that went well. Spent 8 months building it. Got like 300 users. They all used it for different things and I couldn't figure out what to improve.\n\nMy 4th product? A dead simple tool that just Scan food lables to get details. Nothing fancy. Built it in 2 weeks cause I was tired of complicated stuff.\n\nMy 5th product? A dead simple tool. it is producthunt alternative. Smaller, But Getting approximately 300 users everyday.\n\nThe thing is - when you're solo, you literally can't do everything. I tried. Nearly burned out twice. Pick ONE thing your product does and make it stupidly good at that thing. You can always ad",
+    "top_comments": [
+      "this is gold  \nevery solo builder should print this and tape it to their damn wall\n\nyou nailed the real unlocks:\n\n* stupidly narrow focus\n* mining hate comments for upgrades\n* actually talking to users instead of guessing\n\nmost people spend 6 months building a product no one asked for  \nyou learned to ask *first*, build second  \nthat’s the whole game\n\nalso +1 on paying users being a different spec"
+    ],
+    "idea_score": 8,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "startups",
+    "title": "Reading List for Young Entrepreneurs",
+    "url": "https://reddit.com/r/startups/comments/3c48p9/reading_list_for_young_entrepreneurs/",
+    "upvotes": 97,
+    "comments_count": 48,
+    "date": "2015-07-04",
+    "post_body": "Next week I am going on a short vacation. Which, after six months of working full-time, has allowed me to understand why adults have always loved taking time off at the beach.\n\nThe beach is a place where you can lay out, read a book, and do nothing. You can simply relax. Now more than ever have I looked forward to this prospect.\n\nRelaxing and taking time away from work presents the perfect opportunity to focus on personal development. For a few days you can forget about the client project you need to build and solely concentrate on yourself. For me, this means reading.\n\nBooks are great (I would have never said this while I was still in college). Taking a few down to the beach while on vacation is a must, and for the past week I have been researching, reading reviews, and deliberating on what books I would purchase and take with me this year. Finally I came up with a list - the theme, entrepreneurship.\n\n##Zero to One - Peter Thiel\n\nDuring my research I found a variety of different readi",
+    "top_comments": [
+      "Jessica Livingston's Founders at Work should be included on any list imo.",
+      "I've read Zero to One, was ok, definitely one of those motivational books, but wasn't massively practical which is something I prefer.\n\nI'd recommend: \n\nFour Hour Work Week - Tim Ferriss (I was very cynical and to say it's changed my view of the world is an understatement)\n\nE-Myth Revisited - Michael Gerber (Just read this, surrounded by what seems a lot of fluff this book has nonetheless got some"
+    ],
+    "idea_score": 8,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "I made a web app that makes it easier to manage, organize, and search your Reddit saves. Bypass Reddit's 1000 item limit, group related things using custom tags, and much more!",
+    "url": "https://reddit.com/r/SideProject/comments/gxadex/i_made_a_web_app_that_makes_it_easier_to_manage/",
+    "upvotes": 144,
+    "comments_count": 17,
+    "date": "2020-06-06",
+    "post_body": "**Where:** [https://www.tryunearth.com](https://www.tryunearth.com)\n\n**What:** Unearth provides users with comprehensive filtering tools to make it easier to find things they've saved. Filters include:\n\n* subreddits\n* comments\n* NSFW\n* tags (custom created by you)\n\nIn case you weren't aware, you can only ever access the latest 1000 items you've saved on Reddit. If using Unearth, you have the added benefit of bypassing this 1000 item save limit thanks to our special Reddit&lt;—&gt;Unearth syncing mechanism.\n\n**Why:** After saving hundreds of posts and comments since joining Reddit back in 2013, I soon realized that trying to organize my saves was impossible and finding anything was just as hard a challenge as well. This is because Reddit provides little to no tools to help Redditors manage their saves—that is unless you have Reddit Premium and use the old Reddit site.\n\nI noticed that others shared the same frustrations as I did, so I set out to build something to fix said issues. Since ",
+    "top_comments": [
+      "*Saves post to never find it again*"
+    ],
+    "idea_score": 8,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SaaS",
+    "title": "My SaaS went Viral in Russia - what should I do?",
+    "url": "https://reddit.com/r/SaaS/comments/1fmjo0b/my_saas_went_viral_in_russia_what_should_i_do/",
+    "upvotes": 594,
+    "comments_count": 257,
+    "date": "2024-09-22",
+    "post_body": "Last night, I slept eager to reach my first 1000 sign-ups for my AI learning app [StudyChat](http://www.studychat.app) by the next morning.\n\nI woke up and see 1.8k signups.\n\nHoly shit.\n\nI scrambled to see where all this traffic was coming from.\n\nAll of it was from Russia.\n\nNaturally, I assume they were bots, trying to find vulnerabilities on the website. So I took the sign-up form down.\n\nMinutes later I was getting bombarded with messages on discord asking me to fix the bug. Confused to why a 'bot' was messaging me, I asked them where they found out about the app.\n\nApparently there was a post on a 1.9M member Russian telegram group that linked to my app.\n\nThe signup now sits a 4.9k.\n\nI'm running a freemium model so this traffic is starting to create a hole in my wallet. Since Stripe/Paypal is banned in Russia there's no way to monetize.\n\nWhat should I do?\n\nEDIT: To avoid legal trouble, I've banned the RU ip. Thanks everyone for the advice, support, and feedback!",
+    "top_comments": [
+      "Check if you're falling afoul of sanctions laws.",
+      "As OpenAI, Claude and Gemini are banned in Russia, this market is always exploding on ANY gpt wrapper. I did it 2 years ago. But just 1% of the population has working Visa/MC cards. So for me the only options were either geo-restrict totally, or restricted the trial option (Russians always pay upfront). Bad news for you - that spike is only possible in Russia, in other countries people can just go"
+    ],
+    "idea_score": 7,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "I sold my app for $5 and Got Called Crazy - But Here’s Why It Worked 👌🏼",
+    "url": "https://reddit.com/r/microsaas/comments/1hd7mcd/i_sold_my_app_for_5_and_got_called_crazy_but/",
+    "upvotes": 47,
+    "comments_count": 13,
+    "date": "2024-12-13",
+    "post_body": "When I launched my product this week, I made a decision that turned heads—and not in a good way.\n\nA *$5 lifetime license* for an app that could easily charge a monthly subscription? People called it reckless, unsustainable, and flat-out stupid. But here’s the thing: **it worked.**\n\nWithin **days**, I hit my 50-user cap. My inbox overflowed with feedback, and word-of-mouth spread like wildfire. That $5 price point wasn’t just a deal—it was the start of something bigger.\n\nNow, as I’ve raised the price to **$12 lifetime for the next 50 users**, I want to break down why this bold strategy paid off, what I learned from the skeptics, and how it’s shaping the future of my app.\n\n\n\n# 1. Speed Over Perfection\n\nI had zero email lists, no following, and an app hot off the dev press. The $5 offer wasn’t just about affordability; it was about momentum. For the price of a coffee, I got *50 users in days*. And these weren’t just any users—they were engaged, vocal, and passionate about improving the pr",
+    "top_comments": [
+      "Awesome story and software man!\n\nI'm wondering though, isn't the cost of maintaining the site, using DB, API's, hosting etc way more expensive? Do you think lifetime subscriptions are sustainable or will you have to go to a monthly subscription?",
+      "Amazing story and keep it up 🚀. How did you get your 50 users 'within days'. Are they friends, people from your current network? it seems extremely hard these days to get 1 customer even for free xD."
+    ],
+    "idea_score": 7,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "New Chrome extension made $150 in 3 days",
+    "url": "https://reddit.com/r/microsaas/comments/1mrrugd/new_chrome_extension_made_150_in_3_days/",
+    "upvotes": 181,
+    "comments_count": 92,
+    "date": "2025-08-16",
+    "post_body": "My full-time job requires me to retype the same things over and over again, and I was getting sick of it. The sad part was that my company did not offer reimbursement for text expanders / snippet insertion tools. \n\nWhat made it even worse was the fact that most decent tools cost anywhere between $10-15 a month. On top of that, their user interface felt like something from the 90s. \n\nEven though these are Google Chrome extensions, you can literally do nothing in the extension itself; they make you open their web app to do the most basic stuff. I knew I could do better, so I created LoadFast. In this extension, you can do anything and everything from the extension pop-up itself. \n\nYou can: \n\n* Create new snippets\n* Edit them\n* Add rich formatting wherein you can make the text **bold**, *italic*, underlined, or create a numbered list \n* You can also ~~delete the snippets~~ if you no longer need them - all from the extension itself. \n\nSince I knew the pain of people like me, I priced it at",
+    "top_comments": [
+      "This is a cool Idea. Scale it fast with more features and post it in Twitter communities, or it will be copied ACT FAST!!",
+      "User acquisition is the hardest thing, how do you do it?",
+      "I like how you mentioned it is 5 year cost and not lifetime which sounds cringe. I was planning to do the same for one of my apps."
+    ],
+    "idea_score": 7,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "Built a tiny money app. 2,000 users. $528 revenue. Here’s what surprised me most.",
+    "url": "https://reddit.com/r/indiehackers/comments/1lienp8/built_a_tiny_money_app_2000_users_528_revenue/",
+    "upvotes": 308,
+    "comments_count": 176,
+    "date": "2025-06-23",
+    "post_body": "Two months ago, I posted here about a small offline finance tracker I built.\n\nNo logins, no cloud, no ads &gt;&gt; just privacy-first money tracking.\n\nThat IndieHackers post somehow hit 113k+ views. Then two more Reddit posts went to 100k+ each.\n\nNow?  \n2,000+ users. $528 in revenue.  \nAnd feedback that shaped the app more than I ever expected.\n\nBiggest surprise:  \nUsers came from all over: US, Netherlands (I’m based here), but also Germany, Spain, Philippines, India, Australia, Bulgaria, New Zealand, Switzerland, and more.  \nThe internet is way bigger (and more generous) than I imagined.\n\nWhat worked:\n\n* People paid: even for a raw indie app (people like the privacy, no login's part the most)\n* Feedback helped me fix real bugs \n* Requests for new languages keep coming\n\nWhat’s still hard:\n\n* User retention is a mystery (no logins = hard to track anything)\n* Marketing feels like gambling. I’ve been watching YouTube videos, trying to learn IG and TikTok\n* Play Store had a spike earlier t",
+    "top_comments": [
+      "I initially thought I saw $52B :)",
+      "How do you monetise it?"
+    ],
+    "idea_score": 7,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "My project made $2,800 in the first 2 months. Here’s what I did differently this time",
+    "url": "https://reddit.com/r/indiehackers/comments/1hmry6l/my_project_made_2800_in_the_first_2_months_heres/",
+    "upvotes": 284,
+    "comments_count": 76,
+    "date": "2024-12-26",
+    "post_body": "I started building side projects this year.\n\nSome got a few users but they didn’t make any money.\n\nMy latest project is different :)\n\nI launched [buildpad](https://buildpad.io/?ref=Reddit) 2 months ago and it’s my most successful product by far!\n\nI wanted to share some things I did differently this time:\n\n## Habit of writing down ideas\n\nI have this notes map on my phone where I write down ideas.\n\nI made it a habit to always think about problems to solve or new ideas, and whenever I got one I wrote it down.\n\nSo when I decided to build a new side project I had tons of ideas to choose from.\n\nMost sucked but there were at least 3-4 that I thought had potential.\n\n## Validate the idea before building\n\nThis was the most important thing I did.\n\nAfter I had picked the idea I believed in the most, instead of building the project immediately, I wanted proof that the idea was actually good.\n\nBy getting that proof I would know that I’m building something valuable instead of wasting my time on anoth",
+    "top_comments": [
+      "Lol, why is every comment being downvoted? 😅"
+    ],
+    "idea_score": 7,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "startups",
+    "title": "Tips I learned from marketing on Tiktok with a $0 budget (for b2c, mostly)",
+    "url": "https://reddit.com/r/startups/comments/rp99c0/tips_i_learned_from_marketing_on_tiktok_with_a_0/",
+    "upvotes": 177,
+    "comments_count": 35,
+    "date": "2021-12-27",
+    "post_body": "Hi! New to this community but I thought it'd be helpful to join somewhere we can share advice/rant/etc. Wanted to start off by introducing what I know :)\n\nSo as many stories go, you gather a few people (or maybe just yourself) and you create a business. In my case, it was an app. Great! Now what? You Google - how to market your brand. Lots of suggestions come up, some good, some expensive, and some downright outdated.\n\nThat's where Tiktok (and similarly, Reels) comes in. If you aren't using Tiktok to promote your business, you are actively choosing not to mine gold. That is to say - Tiktok is the absolute BEST way to get eyes on your product/service/business AND you can do it yourself for free. No paid promotions. Although, you can go that route if you wish - I don't have any experience in that option.\n\nThere are hundreds if not thousands of success stories of businesses and brands that built their audience and became big on tiktok. It can vary from selling cakes, to being a dentist, t",
+    "top_comments": [
+      "The tictoc immersion step is also fantastic market research. I'd recommend overlapping that immersion part with your development, not waiting until after you've developed. \n\nYou can also leverage the community for early feedback.",
+      "How much buying power does the demographic from tik tok have?\n\nHow does it compare to other advertising platforms/mediums?",
+      "Great write up! Appreciate all of the helpful tips, I was actually looking to start a Tik Tok account so this is a dream come true!"
+    ],
+    "idea_score": 7,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "I built a social network for people on the toilet. It's called Srinder.",
+    "url": "https://reddit.com/r/SideProject/comments/1rdv331/i_built_a_social_network_for_people_on_the_toilet/",
+    "upvotes": 617,
+    "comments_count": 102,
+    "date": "2026-02-25",
+    "post_body": "You know those memes about sitting on the toilet and realizing you're connected to thousands of strangers through the pipes?\n\nAnd how half the internet proudly announces \"I'm on the toilet rn\" in every chat, comment section, and Discord call?\n\nI figured - if everyone's already there, why not build the social network for it.\n\n**Srinder** (Polish word for 💩 + Tinder) is an anonymous chat app set in a virtual public restroom.\n\n* Pick a **floor**. See a row of stalls.\n* Some are occupied - you can see shoes under the door.\n* Sit down. Talk to the person **next to you** through the wall.\n* Doodle on stall doors with limited ink - want something big? Collaborate with strangers.\n* Knock on occupied stalls from the hallway. It does nothing useful. Pure chaos.\n* Play 1vs1 games with your neighbor.\n* Track your toilet stats: time seated, messages sent, ink wasted.\n\nNo algorithms. No profiles. You pick a seat, not a person.\n\nIt's been live for a few days. So far it's mostly me sitting alone in a ",
+    "top_comments": [
+      "Lmao, this would go big if it was a QR code in every stall you find hahaha",
+      "lol funny but really unique idea, hats off"
+    ],
+    "idea_score": 7,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "My silly \"secret chat\" app got its first paying user. I emailed him. It turns out he's using it in a way I never, ever imagined.",
+    "url": "https://reddit.com/r/SideProject/comments/1mium40/my_silly_secret_chat_app_got_its_first_paying/",
+    "upvotes": 4593,
+    "comments_count": 305,
+    "date": "2025-08-06",
+    "post_body": "Hey Reddit,\n\nSo I have this little iOS app called MojiCode. It's a pretty simple side project of mine: you type in text, and it spits out a string of emojis. The idea was for friends to send goofy, coded messages to each other. I built it to be a fun toy, basically.\n\nA few days ago, one of my first paying users emailed me about a minor bug. We sorted it out, and just out of curiosity, I asked him: \"By the way, what are you and your friends mostly using the app for?\"\n\nI was expecting to hear something about secret crush confessions or gossiping in class.\n\nHis reply blew my mind. He said:\n\n\"Oh, I don't use it for chats at all. I use it as a password manager.\"\n\nI was so confused, so I asked him to explain. His system is brilliant:\n\nHe set one single, memorable Super Key for the app. Now, whenever he needs to save a password, he encrypts it with MojiCode (e.g., \"MyAmazonP@ssw0rd0922\" becomes 😍🍑🖤🥥😛...etc.). He then saves that harmless-looking emoji string in his unsecured notes app.\n\nTo any",
+    "top_comments": [
+      "If the logic for the translation is always the same, it’s genius. But if the logic is random, you can seriously f*ck his life if you make a change in the logic",
+      "Ha. That’s actually really neat"
+    ],
+    "idea_score": 7,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "I built a free music streaming site that uses Spotify &amp; Google APIs — no ads, no skip limits, no BS",
+    "url": "https://reddit.com/r/SideProject/comments/1kcugli/i_built_a_free_music_streaming_site_that_uses/",
+    "upvotes": 199,
+    "comments_count": 152,
+    "date": "2025-05-02",
+    "post_body": "Hey folks.\nI’ve been building something I’d like to share, it’s called DarkGem, and now it is BASSonTOP. It’s a free music discovery platform I don’t store any audio files myself - I comply with copyright laws, and pay for the APIs I use. Just want to put that up front before someone asks.\n\nHere’s what it does:\nSearch for songs, albums, or artists → if it’s already been requested by someone, it pulls from our growing database → if not, it makes request to external API and saves only track name ex. “Bora Bora” and Spotify_id ex. ”3gsfarwts” in our db no audio files no videos nothing just strings and that is saved so we can know what is trending on the site, check the play  count show u popular albums and u got the point\n\nIMPORTANT: All music playback on this site uses YouTube’s official embedded player, exactly as provided by YouTube. We do not modify the player, hide the YouTube logo, or block links to YouTube—doing so is against YouTube’s Terms of Service. If you click the player, it ",
+    "top_comments": [
+      "So you’re paying for everyone to listen music for free ?"
+    ],
+    "idea_score": 7,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "How did you find your first 10 users? I built the product but have no idea how to get it in front of people.",
+    "url": "https://reddit.com/r/microsaas/comments/1sa94ak/how_did_you_find_your_first_10_users_i_built_the/",
+    "upvotes": 31,
+    "comments_count": 50,
+    "date": "2026-04-02",
+    "post_body": "Hi everyone. I've been lurking in this community for a while and learning a lot from your posts.  \nI recently quit my job and am building a desktop app (macOS) that forces you to take breaks \n\nI built it because I needed it myself. But now I'm stuck at the \"okay, now what?\" stage.\n\nI've tried:\n\n* Posting on a few communities (got some views, barely any downloads)\n* Sharing on ProductHunt\n* Related Person Cold outreach (I searched \"AI Brain Fry\" or something on Google)\n\nI am trying:\n\n* Show HN  \n\nI haven't tried:\n\n* Paid ads\n* LinkeIn\n* Influencer/creator outreach (feels awkward)\n\nMy target users are developers who use AI tools heavily (Claude Code, Cursor, Copilot, etc.) and experience mental fatigue from it. I know they exist because I am one.\n\nIf you've successfully navigated this stage, I'd be really grateful to hear:\n\n1. What was the single most effective thing you did to get your first real users?\n2. Is there anything you wish you hadn't wasted time on early?\n\nThank you for readin",
+    "top_comments": [
+      "In my experience try to validate before building it saves you headache of trying to find users afterward. I make a basic landing page with a waitlist and share it on socials etc. Once you have your target amount, then build.",
+      "I’m around a year into my asset hosting product and started on SEO early which was good because it takes months to build up. \n\nI found early on that the biggest driver was from Twitter and Reddit - posting and replying to people on subs around your product. But not just trying to constantly sell. \n\nAnd re wasting time.. building out a huge feature list before going to production was a mistake. I s",
+      "Dude, building a product to scratch your own itch and then staring at a dashboard with zero active users is a brutal feeling. But your target audience (devs burning out on Claude and Cursor) is actually a goldmine.\n\nI run competitor research and market data sprints for a living. The reason your posts in communities and cold outreach aren't working is because developers are highly allergic to anyth"
+    ],
+    "idea_score": 6,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "My project made $2,800 in the first 2 months. Here’s what I did differently this time",
+    "url": "https://reddit.com/r/microsaas/comments/1i1y4eh/my_project_made_2800_in_the_first_2_months_heres/",
+    "upvotes": 206,
+    "comments_count": 19,
+    "date": "2025-01-15",
+    "post_body": "I started building side projects this year.\n\nSome got a few users but they didn’t make any money.\n\nMy latest project is different :)\n\nI launched buildpad 2 months ago and it’s my most successful product by far!\n\nI wanted to share some things I did differently this time:\n\n## Habit of writing down ideas\n\nI have this notes map on my phone where I write down ideas.\n\nI made it a habit to always think about problems to solve or new ideas, and whenever I got one I wrote it down.\n\nSo when I decided to build a new side project I had tons of ideas to choose from.\n\nMost sucked but there were at least 3-4 that I thought had potential.\n\n## Validate the idea before building\n\nThis was the most important thing I did.\n\nAfter I had picked the idea I believed in the most, instead of building the project immediately, I wanted proof that the idea was actually good.\n\nBy getting that proof I would know that I’m building something valuable instead of wasting my time on another dead project.\n\nThe way I validat",
+    "top_comments": [
+      "I am in love with the UI of your project and you really provide too much value, your story is actually not a benchmark because you are providing way too much value in your product lol and most ideas here are just wrappers without actual potential and the expect to earn like you. BTW how did you design your UI would love to connect."
+    ],
+    "idea_score": 6,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "microsaas",
+    "title": "I used this high converting landing page formula for my SaaS (and got good results)",
+    "url": "https://reddit.com/r/microsaas/comments/1nggvh4/i_used_this_high_converting_landing_page_formula/",
+    "upvotes": 151,
+    "comments_count": 19,
+    "date": "2025-09-14",
+    "post_body": "I’ve been working on SaaS for a while and one thing that makes a huge difference is how your landing page is built. A lot of founders overcomplicate it, but honestly, the basics work best.\n\nHere’s the exact breakdown of what works and why:\n\n**1. Navbar**  \nYour navbar should always stay visible when someone scrolls. This way the “Get Started” or “Book a Demo” button is always right there. Add your logo too. It feels more professional and personal instead of a generic template.\n\n**2. Hero Section**  \nThis is the first thing people see, so don’t confuse them. Write a short headline that explains exactly what your product does. Add a clear call-to-action like “Get Started” or “Try Free.” If you can, put a screenshot or dashboard preview here. People want to see how it looks before reading a single word.\n\n**3. Social Proof**  \nNew visitors don’t know you yet. Show them that other people or companies trust you. Add logos of your current users or well-known companies. Keep testimonials short",
+    "top_comments": [
+      "Genuine question : was this post written by AI ? Feels weird and very generic tbh",
+      "How much time you spend OP in making this?"
+    ],
+    "idea_score": 6,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "I built an iOS chat app and somehow reached $6 500 MRR — here is the whole journey.",
+    "url": "https://reddit.com/r/indiehackers/comments/1ke16ao/i_built_an_ios_chat_app_and_somehow_reached_6_500/",
+    "upvotes": 201,
+    "comments_count": 42,
+    "date": "2025-05-04",
+    "post_body": "**It all started on 1 March 2023**\n\nOn that day OpenAI opened access to the ChatGPT API. There was no official ChatGPT app for iOS yet, so I felt I had a small window to create a truly polished client.\n\nMy quality benchmark for UI / UX is the Telegram iOS app, and I tried to match that level of smooth animations and pleasant micro-interactions.\n\nI looked at the App Store: yes, ChatGPT-style apps already existed, but they all had a serious flaw — no *streaming* responses. Each one sent a request, waited ±5 seconds until ChatGPT finished, and only then animated the text, exactly as on the web site. Implementing streaming is not trivial, so I guessed my competitors would need time to add it.\n\n**Development and first release**\n\n* **4 March 2023** — I started coding.\n* **19 March** — the MVP was ready.\n* App Store review took four long days and many issues, but on **23 March** the app was finally approved.\n\nWith zero marketing the App Store still gave me ±40–60 organic downloads per day, an",
+    "top_comments": [
+      "Congratulations! And thanks for sharing this",
+      "Actually, you was the first! Many time search engines appreciate it.  \nThank you for sharing!"
+    ],
+    "idea_score": 6,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "How I Built, Launched and Hit #1 on Product Hunt to get 1,000+ New Users",
+    "url": "https://reddit.com/r/indiehackers/comments/1m9cnui/how_i_built_launched_and_hit_1_on_product_hunt_to/",
+    "upvotes": 91,
+    "comments_count": 50,
+    "date": "2025-07-26",
+    "post_body": "Last weekend, I launched my latest app — [Checklist Genie](https://www.checklistgenie.app), a voice and AI-powered checklist app for iOS. I was aiming for a top 10 spot, maybe top 5 if things went really well… but it ended up hitting **#1 Product of the Day** with **646 upvotes** and over **1,000 downloads on launch day**. Here's a quick breakdown of my experience.\n\n# WHY CHECKLIST GENIE:\n\nPeople always ask me, “Why build another checklist / to-do app? Didn’t you already make Dope Notes and Aloha Planner?”\n\nYes, I did — but I wanted something even simpler. Just routines and checklists. No clutter, no bloat. Just fast, lightweight, and easy to use.\n\nI’ve always hated typing on my phone, so I decided to build something where you can speak or snap a photo and instantly turn it into a checklist — whether it’s a grocery run or packing for a weekend in Yosemite.\n\nTo make it work the way I wanted, I knew I had to focus on a few features:\n\n* **Voice commands** (Skip the keyboard)\n* **Smart rou",
+    "top_comments": [
+      "How much traffic did you get from product hunt?"
+    ],
+    "idea_score": 6,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "Think twice before doubling down on startups / side-projects",
+    "url": "https://reddit.com/r/indiehackers/comments/1nfsh13/think_twice_before_doubling_down_on_startups/",
+    "upvotes": 153,
+    "comments_count": 175,
+    "date": "2025-09-13",
+    "post_body": "I'm senior level software web dev with a decade of experience. Around 5 years ago I decided to join the fancy \"founder\" journey and build something myself. The narrative of quitting 9-5 rat race was so strongly pushed around so I fall into the trap. I think software ppl fall into it more often because \"we can just build everything\".\n\nI started building. Small and big projects. Alone and with co-founders. Days and nights. Preserving my 9-5 job as well to pay the bills and provide to my family. I built before validating. I built after validating. \n\nFast forward to now - none of what I've built turned into something even close to bringing me money. Literally zero income. Yes, I've got shit loads of experience and knowledge, but when I look back, I also see tons of wasted time, family sacrifice. Health issues (I got used to working 14+ hours a day for 5 years straight).\n\nAnd now here I am, nearly 40yo. Living paycheck to paycheck on my 9-5. With massive burnout from dozens of failed side-p",
+    "top_comments": [
+      "I absolutely feel this. I despise my job right now and badly want to quit, and there was definitely part of me that was, \"Just quit your job and make your startup successful.\" Luckily I'm currently 35w pregnant, started hating my job around the 20w point, and the thought of being financially unstable with a newborn on the way scared me off from quitting. But, if I weren't expecting a kid, I probab",
+      "The key lesson:\n\n1. Make bets.\n2. If the bet doesn't pay off - move on.\n3. Fail fast, fail early.\n\n**Update:** But here's the thing ........ whatsapp was about to be a failure, until they decided to hang on. But they did pivot. I mean, every pithy piece of advice has an exact COUNTER-example to it. if whatsapp quit when things weren't going that well - then you would have never heart of them.",
+      "It’s either a skill or a product issue you’re dealing with. From the small context, it seems like marketing is the issue because it never was mentioned. Remember as a dev, you can make a simple function that does one thing into a product, and you could do that everyday. \n\nBut then what? How are you going to get mass amounts of people to your new website without proper awareness through word of mou"
+    ],
+    "idea_score": 6,
+    "matched_query": "I'd pay for something that"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "I am an indie hacker looking for a tech cofounder",
+    "url": "https://reddit.com/r/indiehackers/comments/1hv4evk/i_am_an_indie_hacker_looking_for_a_tech_cofounder/",
+    "upvotes": 17,
+    "comments_count": 15,
+    "date": "2025-01-06",
+    "post_body": "Hey Redditors!\n\n# TL;DR: Technical business guy seeking equally passionate tech cofounder for 50-50 partnership. Must love crafting great products and be available full-time.\n\nOne year ago, I started to learn to code in order to be able to launch and iterate apps fast, and I have to say...\n\n...This is pretty damn cool, and I love the community.\n\nI guess I was lucky to enter the market in a moment when everybody else was thinking something like \"oh...AI can now code, so it doesn't make sense to learn anymore\". My approach instead was that, if a developer pre-AI had a great advantage over non-tech founders, now that advantage is basically x10ed. So I cannot be happier with the path that I started!\n\nThing is... I love the freedom of building my own apps, but I do not like so much doing it alone:\n\n• It's lonely, and in my experience (see below), it only gets lonelier as time goes by. I already launched a company on my own, and I prefer to have a team and thrive together.\n\n• Although I thin",
+    "top_comments": [
+      "Sounds very interesting, would love to learn more!",
+      "I'm focused on building apps in marketplaces (Salesforce, Atlassian). But if marketplace is not something you want to dive in - I have a co-worker who is based in Armenia and has very close background to yours, and he is also looking for a co-founder with similar goals in business. I can hook you up if it seems interesting."
+    ],
+    "idea_score": 5,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "I had 17 business ideas in my notes app. Never built any of them.",
+    "url": "https://reddit.com/r/indiehackers/comments/1rkl0n6/i_had_17_business_ideas_in_my_notes_app_never/",
+    "upvotes": 55,
+    "comments_count": 274,
+    "date": "2026-03-04",
+    "post_body": "Anyone else stuck in the new idea loop?\n\nYou know the pattern. You get excited about an idea. You open your notes app. You write down 2-3 sentences. Maybe you add it to your \"Ideas\" list. Then... nothing.\n\nA week later, a new idea shows up and the cycle repeats.\n\nI just counted. I have 17 ideas in my notes. Some are three-year old. Most are literally 2-3 sentences.\n\nNone of them ever got built.\n\nFor a long time, I thought the problem was execution. Just ship it, right?\n\nBut that wasn't it.\n\nThe real problem was I never actually thought any of these ideas through. I never sat down and properly brainstormed them.\n\nWhen you have an idea and only write down the exciting part, you're left with this superficial understanding. You don't know if it's actually good. You don't know what the hard parts are. You don't know if it's even worth pursuing.\n\nSo you just freeze.\n\nAnd when you have multiple ideas competing for your attention, how do you even choose?\n\nYou can't compare a half-formed though",
+    "top_comments": [
+      "the real test is talking to 5 people who would actually pay for it, most of those 17 ideas would get shot down in the first conversation and you'd save yourself months of overthinking frameworks when users just tell you \"nah I wouldn't use that\"",
+      "apart from clarity, it's also sometimes commitment phobia. people wait for a perfect moment for their lifetime and don't start"
+    ],
+    "idea_score": 5,
+    "matched_query": "why is there no app for"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "My job board has passed $5K MRR after 3 years of building",
+    "url": "https://reddit.com/r/indiehackers/comments/1jswgal/my_job_board_has_passed_5k_mrr_after_3_years_of/",
+    "upvotes": 52,
+    "comments_count": 22,
+    "date": "2025-04-06",
+    "post_body": "My job board for fully work from anywhere has hit $5K revenue constantly for the last 3 months. This is the story of how I built it from scratch for the last 3 years as a solo dev.\n\nLink: [https://www.realworkfromanywhere.com/](https://www.realworkfromanywhere.com/)\n\nReal Work From Anywhere is the first actual full-stack app that I built. When I came up with the idea for this project, I felt like I had a solid niche idea that companies would instantly pay for. I was naive, young and dumb.\n\nThe idea for the project is simple - there are millions of people like me would love to get a work from anywhere job and work from their little cave so they can earn in USD and also live in a city with low COL. I found out that WeWorkRemotely, Remotive, and RemoteOK has a RSS feed which I could use to filter jobs that has worldwide as location. \n\nThese used to be my only source of data when I first built the site.\n\nSince it was my first full-stack app, the building part used to be little tough but I ",
+    "top_comments": [
+      "The site is such a horrible user experience with all those ads.",
+      "It seems like most of the ads you're running are for other job sites. 3 of the 4 on the homepage were for Flexjobs. Isn't that a bit self-defeating? You're directing users to competitors.\n\n\nHow many page views are you getting?"
+    ],
+    "idea_score": 5,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "The one mistake killing 78% of apps' revenue (based on data from 500+ apps)",
+    "url": "https://reddit.com/r/indiehackers/comments/1k7gkcd/the_one_mistake_killing_78_of_apps_revenue_based/",
+    "upvotes": 53,
+    "comments_count": 19,
+    "date": "2025-04-25",
+    "post_body": "I've spent 8 years analyzing why some apps monetize successfully while most fail. After studying monetization patterns across 500+ apps, I discovered something that contradicts nearly everything written about app monetization:\n\n**The most successful apps don't monetize based on time passed - they monetize based on value experienced.**\n\nThis sounds obvious, but here's what the data actually shows:\n\nWhen we tracked exactly *when* users converted in top-performing apps, we discovered they almost never follow the standard \"7-day free trial\" model. Instead, they show payment screens only after users have experienced a clear \"aha moment\" - regardless of how many days that takes.\n\nHere's what this looks like in practice:\n\n* A fitness app that only shows premium features after a user completes 3 workouts (not after 7 days)\n* A meditation app that only triggers a paywall after a user meditates 5 total times (not on day 3)\n* A productivity app that only suggests premium after a user has saved 30",
+    "top_comments": [
+      "Nobody asked for the tool. I'm here at 1 upvote and zero comments.\n\nThere's also no edit for the post lol",
+      "How are you calculating conversion? Everyone who sees the uphook and decides to convert or everyone who enters the funnel after they signup? Many ways to tweak this narrative, I would say."
+    ],
+    "idea_score": 4,
+    "matched_query": "nobody has built this yet"
+  },
+  {
+    "subreddit": "SideProject",
+    "title": "heads up - sharing your project here comes with some baggage",
+    "url": "https://reddit.com/r/SideProject/comments/1s05721/heads_up_sharing_your_project_here_comes_with/",
+    "upvotes": 98,
+    "comments_count": 31,
+    "date": "2026-03-22",
+    "post_body": "dropped my little ai tool on this sub around 10 days back and while i got some solid advice from real users, i also discovered teh darker side pretty quick.\n\n  \nwithin hours my site was getting slammed by:\n\n  \n\\* constant bot registrations (we're talking dozens every few minutes)  \n\n\\* automated scripts trying to trick my ai into revealing backend secrets\n\n\\* endless attempts to access /admin, /database, /.env files\n\n\\* some kind of scraping bots just going wild on every endpoint\n\n\\* random vulnerability scanners poking around\n\n  \nsince this was just a tiny project with maybe 8 actual users, i hadn't bothered with proper security measures. that was a mistake.\n\n  \nended up implementing:\n\n  \n\\* aggressive rate limiting (wish i'd done this from day one)\n\n\\* user-agent filtering to catch obvious automation\n\n\\* moved all sensitive config away from predictable locations\n\n  \njust wanted to give everyone a heads up - the second your project gets any visibility here, expect people to start test",
+    "top_comments": [
+      "This group is not a safe space. Safe spaces do not exist online. Build your software right and lock it down tight. Don't expose something half-assed on the internet and then complain about how the internet tried to take a bite out of it.",
+      "I don’t think OP is complaining. Just letting the less experienced and vibe coders know not to take posting here lightly. Stating the obvious is a good thing as it’s often overlooked.",
+      "I often dream making a post saying \"I vibe coded a banking app, and I trust AI so much i deposited $1000 in it\" something along those lines, and it turning into some super annoying game that forces wannabe hackers to follow weird instructions."
+    ],
+    "idea_score": 4,
+    "matched_query": "I wish there was a tool"
+  },
+  {
+    "subreddit": "indiehackers",
+    "title": "starting a weekly thing from next week for people using AI in their actual work — anyone interested?",
+    "url": "https://reddit.com/r/indiehackers/comments/1rshot3/starting_a_weekly_thing_from_next_week_for_people/",
+    "upvotes": 19,
+    "comments_count": 64,
+    "date": "2026-03-13",
+    "post_body": "[](https://www.reddit.com/r/indiehackers/?f=flair_name%3A%22Sharing%20story%2Fjourney%2Fexperience%22)so I've been doing a lot of AI experimenting lately and kept wishing there was somewhere to just... talk about it with other people who are actually in it. not tutorials. not twitter threads about how AI is changing everything. just like.. what did you try this week, did it actually work, what blew up in your face.\n\nso I'm just going to start it myself.\n\nevery week I want to get a small group together to share what we've been testing. a workflow that saved you time, a prompt that worked weirdly well, a tool you tried and immediately uninstalled. whatever. the only rule is it has to be something you actually did, not something you read about.\n\nfirst one is this next week on Monday at 5:00pm CET. it'll probably be like 45 mins. no agenda, no slides, just people talking.\n\nif you want in, drop a comment\n\nand if you've got something you've been wanting to share or ask about, even better. br",
+    "top_comments": [],
+    "idea_score": 3,
+    "matched_query": "I wish there was a tool"
+  }
+]

@@ -1,0 +1,2654 @@
+[
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "I made a lot of mistakes with my first SaaS startup. I'm sharing them here along with the solutions I have in mind – are they correct?",
+    "url": "https://reddit.com/r/SaaS/comments/1m6h008/i_made_a_lot_of_mistakes_with_my_first_saas/",
+    "upvotes": 354,
+    "pain_sentences": [
+      "I wish we’d stuck to that and perfected our product solely for the PPC market.",
+      "We later migrated our marketing site to Webflow, which I wish we had done from the start – now it looks much better.",
+      "I wish you wouldn't make mistakes like me :D"
+    ],
+    "date": "2025-07-22"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "How I Reduced Our Startup's LLM Costs by Almost 90%",
+    "url": "https://reddit.com/r/SaaS/comments/1b92w5o/how_i_reduced_our_startups_llm_costs_by_almost_90/",
+    "upvotes": 257,
+    "pain_sentences": [
+      "We need to build redundancy and proper error handling.",
+      "I wish I had these insights when I started, but hey, you live and learn."
+    ],
+    "date": "2024-03-08"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "I've launched a SaaS 4 months ago with 0 social following and little marketing experience, now it's making ~$400/mo and growing. Here's a quick recap of what worked.",
+    "url": "https://reddit.com/r/SaaS/comments/1h6ifkm/ive_launched_a_saas_4_months_ago_with_0_social/",
+    "upvotes": 242,
+    "pain_sentences": [
+      "**First, it's important to mention what i was looking for when deciding on what to build.**\n\n\\- Not a revolutionary product, there should be plenty of validated competitors **-** meaning there's a market for it already and you just need to take your cut.",
+      "**I knew that we needed more fundamental marketing directions, so we started to work on SEO from day 0.**\n\nAnd I wish we started it earlier - as soon as I bought the domain."
+    ],
+    "date": "2024-12-04"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "I launched a SaaS and learned more in 90 days than in 4 years of reading startup books. Here's everything I wish I knew before I started.",
+    "url": "https://reddit.com/r/SaaS/comments/1saa0zx/i_launched_a_saas_and_learned_more_in_90_days/",
+    "upvotes": 202,
+    "pain_sentences": [
+      "Here's everything I wish I knew before I started.",
+      "The same pain points surfacing again and again in different threads in different communities.",
+      "\"By the way I got so tired of doing this manually that I built something to handle it."
+    ],
+    "date": "2026-04-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "How we hit $1M ARR in 7 months",
+    "url": "https://reddit.com/r/SaaS/comments/12zi2gm/how_we_hit_1m_arr_in_7_months/",
+    "upvotes": 111,
+    "pain_sentences": [
+      "I agree that our watermark is more prominent than usual, but that's what we needed for the initial bootstrap.",
+      "That's when we needed to start thinking about scaling."
+    ],
+    "date": "2023-04-26"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "How I Grew to $55K MRR in One Year with Meta Ads.",
+    "url": "https://reddit.com/r/SaaS/comments/1hkf65f/how_i_grew_to_55k_mrr_in_one_year_with_meta_ads/",
+    "upvotes": 105,
+    "pain_sentences": [
+      "# Video Marketing: The Untapped Power of YouTube\n\nOne thing I wish I’d jumped on earlier is video content."
+    ],
+    "date": "2024-12-23"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "From 0 to €10K MRR with my SaaS (twice), what actually worked",
+    "url": "https://reddit.com/r/SaaS/comments/1o25sdr/from_0_to_10k_mrr_with_my_saas_twice_what/",
+    "upvotes": 89,
+    "pain_sentences": [
+      "I’m sharing all of this because I wish I had a post like this when I started my first SaaS."
+    ],
+    "date": "2025-10-09"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "I've been fixing vibe-coded SaaS products for 6 months. Same 4 things are broken every single time",
+    "url": "https://reddit.com/r/SaaS/comments/1satv9o/ive_been_fixing_vibecoded_saas_products_for_6/",
+    "upvotes": 696,
+    "pain_sentences": [
+      "One bad deploy on a Friday afternoon took a client's app down for 11 hours because they had no way to roll back a Prisma migration that deleted a column they still needed."
+    ],
+    "date": "2026-04-03"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "My SaaS went Viral in Russia - what should I do?",
+    "url": "https://reddit.com/r/SaaS/comments/1fmjo0b/my_saas_went_viral_in_russia_what_should_i_do/",
+    "upvotes": 599,
+    "pain_sentences": [
+      "Since Stripe/Paypal is banned in Russia there's no way to monetize."
+    ],
+    "date": "2024-09-22"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "The MVP myth is destroying good products",
+    "url": "https://reddit.com/r/SaaS/comments/1llo6tw/the_mvp_myth_is_destroying_good_products/",
+    "upvotes": 441,
+    "pain_sentences": [
+      "Every client comes to me with the same request: \"We need an MVP, something basic we can launch in 6-8 weeks, then we'll add features based on user feedback.\" Sounds reasonable, right?"
+    ],
+    "date": "2025-06-27"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "If only someone told me this before my 1st startup",
+    "url": "https://reddit.com/r/SaaS/comments/18q09uh/if_only_someone_told_me_this_before_my_1st_startup/",
+    "upvotes": 439,
+    "pain_sentences": [
+      "I wish this didn't happen to me."
+    ],
+    "date": "2023-12-24"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "I spent 6 months building an app that made exactly $0 in revenue 💸",
+    "url": "https://reddit.com/r/SaaS/comments/1krurou/i_spent_6_months_building_an_app_that_made/",
+    "upvotes": 560,
+    "pain_sentences": [
+      "Here's what I wish I'd known before wasting 6 months of my life."
+    ],
+    "date": "2025-05-21"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SaaS",
+    "title": "I'm a researcher who can't code. Built a SaaS with vibe coding. $1K MRR in 25 days, 2,000+ users. Here's everything I did.",
+    "url": "https://reddit.com/r/SaaS/comments/1r6kgv4/im_a_researcher_who_cant_code_built_a_saas_with/",
+    "upvotes": 277,
+    "pain_sentences": [
+      "The problem isn't conversion.",
+      "The problem is **top-of-funnel**: I need more people to know this exists."
+    ],
+    "date": "2026-02-17"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/microsaas",
+    "title": "How to actually \"build something people want\"",
+    "url": "https://reddit.com/r/microsaas/comments/1r3gqg1/how_to_actually_build_something_people_want/",
+    "upvotes": 249,
+    "pain_sentences": [
+      "ctrl+f for: \"doesn't have\", \"wish it could\", \"missing\", \"can't\"\n\nexample patterns i've found:\n\n\\- \"great tool but doesn't integrate with X\" → build the integration layer\n\n\\- \"too complex for small teams\" → build the simple version\n\n\\- \"costs $500/month for one feature we need\" → unbundle that feature\n\na find from yesterday:\n\n37 reviews complaining that a major CRM doesn't have WhatsApp integration.",
+      "week 1: validate with 10 potential customers\n\nweek 2: build MVP\n\nweek 3: launch to the complainers\n\nweek 4: iterate based on feedback\n\nremember:\n\nevery complaint is someone saying \"i would pay for this to not suck\"\n\nevery negative review is a product feature written by your future customer\n\nevery \"i wish\" is an invoice waiting to be sent\n\nstop brainstorming by doomscrolling and start reading what people hate."
+    ],
+    "date": "2026-02-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/microsaas",
+    "title": "My journey to finding micro SaaS ideas",
+    "url": "https://reddit.com/r/microsaas/comments/1dpi9lk/my_journey_to_finding_micro_saas_ideas/",
+    "upvotes": 47,
+    "pain_sentences": [
+      "**Listen to complaints**: I've been researching phrases like \"I wish there was a tool for\" and \"does anyone know a software that can\".",
+      "The goal is to spot recurring pain points that aren't adequately addressed by existing solutions."
+    ],
+    "date": "2024-06-27"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/microsaas",
+    "title": "From 0 to €10K MRR with my SaaS (twice), what actually worked",
+    "url": "https://reddit.com/r/microsaas/comments/1o25vpu/from_0_to_10k_mrr_with_my_saas_twice_what/",
+    "upvotes": 31,
+    "pain_sentences": [
+      "I’m sharing all of this because I wish I had a post like this when I started my first SaaS."
+    ],
+    "date": "2025-10-09"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/microsaas",
+    "title": "My tool made $250, now it’s not making anything",
+    "url": "https://reddit.com/r/microsaas/comments/1hbyic7/my_tool_made_250_now_its_not_making_anything/",
+    "upvotes": 11,
+    "pain_sentences": [
+      "My tool made $250, now it’s not making anything https://preview.redd.it/y1pci1st596e1.png?width=417&amp;format=png&amp;auto=webp&amp;s=41e76f9544b44966fa08dc1a66f234f9d9a38945\n\nHey so i built [painpoint.pro](https://painpoint.pro/), a unique tool (no competitors as far as i’m aware) which scans comments from entire Youtube niches (up to 20 videos) to find common consumer pain points and product ideas to solve them.",
+      "It also highlight's the \"I wish there was\" comments and allows full searchability of up to 20 videos."
+    ],
+    "date": "2024-12-11"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/microsaas",
+    "title": "Boring Business Ideas That Actually Make Money (and How to Find Them)",
+    "url": "https://reddit.com/r/microsaas/comments/1m4606d/boring_business_ideas_that_actually_make_money/",
+    "upvotes": 10,
+    "pain_sentences": [
+      "\"Ugh, I wish there was an easier way to clean my [specific thing]\" or \"Finding [very specific part] for my [old machine] is impossible!\"\n\nThink SUPER Specific: Instead of \"pet products,\" think \"natural treats for diabetic hedgehogs.\" Instead of \"fitness,\" think \"workouts for tall people with bad knees.\"\n\nCheck Hobbies &amp; Passions: Especially unusual ones."
+    ],
+    "date": "2025-07-20"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/microsaas",
+    "title": "I reached to +1000 premium users less than than 3 months with these 10 rules",
+    "url": "https://reddit.com/r/microsaas/comments/1jgd99v/i_reached_to_1000_premium_users_less_than_than_3/",
+    "upvotes": 247,
+    "pain_sentences": [
+      "When I decided to sell it, I had to narrow my focus and answer three critical questions:\n\n* \"Who exactly do I want to sell to?\"\n* \"How can I find them?\"\n* \"How can I convince them it's worth paying for?\"\n\nI realized students were my perfect initial audience - they have a clear pain point (maintaining focus during long study sessions), they're already looking for solutions, and they talk to each other constantly."
+    ],
+    "date": "2025-03-21"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/microsaas",
+    "title": "I just crossed $11k in revenue. Here’s how I’d do it again from $0",
+    "url": "https://reddit.com/r/microsaas/comments/1rgsiqb/i_just_crossed_11k_in_revenue_heres_how_id_do_it/",
+    "upvotes": 32,
+    "pain_sentences": [
+      "If I started tomorrow:\n\nDay 1: Pick 3 reddit communities(founder heavy) and start contributing value from day 4 i will start scanning for the top 3 pain points from real conversations\n\nmax 1 week for building an MVP addressing the biggest pain, then start DM and comment outreach."
+    ],
+    "date": "2026-02-28"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/microsaas",
+    "title": "I studied 47 SaaS products that went from $0 to $10k MRR last year. Here's what they all did right.",
+    "url": "https://reddit.com/r/microsaas/comments/1qfl6ed/i_studied_47_saas_products_that_went_from_0_to/",
+    "upvotes": 63,
+    "pain_sentences": [
+      "Your MVP should make people say \"this solves my exact problem\" even if ugly and missing features."
+    ],
+    "date": "2026-01-18"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/indiehackers",
+    "title": "Just Crossed $900K ARR - Here’s the Messy Truth Behind Billing, Scaling, and Staying Sane",
+    "url": "https://reddit.com/r/indiehackers/comments/1oyj010/just_crossed_900k_arr_heres_the_messy_truth/",
+    "upvotes": 15,
+    "pain_sentences": [
+      "If you’re building anything in SaaS, especially if it touches payments or pricing, here’s some of the raw truth I wish I’d seen earlier:\n\n**Billing Is Never “Solved” - Embrace the Chaos**  \nWe started with basic models, then users wanted usage-based pricing, milestones, complex discounts, credits, custom quotes, and “can you automate this?” Every new request felt like it might break everything."
+    ],
+    "date": "2025-11-16"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/indiehackers",
+    "title": "Imagine your company scaling without hiring a single person",
+    "url": "https://reddit.com/r/indiehackers/comments/1n3069l/imagine_your_company_scaling_without_hiring_a/",
+    "upvotes": 9,
+    "pain_sentences": [
+      "Imagine your company scaling without hiring a single person Hey folks, \n\nI’ve been building something I wish I had years ago when I was drowning in emails, socials, sales, support… basically wearing 10 hats at once."
+    ],
+    "date": "2025-08-29"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/indiehackers",
+    "title": "How to make a SaaS that SELLS",
+    "url": "https://reddit.com/r/indiehackers/comments/1i5ueum/how_to_make_a_saas_that_sells/",
+    "upvotes": 5,
+    "pain_sentences": [
+      "Just a genuine advice I wish I had when I started out.",
+      "I would love a tool that would help me automate that.",
+      "I'd pay serious money for that.**\n\nAnyway, I can't emphasize this enough."
+    ],
+    "date": "2025-01-20"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/indiehackers",
+    "title": "Boring Business Ideas That Actually Make Money (and How to Find Them)",
+    "url": "https://reddit.com/r/indiehackers/comments/1m45yoc/boring_business_ideas_that_actually_make_money/",
+    "upvotes": 5,
+    "pain_sentences": [
+      "\"Ugh, I wish there was an easier way to clean my [specific thing]\" or \"Finding [very specific part] for my [old machine] is impossible!\"\n\nThink SUPER Specific: Instead of \"pet products,\" think \"natural treats for diabetic hedgehogs.\" Instead of \"fitness,\" think \"workouts for tall people with bad knees.\"\n\nCheck Hobbies &amp; Passions: Especially unusual ones."
+    ],
+    "date": "2025-07-20"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/indiehackers",
+    "title": "How I got the First 100 paying Customers &amp; $7k in Revenue (with a \"Vibe-Coded\" SaaS)",
+    "url": "https://reddit.com/r/indiehackers/comments/1lxdibv/how_i_got_the_first_100_paying_customers_7k_in/",
+    "upvotes": 95,
+    "pain_sentences": [
+      "**Listen for Pain Points:** I scrolled through posts and saw the same questions over and over: \"Is this a good niche?\", \"How do I know if this will work?\", \"I'm stuck on finding an idea.\"\n3."
+    ],
+    "date": "2025-07-11"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/indiehackers",
+    "title": "I had 17 business ideas in my notes app. Never built any of them.",
+    "url": "https://reddit.com/r/indiehackers/comments/1rkl0n6/i_had_17_business_ideas_in_my_notes_app_never/",
+    "upvotes": 55,
+    "pain_sentences": [
+      "And confidence is what makes you actually start.**\n\nThe problem is most of us don't know how to brainstorm properly."
+    ],
+    "date": "2026-03-04"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/indiehackers",
+    "title": "3 Lessons I Learned After Launching 6 Products as a Solo Founder",
+    "url": "https://reddit.com/r/indiehackers/comments/1mk2cpm/3_lessons_i_learned_after_launching_6_products_as/",
+    "upvotes": 29,
+    "pain_sentences": [
+      "The thing is - when you're solo, you literally can't do everything."
+    ],
+    "date": "2025-08-07"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/indiehackers",
+    "title": "I've Shipped 5 SaaS in 2 Years: A Journey of Dreams and Determination",
+    "url": "https://reddit.com/r/indiehackers/comments/1haybf0/ive_shipped_5_saas_in_2_years_a_journey_of_dreams/",
+    "upvotes": 30,
+    "pain_sentences": [
+      "Every feature was born from real-world pain points I'd witnessed.",
+      "**Vulnerable Moment**: Each feature request feels like a direct conversation with my potential users."
+    ],
+    "date": "2024-12-10"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "How I got into YC twice, with 2 different ideas, in back-to-back years",
+    "url": "https://reddit.com/r/startups/comments/hlsj2t/how_i_got_into_yc_twice_with_2_different_ideas_in/",
+    "upvotes": 747,
+    "pain_sentences": [
+      "I wish I had a playbook for this problem.",
+      "Looking back, I wish I spent less time reading TechCrunch articles featuring big fundraises or VCs discussing post-PMF concepts (network effects, sales efficiencies, LTV/CAC) because none none of that matters in the early days.",
+      "I wish more founders wrote about their origin stories."
+    ],
+    "date": "2020-07-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "A rant about why we're failing",
+    "url": "https://reddit.com/r/startups/comments/afto1c/a_rant_about_why_were_failing/",
+    "upvotes": 235,
+    "pain_sentences": [
+      "A rant about why we're failing I know what the problem is.",
+      "And the problem is this.",
+      "I wish I could do it drunk."
+    ],
+    "date": "2019-01-14"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "5 Questions to Help You Nitpick Your Own Startup Idea",
+    "url": "https://reddit.com/r/startups/comments/7ngq92/5_questions_to_help_you_nitpick_your_own_startup/",
+    "upvotes": 175,
+    "pain_sentences": [
+      "The goal here is to understand where those pain points will be (outgrow the storage in your garage maybe) and how much time and cash it will take to remove them."
+    ],
+    "date": "2018-01-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "This is Exactly How I Killed My Startup",
+    "url": "https://reddit.com/r/startups/comments/278vu4/this_is_exactly_how_i_killed_my_startup/",
+    "upvotes": 143,
+    "pain_sentences": [
+      "I wish I had met Amy Hoy back then, she would have yelled \"You desire!"
+    ],
+    "date": "2014-06-04"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "60 email marketing strategies, ideas, and examples we rely on",
+    "url": "https://reddit.com/r/startups/comments/5mzoii/60_email_marketing_strategies_ideas_and_examples/",
+    "upvotes": 83,
+    "pain_sentences": [
+      "Target those pain points to get your reader to open the email then make sure the contents provide the solution."
+    ],
+    "date": "2017-01-10"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "If only someone told me this before my 1st startup",
+    "url": "https://reddit.com/r/startups/comments/18q1pkl/if_only_someone_told_me_this_before_my_1st_startup/",
+    "upvotes": 1464,
+    "pain_sentences": [
+      "I wish this didn't happen to me."
+    ],
+    "date": "2023-12-25"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "From a sucky accounting job to doing $1.4 million dollars a year with my mobile app 4 years after launch! (And I can't write a single line of code). How I did it, and what’s next!",
+    "url": "https://reddit.com/r/startups/comments/a97q34/from_a_sucky_accounting_job_to_doing_14_million/",
+    "upvotes": 951,
+    "pain_sentences": [
+      "I tried to remove anything from this that even seems like an ad for the app (If I missed something let me know and I'll remove that too), but Im not going to spend my xmas eve going back and forth with random weird stuff, lol I'd rather just delete it and go play spades or something."
+    ],
+    "date": "2018-12-25"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "How I sold my app for +$100k via email (and why I regret it)",
+    "url": "https://reddit.com/r/startups/comments/p7eeut/how_i_sold_my_app_for_100k_via_email_and_why_i/",
+    "upvotes": 484,
+    "pain_sentences": [
+      "Feature requests got implemented quickly.",
+      "They get quite a few 1 star ratings, but they're still coasting on the original reviews and goodwill."
+    ],
+    "date": "2021-08-19"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "My manager (who I loved) recently left my company. I summarized some of my notes from our many conversations. Here they are: I wish someone wrote this for me when I started.",
+    "url": "https://reddit.com/r/startups/comments/74pms1/my_manager_who_i_loved_recently_left_my_company_i/",
+    "upvotes": 624,
+    "pain_sentences": [
+      "Here they are: I wish someone wrote this for me when I started."
+    ],
+    "date": "2017-10-07"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/startups",
+    "title": "Paul Graham's \"Startups in 13 sentences\" summary",
+    "url": "https://reddit.com/r/startups/comments/lufvfm/paul_grahams_startups_in_13_sentences_summary/",
+    "upvotes": 369,
+    "pain_sentences": [
+      "Read the full essay → http://www.paulgraham.com/13sentences.html\n\nWhat would be your 1 startup advice?"
+    ],
+    "date": "2021-02-28"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "I spent $47k and 18 months building an \"AI startup.\" Here's the brutal truth about why 90% of AI businesses are doomed.",
+    "url": "https://reddit.com/r/Entrepreneur/comments/1mj1olw/i_spent_47k_and_18_months_building_an_ai_startup/",
+    "upvotes": 1810,
+    "pain_sentences": [
+      "Understanding the problem is hard.",
+      "# What I Wish Someone Had Told Me\n\n1."
+    ],
+    "date": "2025-08-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "The Corona Virus is Saving my Startup",
+    "url": "https://reddit.com/r/Entrepreneur/comments/fhgeja/the_corona_virus_is_saving_my_startup/",
+    "upvotes": 1766,
+    "pain_sentences": [
+      "All we need is email introductions and recommendations, the archives pay nothing and don't really need to do anything else."
+    ],
+    "date": "2020-03-12"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "The ladders of wealth creation: a step-by-step roadmap to building wealth",
+    "url": "https://reddit.com/r/Entrepreneur/comments/e9830y/the_ladders_of_wealth_creation_a_stepbystep/",
+    "upvotes": 1657,
+    "pain_sentences": [
+      "On this ladder we need to learn:\n\n* Writing sales copy that can make a sale without talking to the customer\n* Designing a sales page (or hiring experts to do it for you)\n* Processing online payments\n* Standardizing systems to deliver repeatable quality with each service\n\nIf you choose to move further up this ladder you can add recurring revenue and employees to scale further and add predictability.",
+      "**Building a software company (2013 — 23 years old).** My next—and final—venture was to focus on software again and build the email marketing company I wish I had when I started growing an audience."
+    ],
+    "date": "2019-12-11"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "This guy does $10m+ with 6 employees by hauling gravel for the gov't",
+    "url": "https://reddit.com/r/Entrepreneur/comments/15284g4/this_guy_does_10m_with_6_employees_by_hauling/",
+    "upvotes": 1641,
+    "pain_sentences": [
+      "“The 4-Hour Workweek”: I read/listened to this book a few months ago, but I wish I had years ago."
+    ],
+    "date": "2023-07-17"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "Building an 8 figure business in 9 years - Lessons Learned, FAQs, Big-Ass Brain Dump",
+    "url": "https://reddit.com/r/Entrepreneur/comments/6pgcas/building_an_8_figure_business_in_9_years_lessons/",
+    "upvotes": 1564,
+    "pain_sentences": [
+      "Sometimes I wish I was a bit more thick skinned but after almost a decade of doing this I don’t think I’ll ever be ok making decisions that will result in someone not getting what they want/need."
+    ],
+    "date": "2017-07-25"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "If only someone told me this before my first startup",
+    "url": "https://reddit.com/r/Entrepreneur/comments/1axfah6/if_only_someone_told_me_this_before_my_first/",
+    "upvotes": 1124,
+    "pain_sentences": [
+      "I wish I launched to international from day 1 as I do now.",
+      "I wish this didn’t happen to me.",
+      "I wish I was stronger and stayed on my mission.",
+      "I wish I married earlier.",
+      "I wish I had kids earlier.",
+      "I wish I knew that and I tried to fail faster, to get to the second iteration, then to the third, and keep going on, until I either find out nothing works or make it work.",
+      "I missed the weddings of all my best friends and family.",
+      "I wish I had done it all these years."
+    ],
+    "date": "2024-02-23"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "I made on average $317/month in passive income last year from two niche sites with the Amazon Associate program. Here's how I did it.",
+    "url": "https://reddit.com/r/Entrepreneur/comments/2rfbel/i_made_on_average_317month_in_passive_income_last/",
+    "upvotes": 939,
+    "pain_sentences": [
+      "**Step 5: Build an Email List from Day One**\n\nSomething I wish I did was start creating an email list when I launched my niche sites.",
+      "But now looking back, I wish I did because I’m sure people would have signed up if I had the option available."
+    ],
+    "date": "2015-01-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "3 months ago I posted the exact process on how I sold $150,000 selling T-shirt on Amazon. I will now explain the exact steps you can take to earn your first $1,000,000 selling on Amazon via the Shopify integration with ZERO inventory.",
+    "url": "https://reddit.com/r/Entrepreneur/comments/5ob55t/3_months_ago_i_posted_the_exact_process_on_how_i/",
+    "upvotes": 6619,
+    "pain_sentences": [
+      "To do this, we need to connect them now."
+    ],
+    "date": "2017-01-16"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "4 years ago I wrote a case study on reddit on my $4k per month local business. I've since built that company into a multi-million dollar company and the redditors that followed are now doing a combined $50 million dollars per year! Updated case study and AMA.",
+    "url": "https://reddit.com/r/Entrepreneur/comments/5lfy6n/4_years_ago_i_wrote_a_case_study_on_reddit_on_my/",
+    "upvotes": 4373,
+    "pain_sentences": [
+      "--\n**Tuesday Jan 3rd: Use Yelp to check out the competition** \nCheck out your competition on Yelp by searching for 1 star reviews.",
+      "--\n**Monday Jan 9th: Planning the website**\nSo we need to get a good looking site."
+    ],
+    "date": "2017-01-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "Finding profitable niches is not hard. A step-by-step Tutorial for beginners that works every time",
+    "url": "https://reddit.com/r/Entrepreneur/comments/7aco1w/finding_profitable_niches_is_not_hard_a/",
+    "upvotes": 1841,
+    "pain_sentences": [
+      "One of the most important things we need to do in this life is to understand ourselves, and sometimes even better ourselves."
+    ],
+    "date": "2017-11-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "THE INNER WORKINGS OF A SUBSCRIPTION BOX COMPANY. FROM A 4K SITE PURCHASE ON REDDIT TO CLOSE TO $100,000 IN REVENUE IN LESS THAN 6 MONTHS. HOW WE DID IT, AND WHAT’S NEXT!",
+    "url": "https://reddit.com/r/Entrepreneur/comments/2h1mlt/the_inner_workings_of_a_subscription_box_company/",
+    "upvotes": 1752,
+    "pain_sentences": [
+      "[Click to see how we drive traffic.](http://imgur.com/a/CUDIH)\n \n**Step 6: Ordering, Warehouse and Shipping**  \nSo with the results of our efforts, we needed space.",
+      "(Awesome service and Amir rocks!)  \nSalazarpackaging.com for our box (Great to work with)  \nSonicprint.com for our inserts (Karen is the bomb)  \n99designs.com for our design work (I wish I owned this company)  \nUline.com for our warehouse shelving and box fill (Their delivery speed is insane)  \nShipstation.com: (Integrates with cratejoy to handle our shipping."
+    ],
+    "date": "2014-09-21"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "Mistakes I Wish I Hadn't Made (after building 30 startups)",
+    "url": "https://reddit.com/r/Entrepreneur/comments/1cijhmy/mistakes_i_wish_i_hadnt_made_after_building_30/",
+    "upvotes": 1603,
+    "pain_sentences": [
+      "Mistakes I Wish I Hadn't Made (after building 30 startups) I built 30 startups in 20 years."
+    ],
+    "date": "2024-05-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Entrepreneur",
+    "title": "I made $210,822 selling a pdf and a video on the internet",
+    "url": "https://reddit.com/r/Entrepreneur/comments/iwmzv1/i_made_210822_selling_a_pdf_and_a_video_on_the/",
+    "upvotes": 1533,
+    "pain_sentences": [
+      "The chart below shows what I think is the opportunity I missed with my Twitter product:\n\nChart: [Units Sold - Days on Market](https://dvassallo.s3-us-west-2.amazonaws.com/img/units-sold.png)\n\nNote how the AWS product sold significantly more units throughout its lifetime (excluding the recent spike), despite my audience being about half the size."
+    ],
+    "date": "2020-09-21"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SideProject",
+    "title": "I made a lifting app that makes $3k MRR",
+    "url": "https://reddit.com/r/SideProject/comments/1gr5lso/i_made_a_lifting_app_that_makes_3k_mrr/",
+    "upvotes": 750,
+    "pain_sentences": [
+      "I wish I could be like them!",
+      "One cool thing that there's really no way to fail."
+    ],
+    "date": "2024-11-14"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SideProject",
+    "title": "15 AI startup mistakes I did with my first product, Aiter.io (and how you can avoid them)",
+    "url": "https://reddit.com/r/SideProject/comments/1loxxfn/15_ai_startup_mistakes_i_did_with_my_first/",
+    "upvotes": 370,
+    "pain_sentences": [
+      "I wish we’d stuck to that, focused on improving our product solely for the PPC market, and served that one niche audience.",
+      "I wish we had done so from the start – it would have saved us a lot of time."
+    ],
+    "date": "2025-07-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SideProject",
+    "title": "i keep a spreadsheet of every \"why doesn't this exist\" post i find online. here are the patterns after 6 months",
+    "url": "https://reddit.com/r/SideProject/comments/1ri2qwr/i_keep_a_spreadsheet_of_every_why_doesnt_this/",
+    "upvotes": 349,
+    "pain_sentences": [
+      "i keep a spreadsheet of every \"why doesn't this exist\" post i find online.",
+      "the problem is real.",
+      "the hit rate for finding buildable opportunities is insane compared to searching \"i wish there was.\"\n\n**pattern 2: the highest pain industries aren't tech**\n\ntrades, healthcare admin, property management, and local services show up constantly.",
+      "and every time someone says it they're confirming the problem is real, it's recurring, and they would pay to stop doing it."
+    ],
+    "date": "2026-03-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SideProject",
+    "title": "I launched my first monetized iOS app 3 months ago. Here's every mistake I made (and the numbers).",
+    "url": "https://reddit.com/r/SideProject/comments/1qyl08n/i_launched_my_first_monetized_ios_app_3_months/",
+    "upvotes": 99,
+    "pain_sentences": [
+      "I wish I'd tried monetizing earlier, even badly."
+    ],
+    "date": "2026-02-07"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SideProject",
+    "title": "# How I finally figured out how to make money with apps",
+    "url": "https://reddit.com/r/SideProject/comments/1ko4wqt/how_i_finally_figured_out_how_to_make_money_with/",
+    "upvotes": 482,
+    "pain_sentences": [
+      "In most cases, it wasn’t a missing feature."
+    ],
+    "date": "2025-05-16"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SideProject",
+    "title": "How me and my team made 15+ apps and not made a single sale in 2023",
+    "url": "https://reddit.com/r/SideProject/comments/18ezxrw/how_me_and_my_team_made_15_apps_and_not_made_a/",
+    "upvotes": 410,
+    "pain_sentences": [
+      "## PodPigeon (Dec)\n\n## Podcast → Tweet Threads\n\nhttps://preview.redd.it/0ukge245tf5c1.png?width=2498&amp;format=png&amp;auto=webp&amp;s=23303e1cab330578a3d25cd688fa67aa3b97fb60\n\nThen we thought, to make unit economics work we need to make this worthwhile for podcasters.",
+      "I declared that without an audience it would be impossible to ship this product and we needed to start a YouTube channel.",
+      "&gt;One becomes a successful Indiehacker when one starts to solve pain-killer problems in the market they understand, for an audience they care about and consistently engage with for a long enough timeframe."
+    ],
+    "date": "2023-12-10"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SideProject",
+    "title": "How I got the First 100 paying Customers &amp; $7k in Revenue with my side project",
+    "url": "https://reddit.com/r/SideProject/comments/1lxl8an/how_i_got_the_first_100_paying_customers_7k_in/",
+    "upvotes": 180,
+    "pain_sentences": [
+      "**Listen for Pain Points:** I scrolled through posts and saw the same questions over and over: \"Is this a good niche?\", \"How do I know if this will work?\", \"I'm stuck on finding an idea.\"\n3."
+    ],
+    "date": "2025-07-12"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/nocode",
+    "title": "A Guide For Non-Developers to Build Full-Stack Apps",
+    "url": "https://reddit.com/r/nocode/comments/1gsyuwv/a_guide_for_nondevelopers_to_build_fullstack_apps/",
+    "upvotes": 45,
+    "pain_sentences": [
+      "\\--- \n\nI will cover:\n\n* The process of building my app with no-code tools\n* The evolution of coding with LLMs\n* Practical advice and guidelines\n* Recommended learning resources\n\nThis is a detailed read, but I aim to provide context and value, equipping you with the knowledge I wish I had when I started."
+    ],
+    "date": "2024-11-17"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/nocode",
+    "title": "‘No Code’ or ‘Know Code’? - My journey exploring the limits of no code.",
+    "url": "https://reddit.com/r/nocode/comments/wozhyf/no_code_or_know_code_my_journey_exploring_the/",
+    "upvotes": 11,
+    "pain_sentences": [
+      "When I say web dev, I mean I built anything we needed using Wordpress and Shopify.",
+      "Occasionally there would be moments where I’d copy/paste some JavaScript to do something that we needed to do, but I never had any idea what the code meant."
+    ],
+    "date": "2022-08-15"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/nocode",
+    "title": "I built my first 10 apps with Emergent. Here’s my honest experience.",
+    "url": "https://reddit.com/r/nocode/comments/1rs0uil/i_built_my_first_10_apps_with_emergent_heres_my/",
+    "upvotes": 8,
+    "pain_sentences": [
+      "as a dev this is particularly painful to experience passively lol\n- i wish there was more transparency into what's actually happening."
+    ],
+    "date": "2026-03-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/nocode",
+    "title": "You do no-code wrong",
+    "url": "https://reddit.com/r/nocode/comments/1h5osxr/you_do_nocode_wrong/",
+    "upvotes": 206,
+    "pain_sentences": [
+      "You should use that bcs bubble's DB is weak and you can't do complex SQL queries there or use JSON field type that will skyrocket your abilities."
+    ],
+    "date": "2024-12-03"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/nocode",
+    "title": "My Experience with Popular No-Code Web Builders",
+    "url": "https://reddit.com/r/nocode/comments/1fvm63d/my_experience_with_popular_nocode_web_builders/",
+    "upvotes": 188,
+    "pain_sentences": [
+      "It allows us to keep our options open should we need to pivot or if the platform changes direction."
+    ],
+    "date": "2024-10-04"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/nocode",
+    "title": "Lovable Utility Prompts.",
+    "url": "https://reddit.com/r/nocode/comments/1i9otps/lovable_utility_prompts/",
+    "upvotes": 34,
+    "pain_sentences": [
+      "# Level 5 Error: Rethink and Rebuild\n\nThis issue remains unresolved, and we need to **stop and rethink the entire approach**."
+    ],
+    "date": "2025-01-25"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/nocode",
+    "title": "I'm a senior developer (45+) who built a SaaS. Here's the stuff AI and no-code tools genuinely can't do yet.",
+    "url": "https://reddit.com/r/nocode/comments/1r050iw/im_a_senior_developer_45_who_built_a_saas_heres/",
+    "upvotes": 32,
+    "pain_sentences": [
+      "Here's the stuff AI and no-code tools genuinely can't do yet."
+    ],
+    "date": "2026-02-09"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/webdev",
+    "title": "AI has taken fun out of programming and now i’m hopeless",
+    "url": "https://reddit.com/r/webdev/comments/1rer3t1/ai_has_taken_fun_out_of_programming_and_now_im/",
+    "upvotes": 1249,
+    "pain_sentences": [
+      "I feel betrayed and cheated, i wish these ai companies and ai preachers rot in hell"
+    ],
+    "date": "2026-02-26"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/webdev",
+    "title": "Flux: The €85,000 Failed Modular Multi-Messaging Client",
+    "url": "https://reddit.com/r/webdev/comments/7web0v/flux_the_85000_failed_modular_multimessaging/",
+    "upvotes": 297,
+    "pain_sentences": [
+      "The main pain point we had at that time was that Facebook just entered the German market and we experienced firsthand what it means to have all your messages and friends stuck in the data silo of studiVZ, which was the German copycat that was used before Facebook.",
+      "I naively thought he could just go and sell a prototype to a VC and then build up the office and hire the people as well as do finance and contracts when in reality all we needed was people to work on the product until we could show traction."
+    ],
+    "date": "2018-02-09"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/webdev",
+    "title": "What I Actually Learned Building a Changelog (And Why I Almost Quit 3 Times)",
+    "url": "https://reddit.com/r/webdev/comments/1l0dq5m/what_i_actually_learned_building_a_changelog_and/",
+    "upvotes": 202,
+    "pain_sentences": [
+      "Here's what actually happened (and what I wish someone had told me before I started)."
+    ],
+    "date": "2025-06-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/webdev",
+    "title": "3 days at an internship and I want to kill my self (not quite literally)",
+    "url": "https://reddit.com/r/webdev/comments/2erq9i/3_days_at_an_internship_and_i_want_to_kill_my/",
+    "upvotes": 67,
+    "pain_sentences": [
+      "I wish you and your company all the best."
+    ],
+    "date": "2014-08-28"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/webdev",
+    "title": "I’ve had many people asking about my sales technique and how I handle the first call. After answering this a dozen times and it worked for those developers, I wanted to share how I approach cold calling and the best way to start the call and navigate the conversation and make a sale.",
+    "url": "https://reddit.com/r/webdev/comments/uw8vqp/ive_had_many_people_asking_about_my_sales/",
+    "upvotes": 1255,
+    "pain_sentences": [
+      "It’s a major pain point for small businesses."
+    ],
+    "date": "2022-05-24"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/webdev",
+    "title": "I’ve seen a number posts about improving page speed, so here’s my step by step process on how I score 100 on page speed performance. It’s been tested by other users and it gave them their first 100 so I want to share it with everyone.",
+    "url": "https://reddit.com/r/webdev/comments/sfnk0l/ive_seen_a_number_posts_about_improving_page/",
+    "upvotes": 450,
+    "pain_sentences": [
+      "HOW TO OPTIMIZE FONTS\n\nThis is a huge pain point for a lot of people."
+    ],
+    "date": "2022-01-29"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/webdev",
+    "title": "Some senior advice to all the upcoming webdev freelancers",
+    "url": "https://reddit.com/r/webdev/comments/k0ntfn/some_senior_advice_to_all_the_upcoming_webdev/",
+    "upvotes": 970,
+    "pain_sentences": [
+      "Doing your first freelance-job without any (or just very basic) knowledge is a bad idea for various reasons:\n \n- Without experience, there's no way to really estimate your hours."
+    ],
+    "date": "2020-11-25"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/webdev",
+    "title": "How do you get over the paranoia that you'll make a crucial mistake and end up five figures in debt by making a public website?",
+    "url": "https://reddit.com/r/webdev/comments/1k5xuo9/how_do_you_get_over_the_paranoia_that_youll_make/",
+    "upvotes": 332,
+    "pain_sentences": [
+      "I understand the major pain points -- use a CDN, optimize your images, don't serve 10 gig files to the public, use Cloudflare or a similar service for DDOS protection, general security concerns..."
+    ],
+    "date": "2025-04-23"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/smallbusiness",
+    "title": "I started a surf photography business selling sessions and prints in Scotland. Here’s what I’ve done and learned so far.",
+    "url": "https://reddit.com/r/smallbusiness/comments/7jtw45/i_started_a_surf_photography_business_selling/",
+    "upvotes": 70,
+    "pain_sentences": [
+      "There are plenty of services dedicated to providing a storefront for photographers, some of which link in with printing companies like Pixieset does (I wish Squarespace did this)."
+    ],
+    "date": "2017-12-15"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/smallbusiness",
+    "title": "My first 6 Months as an Entrepreneur: My journey &amp; seeking mentorship and collaboration with fellow entrepreneurs!",
+    "url": "https://reddit.com/r/smallbusiness/comments/1eknoc7/my_first_6_months_as_an_entrepreneur_my_journey/",
+    "upvotes": 16,
+    "pain_sentences": [
+      "**Delegation is Key:** You can't do everything alone forever."
+    ],
+    "date": "2024-08-05"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/smallbusiness",
+    "title": "Being Threatened. What should I do?",
+    "url": "https://reddit.com/r/smallbusiness/comments/1ngk9g6/being_threatened_what_should_i_do/",
+    "upvotes": 12,
+    "pain_sentences": [
+      "I wish I could just tell him no but I feel like I have just as much to lose if he sabotages my business or finds some way to get me in trouble compared to if I pursue business in his area ( just from this home building company I will lose thousands of dollars in business over the years if I close ties with them) This area is a very wealthy area and great opportunities for my business there and I’m sure this is why he wants me away from here."
+    ],
+    "date": "2025-09-14"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/smallbusiness",
+    "title": "The Definitive Guide to Importing from China for Small Businesses",
+    "url": "https://reddit.com/r/smallbusiness/comments/52lkwg/the_definitive_guide_to_importing_from_china_for/",
+    "upvotes": 124,
+    "pain_sentences": [
+      "**ORGANIZE THE RESPONSES**\n\nWe need a place to organize everything."
+    ],
+    "date": "2016-09-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/smallbusiness",
+    "title": "Memberships for a small shop causing us to lose money",
+    "url": "https://reddit.com/r/smallbusiness/comments/9duh57/memberships_for_a_small_shop_causing_us_to_lose/",
+    "upvotes": 57,
+    "pain_sentences": [
+      "We need to have these customers show us proof of membership.",
+      "There’s so many changes we need to make, I have so many ideas but it’s tough to convince my boss.",
+      "I need something I can take to my boss and easily tell him “this is what we need to do, and we need to do it now”.",
+      "I don’t hold it against him but regardless we need change."
+    ],
+    "date": "2018-09-07"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/smallbusiness",
+    "title": "PSA: Wave Apps no longer accepts forwarded email receipts for automated expense tracking unless you forward email as an attachment",
+    "url": "https://reddit.com/r/smallbusiness/comments/cgmbra/psa_wave_apps_no_longer_accepts_forwarded_email/",
+    "upvotes": 50,
+    "pain_sentences": [
+      "That doesn't mean that it'll never work - it just means that we have no way to support it not working.\"_ The tech wouldn't acknowledge the fact that it worked perfectly fine for the 7-8 months I was using it."
+    ],
+    "date": "2019-07-23"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/smallbusiness",
+    "title": "Last Week Tonight's 'Subway' episode. John Oliver got it pretty close to dead on IMO.",
+    "url": "https://reddit.com/r/smallbusiness/comments/v8ucsb/last_week_tonights_subway_episode_john_oliver_got/",
+    "upvotes": 448,
+    "pain_sentences": [
+      "The problem is once you have a store number headquarters wants it open making money no matter what."
+    ],
+    "date": "2022-06-10"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/freelance",
+    "title": "I am a Freelance filmmaker of 4 years. I'm here to share my experiences and answer questions about going from a beginner filmmaker to feeling settled and happy in my career.",
+    "url": "https://reddit.com/r/freelance/comments/9oe2aq/i_am_a_freelance_filmmaker_of_4_years_im_here_to/",
+    "upvotes": 76,
+    "pain_sentences": [
+      "**Questions I wished i'd known the answers to when I started**\n\n***What kit should I buy?***\n\nI personally think you should aim to spend every spare penny on kit for your first few years if you are the kind of filmmaker that has their own kit."
+    ],
+    "date": "2018-10-15"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/freelance",
+    "title": "How to learn something people will pay you for in six months or less",
+    "url": "https://reddit.com/r/freelance/comments/4vbyl6/how_to_learn_something_people_will_pay_you_for_in/",
+    "upvotes": 26,
+    "pain_sentences": [
+      "That’s something people will pay for (heck, I would pay for it)—and there’s actually more appeal in that, in someone who’s ‘done it from scratch’ in just six months, than from a native speaker’s course which is just going to be like every other Chinese textbook out there."
+    ],
+    "date": "2016-07-30"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/freelance",
+    "title": "How I've been successful so far",
+    "url": "https://reddit.com/r/freelance/comments/9xzbc2/how_ive_been_successful_so_far/",
+    "upvotes": 195,
+    "pain_sentences": [
+      "**Focusing on your local region is better than Upwork and other platforms**  \nI wish this wasn't the case, there was a time back in college where I actually made a lot of money on those platforms but now it's too saturated.",
+      "We are more like a \"team\", and when they need certain work done that they can't do they contract me to do it   \n\n\n**Automated payments are awesome!**  \nThere are a lot of invoicing options out there that will store their credit card details."
+    ],
+    "date": "2018-11-18"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/freelance",
+    "title": "Examples of red flags when speaking with possible clients",
+    "url": "https://reddit.com/r/freelance/comments/7rqim0/examples_of_red_flags_when_speaking_with_possible/",
+    "upvotes": 67,
+    "pain_sentences": [
+      "**Now I will give personal examples from discussions (these are summarised and no personal details provided)** \n\n**## RF 5**\n&gt;* C: Hi, we need some app screens designed."
+    ],
+    "date": "2018-01-20"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/freelance",
+    "title": "Tactics that took me from absolute zero to happy ( and paid ) freelancer",
+    "url": "https://reddit.com/r/freelance/comments/6ac7i9/tactics_that_took_me_from_absolute_zero_to_happy/",
+    "upvotes": 29,
+    "pain_sentences": [
+      "**You** know that lack of great functionality is the #1 reason apps get 1 star ratings."
+    ],
+    "date": "2017-05-10"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/freelance",
+    "title": "How I went from zero work to full-time work as a freelance writer",
+    "url": "https://reddit.com/r/freelance/comments/2sbjqg/how_i_went_from_zero_work_to_fulltime_work_as_a/",
+    "upvotes": 159,
+    "pain_sentences": [
+      "What are their pain points?"
+    ],
+    "date": "2015-01-14"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/freelance",
+    "title": "Client is asking for exclusivity and lowballed me. Any advice?",
+    "url": "https://reddit.com/r/freelance/comments/12ik1dm/client_is_asking_for_exclusivity_and_lowballed_me/",
+    "upvotes": 107,
+    "pain_sentences": [
+      "Have I missed something here?"
+    ],
+    "date": "2023-04-11"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/marketing",
+    "title": "Hopefully helpful advice if you're looking for a job in Marketing",
+    "url": "https://reddit.com/r/marketing/comments/ezi9te/hopefully_helpful_advice_if_youre_looking_for_a/",
+    "upvotes": 383,
+    "pain_sentences": [
+      "The problem is often we can’t visualize how to connect with people in order to get close enough.",
+      "Create columns for:\n\n* First Name\n* Last Name\n* LinkedIn URL\n* URL Extension\n* New URL\n* Industry\n* Title\n* Company\n\n#### Let’s populate this sucker\n\nFirst thing’s first we need to find content that relates to the list we want to create."
+    ],
+    "date": "2020-02-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/marketing",
+    "title": "I recently interviewed a bunch of LinkedIn influencers on how they consistently go viral on LinkedIn, generating them millions of views and hundreds of leads automatically. Here's what I learnt, and the 10 best tips you can apply right away to your LinkedIn marketing.",
+    "url": "https://reddit.com/r/marketing/comments/71amar/i_recently_interviewed_a_bunch_of_linkedin/",
+    "upvotes": 201,
+    "pain_sentences": [
+      "There’s been an idea in business for a very long time that we need to “leave our personal issues at home”, like we can all just somehow shut off the human part of our brain as soon as we step into the office."
+    ],
+    "date": "2017-09-20"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/marketing",
+    "title": "What I Think Will Happen With Facebook Ads 2025 After Spending More Than $30M In Ad Spend Since 2018.\n",
+    "url": "https://reddit.com/r/marketing/comments/1hrtxil/what_i_think_will_happen_with_facebook_ads_2025/",
+    "upvotes": 108,
+    "pain_sentences": [
+      "I wish that media buying alone could pull the lever of doubling our own and clients' e-commerce brands."
+    ],
+    "date": "2025-01-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/marketing",
+    "title": "List of AI tools for marketing and SEO. Part two - Talking about tools for working with images",
+    "url": "https://reddit.com/r/marketing/comments/12jsdk6/list_of_ai_tools_for_marketing_and_seo_part_two/",
+    "upvotes": 86,
+    "pain_sentences": [
+      "I wish you all good luck!"
+    ],
+    "date": "2023-04-12"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/marketing",
+    "title": "The First P: How to Price a New Service/Product",
+    "url": "https://reddit.com/r/marketing/comments/88qg3d/the_first_p_how_to_price_a_new_serviceproduct/",
+    "upvotes": 52,
+    "pain_sentences": [
+      "**Now finally,** to chart a meaningful pricing line between these boundaries, we need to go over the factors that could affect the wanted y-axis at specific points in time."
+    ],
+    "date": "2018-04-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/marketing",
+    "title": "What is something that you struggle with every day?",
+    "url": "https://reddit.com/r/marketing/comments/1d5pixb/what_is_something_that_you_struggle_with_every_day/",
+    "upvotes": 39,
+    "pain_sentences": [
+      "I guess we all have moments during our day, where we think: God, I wish there was an automation or tool for this?"
+    ],
+    "date": "2024-06-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/marketing",
+    "title": "Graduated 3 years ago and still attempting to get into marketing industry.",
+    "url": "https://reddit.com/r/marketing/comments/eyxich/graduated_3_years_ago_and_still_attempting_to_get/",
+    "upvotes": 111,
+    "pain_sentences": [
+      "Since I don't utilize these skills as much as I'd like to at my current job, I wish I knew how to gain them in the first place."
+    ],
+    "date": "2020-02-05"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/marketing",
+    "title": "2 months ago I changed the name of my \"product\", raised the price 50%, changed the story a bit, improved it, but I haven't been making money since. What do you do?",
+    "url": "https://reddit.com/r/marketing/comments/dha1xj/2_months_ago_i_changed_the_name_of_my_product/",
+    "upvotes": 49,
+    "pain_sentences": [
+      "I am not sure what the problem is."
+    ],
+    "date": "2019-10-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/marketing",
+    "title": "My Prediction For Facebook Ads In 2024 After Spending More Than $20M In Ad Spend Since 2018.",
+    "url": "https://reddit.com/r/marketing/comments/191lf5f/my_prediction_for_facebook_ads_in_2024_after/",
+    "upvotes": 44,
+    "pain_sentences": [
+      "I wish you all a successful 2024."
+    ],
+    "date": "2024-01-08"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/productivity",
+    "title": "How to be effortlessly productive - without discipline or willpower",
+    "url": "https://reddit.com/r/productivity/comments/1jng1wb/how_to_be_effortlessly_productive_without/",
+    "upvotes": 828,
+    "pain_sentences": [
+      "Do less of the things that drain you and more of the things you can do forever\n\nThis was one of the last things I figured out but I wish I had sooner as it's one of the most important."
+    ],
+    "date": "2025-03-30"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/productivity",
+    "title": "The 30 lessons I’ve learned over the past 15 years for living a productive (and more importantly, fulfilled) life",
+    "url": "https://reddit.com/r/productivity/comments/by8qhs/the_30_lessons_ive_learned_over_the_past_15_years/",
+    "upvotes": 471,
+    "pain_sentences": [
+      "[Here are the 30 lessons I wish I could have told my younger, productivity-tactic-obsessed-self to help him get more done and have a better time doing it.](http://artofoutput.com/30-lessons-from-my-journey-to-30/)\n\n--\n\n**The master formula: Outcomes = Tactics x Energy x Time x Luck**\n\nBy outcomes, I mean the thing you are aiming to achieve in life across all dimensions – career, financial, relationships, spiritual, the whole enchilada."
+    ],
+    "date": "2019-06-08"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/productivity",
+    "title": "Don't forget to be kind to yourself",
+    "url": "https://reddit.com/r/productivity/comments/8wly56/dont_forget_to_be_kind_to_yourself/",
+    "upvotes": 347,
+    "pain_sentences": [
+      "When I would avoid working out, I would often think things like \"Nobody is going to want to date this scrawny dude\", or \"I can't be disciplined enough to workout consistently, what's wrong with me?\", or \"Look at these other happy, fit people, I wish I could be like them\".",
+      "Instead of those thoughts, I changed my narrative to \"It's OK that I missed a workout, everyone skips a workout day sometimes."
+    ],
+    "date": "2018-07-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/productivity",
+    "title": "No More \"Insight Porn\"",
+    "url": "https://reddit.com/r/productivity/comments/wjzmzr/no_more_insight_porn/",
+    "upvotes": 264,
+    "pain_sentences": [
+      "Even better, just [send messages to executives](https://www.forbes.com/sites/theyec/2012/09/28/how-to-find-a-million-dollar-business-idea-in-minutes/?sh=7cb6b4426d05) and ask them what their biggest pain points are right now.",
+      "I wish the case was always as easy as with [Napoleon Hill.](https://gizmodo.com/the-untold-story-of-napoleon-hill-the-greatest-self-he-1789385645)\n\nMany people that truly accomplished amazing things, when asked for the key to their success come up with some framework or playbook that they, in fact, never used themselves."
+    ],
+    "date": "2022-08-09"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/productivity",
+    "title": "Review: Panda Planner vs. SELF Journal",
+    "url": "https://reddit.com/r/productivity/comments/6baqwg/review_panda_planner_vs_self_journal/",
+    "upvotes": 40,
+    "pain_sentences": [
+      "### My Thoughts\n\n####Panda Planner\n**Pros**\n\n* 3 bookmarks for keeping track of month, week and day is nice, though I wish they were colored\n* More boxes than the Self Journal\n* Founders seem to iterate the journal quite frequently in response to customer reviews\n\n**Cons**\n\n* Blinding white paper and heavy lines make the page feel busy\n* Too many boxes feel repetitive, the weekly planning feels like I write the same thing 3 times."
+    ],
+    "date": "2017-05-15"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/productivity",
+    "title": "Why your to-do list at work never gets done",
+    "url": "https://reddit.com/r/productivity/comments/4ddhr7/why_your_todo_list_at_work_never_gets_done/",
+    "upvotes": 42,
+    "pain_sentences": [
+      "**Above All, Demand Satisfaction**\n\nThe worst part about to-do lists is that they can be really demoralizing."
+    ],
+    "date": "2016-04-05"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/productivity",
+    "title": "How I qualifed + worked as a doctor while running a business + maintaining a social life and (most of) my sanity: Key principles [reposted without links]",
+    "url": "https://reddit.com/r/productivity/comments/sxoprw/how_i_qualifed_worked_as_a_doctor_while_running_a/",
+    "upvotes": 431,
+    "pain_sentences": [
+      "Bear in mind the true purpose of productivity should be to free up time to spend doing things you **love.**\n\nWith that said, here are some lessons I wish I'd known earlier\n\n# 1."
+    ],
+    "date": "2022-02-21"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/productivity",
+    "title": "Thinking about creating a better to-do list app, anyone interested?",
+    "url": "https://reddit.com/r/productivity/comments/9e476d/thinking_about_creating_a_better_todo_list_app/",
+    "upvotes": 184,
+    "pain_sentences": [
+      "I don't mind Microsoft To-Do, but it's missing features and apps for certain platforms, and I'm not a huge fan of using Microsoft products (nothing against them, I'm just not)."
+    ],
+    "date": "2018-09-08"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/automation",
+    "title": "I've made 1,000 AI videos and hit 10k followers. Here's everything that actually worked",
+    "url": "https://reddit.com/r/automation/comments/1rl9uzb/ive_made_1000_ai_videos_and_hit_10k_followers/",
+    "upvotes": 15,
+    "pain_sentences": [
+      "**The stuff that actually improved my output quality**\n\nThere are three things I wish someone had told me about writing prompts."
+    ],
+    "date": "2026-03-05"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/automation",
+    "title": "Nobody cares about your portfolio. You don't need one seriously (do this instead)",
+    "url": "https://reddit.com/r/automation/comments/1o695yz/nobody_cares_about_your_portfolio_you_dont_need/",
+    "upvotes": 0,
+    "pain_sentences": [
+      "And here’s something I wish I had known earlier."
+    ],
+    "date": "2025-10-14"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/automation",
+    "title": "I built an AI wedding planning platform to save our sanity (it actually helped!)",
+    "url": "https://reddit.com/r/automation/comments/1okbxge/i_built_an_ai_wedding_planning_platform_to_save/",
+    "upvotes": 6,
+    "pain_sentences": [
+      "We needed something that could bring calm, not more chaos, into our planning process."
+    ],
+    "date": "2025-10-31"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/automation",
+    "title": "A Marketplace for Buying &amp; Selling Automation Workflows",
+    "url": "https://reddit.com/r/automation/comments/1neplv2/a_marketplace_for_buying_selling_automation/",
+    "upvotes": 191,
+    "pain_sentences": [
+      "I'd happily pay for a tested solution rather than spend days reinventing the wheel.\"\n\nScenario 2: Finishing a complex workflow after countless hours and wondering, \"Could I help others (and earn something) by sharing what I've built?\"\n\nThese pain points sent me searching for a dedicated marketplace for automation workflows."
+    ],
+    "date": "2025-09-12"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/automation",
+    "title": "how i automated supplier outreach for my small brand after wasting 3 weeks on alibaba and spreadsheets",
+    "url": "https://reddit.com/r/automation/comments/1sc4tyg/how_i_automated_supplier_outreach_for_my_small/",
+    "upvotes": 5,
+    "pain_sentences": [
+      "Earlier this year we needed to find new manufacturers because our existing supplier in Guangdong kept missing delivery windows and quality was slipping.",
+      "We needed to source technical fleece jackets from a factory that could handle DWR coatings, had relevant certifications (OEKO TEX, BSCI), and ideally wasn't in China because of the tariff situation.",
+      "No way to filter by capability, no compliance info, no way to actually contact suppliers through it."
+    ],
+    "date": "2026-04-04"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/automation",
+    "title": "Why I chose Google Cloud Workflows over n8n for my SaaS automation (and it wasn't the obvious choice)",
+    "url": "https://reddit.com/r/automation/comments/1o5lpmw/why_i_chose_google_cloud_workflows_over_n8n_for/",
+    "upvotes": 3,
+    "pain_sentences": [
+      "With n8n, I'd pay for every empty scan."
+    ],
+    "date": "2025-10-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/automation",
+    "title": "Automation Agency Folks - what's the value proposition of paying you over using established platform(s)?",
+    "url": "https://reddit.com/r/automation/comments/1k4ibb6/automation_agency_folks_whats_the_value/",
+    "upvotes": 2,
+    "pain_sentences": [
+      "I'm looking at starting one of my own and I'm going through the process of evaluating niches and what pain points I could reliably solve."
+    ],
+    "date": "2025-04-21"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap 🔥 Week of Nov 10th, 2025",
+    "url": "https://reddit.com/r/ecommerce/comments/1oto6am/ecommerce_industry_news_recap_week_of_nov_10th/",
+    "upvotes": 25,
+    "pain_sentences": [
+      "PAUL  \nEditor of Shopifreaks E-Commerce Newsletter\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2025-11-11"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap 🔥 Week of Oct 6th, 2025",
+    "url": "https://reddit.com/r/ecommerce/comments/1nzvk3y/ecommerce_industry_news_recap_week_of_oct_6th_2025/",
+    "upvotes": 21,
+    "pain_sentences": [
+      "There are several limitations such as checkout must happen offsite on Shopify, the plugin doesn't support app integrations like reviews, upsells, or subscriptions, and it currently does not sync with your product's Meta Titles &amp; Descriptions, instead displaying your site's default home page SEO title on every product page.",
+      "I wish our FTC would investigate 1-800-GET-LENS and OptiContacts and a bunch of other online contact lens retailers because their even worse about nontransparent pricing and adding junk fees!",
+      "PAUL  \nEditor of Shopifreaks E-Commerce Newsletter\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2025-10-07"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap 🔥 Week of Dec 16th, 2024",
+    "url": "https://reddit.com/r/ecommerce/comments/1hfsj6j/ecommerce_industry_news_recap_week_of_dec_16th/",
+    "upvotes": 19,
+    "pain_sentences": [
+      "I can't tell you how many times I've said something like, “I wish Shopify would take a break from adding new features and fix the the issues with their existing tools.” And now my dreams have come true!",
+      "PAUL  \nEditor of Shopifreaks E-Commerce Newsletter\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2024-12-17"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap 🔥 Week of May 5th, 2025",
+    "url": "https://reddit.com/r/ecommerce/comments/1kfh7kg/ecommerce_industry_news_recap_week_of_may_5th_2025/",
+    "upvotes": 16,
+    "pain_sentences": [
+      "Great features that I wish my business bank had!",
+      "PAUL  \nEditor of Shopifreaks E-Commerce Newsletter\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2025-05-05"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap 🔥 Week of Mar 16th, 2026",
+    "url": "https://reddit.com/r/ecommerce/comments/1rvlogr/ecommerce_industry_news_recap_week_of_mar_16th/",
+    "upvotes": 17,
+    "pain_sentences": [
+      "While I wish the best for all employees, at this point it's a choice to work for Big Tech companies that power the military-industrial complex.",
+      "PAUL  \nEditor of Shopifreaks E-Commerce Newsletter\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2026-03-17"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap 🔥 Week of Sep 1st, 2025",
+    "url": "https://reddit.com/r/ecommerce/comments/1n5yl2u/ecommerce_industry_news_recap_week_of_sep_1st_2025/",
+    "upvotes": 56,
+    "pain_sentences": [
+      "PAUL  \nEditor of Shopifreaks E-Commerce Newsletter\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2025-09-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap 🔥 Week of June 24th, 2024",
+    "url": "https://reddit.com/r/ecommerce/comments/1dnnptc/ecommerce_industry_news_recap_week_of_june_24th/",
+    "upvotes": 34,
+    "pain_sentences": [
+      "PAUL  \nEditor of Shopifreaks E-Commerce Newsletter\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2024-06-25"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap 🔥 Week of Mar 23rd, 2026",
+    "url": "https://reddit.com/r/ecommerce/comments/1s1qu9v/ecommerce_industry_news_recap_week_of_mar_23rd/",
+    "upvotes": 34,
+    "pain_sentences": [
+      "PAUL  \nEditor of Shopifreaks E-Commerce Newsletter\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2026-03-24"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap 🔥 Week of Jan 19th, 2026",
+    "url": "https://reddit.com/r/ecommerce/comments/1qhgrhr/ecommerce_industry_news_recap_week_of_jan_19th/",
+    "upvotes": 31,
+    "pain_sentences": [
+      "PAUL  \nEditor of Shopifreaks E-Commerce Newsletter\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2026-01-20"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "How my shop failed and what I learnt from that",
+    "url": "https://reddit.com/r/ecommerce/comments/sh3tbc/how_my_shop_failed_and_what_i_learnt_from_that/",
+    "upvotes": 107,
+    "pain_sentences": [
+      "\"We need to open the company now.",
+      "I wish you the best of luck in opening your shop, if you're up to it, and if you're wondering if starting a new business is a thing you should or shouldn't do, please do it!"
+    ],
+    "date": "2022-01-31"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "E-commerce Industry News Recap - Week of August 28th, 2023",
+    "url": "https://reddit.com/r/ecommerce/comments/16408fc/ecommerce_industry_news_recap_week_of_august_28th/",
+    "upvotes": 47,
+    "pain_sentences": [
+      "PAUL\r  \n\r  \nEditor of Shopifreaks\r  \n\r  \nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2023-08-29"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/ecommerce",
+    "title": "10 WooCommerce plugins, reviewed",
+    "url": "https://reddit.com/r/ecommerce/comments/l0lnml/10_woocommerce_plugins_reviewed/",
+    "upvotes": 42,
+    "pain_sentences": [
+      "However, we don't use it all the time because it's not relevant unless we have something we need to say."
+    ],
+    "date": "2021-01-19"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/shopify",
+    "title": "After failing for years, I did it. My store is 7 days old w/ $14,753 in sales &amp; a 62% profit margin",
+    "url": "https://reddit.com/r/shopify/comments/iko0r9/after_failing_for_years_i_did_it_my_store_is_7/",
+    "upvotes": 806,
+    "pain_sentences": [
+      "and what do I wish existed?"
+    ],
+    "date": "2020-09-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/shopify",
+    "title": "This Week's Top E-commerce News Stories 💥 Nov 10th, 2025",
+    "url": "https://reddit.com/r/shopify/comments/1oto8fw/this_weeks_top_ecommerce_news_stories_nov_10th/",
+    "upvotes": 31,
+    "pain_sentences": [
+      "PAUL\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2025-11-11"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/shopify",
+    "title": "Ecommerce lifecycle marketing and how to maximize cashflow for your store",
+    "url": "https://reddit.com/r/shopify/comments/jlxwxn/ecommerce_lifecycle_marketing_and_how_to_maximize/",
+    "upvotes": 21,
+    "pain_sentences": [
+      "To understand this, we need to introduce the term **Customer Lifetime Value**, or CLV."
+    ],
+    "date": "2020-11-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/shopify",
+    "title": "This Week's Top E-commerce News Stories 💥 Dec 15th, 2025",
+    "url": "https://reddit.com/r/shopify/comments/1pnjsn4/this_weeks_top_ecommerce_news_stories_dec_15th/",
+    "upvotes": 18,
+    "pain_sentences": [
+      "Really cool, though I wish it were available for non-Plus merchants too.",
+      "PAUL\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2025-12-16"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/shopify",
+    "title": "This Week's Top E-commerce News Stories 💥 May 5th, 2025",
+    "url": "https://reddit.com/r/shopify/comments/1kfhaxj/this_weeks_top_ecommerce_news_stories_may_5th_2025/",
+    "upvotes": 4,
+    "pain_sentences": [
+      "Great features that I wish my business bank had!",
+      "PAUL\n\nPS: If I missed any big news this week, please share in the comments."
+    ],
+    "date": "2025-05-05"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/shopify",
+    "title": "We started developing Shopify apps in our free time last October and today we are at $500+ MRR. Here's what we learned:",
+    "url": "https://reddit.com/r/shopify/comments/lni0kh/we_started_developing_shopify_apps_in_our_free/",
+    "upvotes": 75,
+    "pain_sentences": [
+      "Soon, we realized that the biggest problem is not building a perfect product but 'Distribution'.",
+      "There are tons of things we need to do and tons of things we do not know at this stage."
+    ],
+    "date": "2021-02-19"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/shopify",
+    "title": "40 days ago, I launched my first Shopify app. Today, it's featured on the App Store",
+    "url": "https://reddit.com/r/shopify/comments/bxetl6/40_days_ago_i_launched_my_first_shopify_app_today/",
+    "upvotes": 48,
+    "pain_sentences": [
+      "This set a simple flywheel in motion:\n\nmore users &gt; more conversations &gt; more reviews &amp; ratings &gt; higher search ranking &gt; more users\n\nIn v2, we added the most common feature requests which included basic customisations to the button design, display position, etc."
+    ],
+    "date": "2019-06-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/shopify",
+    "title": "This Week's Top E-commerce News Stories 💥 Mar 31, 2025",
+    "url": "https://reddit.com/r/shopify/comments/1jocdse/this_weeks_top_ecommerce_news_stories_mar_31_2025/",
+    "upvotes": 47,
+    "pain_sentences": [
+      "-PAUL\n\nPS: If I missed any major news, feel free to post in the comments."
+    ],
+    "date": "2025-04-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/shopify",
+    "title": "Dropshipping is a CONSPIRACY THEORY",
+    "url": "https://reddit.com/r/shopify/comments/j6q0kr/dropshipping_is_a_conspiracy_theory/",
+    "upvotes": 19,
+    "pain_sentences": [
+      "The problem is, no matter how much they explain things to you."
+    ],
+    "date": "2020-10-07"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Accounting",
+    "title": "CFE Tips &amp; Tricks",
+    "url": "https://reddit.com/r/Accounting/comments/kpr31x/cfe_tips_tricks/",
+    "upvotes": 141,
+    "pain_sentences": [
+      "I started this tool late in the game, maybe 2 weeks before I wrote the exam, but I WISH I started this when I began writing cases."
+    ],
+    "date": "2021-01-04"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Accounting",
+    "title": "Let’s talk about pain points.",
+    "url": "https://reddit.com/r/Accounting/comments/1nzm0ue/lets_talk_about_pain_points/",
+    "upvotes": 0,
+    "pain_sentences": [
+      "Let’s talk about pain points."
+    ],
+    "date": "2025-10-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Accounting",
+    "title": "The River Problem: A Controller’s Thoughts on Bank Feeds, Automation, and Batching",
+    "url": "https://reddit.com/r/Accounting/comments/1rsknyr/the_river_problem_a_controllers_thoughts_on_bank/",
+    "upvotes": 0,
+    "pain_sentences": [
+      "I wish I could say it was a hot stove moment, and I learned my lesson, but I chased the automation ghost for years before figuring out a happy medium."
+    ],
+    "date": "2026-03-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Accounting",
+    "title": "Amazon charging twice then refunding once.",
+    "url": "https://reddit.com/r/Accounting/comments/r7ah7m/amazon_charging_twice_then_refunding_once/",
+    "upvotes": 7,
+    "pain_sentences": [
+      "Why doesn't other companies charge me twice for a few hours?"
+    ],
+    "date": "2021-12-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Accounting",
+    "title": "Majoring in Accounting was the best decision of my life- another positive story.",
+    "url": "https://reddit.com/r/Accounting/comments/1mpdwgn/majoring_in_accounting_was_the_best_decision_of/",
+    "upvotes": 324,
+    "pain_sentences": [
+      "I wish my family gave me generational wealth instead of generational trauma."
+    ],
+    "date": "2025-08-14"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/Accounting",
+    "title": "I have a $40 discrepancy in my accounting homework that I have been trying to figure out for hours. It’s due tomorrow on a Sunday and I have no way to talk to a tutor. Any good samaritans have some extra time and may be willing to look it over?",
+    "url": "https://reddit.com/r/Accounting/comments/1lhj518/i_have_a_40_discrepancy_in_my_accounting_homework/",
+    "upvotes": 293,
+    "pain_sentences": [
+      "It’s due tomorrow on a Sunday and I have no way to talk to a tutor."
+    ],
+    "date": "2025-06-22"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/legal",
+    "title": "Should I seek a medical malpractice lawsuit?",
+    "url": "https://reddit.com/r/legal/comments/1q1bhka/should_i_seek_a_medical_malpractice_lawsuit/",
+    "upvotes": 0,
+    "pain_sentences": [
+      "I missed work during this time, a pre planned trip to Arizona that I did not receive a refund for, and a job interview all because I wasn’t well enough to travel."
+    ],
+    "date": "2026-01-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/legal",
+    "title": "Abducted and abandoned by Lyft driver riders beware",
+    "url": "https://reddit.com/r/legal/comments/edpokv/abducted_and_abandoned_by_lyft_driver_riders/",
+    "upvotes": 22,
+    "pain_sentences": [
+      "She stopped again and said that we needed to ask the app for a Lyft to our original destination."
+    ],
+    "date": "2019-12-21"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/legal",
+    "title": "Dealer sold car for wrong price",
+    "url": "https://reddit.com/r/legal/comments/1cypwjj/dealer_sold_car_for_wrong_price/",
+    "upvotes": 6368,
+    "pain_sentences": [
+      "Send calls to voicemail - I wish I had never answered the phone after I drove home."
+    ],
+    "date": "2024-05-23"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/legal",
+    "title": "Today at Walmart I was stopped by security and accused of not scanning some items. I have some questions….location Florida",
+    "url": "https://reddit.com/r/legal/comments/1k7yfg1/today_at_walmart_i_was_stopped_by_security_and/",
+    "upvotes": 226,
+    "pain_sentences": [
+      "I said I need them and I would pay."
+    ],
+    "date": "2025-04-26"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/recruiting",
+    "title": "Passed my SHRM-SCP today!",
+    "url": "https://reddit.com/r/recruiting/comments/1m0kwf4/passed_my_shrmscp_today/",
+    "upvotes": 9,
+    "pain_sentences": [
+      "I wish I went after this milestone or another Prof."
+    ],
+    "date": "2025-07-15"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "Best Sales Books &amp; Sales tips",
+    "url": "https://reddit.com/r/sales/comments/1awdn5f/best_sales_books_sales_tips/",
+    "upvotes": 487,
+    "pain_sentences": [
+      "But to cut to the chase I want to share any wisdom I can to the next generation because I wish someone did this for me.",
+      "I wish you all the best of luck and if any of you think you're killers dm me your resume, I'm always hiring."
+    ],
+    "date": "2024-02-21"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "20 Years Later, The Sales Handbook I Wish I Had.",
+    "url": "https://reddit.com/r/sales/comments/1apvcue/20_years_later_the_sales_handbook_i_wish_i_had/",
+    "upvotes": 110,
+    "pain_sentences": [
+      "20 Years Later, The Sales Handbook I Wish I Had.",
+      "______\r\n\r\n**20 Years Later, The Handbook I Wish I had.**\r\n\r\n______\r\n\r\n**Consider this:** When engaging with a customer, am I listening within the context of a conversation, or am I tuned in specifically for trigger words that I can leverage to drive the sale?",
+      "Just because your client hasn’t responded back, or your customer is still walking around the store, does not mean we need to just start talking.",
+      "The one thing we need to make sure as sales experts, is to not expect anything in the sales world until it's official."
+    ],
+    "date": "2024-02-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "How to Crush your SDR role",
+    "url": "https://reddit.com/r/sales/comments/gfruui/how_to_crush_your_sdr_role/",
+    "upvotes": 45,
+    "pain_sentences": [
+      "I wish SDRs would spend more time getting to know what the training plan is vs."
+    ],
+    "date": "2020-05-08"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "Gong for startup",
+    "url": "https://reddit.com/r/sales/comments/1nnoo71/gong_for_startup/",
+    "upvotes": 9,
+    "pain_sentences": [
+      "So far they’ve been exclusively founder-led sales, and I wish there was some record of calls held so far - both to train myself on, and to assess, their existing process."
+    ],
+    "date": "2025-09-22"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "my comprehensive notes on how to get a SaaS sales gig",
+    "url": "https://reddit.com/r/sales/comments/yr8ow6/my_comprehensive_notes_on_how_to_get_a_saas_sales/",
+    "upvotes": 224,
+    "pain_sentences": [
+      "Regardless of checkbox status, this takes FOREVER.",
+      "This is important because a) we need to know their leadership is serious, b) we need to know if it’s worth our resources required to do the POC, and c) we need to know when they’re gonna implement/sign otherwise it's pointless."
+    ],
+    "date": "2022-11-10"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "Sales Engineer after two years as an SDR. I want to give advice on sales jobs to avoid:",
+    "url": "https://reddit.com/r/sales/comments/ci5r9x/sales_engineer_after_two_years_as_an_sdr_i_want/",
+    "upvotes": 168,
+    "pain_sentences": [
+      "It's not that you can't do it (I can get to 120 manual dials in a day while having lunch and a break) but the problem is twofold."
+    ],
+    "date": "2019-07-26"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "Here's why you're not closing deals",
+    "url": "https://reddit.com/r/sales/comments/7qwv0p/heres_why_youre_not_closing_deals/",
+    "upvotes": 66,
+    "pain_sentences": [
+      "In order to truly match the success of this model when it comes to face to face sales, service business sales, or over-the-phone communication (which are all still huge players in the game of sales - not everything is automated!) we need to stop thinking that we are being *pushy* and become **Persistent** \n\nFirst, we need to believe in what we are selling.",
+      "We need to truly convey the message that our good or service is solving someone else’s *need*."
+    ],
+    "date": "2018-01-17"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "Generic Cold Email Template",
+    "url": "https://reddit.com/r/sales/comments/5qbe0n/generic_cold_email_template/",
+    "upvotes": 60,
+    "pain_sentences": [
+      "Please add your own templates and critique."
+    ],
+    "date": "2017-01-26"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "New to sales or considering working in sales? Read this. 20 years of experience shared.",
+    "url": "https://reddit.com/r/sales/comments/ji1oyl/new_to_sales_or_considering_working_in_sales_read/",
+    "upvotes": 522,
+    "pain_sentences": [
+      "Be nice to everyone if even they can't do anything for you."
+    ],
+    "date": "2020-10-26"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "Top 100 Resources for B2B Sales Teams",
+    "url": "https://reddit.com/r/sales/comments/vdssv1/top_100_resources_for_b2b_sales_teams/",
+    "upvotes": 166,
+    "pain_sentences": [
+      "[Identifying Pain is the First Step in a Sales Process — Here’s How](https://bothsidesofthetable.com/identifying-pain-is-the-first-step-in-a-sales-process-here-s-how-ac86ab97a4b1) (Mark Suster) - Suster explains why the art of teasing out a customer’s pain points is key to qualification."
+    ],
+    "date": "2022-06-17"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/sales",
+    "title": "I had to explain to my bosses boss that fantasy football was the reason my numbers skyrocketed",
+    "url": "https://reddit.com/r/sales/comments/6hnx6s/i_had_to_explain_to_my_bosses_boss_that_fantasy/",
+    "upvotes": 160,
+    "pain_sentences": [
+      "Towards the end he shook his head, patted me on the shoulder and said \"I wish I had three more of you\".",
+      "I wish for you all to make a lot of money by the end of the month."
+    ],
+    "date": "2017-06-16"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/CustomerService",
+    "title": "My CS dept. is in the ICU… SOS",
+    "url": "https://reddit.com/r/CustomerService/comments/1i1zky4/my_cs_dept_is_in_the_icu_sos/",
+    "upvotes": 4,
+    "pain_sentences": [
+      "Sometimes I wish I could start from scratch with a new team and a fresh perspective, but these people deserve a chance to improve their work lives under my leadership."
+    ],
+    "date": "2025-01-15"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/CustomerService",
+    "title": "My manager added me to WhatsApp group and now 25+ coworkers (strangers!) have my number",
+    "url": "https://reddit.com/r/CustomerService/comments/1rg8xlh/my_manager_added_me_to_whatsapp_group_and_now_25/",
+    "upvotes": 121,
+    "pain_sentences": [
+      "Blurry schedule screenshots, memes, shift swap requests, someone's kid's fundraiser link, and oh look there's an actual important policy change buried 50 messages deep that I missed and somehow that's my fault."
+    ],
+    "date": "2026-02-27"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/CustomerService",
+    "title": "Confession of A Hotel Worker",
+    "url": "https://reddit.com/r/CustomerService/comments/1lq6z9k/confession_of_a_hotel_worker/",
+    "upvotes": 18,
+    "pain_sentences": [
+      "I wish I could say it ended happily ever after—everyone forgiving each other and moving on with their lives.",
+      "Sometimes I miss the days when people were mysterious."
+    ],
+    "date": "2025-07-03"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/projectmanagement",
+    "title": "Question: What do Project Managers think of AI tools and how do they use them?",
+    "url": "https://reddit.com/r/projectmanagement/comments/1dklbsz/question_what_do_project_managers_think_of_ai/",
+    "upvotes": 47,
+    "pain_sentences": [
+      "I wish you all well, and I hope I'll be able to contribute to others the way that you did to me."
+    ],
+    "date": "2024-06-21"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/projectmanagement",
+    "title": "Taking the PMP exam next week. Any tips from those who have recently taken it?",
+    "url": "https://reddit.com/r/projectmanagement/comments/1hecd99/taking_the_pmp_exam_next_week_any_tips_from_those/",
+    "upvotes": 41,
+    "pain_sentences": [
+      "I was barely reading the questions properly while scrambling through at that point.I wish I could have spent the break time reading instead just to feel I didn't have to semi-fake my way through the final 10% of questions."
+    ],
+    "date": "2024-12-15"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/projectmanagement",
+    "title": "Been pulling my hair out researching General Contractor/Kitchen &amp; Bath PM software - help me understand what I'm missing",
+    "url": "https://reddit.com/r/projectmanagement/comments/1huy9gt/been_pulling_my_hair_out_researching_general/",
+    "upvotes": 17,
+    "pain_sentences": [
+      "Am I crazy for thinking there has to be a better way?"
+    ],
+    "date": "2025-01-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/projectmanagement",
+    "title": "Interview With Pragmatic Project Management Expert, Johanna Rothman",
+    "url": "https://reddit.com/r/projectmanagement/comments/7hx915/interview_with_pragmatic_project_management/",
+    "upvotes": 9,
+    "pain_sentences": [
+      "The problem is that people have co-opted the agile words without adopting the agile mindset and practices.",
+      "I like to assume that change will occur and we need to expect and manage for change."
+    ],
+    "date": "2017-12-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/projectmanagement",
+    "title": "After actually trying a bunch of project management apps, here's what I found was actually useful for my needs(fairly simple), and why",
+    "url": "https://reddit.com/r/projectmanagement/comments/hbinrv/after_actually_trying_a_bunch_of_project/",
+    "upvotes": 117,
+    "pain_sentences": [
+      "Clickup - wonderful interface, fast, reaching out to them I was able to negotiate $3.25/mo/person if we signup 30 person and a year in advance, great price but I can't do annual memberships.",
+      "There should be an option to group notifications, instead of instant notifications, just group it in 15 min, 30 min, 1hr etc."
+    ],
+    "date": "2020-06-18"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/projectmanagement",
+    "title": "campaign deadline management in slack is why agencies miss launch dates",
+    "url": "https://reddit.com/r/projectmanagement/comments/1qkjb6r/campaign_deadline_management_in_slack_is_why/",
+    "upvotes": 25,
+    "pain_sentences": [
+      "there has to be a better way to manage campaign timelines when slack is where all the actual work coordination happens."
+    ],
+    "date": "2026-01-23"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/projectmanagement",
+    "title": "3 Rules For Lowering Development Costs Without Compromising Quality",
+    "url": "https://reddit.com/r/projectmanagement/comments/cr9luc/3_rules_for_lowering_development_costs_without/",
+    "upvotes": 7,
+    "pain_sentences": [
+      "The problem is just that such people are a rare asset, and their demands are higher just because they are smart enough to realize what they're worth."
+    ],
+    "date": "2019-08-16"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/projectmanagement",
+    "title": "Ideas for project management?",
+    "url": "https://reddit.com/r/projectmanagement/comments/1bl0bkl/ideas_for_project_management/",
+    "upvotes": 10,
+    "pain_sentences": [
+      "But I think we need something more robust.",
+      "We use HubSpot, Hudu, and Freshbooks, which we need but aren't robust enough for PM tasks."
+    ],
+    "date": "2024-03-22"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/devops",
+    "title": "Just another DevOps rant ",
+    "url": "https://reddit.com/r/devops/comments/1h5156p/just_another_devops_rant/",
+    "upvotes": 468,
+    "pain_sentences": [
+      "To all those in the comments doubting my abilities simply because I’m not a walking textbook:\n\n You’re exactly the kind of people this post is directed at—you don’t understand where the role is going, I wish you good luck in the generative, agents and self-fixing code era!"
+    ],
+    "date": "2024-12-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/devops",
+    "title": "Let me tell you why I think GCP is better than AWS and you tell me where you agree or disagree.",
+    "url": "https://reddit.com/r/devops/comments/ge79zy/let_me_tell_you_why_i_think_gcp_is_better_than/",
+    "upvotes": 180,
+    "pain_sentences": [
+      "After you login with your token you then need to [create a script](https://github.com/asagage/aws-mfa-script) to give you a 12 hour session, and you need to do this every day, because there is no way to extend this.",
+      "The problem is that if you do this then you are also cutting off traffic to AWS, in order to address this problem you need to set up endpoints."
+    ],
+    "date": "2020-05-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/devops",
+    "title": "How to not be a dick in Git.",
+    "url": "https://reddit.com/r/devops/comments/5nmidw/how_to_not_be_a_dick_in_git/",
+    "upvotes": 75,
+    "pain_sentences": [
+      "I wish this article had been written back when I crash-landed into Git."
+    ],
+    "date": "2017-01-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/devops",
+    "title": "[Noob] Questions about what I've accomplished and the goals I set to myself",
+    "url": "https://reddit.com/r/devops/comments/al3sdt/noob_questions_about_what_ive_accomplished_and/",
+    "upvotes": 74,
+    "pain_sentences": [
+      "&amp;#x200B;\n\nI can do what I want at my org, my boss trust me to do the rights things but sometimes Im sooo fucking lost, I wish someone with more experience than me could help but I can only count on Reddit, documentation and myself..."
+    ],
+    "date": "2019-01-30"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/devops",
+    "title": "another take on Getting into Devops as a Beginner",
+    "url": "https://reddit.com/r/devops/comments/hodo2k/another_take_on_getting_into_devops_as_a_beginner/",
+    "upvotes": 261,
+    "pain_sentences": [
+      "Personally, I love it despite it's pain points.",
+      "* [jenkins](https://www.jenkins.io/) - despite it's many, many flaws and pain points lol, Jenkins is still incredibly useful and widely used as a CI/CD solution and it's fairly easy to get started with."
+    ],
+    "date": "2020-07-10"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/devops",
+    "title": "I'd like to get myself out of the stone age, but don't know how",
+    "url": "https://reddit.com/r/devops/comments/vu47yd/id_like_to_get_myself_out_of_the_stone_age_but/",
+    "upvotes": 131,
+    "pain_sentences": [
+      "If everything went up in smoke today there's no way to restore it quickly without extracting the needed bits from the backups and setting everything up from scratch."
+    ],
+    "date": "2022-07-08"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/devops",
+    "title": "rsyslog =&gt; elasticsearch logging",
+    "url": "https://reddit.com/r/devops/comments/9g1nts/rsyslog_elasticsearch_logging/",
+    "upvotes": 97,
+    "pain_sentences": [
+      "For this, we need another `rsyslog` config.",
+      "We need this automated!",
+      "The problem is, next time you fire up a logging server and try to import your templates, the default index is going to have a new unique id.",
+      "I’ll have to expand it as my application scales, of course, but if there are 100 people using an app at any given time, I’d be a complete asshole trying to convince the client that we need 5 `elasticsearch` servers."
+    ],
+    "date": "2018-09-15"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/devops",
+    "title": "What makes a \"good\" junior engineer? My 2c as a senior.",
+    "url": "https://reddit.com/r/devops/comments/zjnk4n/what_makes_a_good_junior_engineer_my_2c_as_a/",
+    "upvotes": 465,
+    "pain_sentences": [
+      "Edit:\n\nHere's a great addition from /u/panzerex that I missed."
+    ],
+    "date": "2022-12-12"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/datascience",
+    "title": "Landing a Senior Data Scientist Job After 6 Months of Unemployment",
+    "url": "https://reddit.com/r/datascience/comments/k7iytr/landing_a_senior_data_scientist_job_after_6/",
+    "upvotes": 976,
+    "pain_sentences": [
+      "I wish it were a one-liner 'I worked in software' that would be satisfying or succinct, but it is simply more complicated.\"\n\n**Edit #3:** Some people are suggesting that my offers to have a zoom call or offer resume feedback are part of some nefarious ploy to obtain people's information or manipulate them in some way."
+    ],
+    "date": "2020-12-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/datascience",
+    "title": "How to get fast at data science",
+    "url": "https://reddit.com/r/datascience/comments/9li9ci/how_to_get_fast_at_data_science/",
+    "upvotes": 10,
+    "pain_sentences": [
+      "Most of this process is quite monotonous and I wish I could make it go faster."
+    ],
+    "date": "2018-10-05"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/datascience",
+    "title": "I applied to 250 jobs and timed how long each one took",
+    "url": "https://reddit.com/r/datascience/comments/17m8la5/i_applied_to_250_jobs_and_timed_how_long_each_one/",
+    "upvotes": 850,
+    "pain_sentences": [
+      "In a couple of weeks, I'll be releasing my guide to writing a killer resume.*\n\n# What makes a job application so frustrating\n\nGenerally speaking, the more frustrating a job application, the longer it takes to complete.",
+      "So to properly understand whether the ATS actually has an effect on application time, we need to control for our other variables."
+    ],
+    "date": "2023-11-02"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/datascience",
+    "title": "My reviews of 8 Python Deep Learning Computer Vision Courses (LONG)",
+    "url": "https://reddit.com/r/datascience/comments/c22mg0/my_reviews_of_8_python_deep_learning_computer/",
+    "upvotes": 204,
+    "pain_sentences": [
+      "I wish the ImageNet Bundle was included at this price, but that module is over $600.",
+      "Rajeev and Jose will often offer similar support in their Udemy forums, but Adrian's depth and expertise shines if the problem is particularly hard or grounding breaking.",
+      "And I don't know how I missed Andrew Ng's Coursera's course, but the theory explanations in that course are best out all so far (Rajeev and Adrian do an excellent job too)."
+    ],
+    "date": "2019-06-18"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/datascience",
+    "title": "A few days ago we released a package to collect news data. Here's some information about the product behind it.",
+    "url": "https://reddit.com/r/datascience/comments/faucs2/a_few_days_ago_we_released_a_package_to_collect/",
+    "upvotes": 27,
+    "pain_sentences": [
+      "Lambda insert records into Elasticsearch cluster\n\n&amp;amp;#x200B;\n\nWe use AWS Lambda (serverless function) a lot mainly because we need to process hundreds of processes in parallel (Step 4)."
+    ],
+    "date": "2020-02-28"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SEO",
+    "title": "I Created A List Of 31 Things I Wish I Would Have Known About SEO When I Started Out",
+    "url": "https://reddit.com/r/SEO/comments/9txxby/i_created_a_list_of_31_things_i_wish_i_would_have/",
+    "upvotes": 276,
+    "pain_sentences": [
+      "I Created A List Of 31 Things I Wish I Would Have Known About SEO When I Started Out Hey, r/SEO I know some of you have been getting value from my lists so I created a post of 31 things I've learned about SEO that I wish I would have known when I started.",
+      "Learn The Different SEO Acronyms\n\n to get caught up on the lingo, this is something I wish I would have learned right away when I first got into SEO.",
+      "For example: SEO For Dummies (I Wish I Would Have Known This) Also, try to keep your titles under 75 characters and over 45 in length."
+    ],
+    "date": "2018-11-04"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SEO",
+    "title": "Affiliate Website from $267/m to $21,853/m in 19 months (CASE STUDY - Amazon?) [AMA]",
+    "url": "https://reddit.com/r/SEO/comments/ll2wjy/affiliate_website_from_267m_to_21853m_in_19/",
+    "upvotes": 114,
+    "pain_sentences": [
+      "Anyway, I wish you luck in all your endeavors."
+    ],
+    "date": "2021-02-16"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SEO",
+    "title": "My opinion on the spam update",
+    "url": "https://reddit.com/r/SEO/comments/yeqw2d/my_opinion_on_the_spam_update/",
+    "upvotes": 24,
+    "pain_sentences": [
+      "And if you have been affected I’m not trying to imply your content is bad, I just believe Google is trying to bring more diversity within their SERPs \n\nI wish you the best!"
+    ],
+    "date": "2022-10-27"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SEO",
+    "title": "Where to buy abandoned domains?",
+    "url": "https://reddit.com/r/SEO/comments/17uenyd/where_to_buy_abandoned_domains/",
+    "upvotes": 10,
+    "pain_sentences": [
+      "I’ve only used Godaddy domain auctions but I wish there was a more automated solution."
+    ],
+    "date": "2023-11-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SEO",
+    "title": "101 Best SEO Tips to Help Your Drive Traffic in 2021",
+    "url": "https://reddit.com/r/SEO/comments/ojfi4q/101_best_seo_tips_to_help_your_drive_traffic_in/",
+    "upvotes": 219,
+    "pain_sentences": [
+      "If you think I missed something super important, let me know and I'll add it to the list."
+    ],
+    "date": "2021-07-13"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/SEO",
+    "title": "I'm taking legal and regulatory action against SEMRush for their deceptive cancellation process. Here's exactly how you can do the same.",
+    "url": "https://reddit.com/r/SEO/comments/1sdemll/im_taking_legal_and_regulatory_action_against/",
+    "upvotes": 16,
+    "pain_sentences": [
+      "You may have read my post from Friday about SEMRush charging me $211 for Semrush One Starter after I completed what appeared to be a full cancellation on their website."
+    ],
+    "date": "2026-04-06"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/copywriting",
+    "title": "The “Holy-F*cking-Shit-That’s-Too-Much-Info” guide on email marketing",
+    "url": "https://reddit.com/r/copywriting/comments/z2j9p7/the_holyfckingshitthatstoomuchinfo_guide_on_email/",
+    "upvotes": 46,
+    "pain_sentences": [
+      "Because if I believe that fat people want to lose weight because they want to stay alive longer, I miss gems like this…\n\n*“I don’t want to be self-conscious when I’m naked with my boyfriend.”*\n\n*“Everytime I look at pictures, all I see is a giant meatball sitting with my daughter."
+    ],
+    "date": "2022-11-23"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/copywriting",
+    "title": "Ad Agency Copyrighter.",
+    "url": "https://reddit.com/r/copywriting/comments/j2u1n1/ad_agency_copyrighter/",
+    "upvotes": 1,
+    "pain_sentences": [
+      "Am I missing anything integral to this assumption?",
+      "I wish I’d known about these options sooner."
+    ],
+    "date": "2020-10-01"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/copywriting",
+    "title": "Educational/Informative Post",
+    "url": "https://reddit.com/r/copywriting/comments/1ic90ib/educationalinformative_post/",
+    "upvotes": 0,
+    "pain_sentences": [
+      "I wish the best for all the freelancers in this group and at the end of the day, if you have a company that truly cares about quality work and passion of freelance copywriters, they will continue to find you."
+    ],
+    "date": "2025-01-29"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/copywriting",
+    "title": "How an angry email 20x'd my income",
+    "url": "https://reddit.com/r/copywriting/comments/1koms7l/how_an_angry_email_20xd_my_income/",
+    "upvotes": 427,
+    "pain_sentences": [
+      "And here's the truth that keeps me up at night: \n\nHow many opportunities have I missed because I was too scared to value myself properly?"
+    ],
+    "date": "2025-05-17"
+  },
+  {
+    "source": "Reddit",
+    "subreddit": "r/copywriting",
+    "title": "No B.S Guide To 100k Income As A Copywriter",
+    "url": "https://reddit.com/r/copywriting/comments/dhm8vx/no_bs_guide_to_100k_income_as_a_copywriter/",
+    "upvotes": 138,
+    "pain_sentences": [
+      "If you can't do this for yourself, do you really have the skills to provide a good service?"
+    ],
+    "date": "2019-10-14"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Is there a tool / product that enables commenting on HTML elements?",
+    "url": "https://news.ycombinator.com/item?id=32315035",
+    "upvotes": 91,
+    "pain_sentences": [
+      "Ask HN: Is there a tool / product that enables commenting on HTML elements?"
+    ],
+    "date": "2022-08-02"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Is there a tool that tracks cryptocurrency energy metrics over time?",
+    "url": "https://news.ycombinator.com/item?id=26093536",
+    "upvotes": 9,
+    "pain_sentences": [
+      "Ask HN: Is there a tool that tracks cryptocurrency energy metrics over time?"
+    ],
+    "date": "2021-02-10"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Is there a tool that shows code in different format for different devs?",
+    "url": "https://news.ycombinator.com/item?id=28603100",
+    "upvotes": 2,
+    "pain_sentences": [
+      "Ask HN: Is there a tool that shows code in different format for different devs?",
+      "Is there a tool that shows code in a different format (alternate configurations of prettier etc."
+    ],
+    "date": "2021-09-21"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Is there a tool that sends reports on Twitter followers?",
+    "url": "https://news.ycombinator.com/item?id=11136592",
+    "upvotes": 2,
+    "pain_sentences": [
+      "Ask HN: Is there a tool that sends reports on Twitter followers?"
+    ],
+    "date": "2016-02-19"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Is there a tool that will be a controlled hacker?",
+    "url": "https://news.ycombinator.com/item?id=2925152",
+    "upvotes": 1,
+    "pain_sentences": [
+      "Ask HN: Is there a tool that will be a controlled hacker?"
+    ],
+    "date": "2011-08-25"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Is there a tool that searches through a set of documents and",
+    "url": "https://news.ycombinator.com/item?id=32202449",
+    "upvotes": 1,
+    "pain_sentences": [
+      "Ask HN: Is there a tool that searches through a set of documents and Is there a tool that searches through a set of documents and provides you with evidence \nthat either support or disprove a given hypothesis?"
+    ],
+    "date": "2022-07-23"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Is there a tool for React that finds commonly used HTML/CSS patterns?",
+    "url": "https://news.ycombinator.com/item?id=33923600",
+    "upvotes": 2,
+    "pain_sentences": [
+      "Ask HN: Is there a tool for React that finds commonly used HTML/CSS patterns?"
+    ],
+    "date": "2022-12-09"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there no P2P streaming protocol like BitTorrent?",
+    "url": "https://news.ycombinator.com/item?id=43684286",
+    "upvotes": 236,
+    "pain_sentences": [
+      "Ask HN: Why is there no P2P streaming protocol like BitTorrent?"
+    ],
+    "date": "2025-04-14"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there no performant remote desktop for Mac/Linux?",
+    "url": "https://news.ycombinator.com/item?id=32526108",
+    "upvotes": 198,
+    "pain_sentences": [
+      "Ask HN: Why is there no performant remote desktop for Mac/Linux?"
+    ],
+    "date": "2022-08-19"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there no small Android phone?",
+    "url": "https://news.ycombinator.com/item?id=30405011",
+    "upvotes": 191,
+    "pain_sentences": [
+      "Ask HN: Why is there no small Android phone?"
+    ],
+    "date": "2022-02-20"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there no good open-source LMS?",
+    "url": "https://news.ycombinator.com/item?id=29275470",
+    "upvotes": 157,
+    "pain_sentences": [
+      "Ask HN: Why is there no good open-source LMS?"
+    ],
+    "date": "2021-11-19"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there no activity indicator when an iPhone's camera is on?",
+    "url": "https://news.ycombinator.com/item?id=19239317",
+    "upvotes": 118,
+    "pain_sentences": [
+      "Ask HN: Why is there no activity indicator when an iPhone's camera is on?"
+    ],
+    "date": "2019-02-24"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there no high quality method for voice control of a PC?",
+    "url": "https://news.ycombinator.com/item?id=30117383",
+    "upvotes": 90,
+    "pain_sentences": [
+      "Ask HN: Why is there no high quality method for voice control of a PC?"
+    ],
+    "date": "2022-01-28"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there not more concern about the physical security of Cloudflare?",
+    "url": "https://news.ycombinator.com/item?id=41871499",
+    "upvotes": 90,
+    "pain_sentences": [
+      "Ask HN: Why is there not more concern about the physical security of Cloudflare?"
+    ],
+    "date": "2024-10-17"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there no modern successor to the 3D Pinball games of yesteryear?",
+    "url": "https://news.ycombinator.com/item?id=37918308",
+    "upvotes": 88,
+    "pain_sentences": [
+      "Ask HN: Why is there no modern successor to the 3D Pinball games of yesteryear?"
+    ],
+    "date": "2023-10-17"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there no way to lower amber alert volume on headphones?",
+    "url": "https://news.ycombinator.com/item?id=33531711",
+    "upvotes": 76,
+    "pain_sentences": [
+      "Ask HN: Why is there no way to lower amber alert volume on headphones?"
+    ],
+    "date": "2022-11-09"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Why is there no Django/Rails equivalent in JavaScript world?",
+    "url": "https://news.ycombinator.com/item?id=28861970",
+    "upvotes": 52,
+    "pain_sentences": [
+      "Ask HN: Why is there no Django/Rails equivalent in JavaScript world?"
+    ],
+    "date": "2021-10-14"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: I wish there was a web service that...",
+    "url": "https://news.ycombinator.com/item?id=4303651",
+    "upvotes": 2,
+    "pain_sentences": [
+      "Ask HN: I wish there was a web service that..."
+    ],
+    "date": "2012-07-27"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: What do you outsource for your personal life?",
+    "url": "https://news.ycombinator.com/item?id=33598829",
+    "upvotes": 23,
+    "pain_sentences": [
+      "Getting groceries delivered is another.<p>I wish there was a way to outsource managing my money and dealing with bills."
+    ],
+    "date": "2022-11-14"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Space in the market for luxury public transit?",
+    "url": "https://news.ycombinator.com/item?id=1185224",
+    "upvotes": 18,
+    "pain_sentences": [
+      "Perhaps it's the homeless people defecating on the floor 4 feet from me, or maybe it's the lack of customer service, the inconvenient stops, and the entitled bus drivers, but I wish there was something \"more\".<p>Quite a few people I know whose average profile is 20-40 something techie, upper middle class salary, etc drive even though they live in San Francisco."
+    ],
+    "date": "2010-03-11"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: What is your personal photo/video storage and archival plan?",
+    "url": "https://news.ycombinator.com/item?id=21257276",
+    "upvotes": 15,
+    "pain_sentences": [
+      "But boy I wish there was a fully automated way to do this that allowed sharing, lots of backups (even offline tape), and ability to collect and view videos and photos on all devices.<p>I’d love to hear how others are managing the long-term storage of photos and videos."
+    ],
+    "date": "2019-10-15"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Hacker News for Non-Software Engineers",
+    "url": "https://news.ycombinator.com/item?id=33411164",
+    "upvotes": 10,
+    "pain_sentences": [
+      "Ask HN: Hacker News for Non-Software Engineers Hi HN!<p>While I love the culture and many of the articles, HN is not as relevant as I wish it was to my day-to-day job and interests.",
+      "As a mechanical engineer&#x2F;engineering generalist, I wish there was a version of HN that focused more on every type of engineering that&#x27;s not software engineering.",
+      "I wish I could find the blog posts about how to get the most out of a factory visit, the journal articles about new materials, and the latest startups that hire people with my skillset.<p>I&#x27;m not looking for Q&amp;A or help forums (there are lots of good ones for that)."
+    ],
+    "date": "2022-10-31"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: A specialized search engine to find domain name addresses",
+    "url": "https://news.ycombinator.com/item?id=29006108",
+    "upvotes": 9,
+    "pain_sentences": [
+      "www.NietzscheCafe.fi<p>So what I need is a hit to their Url: &quot;www.NietzscheCafe.fi&quot;<p>Or I need look at the prices over at &quot;Dostoevsky Used Cars&quot; \nI search and what I want is the Url: www.DostoevskyHappyMotor.fi<p>I wish there was a &quot;pre search engine&quot; that could just find the \nUrl."
+    ],
+    "date": "2021-10-26"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Show HN: SubSparks – I built an AI to turn Reddit pain points into SaaS ideas",
+    "url": "https://news.ycombinator.com/item?id=44210876",
+    "upvotes": 4,
+    "pain_sentences": [
+      "Show HN: SubSparks – I built an AI to turn Reddit pain points into SaaS ideas Hey HN,<p>I&#x27;m Victor, a solo dev, and I&#x27;m excited to share a project I&#x27;ve been passionately working on: SubSparks (<a href=\"https:&#x2F;&#x2F;www.subsparks.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.subsparks.com</a>).<p>The Problem I Was Trying to Solve:<p>Like many here, I love the idea of building MicroSaaS products.",
+      "AI-Powered Pain Point Identification: I&#x27;m leveraging Google&#x27;s Gemini API (specifically the Flash model for a good balance of capability and cost) with carefully crafted prompts.",
+      "The AI analyzes the collected content to pinpoint specific &quot;pain points,&quot; frustrations, or unmet needs that could potentially be addressed by a software solution.",
+      "MicroSaaS Idea Generation: For each significant pain point identified, the system (again, using Gemini with different prompts) generates potential MicroSaaS ideas.",
+      "SubSparks aims to ground every idea in a documented pain point from a real community.",
+      "What are your biggest pain points in that process?"
+    ],
+    "date": "2025-06-07"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: What's your price pain point for SaaS/software subscription?",
+    "url": "https://news.ycombinator.com/item?id=13017150",
+    "upvotes": 3,
+    "pain_sentences": [
+      "Ask HN: What's your price pain point for SaaS/software subscription?"
+    ],
+    "date": "2016-11-22"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Show HN: Shadcn/pro – Advanced Next 15 and React 19 SaaS starter kit",
+    "url": "https://news.ycombinator.com/item?id=41248857",
+    "upvotes": 3,
+    "pain_sentences": [
+      "No strings attached.<p>Website: <a href=\"https:&#x2F;&#x2F;shadcnpro.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;shadcnpro.com&#x2F;</a><p>Demo: <a href=\"https:&#x2F;&#x2F;demo.shadcnpro.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;demo.shadcnpro.com&#x2F;</a><p>What&#x27;s your biggest pain point in SaaS development right now?<p>Tell me what you think!"
+    ],
+    "date": "2024-08-14"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "SaaS Pain Points and Ideas",
+    "url": "https://news.ycombinator.com/item?id=39925436",
+    "upvotes": 1,
+    "pain_sentences": [
+      "SaaS Pain Points and Ideas"
+    ],
+    "date": "2024-04-04"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Show HN: Firstrun – Turn static documentation into interactive walkthroughs",
+    "url": "https://news.ycombinator.com/item?id=47356991",
+    "upvotes": 2,
+    "pain_sentences": [
+      "Does this solve a pain point for your SaaS or open-source projects?<p>How do you currently handle onboarding flows and interactive docs?<p>Happy to answer any technical questions!"
+    ],
+    "date": "2026-03-12"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Show HN: I built a tool to find pain points in questions and generate SaaS ideas",
+    "url": "https://news.ycombinator.com/item?id=43735074",
+    "upvotes": 11,
+    "pain_sentences": [
+      "Show HN: I built a tool to find pain points in questions and generate SaaS ideas"
+    ],
+    "date": "2025-04-19"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Show HN: Daily SaaS ideas based on pain points expressed by Reddit users",
+    "url": "https://news.ycombinator.com/item?id=41288508",
+    "upvotes": 3,
+    "pain_sentences": [
+      "Show HN: Daily SaaS ideas based on pain points expressed by Reddit users"
+    ],
+    "date": "2024-08-19"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Show HN: I built a tool that generates SaaS ideas from real pain points",
+    "url": "https://news.ycombinator.com/item?id=44289614",
+    "upvotes": 2,
+    "pain_sentences": [
+      "Show HN: I built a tool that generates SaaS ideas from real pain points StartupIdeaLab helps founders find validated SaaS ideas by automatically scraping customer complaints and pain points from platforms like Reddit, G2, and Capterra."
+    ],
+    "date": "2025-06-16"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "SaaS Company Uses Customer Pain Points for Content Creation Ideas",
+    "url": "https://news.ycombinator.com/item?id=20888852",
+    "upvotes": 1,
+    "pain_sentences": [
+      "SaaS Company Uses Customer Pain Points for Content Creation Ideas"
+    ],
+    "date": "2019-09-05"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Show HN: Was winging important meetings. So I built an AI that briefs me in secs",
+    "url": "https://news.ycombinator.com/item?id=45617686",
+    "upvotes": 2,
+    "pain_sentences": [
+      "3) What features am I missing?<p>Try it free (no credit card): [getbriefing.io]<p>(I&#x27;m offering a $49 Founder&#x27;s LTD for 7 days, then switching to $19&#x2F;month."
+    ],
+    "date": "2025-10-17"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Anthropic's pricing wall is routing enterprise revenue to OpenAI",
+    "url": "https://news.ycombinator.com/item?id=47057752",
+    "upvotes": 6,
+    "pain_sentences": [
+      "Anthropic's pricing wall is routing enterprise revenue to OpenAI I&#x27;ve spent the last week trying to use Claude Opus in an IDE via a localhost proxy that wraps the Claude Code CLI.<p>The proxy exists because there&#x27;s no way to get programmatic API access to Claude on a Pro ($20&#x2F;mo) or Max ($200&#x2F;mo) subscription.<p>This isn&#x27;t an oversight.",
+      "They&#x27;ve shut down third-party bridges, tightened terms of service, and made it clear this is corporate policy, not neglect, not a missing feature, but a deliberate business decision.<p>Meanwhile, OpenAI opened API access to ChatGPT Pro&#x2F;Plus subscribers."
+    ],
+    "date": "2026-02-18"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Looking for a Tool to Search for Comments",
+    "url": "https://news.ycombinator.com/item?id=32649143",
+    "upvotes": 12,
+    "pain_sentences": [
+      "Ask HN: Looking for a Tool to Search for Comments A couple of weeks ago, I can across a website that searched sites like Hacker News and Lobste.rs for comments on an article."
+    ],
+    "date": "2022-08-30"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Looking for a tool",
+    "url": "https://news.ycombinator.com/item?id=15044883",
+    "upvotes": 4,
+    "pain_sentences": [
+      "Ask HN: Looking for a tool I&#x27;m not even sure what to type in Google.<p>Let&#x27;s say I have a commit."
+    ],
+    "date": "2017-08-18"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Looking for a Tool to Monitor Hacker News",
+    "url": "https://news.ycombinator.com/item?id=36625126",
+    "upvotes": 3,
+    "pain_sentences": [
+      "Ask HN: Looking for a Tool to Monitor Hacker News Here’s what I need:<p>1."
+    ],
+    "date": "2023-07-07"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Looking for a tool for storing, editing and viewing structured data",
+    "url": "https://news.ycombinator.com/item?id=8447980",
+    "upvotes": 1,
+    "pain_sentences": [
+      "Ask HN: Looking for a tool for storing, editing and viewing structured data I&#x27;m looking for tools that allow users with limited programming skills (like MBAs that know how to use Excel) to store, filter, and input structured data.<p>Like a fancy, user friendly and competent PHPMyAdmin or something."
+    ],
+    "date": "2014-10-13"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Looking for a tool to find smilar subreddits (posted here some time ago)",
+    "url": "https://news.ycombinator.com/item?id=20371454",
+    "upvotes": 1,
+    "pain_sentences": [
+      "Ask HN: Looking for a tool to find smilar subreddits (posted here some time ago) Some time ago, someone posted about a tool they made to browse the lists of subreddits and similar ones of each.<p>I also saw a blog post explaining how it was done.<p>Does someone remember this?"
+    ],
+    "date": "2019-07-06"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Ask HN: Anyone using CRM and chatbot? What's broken or frustrating?",
+    "url": "https://news.ycombinator.com/item?id=46105176",
+    "upvotes": 4,
+    "pain_sentences": [
+      "I’m doing early research for a customer support product, and I’m trying to understand how people actually use chatbots inside CRM systems (Intercom, Zendesk, Freshdesk, HubSpot, etc.).<p>For anyone who deals with customer support, operations, or engineering:\nWhat are the biggest pain points you’ve experienced with CRM + chatbot setups?<p>Some areas I’m curious about:\n1."
+    ],
+    "date": "2025-12-01"
+  },
+  {
+    "source": "Hacker News",
+    "subreddit": "HN",
+    "title": "Show HN: 4oimg.org – GPT-image tool that renders text correctly in AI images",
+    "url": "https://news.ycombinator.com/item?id=44317916",
+    "upvotes": 2,
+    "pain_sentences": [
+      "What&#x27;s been your biggest pain point with AI image generation tools?"
+    ],
+    "date": "2025-06-19"
+  },
+  {
+    "source": "DEV.to",
+    "subreddit": "DEV/productivity",
+    "title": "\"Technical Debt Will Bite Us in the Ass\": How to Make Non-Technical Stakeholders Actually Care",
+    "url": "https://dev.to/tlorent/technical-debt-will-bite-us-in-the-ass-how-to-make-non-technical-stakeholders-actually-care-2oef",
+    "upvotes": 58,
+    "pain_sentences": [
+      "\"Technical Debt Will Bite Us in the Ass\": How to Make Non-Technical Stakeholders Actually Care \"We need to refactor this code.\"  Blank stares."
+    ],
+    "date": "2025-11-14"
+  },
+  {
+    "source": "DEV.to",
+    "subreddit": "DEV/beginners",
+    "title": "A Quick Recovery Guide for AI-Dependent Coders",
+    "url": "https://dev.to/canro91/a-quick-recovery-guide-for-ai-dependent-coders-4112",
+    "upvotes": 81,
+    "pain_sentences": [
+      "We can't do mental math, find addresses,..."
+    ],
+    "date": "2026-02-23"
+  }
+]

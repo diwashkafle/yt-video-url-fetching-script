@@ -1,0 +1,245 @@
+[
+  {
+    "idea": "A CLI tool or web service that previews Prisma migrations, detects destructive changes like column deletions, and enables one-click rollbacks without downtime",
+    "pain": "One bad deploy on a Friday afternoon took a client's app down for 11 hours because they had no way to roll back a Prisma migration that deleted a column they still needed.",
+    "market": "indie developers and SaaS founders using Prisma",
+    "urgency": "high",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 696
+  },
+  {
+    "idea": "A web app that automatically optimizes uploaded web fonts for size, format, and loading performance with subsetting and variable font generation",
+    "pain": "HOW TO OPTIMIZE FONTS This is a huge pain point for a lot of people.",
+    "market": "frontend developers and web designers",
+    "urgency": "high",
+    "competition": "medium",
+    "source": "Reddit",
+    "upvotes": 450
+  },
+  {
+    "idea": "A no-code WhatsApp integration layer for major CRMs like Salesforce and HubSpot",
+    "pain": "37 reviews complaining that a major CRM doesn't have WhatsApp integration.",
+    "market": "Sales and customer support teams using CRMs in WhatsApp-heavy regions like LATAM and India",
+    "urgency": "high",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 249
+  },
+  {
+    "idea": "A SaaS dashboard that automates AWS MFA logins and extends sessions beyond 12 hours without requiring daily scripts or manual intervention",
+    "pain": "After you login with your token you then need to create a script to give you a 12 hour session, and you need to do this every day, because there is no way to extend this.",
+    "market": "AWS developers and DevOps engineers",
+    "urgency": "high",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 180
+  },
+  {
+    "idea": "A niche validation tool that searches Reddit and HN for repeated questions and pain points to score and suggest viable micro SaaS ideas",
+    "pain": "I scrolled through posts and saw the same questions over and over: \"Is this a good niche?\", \"How do I know if this will work?\", \"I'm stuck on finding an idea.\"",
+    "market": "indie hackers and aspiring SaaS solopreneurs",
+    "urgency": "high",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 180
+  },
+  {
+    "idea": "An AI-powered chat organizer that scans group messages in WhatsApp or Telegram, extracts schedules, shift swaps, and policy updates, and surfaces them in a clean dashboard while filtering noise like memes",
+    "pain": "Blurry schedule screenshots, memes, shift swap requests, someone's kid's fundraiser link, and oh look there's an actual important policy change buried 50 messages deep that I missed and somehow that's my fault.",
+    "market": "shift workers and team coordinators in retail, healthcare, or hospitality",
+    "urgency": "high",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 121
+  },
+  {
+    "idea": "A niche validation SaaS that scans Reddit and HN for repeated questions and pain points to assess business idea viability",
+    "pain": "I scrolled through posts and saw the same questions over and over: \"Is this a good niche?\", \"How do I know if this will work?\", \"I'm stuck on finding an idea.\"",
+    "market": "indie hackers and aspiring solopreneurs",
+    "urgency": "high",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 95
+  },
+  {
+    "idea": "An AI tool that takes a list of product ideas or changes and outputs prioritized roadmaps, ROI estimates, and ready-to-present pitch decks for bosses.",
+    "pain": "There’s so many changes we need to make, I have so many ideas but it’s tough to convince my boss. I need something I can take to my boss and easily tell him “this is what we need to do, and we need to do it now”.",
+    "market": "product managers and developers in startups",
+    "urgency": "high",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 57
+  },
+  {
+    "idea": "A supplier directory tool that allows filtering manufacturers by specific capabilities like DWR coatings, certifications such as OEKO-TEX and BSCI, location excluding high-tariff regions like China, with built-in compliance info and direct contact features",
+    "pain": "No way to filter by capability, no compliance info, no way to actually contact suppliers through it.",
+    "market": "apparel brands and e-commerce companies sourcing factories",
+    "urgency": "high",
+    "competition": "medium",
+    "source": "Reddit",
+    "upvotes": 5
+  },
+  {
+    "idea": "A tool that provides hour estimation templates and calculators for common freelance tasks based on crowdsourced data from experienced freelancers",
+    "pain": "Without experience, there's no way to really estimate your hours.",
+    "market": "new freelancers",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 970
+  },
+  {
+    "idea": "A marketplace for buying and selling tested automation workflows for no-code tools like Zapier and Make.com",
+    "pain": "Scenario 2: Finishing a complex workflow after countless hours and wondering, \"Could I help others (and earn something) by sharing what I've built?\" These pain points sent me searching for a dedicated marketplace for automation workflows. I'd happily pay for a tested solution rather than spend days reinventing the wheel.",
+    "market": "no-code builders, indie hackers, small businesses automating workflows",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 191
+  },
+  {
+    "idea": "A cross-platform notification manager that groups alerts from apps and services into customizable batches every 15, 30, or 60 minutes",
+    "pain": "There should be an option to group notifications, instead of instant notifications, just group it in 15 min, 30 min, 1hr etc.",
+    "market": "productivity-focused professionals and teams",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 117
+  },
+  {
+    "idea": "A browser extension that allows developers to add, share, and collaborate on comments directly overlaid on specific HTML elements during inspection.",
+    "pain": "Is there a tool / product that enables commenting on HTML elements?",
+    "market": "web developers and designers collaborating on site reviews",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Hacker News",
+    "upvotes": 91
+  },
+  {
+    "idea": "A Squarespace plugin that integrates photographer storefronts with print-on-demand services like Pixieset for automated order fulfillment.",
+    "pain": "There are plenty of services dedicated to providing a storefront for photographers, some of which link in with printing companies like Pixieset does (I wish Squarespace did this).",
+    "market": "photographers using Squarespace",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 70
+  },
+  {
+    "idea": "A tool that generates simple visualizations and executive summaries of technical debt from code repos to convince non-technical stakeholders.",
+    "pain": "\"We need to refactor this code.\" Blank stares.",
+    "market": "engineering managers pitching to executives",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "DEV.to",
+    "upvotes": 58
+  },
+  {
+    "idea": "A web app where customers upload proof of membership documents and AI uses OCR to automatically verify and approve them.",
+    "pain": "We need to have these customers show us proof of membership.",
+    "market": "customer support teams at membership-based businesses",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 57
+  },
+  {
+    "idea": "A Slack app that creates and manages visual timelines for marketing campaigns directly in Slack channels",
+    "pain": "there has to be a better way to manage campaign timelines when slack is where all the actual work coordination happens.",
+    "market": "marketing teams using Slack for coordination",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 25
+  },
+  {
+    "idea": "A tool that searches and aggregates comments from Hacker News, Lobste.rs, and similar discussion sites for any given article URL",
+    "pain": "Looking for a Tool to Search for Comments A couple of weeks ago, I can across a website that searched sites like Hacker News and Lobste.rs for comments on an article.",
+    "market": "developers and startup founders active on HN and similar sites",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Hacker News",
+    "upvotes": 12
+  },
+  {
+    "idea": "An automated domain auction tool that monitors listings across platforms like GoDaddy and bids according to user-defined rules",
+    "pain": "I’ve only used Godaddy domain auctions but I wish there was a more automated solution.",
+    "market": "domain investors and web developers buying expired domains",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Reddit",
+    "upvotes": 10
+  },
+  {
+    "idea": "A curated news aggregator and feed for non-software engineers, filtering blog posts on factory visits, new materials, and relevant startups from sources like HN, RSS, and journals",
+    "pain": "As a mechanical engineer/engineering generalist, I wish there was a version of HN that focused more on every type of engineering that's not software engineering. I wish I could find the blog posts about how to get the most out of a factory visit, the journal articles about new materials, and the latest startups that hire people with my skillset.",
+    "market": "mechanical engineers, engineering generalists",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Hacker News",
+    "upvotes": 10
+  },
+  {
+    "idea": "A dashboard that tracks and visualizes historical energy consumption metrics for major cryptocurrencies using public APIs and data sources",
+    "pain": "Is there a tool that tracks cryptocurrency energy metrics over time?",
+    "market": "cryptocurrency investors, ESG analysts",
+    "urgency": "medium",
+    "competition": "low",
+    "source": "Hacker News",
+    "upvotes": 9
+  },
+  {
+    "idea": "A domain name predictor tool that generates and checks availability of punny or creative domain names based on brand keywords",
+    "pain": "I wish there was a 'pre search engine' that could just find the Url.",
+    "market": "marketers, indie hackers, content creators",
+    "urgency": "low",
+    "competition": "low",
+    "source": "Hacker News",
+    "upvotes": 9
+  },
+  {
+    "idea": "A web tool that previews code snippets formatted with different configurations like alternate Prettier or ESLint setups for various developers.",
+    "pain": "Is there a tool that shows code in a different format for different devs?",
+    "market": "software development teams",
+    "urgency": "low",
+    "competition": "low",
+    "source": "Hacker News",
+    "upvotes": 2
+  },
+  {
+    "idea": "A service that sends automated periodic reports on Twitter follower growth, demographics, and engagement metrics.",
+    "pain": "Is there a tool that sends reports on Twitter followers?",
+    "market": "social media managers and influencers",
+    "urgency": "low",
+    "competition": "medium",
+    "source": "Hacker News",
+    "upvotes": 2
+  },
+  {
+    "idea": "A scanning tool for React codebases that identifies and extracts commonly used HTML/CSS patterns for reuse.",
+    "pain": "Is there a tool for React that finds commonly used HTML/CSS patterns?",
+    "market": "React developers",
+    "urgency": "low",
+    "competition": "low",
+    "source": "Hacker News",
+    "upvotes": 2
+  },
+  {
+    "idea": "An AI tool that searches user-uploaded documents and extracts evidence supporting or refuting a given hypothesis.",
+    "pain": "Is there a tool that searches through a set of documents and provides you with evidence that either support or disprove a given hypothesis?",
+    "market": "researchers and analysts",
+    "urgency": "low",
+    "competition": "low",
+    "source": "Hacker News",
+    "upvotes": 1
+  },
+  {
+    "idea": "A web app that finds and lists similar subreddits to a given one based on topic overlap and user communities.",
+    "pain": "Looking for a tool to find similar subreddits",
+    "market": "Reddit marketers and community managers",
+    "urgency": "low",
+    "competition": "low",
+    "source": "Hacker News",
+    "upvotes": 1
+  }
+]
